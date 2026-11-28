@@ -1434,11 +1434,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "nueve-puerto-plata": {
-    body: "Puerto Plata restaurant-bar for Friday musical bingo, Saturday dance floors, and theme nights — pin the Google Maps Nueve door before you Uber; not a Pedro Clisante Sosúa crawl.",
+    body: "Restaurant-bar on Luis Ginebra #45 for Thursday Despecho karaoke, Friday musical bingo, and Saturday Bailables — same downtown strip as Ámbar / Pregame, not a Pedro Clisante Sosúa crawl; confirm doors on @nueve_rd.",
     localized: {
-      en: "Puerto Plata restaurant-bar for Friday musical bingo, Saturday dance floors, and theme nights — pin the Google Maps Nueve door before you Uber; not a Pedro Clisante Sosúa crawl.",
-      es: "Restaurante-bar en Puerto Plata para bingo musical los viernes, pista los sábados y noches temáticas — clava la puerta de Nueve en Google Maps antes del Uber; no es un crawl de Pedro Clisante en Sosúa.",
-      fr: "Restaurant-bar à Puerto Plata pour bingo musical le vendredi, piste le samedi et soirées à thème — épinglez la porte Nueve sur Google Maps avant l’Uber ; pas un crawl Pedro Clisante à Sosúa.",
+      en: "Restaurant-bar on Luis Ginebra #45 for Thursday Despecho karaoke, Friday musical bingo, and Saturday Bailables — same downtown strip as Ámbar / Pregame, not a Pedro Clisante Sosúa crawl; confirm doors on @nueve_rd.",
+      es: "Restaurante-bar en Luis Ginebra #45 para karaoke de Despecho los jueves, bingo musical los viernes y Bailables los sábados — misma franja del centro que Ámbar / Pregame, no un crawl de Pedro Clisante en Sosúa; confirma puertas en @nueve_rd.",
+      fr: "Restaurant-bar au 45 Luis Ginebra pour karaoké Despecho le jeudi, bingo musical le vendredi et Bailables le samedi — même bande downtown qu’Ámbar / Pregame, pas un crawl Pedro Clisante à Sosúa ; confirmez les portes sur @nueve_rd.",
     },
   },
   "grand-prix-puerto-plata": {

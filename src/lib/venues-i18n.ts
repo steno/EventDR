@@ -1045,8 +1045,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Nueve Restaurante & Bar",
     },
     description: {
-      es: "Restaurante-bar en Puerto Plata — bingo musical los viernes, Sábados Bailables y fiestas temáticas con cartel. Confirma dirección y puertas en Instagram @nueve_rd.",
-      fr: "Restaurant-bar à Puerto Plata — bingo musical le vendredi, Sábados Bailables et soirées à thème à l’affiche. Confirmez adresse et portes sur Instagram @nueve_rd.",
+      es: "Restaurante-bar en Av. Luis Ginebra #45, Puerto Plata — karaoke de Despecho los jueves, bingo musical los viernes, Sábados Bailables y fiestas temáticas con cartel. Confirma puertas en Instagram @nueve_rd.",
+      fr: "Restaurant-bar au 45 Av. Luis Ginebra, Puerto Plata — karaoké Despecho le jeudi, bingo musical le vendredi, Sábados Bailables et soirées à thème à l’affiche. Confirmez les portes sur Instagram @nueve_rd.",
     },
   },
   "grand-prix-puerto-plata": {

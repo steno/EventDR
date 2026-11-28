@@ -151,8 +151,17 @@ export const HOME_PICKS_LIMIT = 12;
 /** Extra cards revealed per "More events" tap on capped lists. */
 export const LIST_PAGE_SIZE = HOME_PICKS_LIMIT;
 
-/** Cap mounted search-result cards (search has no "view all" paginator). */
-export const HOME_SEARCH_LIMIT = 30;
+/**
+ * First page of home search cards before in-place "More events".
+ * Keep short — past one-offs can flood common queries once hydrated.
+ */
+export const HOME_SEARCH_LIMIT = LIST_PAGE_SIZE;
+
+/**
+ * How far back home search / Saved may pull ended one-offs.
+ * Full venue Past tabs stay uncapped via `includePast` without pastDays.
+ */
+export const HOME_SEARCH_PAST_DAYS = 60;
 
 /** Stable empty exclude list — avoids busting EventList memo deps each render. */
 export const EMPTY_EVENT_IDS: string[] = [];

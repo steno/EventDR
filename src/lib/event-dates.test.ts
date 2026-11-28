@@ -184,6 +184,18 @@ describe("isLiveCatalogEvent / includePastOneOffs", () => {
     );
   });
 
+  it("drops past one-offs older than pastHorizonDays", () => {
+    const recent = karaokeTonight({ date: "2026-09-20" });
+    const old = karaokeTonight({ date: "2026-07-01", id: "old-night" });
+    assert.deepEqual(
+      materializeEventDates([recent, old], afterKaraokeMidnight, {
+        includePastOneOffs: true,
+        pastHorizonDays: 30,
+      }).map((e) => e.id),
+      [recent.id],
+    );
+  });
+
   it("still treats recurring series as live for rails", () => {
     assert.equal(
       isLiveCatalogEvent(weekdayFitness(), afterKaraokeMidnight),

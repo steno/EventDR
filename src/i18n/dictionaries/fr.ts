@@ -208,6 +208,7 @@ export const fr: Dictionary = {
     tryTheseDays: "Essayez ces jours",
     activeTitle: "Résultats de recherche",
     places: "Lieux",
+    showMore: "+{count} de plus",
   },
   time: {
     all: "Tous",

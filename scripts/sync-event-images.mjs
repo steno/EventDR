@@ -902,6 +902,7 @@ const FILE_TO_EVENT_ID = {
   "disco-club-domingo-de-calle.jpg": "disco-club-domingo-de-calle",
   "licor-lab-car-show-2026-10-10.jpg": "licor-lab-car-show-2026-10-10",
   "nueve-bingo-friday.jpg": "nueve-bingo-friday",
+  "nueve-jueves-despecho.jpg": "nueve-jueves-despecho",
   "vibes-night-live-voramar-2026-10-02-v2.jpg":
     "vibes-night-live-voramar-2026-10-02",
   "dj-ronald-voramar-2026-10-23.jpg": "dj-ronald-voramar-2026-10-23",
@@ -955,6 +956,7 @@ const FILE_TO_EVENT_ID = {
   "templo-de-las-americas-daily.jpg": "templo-de-las-americas-daily",
   "sosua-jewish-museum-hours-facade.jpg": "sosua-jewish-museum-hours",
   "nueve-sabados-bailables.jpg": "nueve-sabados-bailables",
+  "nueve-sabados-bailables-v2.jpg": "nueve-sabados-bailables",
   "nueve-80s-90s-por-siempre-2026-10-24.jpg":
     "nueve-80s-90s-por-siempre-2026-10-24",
   "nueve-80s-90s-por-siempre-2026-10-24-mixtape.jpg":

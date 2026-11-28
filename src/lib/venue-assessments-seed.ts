@@ -1896,11 +1896,11 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     venueSlug: "nueve-puerto-plata",
     verdictKey: "strong_local_nightlife",
     crowdFit: ["local", "nightlife", "mixed"],
-    axes: { recommend: 4.1, atmosphere: 4.3, value: 3.8, practical: 3.5 },
+    axes: { recommend: 4.1, atmosphere: 4.3, value: 3.8, practical: 4.0 },
     themes: [
       { key: "dance_floor", sentiment: "positive", audience: "nightlife" },
       { key: "live_music", sentiment: "positive" },
-      { key: "easy_to_find", sentiment: "mixed" },
+      { key: "easy_to_find", sentiment: "positive" },
     ],
   }),
   editorial({

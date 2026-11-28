@@ -1,6 +1,6 @@
 "use client";
 
-import { forwardRef, useEffect, useRef } from "react";
+import { forwardRef, useEffect, useRef, useState } from "react";
 import { Search } from "lucide-react";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { resetInputZoom } from "@/lib/reset-input-zoom";
@@ -25,6 +25,19 @@ const fieldClassName =
 export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
   function SearchBar({ value, onChange, dict, autoFocus, className }, ref) {
     const inputRef = useRef<HTMLInputElement>(null);
+    // Local draft so keystrokes stay snappy while Home filters a large catalog
+    // (parent may update searchQuery inside startTransition and lag behind).
+    const [draft, setDraft] = useState(value);
+    const draftRef = useRef(draft);
+    draftRef.current = draft;
+
+    useEffect(() => {
+      if (value === draftRef.current) return;
+      // Accept clears and external replacements; ignore stale parent prefixes.
+      if (value === "" || !draftRef.current.startsWith(value)) {
+        setDraft(value);
+      }
+    }, [value]);
 
     useEffect(() => {
       const input = inputRef.current;
@@ -51,8 +64,12 @@ export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
               else if (ref) ref.current = node;
             }}
             type="search"
-            value={value}
-            onChange={(e) => onChange(e.target.value)}
+            value={draft}
+            onChange={(e) => {
+              const next = e.target.value;
+              setDraft(next);
+              onChange(next);
+            }}
             onKeyDown={(e) => {
               if (e.key === "Enter") resetInputZoom();
             }}

@@ -1,6 +1,7 @@
 "use client";
 
 import {
+  startTransition,
   useCallback,
   useDeferredValue,
   useEffect,
@@ -36,6 +37,7 @@ import {
   HOME_CHRISTMAS_LIMIT,
   HOME_HALLOWEEN_LIMIT,
   HOME_SEARCH_LIMIT,
+  HOME_SEARCH_PAST_DAYS,
   HOME_SPECIALS_LIMIT,
   HOME_WEEKEND_LIMIT,
 } from "@/lib/home-layout";
@@ -197,6 +199,10 @@ function HomeApp({
   const [tab, setTab] = useState<AppTab>("discover");
   const [searchQuery, setSearchQuery] = useState("");
   const deferredSearchQuery = useDeferredValue(searchQuery);
+  /** Keep the input responsive — catalog filter work runs as a transition. */
+  const updateSearchQuery = useCallback((value: string) => {
+    startTransition(() => setSearchQuery(value));
+  }, []);
   const lastSearchTracked = useRef("");
   const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
   const mobileSearchRef = useRef<HTMLInputElement>(null);
@@ -740,7 +746,7 @@ function HomeApp({
                   tab === "discover" ? (
                     <SearchBar
                       value={searchQuery}
-                      onChange={setSearchQuery}
+                      onChange={updateSearchQuery}
                       dict={dict}
                     />
                   ) : undefined
@@ -777,7 +783,7 @@ function HomeApp({
                       <SearchBar
                         ref={mobileSearchRef}
                         value={searchQuery}
-                        onChange={setSearchQuery}
+                        onChange={updateSearchQuery}
                         dict={dict}
                       />
                     </div>
@@ -1091,6 +1097,8 @@ function HomeApp({
             silent={tab !== "discover" || !isSearching}
             initialEvents={initialEvents}
             hydrateFullCatalog={hydrateFullCatalog}
+            hydratePastCatalog={isSearching || tab === "saved"}
+            pastHorizonDays={HOME_SEARCH_PAST_DAYS}
           />
         </div>
       </main>

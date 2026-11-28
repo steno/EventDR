@@ -242,7 +242,25 @@ export type MaterializeEventDatesOptions = {
    * Default listing APIs omit them.
    */
   includePastOneOffs?: boolean;
+  /**
+   * When keeping past one-offs, drop any whose end (or start) day is older
+   * than this many calendar days before today. Venue Past tabs omit this
+   * (full history); home search uses a short window so the catalog stays lean.
+   */
+  pastHorizonDays?: number;
 };
+
+/** True when a past one-off still falls inside a searchable age window. */
+export function isWithinPastHorizon(
+  event: { date: string; endDate?: string },
+  now: Date,
+  pastHorizonDays: number,
+): boolean {
+  if (!Number.isFinite(pastHorizonDays) || pastHorizonDays < 0) return true;
+  const today = localDateISO(now);
+  const end = event.endDate || event.date;
+  return end >= addDaysISO(today, -pastHorizonDays);
+}
 
 /**
  * Sets display dates for recurring events and removes expired one-off events.
@@ -255,6 +273,7 @@ export function materializeEventDates(
 ): Event[] {
   const today = localDateISO(now);
   const includePast = options?.includePastOneOffs === true;
+  const pastHorizonDays = options?.pastHorizonDays;
 
   return events.flatMap((event) => {
     if (event.recurrence === "daily") {
@@ -288,7 +307,14 @@ export function materializeEventDates(
     }
     if (!event.recurrence) {
       if (oneOffIsActive(event, now)) return [event];
-      return includePast ? [event] : [];
+      if (!includePast) return [];
+      if (
+        pastHorizonDays != null &&
+        !isWithinPastHorizon(event, now, pastHorizonDays)
+      ) {
+        return [];
+      }
+      return [event];
     }
     return [event];
   });

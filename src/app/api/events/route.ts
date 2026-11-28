@@ -116,6 +116,14 @@ export async function GET(request: NextRequest) {
   const includePast =
     searchParams.get("includePast") === "1" ||
     searchParams.get("includePast") === "true";
+  const pastDaysRaw = searchParams.get("pastDays");
+  const pastDaysParsed = pastDaysRaw != null ? Number(pastDaysRaw) : NaN;
+  const pastHorizonDays =
+    includePast &&
+    Number.isFinite(pastDaysParsed) &&
+    pastDaysParsed > 0
+      ? Math.floor(pastDaysParsed)
+      : undefined;
   const refresh = searchParams.get("refresh") === "true";
   const localeParam = searchParams.get("locale") ?? "en";
   const locale: Locale = isValidLocale(localeParam) ? localeParam : "en";
@@ -123,7 +131,11 @@ export async function GET(request: NextRequest) {
     when ? `when:${when}` : null,
     city ? `city:${city}` : null,
     venueSlug ? `venue:${venueSlug}` : null,
-    includePast ? "past:1" : null,
+    includePast
+      ? pastHorizonDays != null
+        ? `past:${pastHorizonDays}`
+        : "past:1"
+      : null,
   ]
     .filter(Boolean)
     .join("|");
@@ -146,6 +158,7 @@ export async function GET(request: NextRequest) {
   function finalizeEvents(list: Event[]): Event[] {
     let events = materializeEventDates(applyScopeFilters(list), new Date(), {
       includePastOneOffs: includePast,
+      pastHorizonDays,
     });
     events = attachCoords(events);
     if (when) {

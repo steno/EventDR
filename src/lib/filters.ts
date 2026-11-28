@@ -393,15 +393,12 @@ function haystackHasTokenOrSynonym(hay: string, token: string): boolean {
 }
 
 /**
- * Match a free-text search against a haystack.
- * Supports accent folding, cross-language lexicon expansion (autumn ↔ otoño),
- * word-boundary tokens, space-stripped brands (cabarete fitness → cabaretefitness),
- * and multi-word AND (content tokens must appear; function words ignored).
+ * Match a free-text query against an already-expanded haystack (no re-fold).
+ * Used by {@link searchEvents} after caching per-event expansion once.
  */
-export function textMatchesSearchQuery(haystack: string, query: string): boolean {
+function matchesExpandedHaystack(hay: string, query: string): boolean {
   const q = foldSearchText(query.trim());
   if (!q) return true;
-  const hay = expandSearchHaystack(haystack);
   if (haystackHasTokenOrSynonym(hay, q)) return true;
 
   const compactQ = q.replace(/\s+/g, "");
@@ -418,6 +415,71 @@ export function textMatchesSearchQuery(haystack: string, query: string): boolean
     return tokens.every((token) => haystackHasTokenOrSynonym(hay, token));
   }
   return haystackHasTokenOrSynonym(hay, tokens[0]!);
+}
+
+/**
+ * Match a free-text search against a haystack.
+ * Supports accent folding, cross-language lexicon expansion (autumn ↔ otoño),
+ * word-boundary tokens, space-stripped brands (cabarete fitness → cabaretefitness),
+ * and multi-word AND (content tokens must appear; function words ignored).
+ */
+export function textMatchesSearchQuery(haystack: string, query: string): boolean {
+  return matchesExpandedHaystack(expandSearchHaystack(haystack), query);
+}
+
+/** Per-object expanded haystack — typing reuses this instead of rebuilding 700+ blobs. */
+const EVENT_SEARCH_HAYSTACK_CACHE = new WeakMap<object, string>();
+
+function buildEventSearchHaystack(e: {
+  title: string;
+  description: string;
+  searchText?: string;
+  location: string;
+  venue?: string;
+  venueSlug?: string;
+  address?: string;
+  category?: string;
+  categories?: string[];
+  lineup?: string[];
+  imageEmoji?: string;
+  localized?: {
+    title?: Partial<Record<"en" | "es" | "fr", string>>;
+    description?: Partial<Record<"en" | "es" | "fr", string>>;
+  };
+}): string {
+  const seedVenue = e.venueSlug ? getSeedVenue(e.venueSlug) : undefined;
+  const emojiTerms = e.imageEmoji
+    ? EMOJI_SEARCH_TERMS[e.imageEmoji]
+    : undefined;
+
+  return expandSearchHaystack(
+    [
+      e.title,
+      e.description,
+      e.searchText ?? "",
+      ...localizedSearchCopy(e.localized),
+      e.location,
+      e.venue ?? "",
+      e.address ?? "",
+      e.category ?? "",
+      e.venueSlug?.replace(/-/g, " ") ?? "",
+      seedVenue?.name ?? "",
+      seedVenue?.description ?? "",
+      seedVenue?.city ?? "",
+      ...categorySearchTerms(e.category, e.categories),
+      ...(e.categories ?? []),
+      ...(e.lineup ?? []),
+      ...(emojiTerms ?? []),
+    ].join("\n"),
+  );
+}
+
+function eventSearchHaystack(e: object & Parameters<typeof buildEventSearchHaystack>[0]): string {
+  const cached = EVENT_SEARCH_HAYSTACK_CACHE.get(e);
+  if (cached) return cached;
+  const hay = buildEventSearchHaystack(e);
+  EVENT_SEARCH_HAYSTACK_CACHE.set(e, hay);
+  return hay;
 }
 
 function categorySearchTerms(
@@ -522,37 +584,12 @@ export function searchEvents<
     };
   },
 >(items: T[], query: string): T[] {
-  const q = query.trim().toLowerCase();
+  const q = query.trim();
   if (!q) return items;
   const aliasSlug = matchVenueSlug(q);
   return items.filter((e) => {
     if (aliasSlug && e.venueSlug === aliasSlug) return true;
-
-    const seedVenue = e.venueSlug ? getSeedVenue(e.venueSlug) : undefined;
-    const emojiTerms = e.imageEmoji
-      ? EMOJI_SEARCH_TERMS[e.imageEmoji]
-      : undefined;
-
-    const haystack = [
-      e.title,
-      e.description,
-      e.searchText ?? "",
-      ...localizedSearchCopy(e.localized),
-      e.location,
-      e.venue ?? "",
-      e.address ?? "",
-      e.category ?? "",
-      e.venueSlug?.replace(/-/g, " ") ?? "",
-      seedVenue?.name ?? "",
-      seedVenue?.description ?? "",
-      seedVenue?.city ?? "",
-      ...categorySearchTerms(e.category, e.categories),
-      ...(e.categories ?? []),
-      ...(e.lineup ?? []),
-      ...(emojiTerms ?? []),
-    ].join("\n");
-
-    return textMatchesSearchQuery(haystack, q);
+    return matchesExpandedHaystack(eventSearchHaystack(e), q);
   });
 }
 

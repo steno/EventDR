@@ -2725,12 +2725,15 @@
   {
     "id": "nueve-sabados-bailables",
     "title": "Sábados Bailables en Nueve",
-    "description": "Noches de baile los sábados en Nueve Restaurante & Bar, Puerto Plata — Sábados Bailables con pista y energía de DJ. Confirma puertas y cover por Instagram @nueve_rd antes de ir.",
+    "description": "Noches de baile los sábados en Nueve Restaurante & Bar, Av. Luis Ginebra #45, Puerto Plata — Sábados Bailables con pista y energía de DJ. Confirma puertas y cover por Instagram @nueve_rd antes de ir.",
     "date": "2026-01-01",
     "time": "10:00 PM",
     "location": "Puerto Plata",
     "venue": "Nueve Restaurante & Bar",
     "venueSlug": "nueve-puerto-plata",
+    "address": "Av. Luis Ginebra 45, Puerto Plata",
+    "lat": 19.7894175,
+    "lng": -70.6788284,
     "category": "parties",
     "categories": [
       "music",
@@ -2803,11 +2806,12 @@
   {
     "id": "nueve-bingo-friday",
     "title": "Nueve Bingo — Bingo musical los viernes",
-    "description": "Bingo musical los viernes en Nueve Restaurante & Bar, Puerto Plata — De Bingo con cartones de canciones latinas y premios (a ganar premios se ha dicho). Parte de la programación Semana Nueve. Confirma hora y cartón por Instagram @nueve_rd.",
+    "description": "Bingo musical los viernes en Nueve Restaurante & Bar, Av. Luis Ginebra #45, Puerto Plata — De Bingo con cartones de canciones latinas y premios (a ganar premios se ha dicho). Parte de la programación Semana Nueve. Confirma hora y cartón por Instagram @nueve_rd.",
     "date": "2026-01-01",
     "location": "Puerto Plata",
     "venue": "Nueve Restaurante & Bar",
     "venueSlug": "nueve-puerto-plata",
+    "address": "Av. Luis Ginebra 45, Puerto Plata",
     "lat": 19.7894175,
     "lng": -70.6788284,
     "category": "culture",
@@ -2822,6 +2826,31 @@
     "sourceType": "instagram",
     "sourceUrl": "https://www.instagram.com/nueve_rd/",
     "imageEmoji": "🎱"
+  },
+  {
+    "id": "nueve-jueves-despecho",
+    "title": "Jueves de Despecho en Nueve",
+    "description": "Karaoke de despecho todos los jueves en Nueve Restaurante & Bar, Av. Luis Ginebra #45, Puerto Plata — Jueves de Despecho con tragos, coro, buena comida y risas (puedes ir sol@, en grupo o en pareja). Confirma puertas por Instagram @nueve_rd.",
+    "date": "2026-01-01",
+    "location": "Puerto Plata",
+    "venue": "Nueve Restaurante & Bar",
+    "venueSlug": "nueve-puerto-plata",
+    "address": "Av. Luis Ginebra 45, Puerto Plata",
+    "lat": 19.7894175,
+    "lng": -70.6788284,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 4,
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "instagram",
+    "sourceUrl": "https://www.instagram.com/nueve_rd/",
+    "instagram": "nueve_rd",
+    "imageEmoji": "💔"
   },
   {
     "id": "lokuras-pop-friday-karaoke",

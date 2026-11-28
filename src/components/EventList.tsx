@@ -83,6 +83,13 @@ interface EventListProps {
    * fetch `/api/events` (home bootstrap rails vs full catalog).
    */
   hydrateFullCatalog?: boolean;
+  /**
+   * Soft-fetch recent past one-offs once (home search / Saved). Keeps the
+   * default catalog live-only so typing does not scan hundreds of ended nights.
+   */
+  hydratePastCatalog?: boolean;
+  /** Calendar-day window for {@link hydratePastCatalog} (home default 60). */
+  pastHorizonDays?: number;
   /** Inset venue rows under the search heading (home search only). */
   searchVenueHits?: Venue[];
 }
@@ -108,6 +115,8 @@ export function EventList({
   silent = false,
   initialEvents = EMPTY_EVENTS,
   hydrateFullCatalog = false,
+  hydratePastCatalog = false,
+  pastHorizonDays,
   searchVenueHits = [],
 }: EventListProps) {
   const listReturnTo =
@@ -125,6 +134,8 @@ export function EventList({
   const onEventsLoadedRef = useRef(onEventsLoaded);
   const scrollAnchorRef = useRef<HTMLDivElement>(null);
   const scrolledTimeRangeRef = useRef<FilterTimeRange | null>(null);
+  /** Live catalog is enough until search/Saved asks for recent past. */
+  const pastHydratedRef = useRef(false);
   // Bootstrap-only SSR still needs a background catalog fetch for search/saved.
   const skipMountFetch = useRef(
     initialEvents.length > 0 && !hydrateFullCatalog,
@@ -179,10 +190,8 @@ export function EventList({
       try {
         const params = new URLSearchParams();
         params.set("locale", locale);
-        // Past one-offs stay searchable (and on Saved); Home rails filter them out.
-        params.set("includePast", "1");
         if (category) params.set("category", category);
-        // Home keeps an unscoped catalog for saved + client city switching.
+        // Home keeps an unscoped live catalog; past hydrates on demand.
         // Scope pages should use FilteredEventList + SSR; when this list is used
         // with a city, still prefer client filter so allEvents stays complete.
         if (bypassCache) params.set("refresh", "true");
@@ -199,8 +208,17 @@ export function EventList({
         };
         // API attaches imageUrl + slims descriptions server-side.
         const loaded = data.events ?? [];
-        setEvents(loaded);
-        onEventsLoadedRef.current?.(loaded);
+        // A live refresh must not drop already-hydrated past rows.
+        setEvents((prev) => {
+          let next = loaded;
+          if (pastHydratedRef.current && prev.length > 0) {
+            const seen = new Set(loaded.map((e) => e.id));
+            const pastOnly = prev.filter((e) => !seen.has(e.id));
+            if (pastOnly.length > 0) next = [...loaded, ...pastOnly];
+          }
+          onEventsLoadedRef.current?.(next);
+          return next;
+        });
         setSource(data.source ?? "");
         setError(false);
       } catch (err) {
@@ -247,6 +265,50 @@ export function EventList({
     // initialEvents / hydrateFullCatalog are mount-time SSR inputs only.
     // eslint-disable-next-line react-hooks/exhaustive-deps -- avoid re-fetch on prop identity churn
   }, [fetchEvents, refreshKey]);
+
+  // Recent past only after search/Saved asks — keep typing against the live set first.
+  useEffect(() => {
+    if (!hydratePastCatalog || pastHydratedRef.current) return;
+    let cancelled = false;
+    const timer = window.setTimeout(() => {
+      if (cancelled || pastHydratedRef.current) return;
+      const params = new URLSearchParams();
+      params.set("locale", locale);
+      params.set("includePast", "1");
+      if (pastHorizonDays != null && pastHorizonDays > 0) {
+        params.set("pastDays", String(pastHorizonDays));
+      }
+      if (category) params.set("category", category);
+      void fetch(`/api/events?${params}`, NETWORK_ONLY_FETCH)
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);
+          return res.json() as Promise<{ events?: Event[] }>;
+        })
+        .then((data) => {
+          if (cancelled) return;
+          const loaded = data.events ?? [];
+          pastHydratedRef.current = true;
+          setEvents((prev) => {
+            const seen = new Set(prev.map((e) => e.id));
+            const extra = loaded.filter((e) => !seen.has(e.id));
+            if (extra.length === 0) {
+              onEventsLoadedRef.current?.(prev);
+              return prev;
+            }
+            const next = [...prev, ...extra];
+            onEventsLoadedRef.current?.(next);
+            return next;
+          });
+        })
+        .catch(() => {
+          // Leave pastHydratedRef false so a later search/Saved visit can retry.
+        });
+    }, 320);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
+  }, [hydratePastCatalog, pastHorizonDays, locale, category]);
 
   const softRefresh = useCallback(() => {
     // Soft = reuse API/Firestore caches; never force refresh=true (that burns reads).
@@ -512,11 +574,17 @@ export function EventList({
                 label={
                   viewAllHref
                     ? dict.events.viewAllEvents
-                    : category
-                      ? fillTemplate(dict.events.moreCategory, {
-                          category: dict.categories[category],
+                    : isSearching
+                      ? fillTemplate(dict.search.showMore, {
+                          count: String(
+                            displayEvents.length - visibleEvents.length,
+                          ),
                         })
-                      : dict.events.moreEvents
+                      : category
+                        ? fillTemplate(dict.events.moreCategory, {
+                            category: dict.categories[category],
+                          })
+                        : dict.events.moreEvents
                 }
                 view={listView}
                 href={viewAllHref}

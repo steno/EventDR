@@ -667,7 +667,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "sovereign-sister-summit-2026-11-04.jpg",
 
   "feria-ganadera-el-cupey-2026": "feria-ganadera-el-cupey-2026.jpg",
-  "nueve-sabados-bailables": "nueve-sabados-bailables.jpg",
+  "nueve-sabados-bailables": "nueve-sabados-bailables-v2.jpg",
+  "nueve-jueves-despecho": "nueve-jueves-despecho.jpg",
   "nueve-80s-90s-por-siempre-2026-10-24":
     "nueve-80s-90s-por-siempre-2026-10-24-mixtape.jpg",
   "cheo-almonte-grand-prix-2026-09-25":
@@ -1440,6 +1441,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   // DJ Flacome flyer — keep face + controller in Coming up / list crops.
   "feria-ganadera-el-cupey-2026": "object-center",
   "nueve-sabados-bailables": "object-center",
+  "nueve-jueves-despecho": "object-center",
   "nueve-bingo-friday": "object-center",
   "nueve-80s-90s-por-siempre-2026-10-24": "object-center",
   "licor-lab-car-show-2026-10-10": "object-center",
@@ -2301,6 +2303,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "feria-ganadera-el-cupey-2026.jpg",
   "feria-ganadera-el-cupey-2026-programa.jpg",
   "nueve-sabados-bailables.jpg",
+  "nueve-sabados-bailables-v2.jpg",
+  "nueve-jueves-despecho.jpg",
   "nueve-bingo-friday.jpg",
   "nueve-80s-90s-por-siempre-2026-10-24.jpg",
   "nueve-80s-90s-por-siempre-2026-10-24-mixtape.jpg",

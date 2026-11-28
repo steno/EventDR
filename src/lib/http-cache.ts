@@ -33,7 +33,7 @@ export const NO_STORE_CACHE_CONTROL =
  * North Coast catalog (or another venue's schedule).
  */
 export const EVENTS_API_NETLIFY_VARY =
-  "query=locale|category|venue|city|when|includePast|refresh|__nextDataReq|_rsc,header=x-nextjs-data|x-next-debug-logging|next-router-prefetch|next-router-segment-prefetch|next-router-state-tree|next-url|rsc,cookie=__prerender_bypass|__next_preview_data";
+  "query=locale|category|venue|city|when|includePast|pastDays|refresh|__nextDataReq|_rsc,header=x-nextjs-data|x-next-debug-logging|next-router-prefetch|next-router-segment-prefetch|next-router-state-tree|next-url|rsc,cookie=__prerender_bypass|__next_preview_data";
 
 export const VENUES_API_NETLIFY_VARY = "query=locale";
 

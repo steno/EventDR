@@ -220,6 +220,8 @@ export type Dictionary = {
     tryTheseDays: string;
     activeTitle: string;
     places: string;
+    /** In-place search load-more. Use `{count}` for remaining hits. */
+    showMore: string;
   };
   time: Record<TimeRange, string>;
   nav: {
@@ -965,6 +967,7 @@ export const en: Dictionary = {
     tryTheseDays: "Try these days",
     activeTitle: "Search results",
     places: "Places",
+    showMore: "+{count} more",
   },
   time: {
     all: "All",

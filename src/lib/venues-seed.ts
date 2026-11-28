@@ -2055,7 +2055,8 @@ export const SEED_VENUES: Venue[] = [
     name: "Nueve Restaurante & Bar",
     city: "Puerto Plata",
     description:
-      "Restaurant-bar nightlife spot in Puerto Plata — Friday musical bingo, Saturday dance nights (Sábados Bailables), and billed theme parties. Confirm doors on Instagram @nueve_rd.",
+      "Restaurant-bar on Av. Luis Ginebra #45, Puerto Plata — Thursday Despecho karaoke, Friday musical bingo, Saturday dance nights (Sábados Bailables), and billed theme parties. Confirm doors on Instagram @nueve_rd.",
+    // Editor-confirmed — Av. Luis Ginebra 45 (same strip as Ámbar / Pregame Roof).
     lat: 19.7894175,
     lng: -70.6788284,
     emoji: "🪩",

@@ -2725,12 +2725,15 @@
   {
     "id": "nueve-sabados-bailables",
     "title": "Sábados Bailables at Nueve",
-    "description": "Saturday dance nights at Nueve Restaurante & Bar in Puerto Plata — Sábados Bailables with a dance-floor crowd and DJ energy. Confirm doors and cover via Instagram @nueve_rd before you go.",
+    "description": "Saturday dance nights at Nueve Restaurante & Bar on Av. Luis Ginebra #45, Puerto Plata — Sábados Bailables with a dance-floor crowd and DJ energy. Confirm doors and cover via Instagram @nueve_rd before you go.",
     "date": "2026-01-01",
     "time": "10:00 PM",
     "location": "Puerto Plata",
     "venue": "Nueve Restaurante & Bar",
     "venueSlug": "nueve-puerto-plata",
+    "address": "Av. Luis Ginebra 45, Puerto Plata",
+    "lat": 19.7894175,
+    "lng": -70.6788284,
     "category": "parties",
     "categories": [
       "music",
@@ -2803,11 +2806,12 @@
   {
     "id": "nueve-bingo-friday",
     "title": "Nueve Bingo — Friday Musical Bingo",
-    "description": "Friday musical bingo at Nueve Restaurante & Bar in Puerto Plata — De Bingo with Latin-song cartones and prizes (a ganar premios se ha dicho). Part of Semana Nueve weekly programming. Confirm start time and card fee via Instagram @nueve_rd.",
+    "description": "Friday musical bingo at Nueve Restaurante & Bar on Av. Luis Ginebra #45, Puerto Plata — De Bingo with Latin-song cartones and prizes (a ganar premios se ha dicho). Part of Semana Nueve weekly programming. Confirm start time and card fee via Instagram @nueve_rd.",
     "date": "2026-01-01",
     "location": "Puerto Plata",
     "venue": "Nueve Restaurante & Bar",
     "venueSlug": "nueve-puerto-plata",
+    "address": "Av. Luis Ginebra 45, Puerto Plata",
     "lat": 19.7894175,
     "lng": -70.6788284,
     "category": "culture",
@@ -2822,6 +2826,31 @@
     "sourceType": "instagram",
     "sourceUrl": "https://www.instagram.com/nueve_rd/",
     "imageEmoji": "🎱"
+  },
+  {
+    "id": "nueve-jueves-despecho",
+    "title": "Jueves de Despecho at Nueve",
+    "description": "Weekly Thursday heartbreak karaoke at Nueve Restaurante & Bar on Av. Luis Ginebra #45, Puerto Plata — Jueves de Despecho with drinks, group singing, food, and laughs (solo, group, or couple welcome). Confirm doors via Instagram @nueve_rd.",
+    "date": "2026-01-01",
+    "location": "Puerto Plata",
+    "venue": "Nueve Restaurante & Bar",
+    "venueSlug": "nueve-puerto-plata",
+    "address": "Av. Luis Ginebra 45, Puerto Plata",
+    "lat": 19.7894175,
+    "lng": -70.6788284,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 4,
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "instagram",
+    "sourceUrl": "https://www.instagram.com/nueve_rd/",
+    "instagram": "nueve_rd",
+    "imageEmoji": "💔"
   },
   {
     "id": "lokuras-pop-friday-karaoke",

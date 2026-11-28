@@ -3176,10 +3176,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   {
     eventId: "nueve-bingo-friday",
     seriesKey: "nueve-puerto-plata:weekly:5",
-    body: "Friday musical bingo at Nueve — Latin-song cartones and prizes from the Semana Nueve board, earlier and quieter than Sábados Bailables; confirm start and card fee on @nueve_rd.",
+    body: "Friday musical bingo at Nueve on Luis Ginebra #45 — Latin-song cartones and prizes from the Semana Nueve board, earlier and quieter than Sábados Bailables; confirm start and card fee on @nueve_rd.",
     localized: {
-      es: "Bingo musical de viernes en Nueve — cartones de canciones latinas y premios del board Semana Nueve, más temprano y tranquilo que Sábados Bailables; confirma hora y cartón en @nueve_rd.",
-      fr: "Bingo musical du vendredi à Nueve — cartons de chansons latines et prix du board Semana Nueve, plus tôt et plus calme que Sábados Bailables ; confirmez l’heure et le carton sur @nueve_rd.",
+      es: "Bingo musical de viernes en Nueve en Luis Ginebra #45 — cartones de canciones latinas y premios del board Semana Nueve, más temprano y tranquilo que Sábados Bailables; confirma hora y cartón en @nueve_rd.",
+      fr: "Bingo musical du vendredi à Nueve au 45 Luis Ginebra — cartons de chansons latines et prix du board Semana Nueve, plus tôt et plus calme que Sábados Bailables ; confirmez l’heure et le carton sur @nueve_rd.",
     },
     priceFeel: "varies",
     priceNote: "Start time / card fee not on Semana flyer — @nueve_rd",
@@ -3579,10 +3579,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   {
     eventId: "nueve-sabados-bailables",
     seriesKey: "nueve-puerto-plata:weekly:6",
-    body: "New Puerto Plata Saturday dance floor — confirm the door pin on @nueve_rd before you Uber; this is centro nightlife, not a Sosúa beach-bar crawl.",
+    body: "Saturday dance floor at Nueve on Luis Ginebra #45 — downtown Puerto Plata nightlife, not a Sosúa beach-bar crawl; confirm cover on @nueve_rd before you Uber.",
     localized: {
-      es: "Pista nueva de sábados en Puerto Plata — confirma el pin de la puerta en @nueve_rd antes del Uber; es nightlife de centro, no un crawl de beach bar en Sosúa.",
-      fr: "Nouvelle piste du samedi à Puerto Plata — confirmez l’épingle de porte sur @nueve_rd avant l’Uber ; nightlife de centre, pas un crawl beach bar à Sosúa.",
+      es: "Pista de sábados en Nueve en Luis Ginebra #45 — nightlife del centro de Puerto Plata, no un crawl de beach bar en Sosúa; confirma cover en @nueve_rd antes del Uber.",
+      fr: "Piste du samedi à Nueve au 45 Luis Ginebra — nightlife du centre de Puerto Plata, pas un crawl beach bar à Sosúa ; confirmez le cover sur @nueve_rd avant l’Uber.",
     },
     priceFeel: "varies",
     priceNote: "Cover/doors confirm @nueve_rd — not printed on the Sábados Bailables art",
@@ -3592,15 +3592,34 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · @nueve_rd",
     researchNotes:
-      "Editor IG assets — weekly Sábados Bailables at Nueve; venue @nueve_rd; address confirm on profile.",
-    updatedAt: "2026-09-26T16:00:00.000Z",
+      "Editor IG assets — weekly Sábados Bailables at Nueve; venue @nueve_rd; Av. Luis Ginebra 45 (editor-confirmed). Hero bump nueve-sabados-bailables-v2.jpg (DJ deck).",
+    updatedAt: "2026-11-28T20:00:00.000Z",
+  },
+  {
+    eventId: "nueve-jueves-despecho",
+    seriesKey: "nueve-puerto-plata:weekly:4",
+    body: "Thursday heartbreak karaoke at Nueve on Luis Ginebra #45 — drinks, group chorus, and food before Bingo Friday and Sábados Bailables; confirm doors on @nueve_rd.",
+    localized: {
+      es: "Karaoke de despecho los jueves en Nueve en Luis Ginebra #45 — tragos, coro y comida antes del Bingo del viernes y los Sábados Bailables; confirma puertas en @nueve_rd.",
+      fr: "Karaoké chagrin d’amour le jeudi à Nueve au 45 Luis Ginebra — verres, chœur et cuisine avant le Bingo du vendredi et les Sábados Bailables ; confirmez les portes sur @nueve_rd.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover/doors confirm @nueve_rd — not printed on the Despecho art",
+    priceNoteLocalized: {
+      es: "Cover/puertas confirma @nueve_rd — no está en el arte de Despecho",
+      fr: "Cover/portes confirmez @nueve_rd — absent de l’art Despecho",
+    },
+    attribution: "POP research · @nueve_rd",
+    researchNotes:
+      "Editor-supplied Noche de Despecho carousel still + venue IG copy (terapia/tragos/coro). Weekly Thu at nueve-puerto-plata; Av. Luis Ginebra 45.",
+    updatedAt: "2026-11-28T20:00:00.000Z",
   },
   {
     eventId: "nueve-80s-90s-por-siempre-2026-10-24",
-    body: "Theme-dress 80s/90s Saturday at Nueve with Los Disyoquey — DJ Yona and DJ Alex G on the decks; ignore the Oct 10 date on the theme flyer if it’s still in the art, and confirm doors on @nueve_rd / @thehost_rd.",
+    body: "Theme-dress 80s/90s Saturday at Nueve on Luis Ginebra #45 with Los Disyoquey — DJ Yona and DJ Alex G on the decks; ignore the Oct 10 date on the theme flyer if it’s still in the art, and confirm doors on @nueve_rd / @thehost_rd.",
     localized: {
-      es: "Sábado temático 80s/90s en Nueve con Los Disyoquey — DJ Yona y DJ Alex G en las decks; ignora el 10 oct en el flyer temático si sigue en el arte, y confirma puertas en @nueve_rd / @thehost_rd.",
-      fr: "Samedi thème 80s/90s à Nueve avec Los Disyoquey — DJ Yona et DJ Alex G aux platines ; ignorez le 10 oct sur le flyer thème s’il est encore dans l’image, et confirmez les portes sur @nueve_rd / @thehost_rd.",
+      es: "Sábado temático 80s/90s en Nueve en Luis Ginebra #45 con Los Disyoquey — DJ Yona y DJ Alex G en las decks; ignora el 10 oct en el flyer temático si sigue en el arte, y confirma puertas en @nueve_rd / @thehost_rd.",
+      fr: "Samedi thème 80s/90s à Nueve au 45 Luis Ginebra avec Los Disyoquey — DJ Yona et DJ Alex G aux platines ; ignorez le 10 oct sur le flyer thème s’il est encore dans l’image, et confirmez les portes sur @nueve_rd / @thehost_rd.",
     },
     priceFeel: "varies",
     priceNote:
@@ -7424,10 +7443,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "nueve-noche-despecho-tenebroso-2026-10-29",
-    body: "Semana Nueve Thursday heartbreak karaoke with surprises and no cover on the flyer — pin the Puerto Plata Nueve door before you Uber; not the Saturday Bailable bill.",
+    body: "Semana Nueve Thursday heartbreak karaoke at Nueve on Luis Ginebra #45 — surprises and no cover on the flyer; not the Saturday Bailable bill.",
     localized: {
-      es: "Jueves de Semana Nueve de despecho con sorpresas y no cover en el flyer — clava la puerta de Nueve en Puerto Plata antes del Uber; no es el Sábado Bailable.",
-      fr: "Jeudi Semana Nueve chagrin d’amour avec surprises et no cover sur l’affiche — épinglez la porte Nueve à Puerto Plata avant l’Uber ; pas le Sábado Bailable.",
+      es: "Jueves de Semana Nueve de despecho en Nueve en Luis Ginebra #45 — sorpresas y no cover en el flyer; no es el Sábado Bailable.",
+      fr: "Jeudi Semana Nueve chagrin d’amour à Nueve au 45 Luis Ginebra — surprises et no cover sur l’affiche ; pas le Sábado Bailable.",
     },
     priceFeel: "budget",
     priceNote: "No cover on flyer — confirm @nueve_rd",
@@ -7442,10 +7461,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "nueve-sabado-bailable-2026-10-31",
-    body: "Halloween Saturday dance floor at Nueve with live DJ — Semana Nueve’s bailable closer; confirm cover on @nueve_rd, and don’t confuse it with Thursday’s Despecho card.",
+    body: "Halloween Saturday dance floor at Nueve on Luis Ginebra #45 with live DJ — Semana Nueve’s bailable closer; confirm cover on @nueve_rd, and don’t confuse it with Thursday’s Despecho card.",
     localized: {
-      es: "Pista de Halloween el sábado en Nueve con DJ en vivo — cierre bailable de Semana Nueve; confirma cover en @nueve_rd, y no lo confundas con la tarjeta de Despecho del jueves.",
-      fr: "Piste Halloween le samedi au Nueve avec DJ live — clôture bailable de Semana Nueve ; confirmez le cover sur @nueve_rd, et ne confondez pas avec la carte Despecho du jeudi.",
+      es: "Pista de Halloween el sábado en Nueve en Luis Ginebra #45 con DJ en vivo — cierre bailable de Semana Nueve; confirma cover en @nueve_rd, y no lo confundas con la tarjeta de Despecho del jueves.",
+      fr: "Piste Halloween le samedi à Nueve au 45 Luis Ginebra avec DJ live — clôture bailable de Semana Nueve ; confirmez le cover sur @nueve_rd, et ne confondez pas avec la carte Despecho du jeudi.",
     },
     priceFeel: "varies",
     priceNote: "Cover TBA — @nueve_rd",
