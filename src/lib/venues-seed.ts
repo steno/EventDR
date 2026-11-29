@@ -727,6 +727,7 @@ export const SEED_VENUES: Venue[] = [
     emoji: "🏰",
     website: "https://museosrd.gob.do/museos/museo-fortaleza-san-felipe/",
     phone: "+18092611911",
+    instagram: "museosanfelipe",
   },
   {
     slug: "museo-ambar",

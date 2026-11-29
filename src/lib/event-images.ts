@@ -193,7 +193,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "lokuras-pop-percusion-latina-2026-10-25":
     "lokuras-pop-percusion-latina-2026-10-25.jpg",
   "mirando-pa-otro-lao-8-puerto-plata-2026-11-17":
-    "mirando-pa-otro-lao-8-puerto-plata-2026-11-17-v2.jpg",
+    "mirando-pa-otro-lao-8-parque-central-2026-12-03.jpg",
   "vinoteca-caballitos-halloween-2026-10-31":
     "vinoteca-caballitos-halloween-2026-10-31.jpg",
   "bachata-colmado-cabarete-2026-11-01":
@@ -342,6 +342,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "twenty-disco-flashback-2017-2026-11-28.jpg",
   "fortaleza-san-felipe-encendido-luces-azules-2026-11-13":
     "fortaleza-san-felipe-encendido-luces-azules-2026-11-13.jpg",
+  "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30":
+    "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30.jpg",
   "spotland-fit-fusion-night-volumen-2-2026-11-18":
     "spotland-fit-fusion-night-volumen-2-2026-11-18.jpg",
   "spotland-fit-fusion-night-volumen-2-2026-12-03":
@@ -1010,8 +1012,6 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "latin-disco-white-party-flaco-mc-2026-11-27.jpg",
   "casa-balcon-cooltura-mexico-eterno-2026-11-20":
     "casa-balcon-cooltura-mexico-eterno-2026-11-20-v2.jpg",
-  "voyvoy-cabarete-groove-moreno-prieto-2026-11-29":
-    "voyvoy-cabarete-groove-moreno-prieto-2026-11-29.jpg",
   "chameleon-mananitas-kreizy-k-2026-12-05":
     "chameleon-mananitas-kreizy-k-2026-12-05.jpg",
   "isabela-food-fest-la-perversa-2026-12-18":
@@ -1721,19 +1721,14 @@ const EVENT_GALLERY_SLIDES: Record<
   ],
   "mirando-pa-otro-lao-8-puerto-plata-2026-11-17": [
     {
+      file: "mirando-pa-otro-lao-8-parque-central-2026-12-03.jpg",
+      venueSlug: "plaza-independencia",
+      label: "Parque Central — Thu 3 Dec 7 PM",
+    },
+    {
       file: "mirando-pa-otro-lao-8-puerto-plata-2026-11-17-v2.jpg",
       venueSlug: "plaza-independencia",
       label: "Festival flyer — Camilo Carrau",
-    },
-    {
-      file: "mirando-pa-otro-lao-8-parque-central-2026-11-22.jpg",
-      venueSlug: "plaza-independencia",
-      label: "Parque Central — Sun 22 Nov 7 PM",
-    },
-    {
-      file: "mirando-pa-otro-lao-8-programacion-2026-11-22.jpg",
-      venueSlug: "plaza-independencia",
-      label: "Dom 22 programación",
     },
   ],
   "twenty-disco-money-heist-2026-11-21": [
@@ -1931,7 +1926,6 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "latin-disco-semaforo-yeffrey-estrella-2026-11-20.jpg",
   "latin-disco-white-party-flaco-mc-2026-11-27.jpg",
   "casa-balcon-cooltura-mexico-eterno-2026-11-20-v2.jpg",
-  "voyvoy-cabarete-groove-moreno-prieto-2026-11-29.jpg",
   "chameleon-mananitas-kreizy-k-2026-12-05.jpg",
   "isabela-food-fest-la-perversa-2026-12-18.jpg",
   "isabela-food-fest-carlos-el-gusto-2026-12-18.jpg",
@@ -2037,6 +2031,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "twenty-disco-friday-junier-lockward-2026-11-27.jpg",
   "twenty-disco-flashback-2017-2026-11-28.jpg",
   "fortaleza-san-felipe-encendido-luces-azules-2026-11-13.jpg",
+  "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30.jpg",
   "spotland-fit-fusion-night-volumen-2-2026-11-18.jpg",
   "spotland-fit-fusion-night-volumen-2-2026-12-03.jpg",
   "aqualia-kids-rave-host-2026-12-19.jpg",
@@ -2084,6 +2079,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "mirando-pa-otro-lao-8-puerto-plata-2026-11-17-v2.jpg",
   "mirando-pa-otro-lao-8-parque-central-2026-11-22.jpg",
   "mirando-pa-otro-lao-8-programacion-2026-11-22.jpg",
+  "mirando-pa-otro-lao-8-parque-central-2026-12-03.jpg",
   "vinoteca-caballitos-halloween-2026-10-31.jpg",
   "bachata-colmado-cabarete-2026-11-01.jpg",
   "disco-club-viernes-tropical-2026-10-23.jpg",

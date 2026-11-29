@@ -6693,22 +6693,22 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "mirando-pa-otro-lao-8-puerto-plata-2026-11-17",
-    body: "Festival week still runs 17–22 Nov, but this pin is Sunday 22 only at Parque Central — timed shorts from 7:00 PM into Triplets of Belleville at 8:25; other days’ rooms stay on @mirandopaotrolao.",
+    body: "Parque Central outdoor screen moved to Thursday 3 Dec at 7:00 PM — same Plaza Independencia pin as the rain-out Sunday 22 night; grab the film order on @mirandopaotrolao before you sit down.",
     localized: {
-      es: "La semana del festival sigue del 17 al 22 nov, pero este pin es solo el domingo 22 en el Parque Central — cortos cronometrados desde las 7:00 PM hasta Triplets of Belleville a las 8:25; las salas de los otros días siguen en @mirandopaotrolao.",
-      fr: "La semaine du festival court toujours du 17 au 22 nov., mais cette épingle est le dimanche 22 seulement au Parque Central — courts chronométrés dès 19 h jusqu’à Triplets of Belleville à 20 h 25 ; les salles des autres jours restent sur @mirandopaotrolao.",
+      es: "La pantalla del Parque Central pasó al jueves 3 dic a las 7:00 PM — el mismo pin de Plaza Independencia de la noche del domingo 22; revisa el orden de films en @mirandopaotrolao antes de sentarte.",
+      fr: "L’écran du Parque Central est reporté au jeudi 3 déc. à 19 h — même épingle Plaza Independencia que la soirée dimanche 22 ; vérifiez l’ordre des films sur @mirandopaotrolao avant de vous asseoir.",
     },
     priceFeel: "varies",
-    priceNote: "Admission not posted — @mirandopaotrolao · Dom 22 programación 7:00 PM",
+    priceNote: "Admission not posted — @mirandopaotrolao · Thu 3 Dec 7:00 PM",
     priceNoteLocalized: {
-      es: "Entrada no publicada — @mirandopaotrolao · programación Dom 22 7:00 PM",
-      fr: "Entrée non publiée — @mirandopaotrolao · programmation dim. 22 19 h",
+      es: "Entrada no publicada — @mirandopaotrolao · jue 3 dic 7:00 PM",
+      fr: "Entrée non publiée — @mirandopaotrolao · jeu. 3 déc. 19 h",
     },
     attribution:
-      "POP research · @mirandopaotrolao convocatoria + Parque Central flyer",
+      "POP research · @mirandopaotrolao Parque Central reschedule flyer (Thu 3 Dec)",
     researchNotes:
-      "Editor IG + magenta Parque Central flyer + Dom 22 programación sheet: Cable/Suspiro/¡Y con ustedes!/La silla/Un año más/Caballo blanco/Triplets of Belleville timed from 7:00 PM. Festival window still 17–22 Nov in copy; seed date single-day 2026-11-22; venueSlug plaza-independencia. Keep Camilo Carrau festival flyer as card hero; gallery adds Parque Central + programación posters.",
-    updatedAt: "2026-11-21T19:00:00.000Z",
+      "Editor purple Parque Central flyer — Jueves 3 Diciembre 2026 7:00 PM Parque Central Puerto Plata. Reschedule of prior Dom 22 Nov pin; keep event id mirando-pa-otro-lao-8-puerto-plata-2026-11-17; venueSlug plaza-independencia. New flyer as card hero; Dom 22 programación no longer listed (confirm on IG).",
+    updatedAt: "2026-11-28T22:00:00.000Z",
   },
   {
     eventId: "vinoteca-caballitos-halloween-2026-10-31",
@@ -9194,6 +9194,25 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     updatedAt: "2026-11-11T18:45:00.000Z",
   },
   {
+    eventId: "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30",
+    body: "Free Instagram Live at 5:30 PM with Dra. Patria Mirabal González for Un 25 de noviembre — watch on @museosanfelipe; this is not an in-person fortress visit that night.",
+    localized: {
+      es: "Instagram Live gratis a las 5:30 PM con la Dra. Patria Mirabal González por Un 25 de noviembre — mira en @museosanfelipe; no es una visita presencial a la fortaleza esa noche.",
+      fr: "Instagram Live gratuit à 17 h 30 avec Dra. Patria Mirabal González pour Un 25 de noviembre — regardez sur @museosanfelipe ; ce n’est pas une visite sur place à la forteresse ce soir-là.",
+    },
+    priceFeel: "free",
+    priceNote: "Free Instagram Live · @museosanfelipe · Mon 30 Nov 5:30 PM",
+    priceNoteLocalized: {
+      es: "Instagram Live gratis · @museosanfelipe · lun 30 nov 5:30 PM",
+      fr: "Instagram Live gratuit · @museosanfelipe · lun. 30 nov. 17 h 30",
+    },
+    attribution:
+      "POP research · @museosanfelipe Un 25 de noviembre conversatorio flyer + caption",
+    researchNotes:
+      "Editor flyer + IG caption — Lun 30 Nov 2026 5:30 PM; Conversatorio virtual Un 25 de noviembre; Dra. Patria Mirabal González; nieta de Doña Patria Mirabal; Día Internacional Eliminación Violencia contra la Mujer; transmisión @museosanfelipe; Ministerio de Cultura + Dirección General de Museos + Museo Fortaleza San Felipe. format digital; isFree; venueSlug fortaleza-san-felipe.",
+    updatedAt: "2026-11-28T22:50:00.000Z",
+  },
+  {
     eventId: "fortaleza-san-felipe-encendido-luces-azules-2026-11-13",
     body: "Friday 5:30 PM free blue-lights lighting on the San Felipe fortress for World Diabetes Day with ENDONORTE — pin La Puntilla for the commemorative wash, not the daytime museum circuit alone and not Ocean World’s Christmas lights encendido.",
     localized: {
@@ -9698,25 +9717,6 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     updatedAt: "2026-11-15T16:30:00.000Z",
   },
   {
-    eventId: "voyvoy-cabarete-groove-moreno-prieto-2026-11-29",
-    body: "Cabarete Groove at VOYVOY with Colombian duo Moreno & Prieto plus a deep local support list (Gabriel Beats, Xtrill, Mohikaa, Moon, Andrew Enc., Nissa Gómez) — cover/start TBA on @voyvoybar; not the 14 Nov Bencosmic Saturday Session.",
-    localized: {
-      es: "Cabarete Groove en VOYVOY con el dúo colombiano Moreno & Prieto más un lineup local profundo (Gabriel Beats, Xtrill, Mohikaa, Moon, Andrew Enc., Nissa Gómez) — cover/hora por confirmar en @voyvoybar; no es el Saturday Session de Bencosmic del 14 nov.",
-      fr: "Cabarete Groove au VOYVOY avec le duo colombien Moreno & Prieto plus une deep support list locale (Gabriel Beats, Xtrill, Mohikaa, Moon, Andrew Enc., Nissa Gómez) — cover/heure à confirmer sur @voyvoybar ; pas le Saturday Session Bencosmic du 14 nov.",
-    },
-    priceFeel: "varies",
-    priceNote: "Cover TBA — @voyvoybar · +1 809-571-0805 · Sat 29 Nov",
-    priceNoteLocalized: {
-      es: "Cover por confirmar — @voyvoybar · +1 809-571-0805 · sáb 29 nov",
-      fr: "Cover à confirmer — @voyvoybar · +1 809-571-0805 · sam 29 nov",
-    },
-    attribution:
-      "POP research · VOYVOY Cabarete Groove Moreno & Prieto flyer (editor crop)",
-    researchNotes:
-      "Editor-supplied flyer crop — Sáb 29 Nov 2026; Moreno & Prieto FROM COLOMBIA; support Gabriel Beats, Xtrill, Mohikaa, Moon, Andrew Enc., Nissa Gómez; Gruf Plastic × voyvoy Cabarete; start/cover not printed.",
-    updatedAt: "2026-11-15T18:00:00.000Z",
-  },
-  {
     eventId: "twenty-disco-money-heist-2026-11-21",
     body: "Money Heist costume Saturday from 8 PM at Twenty Playa Dorada — Félix Fire, La Paulina, Jhunior, Masiory, and 5th invitee Papi Cejas are confirmed; more cast still dropping so follow @twenty_disco_lounge for revelations, and call +1 849-507-7676 before you dress for the atraco (cover TBA).",
     localized: {
@@ -10097,10 +10097,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "groundzero-gala-night-love-love-2026-11-29",
-    body: "Sunday 29 Nov Gala Night Love Love at Ground Zero with L WON — RD$1,200 doors from 9 PM; reserve 829-523-0252 before you treat it like free Domingos de Hookah, and don’t confuse it with VOYVOY’s Cabarete Groove the same date.",
+    body: "Sunday 29 Nov Gala Night Love Love at Ground Zero with L WON — RD$1,200 doors from 9 PM; reserve 829-523-0252 before you treat it like free Domingos de Hookah.",
     localized: {
-      es: "Domingo 29 nov Gala Night Love Love en Ground Zero con L WON — RD$1,200 desde las 9 PM; reserva 829-523-0252 antes de tratarlo como Domingos de Hookah gratis, y no lo mezcles con el Cabarete Groove de VOYVOY la misma fecha.",
-      fr: "Dimanche 29 nov. Gala Night Love Love au Ground Zero avec L WON — RD$1,200 dès 21 h ; réservez 829-523-0252 avant de le traiter comme un Domingos de Hookah gratuit, et ne confondez pas avec le Cabarete Groove de VOYVOY le même jour.",
+      es: "Domingo 29 nov Gala Night Love Love en Ground Zero con L WON — RD$1,200 desde las 9 PM; reserva 829-523-0252 antes de tratarlo como Domingos de Hookah gratis.",
+      fr: "Dimanche 29 nov. Gala Night Love Love au Ground Zero avec L WON — RD$1,200 dès 21 h ; réservez 829-523-0252 avant de le traiter comme un Domingos de Hookah gratuit.",
     },
     priceFeel: "varies",
     priceNote: "RD$1,200 entrada · doors 9 PM — 829-523-0252 / 849-465-1313",

@@ -307,7 +307,7 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "tiki-bar-henry-jimenez-2026-10-23": "2026-10-22T16:00:00.000Z",
   "lokuras-pop-percusion-latina-2026-10-25": "2026-10-22T15:00:00.000Z",
   "premios-ola-dorada-2026-12-05": "2026-10-22T14:00:00.000Z",
-  "mirando-pa-otro-lao-8-puerto-plata-2026-11-17": "2026-10-23T12:00:00.000Z",
+  "mirando-pa-otro-lao-8-puerto-plata-2026-11-17": "2026-11-28T16:00:00.000Z",
   "vinoteca-caballitos-halloween-2026-10-31": "2026-10-23T22:00:00.000Z",
   "bachata-colmado-cabarete-2026-11-01": "2026-10-23T21:45:00.000Z",
   "disco-club-viernes-tropical-2026-10-23": "2026-10-23T21:30:00.000Z",
@@ -481,8 +481,6 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "twenty-disco-kreizy-k-2026-12-05": "2026-11-14T00:20:00.000Z",
   "ambar-lounge-reggaeton-la-residencia-2026-12": "2026-11-14T01:00:00.000Z",
   "voyvoy-saturday-session-2026-11-14": "2026-11-14T02:00:00.000Z",
-  "voyvoy-cabarete-groove-moreno-prieto-2026-11-29":
-    "2026-11-15T18:00:00.000Z",
   "toscana-nightclub-jacob-henriquez-2026-12-05":
     "2026-11-15T17:30:00.000Z",
   "goddess-francesca-samuele-2026-11-27": "2026-11-15T17:00:00.000Z",
@@ -584,6 +582,8 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "spotland-fit-fusion-night-volumen-2-2026-12-03": "2026-11-28T15:45:00.000Z",
   "salsa-sobre-las-olas-anfiteatro-2026-12-05": "2026-11-28T15:30:00.000Z",
   "nueve-jueves-despecho": "2026-11-28T20:00:00.000Z",
+  "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30":
+    "2026-11-28T17:00:00.000Z",
 };
 
 /** Fill missing `createdAt` from {@link SEED_CREATED_AT} (does not overwrite). */

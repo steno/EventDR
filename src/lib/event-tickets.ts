@@ -249,7 +249,6 @@ export const CURATED_CALL_FOR_PRICING = new Set<string>([
   "toscana-nightclub-jacob-henriquez-2026-12-05",
   "chameleon-sunday-on-fire-yosma-2026-11-15",
   "goddess-francesca-samuele-2026-11-27",
-  "voyvoy-cabarete-groove-moreno-prieto-2026-11-29",
   "chameleon-mananitas-kreizy-k-2026-12-05",
   "groundzero-omega-2026-12-18",
 ]);

@@ -1235,12 +1235,6 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "casa-balcon-puerto-plata",
     sourceUrl: "https://www.instagram.com/casabalconrd/",
   },
-  "voyvoy-cabarete-groove-moreno-prieto-2026-11-29": {
-    callForPricing: true,
-    phone: "+18095710805",
-    venueSlug: "voyvoy-cabarete",
-    sourceUrl: "https://www.instagram.com/voyvoybar/",
-  },
   "chameleon-mananitas-kreizy-k-2026-12-05": {
     callForPricing: true,
     phone: "+18299942304",
@@ -1347,6 +1341,11 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     sourceUrl: "https://www.instagram.com/serie121liquorstore/",
   },
   "fortaleza-san-felipe-encendido-luces-azules-2026-11-13": {
+    isFree: true,
+    venueSlug: "fortaleza-san-felipe",
+    sourceUrl: "https://www.instagram.com/museosanfelipe/",
+  },
+  "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30": {
     isFree: true,
     venueSlug: "fortaleza-san-felipe",
     sourceUrl: "https://www.instagram.com/museosanfelipe/",

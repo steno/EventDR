@@ -140,6 +140,8 @@ const FILE_TO_EVENT_ID = {
     "mirando-pa-otro-lao-8-puerto-plata-2026-11-17",
   "mirando-pa-otro-lao-8-programacion-2026-11-22.jpg":
     "mirando-pa-otro-lao-8-puerto-plata-2026-11-17",
+  "mirando-pa-otro-lao-8-parque-central-2026-12-03.jpg":
+    "mirando-pa-otro-lao-8-puerto-plata-2026-11-17",
   "vinoteca-caballitos-halloween-2026-10-31.jpg":
     "vinoteca-caballitos-halloween-2026-10-31",
   "bachata-colmado-cabarete-2026-11-01.jpg":
@@ -1322,8 +1324,6 @@ const FILE_TO_VENUE_SLUG = {
     "latin-disco-white-party-flaco-mc-2026-11-27",
   "casa-balcon-cooltura-mexico-eterno-2026-11-20-v2.jpg":
     "casa-balcon-cooltura-mexico-eterno-2026-11-20",
-  "voyvoy-cabarete-groove-moreno-prieto-2026-11-29.jpg":
-    "voyvoy-cabarete-groove-moreno-prieto-2026-11-29",
   "chameleon-mananitas-kreizy-k-2026-12-05.jpg":
     "chameleon-mananitas-kreizy-k-2026-12-05",
   "isabela-food-fest-la-perversa-2026-12-18.jpg":
@@ -1425,6 +1425,8 @@ const FILE_TO_VENUE_SLUG = {
     "twenty-disco-flashback-2017-2026-11-28",
   "fortaleza-san-felipe-encendido-luces-azules-2026-11-13.jpg":
     "fortaleza-san-felipe-encendido-luces-azules-2026-11-13",
+  "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30.jpg":
+    "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30",
   "spotland-fit-fusion-night-volumen-2-2026-11-18.jpg":
     "spotland-fit-fusion-night-volumen-2-2026-11-18",
 };

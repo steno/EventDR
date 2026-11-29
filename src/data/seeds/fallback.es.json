@@ -7759,9 +7759,9 @@
   },
   {
     "id": "mirando-pa-otro-lao-8-puerto-plata-2026-11-17",
-    "title": "Puerto Plata — Mirando Pa' Otro Lao 8",
-    "description": "8.ª Muestra Audiovisual Mirando Pa' Otro Lao — proyecciones públicas del 17 al 22 de noviembre 2026 en Puerto Plata y Santiago. Este listado es la noche de Puerto Plata en el Parque Central (Plaza Independencia) el domingo 22 de noviembre 2026 desde las 7:00 PM. Programación oficial Dom 22: Cable (Argentina, 13') 7:00; Suspiro (RD, 14') 7:13; ¡Y con ustedes! (RD, 13') 7:27; La silla (RD, 15') 7:40; Un año más (Chile, 16') 7:55; Caballo blanco (RD, 15') 8:10; The Triplets of Belleville (Francia, 80') 8:25. Sigue @mirandopaotrolao para las salas de los otros días. No es un pin multi-día — la fecha es solo el dom 22.",
-    "date": "2026-11-22",
+    "title": "Puerto Plata — Mirando Pa' Otro Lao 8 · 3 dic",
+    "description": "8.ª Muestra Audiovisual Mirando Pa' Otro Lao — pantalla al aire libre en el Parque Central (Plaza Independencia), Puerto Plata, reprogramada al jueves 3 de diciembre 2026 desde las 7:00 PM (antes domingo 22 de noviembre). Sigue @mirandopaotrolao para la programación de esa noche. No es un pin multi-día — la fecha es solo el jue 3 dic.",
+    "date": "2026-12-03",
     "location": "Puerto Plata",
     "venue": "Parque Central (Plaza Independencia)",
     "address": "Parque Central / Plaza Independencia, Puerto Plata",
@@ -7777,16 +7777,10 @@
     "sourceUrl": "https://www.instagram.com/mirandopaotrolao/",
     "instagram": "mirandopaotrolao",
     "lineup": [
-      "7:00 PM — Cable (Argentina, 13 min)",
-      "7:13 PM — Suspiro (Rep. Dom., 14 min)",
-      "7:27 PM — ¡Y con ustedes! (Rep. Dom., 13 min)",
-      "7:40 PM — La silla (Rep. Dom., 15 min)",
-      "7:55 PM — Un año más (Chile, 16 min)",
-      "8:10 PM — Caballo blanco (Rep. Dom., 15 min)",
-      "8:25 PM — The Triplets of Belleville (Francia, 80 min)"
+      "Pantalla Parque Central — programación vía @mirandopaotrolao"
     ],
     "imageEmoji": "🎬",
-    "time": "7:00 PM – ~9:45 PM",
+    "time": "7:00 PM",
     "venueSlug": "plaza-independencia"
   },
   {
@@ -11904,39 +11898,6 @@
     ]
   },
   {
-    "id": "voyvoy-cabarete-groove-moreno-prieto-2026-11-29",
-    "title": "VOYVOY Cabarete Groove — Moreno & Prieto · 29 nov",
-    "description": "Cabarete Groove en VOYVOY Cabarete el sábado 29 de noviembre 2026 — Moreno & Prieto desde Colombia, con Gabriel Beats, Xtrill, Mohikaa, Moon, Andrew Enc. y Nissa Gómez. Presentado con Gruf Plastic. Hora de inicio y cover no están en el flyer — confirma vía Instagram @voyvoybar o +1 809-571-0805. Sábado de DJs invitados frente a la bahía — no es el cartel de Bencosmic del 14 nov ni las noches Social Heartz.",
-    "date": "2026-11-29",
-    "venue": "VOYVOY Cabarete",
-    "venueSlug": "voyvoy-cabarete",
-    "lat": 19.7502161,
-    "lng": -70.4066784,
-    "phone": "+18095710805",
-    "location": "Cabarete",
-    "category": "parties",
-    "categories": [
-      "music",
-      "dance"
-    ],
-    "format": "physical",
-    "trending": true,
-    "callForPricing": true,
-    "sourceType": "flyer",
-    "sourceUrl": "https://www.instagram.com/voyvoybar/",
-    "instagram": "voyvoybar",
-    "lineup": [
-      "Moreno & Prieto",
-      "Gabriel Beats",
-      "Xtrill",
-      "Mohikaa",
-      "Moon",
-      "Andrew Enc.",
-      "Nissa Gómez"
-    ],
-    "imageEmoji": "🪩"
-  },
-  {
     "id": "twenty-disco-money-heist-2026-11-21",
     "title": "Twenty Disco — Money Heist: La Casa de Papel · 21 nov",
     "description": "Noche temática Money Heist: La Casa de Papel en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — sábado 21 de noviembre de 2026 a partir de las 8:00 PM. Invitados especiales confirmados: Félix Fire (@felixfire), La Paulina (@lapaulina01_), Jhunior (@jhunior.oficial), Masiory (@masiory1) y el 5.º invitado Papi Cejas (@soypapicejas). Todavía faltan piezas por revelar — sigue @twenty_disco_lounge para más. Cover no figura en el flyer — reserva +1 849-507-7676. Sábado de atraco en el mall — no es Cabarete Stand Up Vol. 3 esa misma noche ni Frusty Balusti en Natura Cabana.",
@@ -12543,7 +12504,7 @@
   {
     "id": "groundzero-gala-night-love-love-2026-11-29",
     "title": "Ground Zero Gala Night Love Love — L WON · 29 nov",
-    "description": "Gala Night Love Love en Ground Zero Discoteca, carretera Puerto Plata–Sosúa frente al Aeropuerto Gregorio Luperón — domingo 29 de noviembre de 2026, puertas 9:00 PM. Headliner L WON con DJ Adoni Mix, animador Sovaj y DJ Junior Lockward; Chocolate 13 Productions. Entrada RD$1,200. Reserva 829-523-0252 / 829-329-2624 / 809-814-9588 (promo alterna también lista WhatsApp 849-465-1313 para DJ Junier & DJ Melo). Gala dominical con cartel — no es el Domingos de Hookah de plantilla ni el Cabarete Groove de VOYVOY la misma fecha.",
+    "description": "Gala Night Love Love en Ground Zero Discoteca, carretera Puerto Plata–Sosúa frente al Aeropuerto Gregorio Luperón — domingo 29 de noviembre de 2026, puertas 9:00 PM. Headliner L WON con DJ Adoni Mix, animador Sovaj y DJ Junior Lockward; Chocolate 13 Productions. Entrada RD$1,200. Reserva 829-523-0252 / 829-329-2624 / 809-814-9588 (promo alterna también lista WhatsApp 849-465-1313 para DJ Junier & DJ Melo). Gala dominical con cartel — no es el Domingos de Hookah de plantilla.",
     "date": "2026-11-29",
     "time": "9:00 PM",
     "location": "Sosúa",
@@ -14397,5 +14358,35 @@
       "Revolución Salsera"
     ],
     "imageEmoji": "🎺"
+  },
+  {
+    "id": "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30",
+    "date": "2026-11-30",
+    "location": "Puerto Plata",
+    "venue": "Fortaleza San Felipe",
+    "venueSlug": "fortaleza-san-felipe",
+    "address": "Av. Gral. Gregorio Luperón, Puerto Plata",
+    "lat": 19.8041466,
+    "lng": -70.6958831,
+    "category": "culture",
+    "categories": [
+      "festivals"
+    ],
+    "format": "digital",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/museosanfelipe/",
+    "instagram": "museosanfelipe",
+    "imageEmoji": "🦋",
+    "title": "Fortaleza San Felipe — Un 25 de noviembre · 30 nov",
+    "description": "Conversatorio virtual Un 25 de noviembre con la Dra. Patria Mirabal González (nieta de Doña Patria Mirabal) — lunes 30 de noviembre 2026 a las 5:30 PM, en vivo por Instagram @museosanfelipe. El Ministerio de Cultura, la Dirección General de Museos y el Museo Fortaleza San Felipe convocan este encuentro por el Día Internacional de la Eliminación de la Violencia contra la Mujer — memoria y legado de las Hermanas Mirabal por una sociedad libre de violencia. Instagram Live gratis — no es el Encendido de Luces Azules en la fortaleza, ni una visita presencial al museo esa noche. Sigue @museosanfelipe.",
+    "time": "5:30 PM",
+    "lineup": [
+      "Dra. Patria Mirabal González",
+      "Instagram Live @museosanfelipe",
+      "Dirección General de Museos",
+      "Ministerio de Cultura"
+    ]
   }
 ]
