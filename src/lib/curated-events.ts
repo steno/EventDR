@@ -1350,6 +1350,16 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "fortaleza-san-felipe",
     sourceUrl: "https://www.instagram.com/museosanfelipe/",
   },
+  "twenty-disco-colmadon-2026-11-29": {
+    isFree: true,
+    venueSlug: "twenty-disco-lounge",
+    sourceUrl: "https://www.instagram.com/twenty_disco_lounge/",
+  },
+  "popart-festival-arte-urbano-2026-12-03": {
+    isFree: true,
+    venueSlug: "plaza-independencia",
+    sourceUrl: "https://www.instagram.com/popart.festival/",
+  },
   "spotland-fit-fusion-night-volumen-2-2026-11-18": {
     venueSlug: "spotland-puerto-plata",
     sourceUrl: "https://www.instagram.com/spotlandrd/",

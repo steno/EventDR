@@ -1290,6 +1290,10 @@ const FILE_TO_VENUE_SLUG = {
     "spotland-fit-fusion-night-volumen-2-2026-12-03",
   "salsa-sobre-las-olas-anfiteatro-2026-12-05.jpg":
     "salsa-sobre-las-olas-anfiteatro-2026-12-05",
+  "twenty-disco-colmadon-2026-11-29.jpg":
+    "twenty-disco-colmadon-2026-11-29",
+  "popart-festival-arte-urbano-2026-12-03.jpg":
+    "popart-festival-arte-urbano-2026-12-03",
   "santa-fe-nye-2026-12-31.jpg": "santa-fe-nye-2026-12-31",
   "aura-girls-in-glow-up-2026-12-05.jpg": "aura-girls-in-glow-up-2026-12-05",
   "sociedad-cultural-renovacion-library.jpg":

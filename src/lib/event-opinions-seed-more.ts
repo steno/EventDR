@@ -11193,4 +11193,40 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + @exploringpuertoplata — SÁBADO 5 DE DICIEMBRE 7PM; Anfiteatro de Puerto Plata; Fineta Records + Revolución Salsera; boletas gratis eventfull.do.",
     updatedAt: "2026-11-28T15:30:00.000Z",
   },
+  {
+    eventId: "twenty-disco-colmadon-2026-11-29",
+    body: "No-cover Sunday Colmadón at Playa Dorada Mall with board prices from Presidente RD$100 — pin Twenty Disco inside the mall, not Aventureros POP’s same-morning Mujeres al Volante at Estadio PP, and not Lokura’s free Caballitos típico on 6 Dec downtown.",
+    localized: {
+      es: "Domingo Colmadón sin cover en Playa Dorada Mall con precios de pizarra desde Presidente RD$100 — pin Twenty Disco dentro del mall, no Mujeres al Volante de Aventureros POP la misma mañana en el Estadio PP, ni el típico gratis Caballitos en Lokura’s el 6 dic en el centro.",
+      fr: "Dimanche Colmadón sans cover à Playa Dorada Mall avec prix affichés dès Presidente RD$100 — épinglez Twenty Disco dans le mall, pas Mujeres al Volante d’Aventureros POP le même matin au Estadio PP, ni le típico gratuit Caballitos chez Lokura’s le 6 déc. en centre-ville.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover — pay colmado board drinks (@twenty_disco_lounge)",
+    priceNoteLocalized: {
+      es: "Sin cover — pagas tragos de pizarra de colmadón (@twenty_disco_lounge)",
+      fr: "Pas de cover — payez les boissons du tableau colmadón (@twenty_disco_lounge)",
+    },
+    attribution: "POP research · @twenty_disco_lounge TWENTY Colmadón flyer",
+    researchNotes:
+      "Editor flyer + IG caption — Dom 29 Nov 2026; NO COVER; Playa Dorada Mall; drink board Presidente $100 … Old Parr $2500; slogan Tú vas a tender tu ropa en el alambre mío.",
+    updatedAt: "2026-11-29T16:00:00.000Z",
+  },
+  {
+    eventId: "popart-festival-arte-urbano-2026-12-03",
+    body: "Week-long first international urban-art fest across Puerto Plata (3–10 Dec) — pin Plaza Independencia as the downtown hub and chase daily mural sites on @popart.festival; not Toscana’s Dec 4 grand opening on Luis Ginebra and not Bellas Artes’ student Christmas muestra on the 10th.",
+    localized: {
+      es: "Primera semana de festival internacional de arte urbano por Puerto Plata (3–10 dic) — pin Plaza Independencia como hub del centro y sigue los murales diarios en @popart.festival; no es la gran apertura de Toscana el 4 dic en Luis Ginebra ni la muestra navideña de Bellas Artes el 10.",
+      fr: "Première semaine de festival international d’art urbain à Puerto Plata (3–10 déc.) — épinglez Plaza Independencia comme hub du centre et suivez les murales quotidiennes sur @popart.festival ; pas la grande ouverture de Toscana le 4 déc. sur Luis Ginebra ni la muestra de Noël de Bellas Artes le 10.",
+    },
+    priceFeel: "free",
+    priceNote: "Public city art fest — confirm daily sites @popart.festival",
+    priceNoteLocalized: {
+      es: "Fest público de arte en la ciudad — confirma sitios diarios @popart.festival",
+      fr: "Fest d’art public en ville — confirmez les sites quotidiens @popart.festival",
+    },
+    attribution: "POP research · @popart.festival POPART flyer (@humone_sf)",
+    researchNotes:
+      "Editor flyer + IG @popart.festival — 1er Festival Internacional de Arte Urbano; Del 3 al 10 de diciembre 2026; Puerto Plata; Apoya includes @alcaldiaptopta and local partners; flyer @humone_sf. No single mural address — hub pin plaza-independencia.",
+    updatedAt: "2026-11-29T15:00:00.000Z",
+  },
 ];

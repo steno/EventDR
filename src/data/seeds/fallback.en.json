@@ -14388,5 +14388,63 @@
       "Dirección General de Museos",
       "Ministerio de Cultura"
     ]
+  },
+  {
+    "id": "twenty-disco-colmadon-2026-11-29",
+    "title": "Twenty Disco — Colmadón · 29 Nov",
+    "description": "TWENTY Colmadón at Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — Sunday 29 November 2026. No cover. Colmado-theme Sunday with Dominican hang energy and board drink prices (Presidente RD$100, Corona RD$150, Extra Viejo RD$500, and bottles up to Buchanan’s / Old Parr RD$2,500 on the flyer). Instagram @twenty_disco_lounge. Mall disco Sunday colmado night — not Aventureros POP Mujeres al Volante the same morning at Estadio PP, and not Lokura’s free típico Caballitos on 6 Dec downtown.",
+    "date": "2026-11-29",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "TWENTY Colmadón",
+      "No cover",
+      "Colmado drink board"
+    ],
+    "imageEmoji": "🍺"
+  },
+  {
+    "id": "popart-festival-arte-urbano-2026-12-03",
+    "title": "POPART Festival — Arte Urbano · 3–10 Dic",
+    "description": "POPART Festival — first international urban art festival in Puerto Plata, Dominican Republic — Wednesday 3 through Wednesday 10 December 2026. City program of murals and street-art activity supported by Alcaldía de Puerto Plata and local partners (flyer: @humone_sf). Pin Plaza Independencia as the downtown hub and follow Instagram @popart.festival for daily mural sites and times. Week-long city urban-art fest — not Toscana’s Dec 4 grand opening on Luis Ginebra, and not Bellas Artes’ student Christmas muestra on 10 Dec.",
+    "date": "2026-12-03",
+    "endDate": "2026-12-10",
+    "location": "Puerto Plata",
+    "venue": "Independence Park",
+    "venueSlug": "plaza-independencia",
+    "address": "Plaza Independencia / Centro Histórico, Puerto Plata (city-wide mural sites)",
+    "lat": 19.7976623,
+    "lng": -70.6932862,
+    "category": "festivals",
+    "categories": [
+      "culture"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/popart.festival/",
+    "instagram": "popart.festival",
+    "lineup": [
+      "1er Festival Internacional de Arte Urbano",
+      "Murals & street art · Puerto Plata",
+      "Flyer art @humone_sf"
+    ],
+    "imageEmoji": "🎨"
   }
 ]

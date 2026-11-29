@@ -5,6 +5,10 @@ import { isOptimizableImageSrc } from "./optimizable-image";
 import { getVenueImageUrl } from "./venue-images";
 
 const EVENT_IMAGE_FILES: Record<string, string> = {
+  "twenty-disco-colmadon-2026-11-29":
+    "twenty-disco-colmadon-2026-11-29.jpg",
+  "popart-festival-arte-urbano-2026-12-03":
+    "popart-festival-arte-urbano-2026-12-03.jpg",
   "parada-choco-enrico-aperitivo-2026-11-24":
     "parada-choco-enrico-aperitivo-2026-11-24-v2.jpg",
   "manny-ultimo-del-ano-2026-12-07":
@@ -1851,6 +1855,8 @@ export function getEventHeroObjectPosition(eventId: string): string {
  * New flyer art must land here (or stay off {@link HOME_HERO_SCENE_FILES}).
  */
 const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
+  "twenty-disco-colmadon-2026-11-29.jpg",
+  "popart-festival-arte-urbano-2026-12-03.jpg",
   "parada-choco-enrico-aperitivo-2026-11-24.jpg",
   "parada-choco-enrico-aperitivo-2026-11-24-v2.jpg",
   "manny-ultimo-del-ano-2026-12-07.jpg",
