@@ -31,7 +31,8 @@ import {
 } from "@/lib/event-tickets";
 
 export const SITE_NAME = "POP Events";
-export const DEFAULT_OG_IMAGE = "/og-image.jpg";
+/** Query bust so Meta/WhatsApp refetch after we replace the same filename. */
+export const DEFAULT_OG_IMAGE = "/og-image.jpg?v=20261130";
 /** Square mark in the header — not the wide social card. */
 const BRAND_LOGO_PATH = "/pop-home-logo.png";
 
