@@ -5,6 +5,14 @@ import { isOptimizableImageSrc } from "./optimizable-image";
 import { getVenueImageUrl } from "./venue-images";
 
 const EVENT_IMAGE_FILES: Record<string, string> = {
+  "la-quinta-rosa-gingerbread-house-2026-12-17":
+    "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
+  "don-limon-3-anos-aniversario-2026-12-19":
+    "don-limon-3-anos-aniversario-2026-12-19.jpg",
+  "latin-disco-welcome-christmas-2026-12-04":
+    "latin-disco-welcome-christmas-2026-12-04.jpg",
+  "renovacion-navidad-libros-colores-2026-12-05":
+    "renovacion-navidad-libros-colores-2026-12-05.jpg",
   "twenty-disco-colmadon-2026-11-29":
     "twenty-disco-colmadon-2026-11-29.jpg",
   "popart-festival-arte-urbano-2026-12-03":
@@ -1855,6 +1863,10 @@ export function getEventHeroObjectPosition(eventId: string): string {
  * New flyer art must land here (or stay off {@link HOME_HERO_SCENE_FILES}).
  */
 const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
+  "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
+  "don-limon-3-anos-aniversario-2026-12-19.jpg",
+  "latin-disco-welcome-christmas-2026-12-04.jpg",
+  "renovacion-navidad-libros-colores-2026-12-05.jpg",
   "twenty-disco-colmadon-2026-11-29.jpg",
   "popart-festival-arte-urbano-2026-12-03.jpg",
   "parada-choco-enrico-aperitivo-2026-11-24.jpg",

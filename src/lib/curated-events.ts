@@ -1360,6 +1360,30 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "plaza-independencia",
     sourceUrl: "https://www.instagram.com/popart.festival/",
   },
+  "latin-disco-welcome-christmas-2026-12-04": {
+    isFree: true,
+    phone: "+18295639469",
+    venueSlug: "disco-club-brugal",
+    sourceUrl: "https://www.instagram.com/latindiscoclubpp/",
+  },
+  "renovacion-navidad-libros-colores-2026-12-05": {
+    isFree: true,
+    phone: "+18095866240",
+    venueSlug: "sociedad-cultural-renovacion",
+    sourceUrl: "https://www.instagram.com/screnovacion/",
+  },
+  "la-quinta-rosa-gingerbread-house-2026-12-17": {
+    isFree: false,
+    admissionPrice: "US$48",
+    venueSlug: "la-quinta-rosa",
+    sourceUrl: "https://www.instagram.com/laquintarosapop/",
+  },
+  "don-limon-3-anos-aniversario-2026-12-19": {
+    callForPricing: true,
+    phone: "+18092157676",
+    venueSlug: "don-limon-cofresi",
+    sourceUrl: "https://www.instagram.com/donlimon02/",
+  },
   "spotland-fit-fusion-night-volumen-2-2026-11-18": {
     venueSlug: "spotland-puerto-plata",
     sourceUrl: "https://www.instagram.com/spotlandrd/",

@@ -1294,6 +1294,14 @@ const FILE_TO_VENUE_SLUG = {
     "twenty-disco-colmadon-2026-11-29",
   "popart-festival-arte-urbano-2026-12-03.jpg":
     "popart-festival-arte-urbano-2026-12-03",
+  "latin-disco-welcome-christmas-2026-12-04.jpg":
+    "latin-disco-welcome-christmas-2026-12-04",
+  "renovacion-navidad-libros-colores-2026-12-05.jpg":
+    "renovacion-navidad-libros-colores-2026-12-05",
+  "la-quinta-rosa-gingerbread-house-2026-12-17.jpg":
+    "la-quinta-rosa-gingerbread-house-2026-12-17",
+  "don-limon-3-anos-aniversario-2026-12-19.jpg":
+    "don-limon-3-anos-aniversario-2026-12-19",
   "santa-fe-nye-2026-12-31.jpg": "santa-fe-nye-2026-12-31",
   "aura-girls-in-glow-up-2026-12-05.jpg": "aura-girls-in-glow-up-2026-12-05",
   "sociedad-cultural-renovacion-library.jpg":

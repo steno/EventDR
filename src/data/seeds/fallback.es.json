@@ -14446,5 +14446,137 @@
       "Flyer @humone_sf"
     ],
     "imageEmoji": "🎨"
+  },
+  {
+    "id": "latin-disco-welcome-christmas-2026-12-04",
+    "title": "Latin Disco — Welcome Christmas · 4 dic",
+    "description": "Welcome, Christmas en Latin Disco Club, Avenida Circunvalación Sur frente a los depósitos de Brugal, Puerto Plata — viernes 4 de diciembre 2026. Música de DJ Yordy Mundial y DJ Maikol El MVP. Sin cover. Patrocina Empana House. Info +1 829-563-9469 · Instagram @latindiscoclubpp. Viernes navideño gratis junto a los depósitos de Brugal — no es la gran apertura de Toscana Nightclub la misma noche en Luis Ginebra, ni la Fiesta Blanca gratis con Flaco MC del 27 nov en Latin Disco.",
+    "date": "2026-12-04",
+    "location": "Puerto Plata",
+    "venue": "Latin Disco Club",
+    "venueSlug": "disco-club-brugal",
+    "address": "Avenida Circunvalación Sur, frente a los depósitos de Brugal, Puerto Plata",
+    "lat": 19.7792778,
+    "lng": -70.6690061,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18295639469",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/latindiscoclubpp/",
+    "instagram": "latindiscoclubpp",
+    "lineup": [
+      "DJ Yordy Mundial",
+      "DJ Maikol El MVP",
+      "Welcome Christmas",
+      "Empana House"
+    ],
+    "photoTags": [
+      "yordymundial29",
+      "dj_maikol"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "renovacion-navidad-libros-colores-2026-12-05",
+    "title": "Renovación — Navidad entre Libros y Colores · 5 dic",
+    "description": "Navidad entre Libros y Colores — mañana de arte, cuentos y magia navideña en la Biblioteca Renovación (Sociedad Cultural Renovación), Calle Duarte No. 41 esquina Calle Imbert, Puerto Plata — sábado 5 de diciembre 2026, 9:00 AM–1:00 PM. 9:00 AM taller de pintura con Sole Fermín para jóvenes de 13 a 17 años (25 cupos — reserva WhatsApp +1 809-586-6240); cuentacuentos con Perla de Chance a media mañana (flyer 11:00 AM / IG 11:30 AM — confirma); chocolate caliente, Santa y el Duende de Divertilindo, pintacaritas y fotos. Socios: Museo Fortaleza San Felipe, Divertilindo, Del Oro. Instagram @screnovacion. Mañana navideña en la biblioteca del centro histórico — no es Salsa Sobre Las Olas en el Anfiteatro La Puntilla esa misma noche, ni el fin de semana de apertura de Toscana en Luis Ginebra.",
+    "date": "2026-12-05",
+    "time": "9:00 AM – 1:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Sociedad Cultural Renovación",
+    "venueSlug": "sociedad-cultural-renovacion",
+    "address": "Calle Duarte No. 41, esquina Calle Imbert, Puerto Plata",
+    "lat": 19.797728,
+    "lng": -70.694135,
+    "category": "christmas",
+    "categories": [
+      "culture",
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "family",
+    "phone": "+18095866240",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/screnovacion/",
+    "instagram": "screnovacion",
+    "lineup": [
+      "Taller de pintura — Sole Fermín (13–17 · 25 cupos)",
+      "Cuentacuentos — Perla de Chance",
+      "Santa · Duende Divertilindo · chocolate · pintacaritas"
+    ],
+    "imageEmoji": "📚"
+  },
+  {
+    "id": "la-quinta-rosa-gingerbread-house-2026-12-17",
+    "title": "La Quinta Rosa — The Gingerbread House · 17 dic",
+    "description": "The Gingerbread House — decora tu casita de jengibre, afterwork entre amigas en La Quinta Rosa (est. 1912), Calle 12 de Julio #88, Puerto Plata — jueves 17 de diciembre 2026 a las 6:00 PM. La Quinta Rosa Pop × UMO Candle. US$48 por persona incluye decorar casitas, primer chocolate caliente gratis (UMO), copitas, picadera y fotos instantáneas de @snapmemoriesrd. Reserva en Instagram @laquintarosapop. Afterwork navideño en la casa victoriana rosa — no es Mercadillo Fest Christmas Fest en la misma casa el 19–20 dic, ni Brunch & Pumpkin × UMO del 25 oct.",
+    "date": "2026-12-17",
+    "time": "6:00 PM",
+    "location": "Puerto Plata",
+    "venue": "La Quinta Rosa",
+    "venueSlug": "la-quinta-rosa",
+    "address": "Calle 12 de Julio #88, Puerto Plata",
+    "lat": 19.7948,
+    "lng": -70.6849,
+    "category": "christmas",
+    "categories": [
+      "food-drinks",
+      "culture"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "US$48",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/laquintarosapop/",
+    "instagram": "laquintarosapop",
+    "lineup": [
+      "UMO Candle",
+      "Decorar casitas de jengibre",
+      "Chocolate · copitas · picadera",
+      "Fotos instantáneas @snapmemoriesrd"
+    ],
+    "photoTags": [
+      "snapmemoriesrd"
+    ],
+    "imageEmoji": "🍪"
+  },
+  {
+    "id": "don-limon-3-anos-aniversario-2026-12-19",
+    "title": "Don Limón — 3 Años Aniversario · 19 dic",
+    "description": "Aniversario 3 años de Don Limón Bar & Grill (Cumplimos 3 años) en Playa Cofresí — sábado 19 de diciembre 2026 desde las 9:00 PM. Gran descarga de salsa y son en el patio playero del restaurante cubano. Cover no está en el flyer — confirma @donlimon02 o +1 809-215-7676. Noche de aniversario con salsa en Cofresí — no es Mercadillo Fest en La Quinta Rosa ese mismo fin de semana, ni Mágica Navidad de Hard Rock en Sosúa.",
+    "date": "2026-12-19",
+    "time": "9:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Don Limón",
+    "venueSlug": "don-limon-cofresi",
+    "address": "Playa Cofresí, Puerto Plata",
+    "lat": 19.8220126,
+    "lng": -70.7301193,
+    "category": "parties",
+    "categories": [
+      "music",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18092157676",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/donlimon02/",
+    "instagram": "donlimon02",
+    "lineup": [
+      "3er aniversario",
+      "Gran descarga de salsa y son"
+    ],
+    "imageEmoji": "🍋"
   }
 ]

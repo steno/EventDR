@@ -11229,4 +11229,77 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG @popart.festival — 1er Festival Internacional de Arte Urbano; Del 3 al 10 de diciembre 2026; Puerto Plata; Apoya includes @alcaldiaptopta and local partners; flyer @humone_sf. No single mural address — hub pin plaza-independencia.",
     updatedAt: "2026-11-29T15:00:00.000Z",
   },
+  {
+    eventId: "latin-disco-welcome-christmas-2026-12-04",
+    body: "Free Welcome Christmas Friday at Latin Disco by the Brugal warehouses with DJ Yordy Mundial and DJ Maikol — not Toscana’s same-night gran apertura on Luis Ginebra; info +1 829-563-9469 before you dress for Circunvalación Sur.",
+    localized: {
+      es: "Viernes Welcome Christmas gratis en Latin Disco junto a los depósitos de Brugal con DJ Yordy Mundial y DJ Maikol — no es la gran apertura de Toscana la misma noche en Luis Ginebra; info +1 829-563-9469 antes de vestirte para Circunvalación Sur.",
+      fr: "Vendredi Welcome Christmas gratuit au Latin Disco près des dépôts Brugal avec DJ Yordy Mundial et DJ Maikol — pas la grande ouverture de Toscana la même nuit sur Luis Ginebra ; infos +1 829-563-9469 avant de vous habiller pour Circunvalación Sur.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover — Empana House · +1 829-563-9469",
+    priceNoteLocalized: {
+      es: "Sin cover — Empana House · +1 829-563-9469",
+      fr: "Pas de cover — Empana House · +1 829-563-9469",
+    },
+    attribution: "POP research · @latindiscoclubpp Welcome Christmas flyer",
+    researchNotes:
+      "Editor flyer + IG — Vie 4 Dic 2026; Welcome Christmas; DJ Yordy Mundial | DJ Maikol El MVP; NO COVER; Empana House; Circunvalación Sur frente depósitos Brugal; 829-563-9469. photoTags yordymundial29 dj_maikol. christmas primary.",
+    updatedAt: "2026-11-30T16:00:00.000Z",
+  },
+  {
+    eventId: "renovacion-navidad-libros-colores-2026-12-05",
+    body: "Saturday 9 AM–1 PM library Christmas morning at Renovación — reserve the 13–17 painting workshop (25 spots) on WhatsApp +1 809-586-6240 before you show for Sole Fermín; storytelling time differs on flyer vs IG, so confirm @screnovacion, and don’t pin Anfiteatro salsa that evening.",
+    localized: {
+      es: "Sábado 9 AM–1 PM de mañana navideña en la biblioteca Renovación — reserva el taller de pintura 13–17 (25 cupos) por WhatsApp +1 809-586-6240 antes de llegar con Sole Fermín; la hora del cuentacuentos difiere flyer vs IG, confirma @screnovacion, y no lo pines como la salsa del Anfiteatro esa noche.",
+      fr: "Samedi 9 h–13 h matinée Noël à la bibliothèque Renovación — réservez l’atelier peinture 13–17 (25 places) via WhatsApp +1 809-586-6240 avant Sole Fermín ; l’heure des contes diffère flyer vs IG, confirmez @screnovacion, et ne le placez pas comme la salsa de l’Anfiteatro le soir.",
+    },
+    priceFeel: "free",
+    priceNote: "Free — workshop RSVP WhatsApp +1 809-586-6240 (25 spots)",
+    priceNoteLocalized: {
+      es: "Gratis — RSVP taller WhatsApp +1 809-586-6240 (25 cupos)",
+      fr: "Gratuit — RSVP atelier WhatsApp +1 809-586-6240 (25 places)",
+    },
+    attribution: "POP research · @screnovacion Navidad entre Libros y Colores flyer",
+    researchNotes:
+      "Editor flyer + IG @screnovacion — Sáb 5 Dic 9AM–1PM; taller Sole Fermín 9AM ages 13–17 cupo 25; cuentacuentos Perla de Chance flyer 11:00 / IG 11:30; Santa Divertilindo chocolate pintacaritas; Museo San Felipe · Divertilindo · Del Oro; WA 809-586-6240. christmas primary · ageHint family.",
+    updatedAt: "2026-11-30T15:00:00.000Z",
+  },
+  {
+    eventId: "la-quinta-rosa-gingerbread-house-2026-12-17",
+    body: "Thursday 6 PM gingerbread afterwork at the pink Victorian with UMO Candle for US$48 — reserve on @laquintarosapop before spots go; first hot chocolate is on UMO, and don’t mix it with Mercadillo Fest at the same house on 19–20 Dec.",
+    localized: {
+      es: "Jueves 6 PM afterwork de casitas de jengibre en la casa victoriana rosa con UMO Candle por US$48 — reserva en @laquintarosapop antes de que se llenen; el primer chocolate lo pone UMO, y no lo mezcles con Mercadillo Fest en la misma casa el 19–20 dic.",
+      fr: "Jeudi 18 h afterwork pain d’épices dans la maison victorienne rose avec UMO Candle pour US$48 — réservez sur @laquintarosapop avant que ça parte ; le premier chocolat est offert par UMO, et ne le mélangez pas avec Mercadillo Fest dans la même maison les 19–20 déc.",
+    },
+    priceFeel: "moderate",
+    priceNote: "US$48 — reserve @laquintarosapop · first hot chocolate free (UMO)",
+    priceNoteLocalized: {
+      es: "US$48 — reserva @laquintarosapop · primer chocolate gratis (UMO)",
+      fr: "US$48 — réservez @laquintarosapop · premier chocolat offert (UMO)",
+    },
+    attribution:
+      "POP research · @laquintarosapop The Gingerbread House × UMO Candle flyer",
+    researchNotes:
+      "Editor flyer + IG — Jue 17 Dic 6PM; La Quinta Rosa Pop × UMO Candle; US$48; casitas jengibre; chocolate UMO; copitas; picadera; fotos @snapmemoriesrd. christmas primary. photoTags snapmemoriesrd.",
+    updatedAt: "2026-11-30T17:00:00.000Z",
+  },
+  {
+    eventId: "don-limon-3-anos-aniversario-2026-12-19",
+    body: "Saturday 9 PM Cofresí anniversary salsa y son at Don Limón — cover isn’t on the flyer, so pin @donlimon02 or call +1 809-215-7676 before you Uber to the beach; not Mercadillo Fest downtown or Hard Rock Mágica Navidad the same weekend.",
+    localized: {
+      es: "Sábado 9 PM de aniversario con salsa y son en Don Limón Cofresí — el cover no está en el flyer, así que pin @donlimon02 o llama +1 809-215-7676 antes de Uber a la playa; no es Mercadillo Fest en el centro ni Mágica Navidad de Hard Rock ese mismo fin de semana.",
+      fr: "Samedi 21 h anniversaire salsa y son chez Don Limón Cofresí — le cover n’est pas sur l’affiche, donc épinglez @donlimon02 ou appelez +1 809-215-7676 avant l’Uber plage ; pas Mercadillo Fest en centre-ville ni Mágica Navidad Hard Rock le même week-end.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Cover TBA — @donlimon02 · +1 809-215-7676",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @donlimon02 · +1 809-215-7676",
+      fr: "Cover à confirmer — @donlimon02 · +1 809-215-7676",
+    },
+    attribution: "POP research · @donlimon02 3 años anniversary flyer",
+    researchNotes:
+      "Editor flyer — Sáb 19 Dic desde 9PM; Cumplimos 3 años (flyer art may read Baños typo); gran descarga salsa y son; Playa Cofresí; venue @donlimon02 +18092157676.",
+    updatedAt: "2026-11-30T16:45:00.000Z",
+  },
 ];

@@ -14446,5 +14446,137 @@
       "Flyer art @humone_sf"
     ],
     "imageEmoji": "🎨"
+  },
+  {
+    "id": "latin-disco-welcome-christmas-2026-12-04",
+    "title": "Latin Disco — Welcome Christmas · 4 Dic",
+    "description": "Welcome, Christmas at Latin Disco Club, Avenida Circunvalación Sur frente a los depósitos de Brugal, Puerto Plata — Friday 4 December 2026. Music by DJ Yordy Mundial and DJ Maikol El MVP. No cover. Sponsored by Empana House. Info +1 829-563-9469 · Instagram @latindiscoclubpp. Free Christmas club Friday by the Brugal warehouses — not Toscana Nightclub’s gran apertura the same night on Luis Ginebra, and not Latin Disco’s free White Party with Flaco MC on 27 Nov.",
+    "date": "2026-12-04",
+    "location": "Puerto Plata",
+    "venue": "Latin Disco Club",
+    "venueSlug": "disco-club-brugal",
+    "address": "Avenida Circunvalación Sur, frente a los depósitos de Brugal, Puerto Plata",
+    "lat": 19.7792778,
+    "lng": -70.6690061,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18295639469",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/latindiscoclubpp/",
+    "instagram": "latindiscoclubpp",
+    "lineup": [
+      "DJ Yordy Mundial",
+      "DJ Maikol El MVP",
+      "Welcome Christmas",
+      "Empana House"
+    ],
+    "photoTags": [
+      "yordymundial29",
+      "dj_maikol"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "renovacion-navidad-libros-colores-2026-12-05",
+    "title": "Renovación — Navidad entre Libros y Colores · 5 Dic",
+    "description": "Navidad entre Libros y Colores — Christmas morning of art, stories, and magic at Biblioteca Renovación (Sociedad Cultural Renovación), Calle Duarte No. 41 esquina Calle Imbert, Puerto Plata — Saturday 5 December 2026, 9:00 AM–1:00 PM. 9:00 AM painting workshop with Sole Fermín for ages 13–17 (25 spots — reserve WhatsApp +1 809-586-6240); storytelling with Perla de Chance mid-morning (flyer 11:00 AM / IG 11:30 AM — confirm); hot chocolate, Santa and Divertilindo Christmas Elf, face painting, photo ops. Partners: Museo Fortaleza San Felipe, Divertilindo, Del Oro. Instagram @screnovacion. Historic-center library Christmas morning — not Salsa Sobre Las Olas at Anfiteatro La Puntilla the same evening, and not Toscana’s opening weekend on Luis Ginebra.",
+    "date": "2026-12-05",
+    "time": "9:00 AM – 1:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Sociedad Cultural Renovación",
+    "venueSlug": "sociedad-cultural-renovacion",
+    "address": "Calle Duarte No. 41, esquina Calle Imbert, Puerto Plata",
+    "lat": 19.797728,
+    "lng": -70.694135,
+    "category": "christmas",
+    "categories": [
+      "culture",
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "family",
+    "phone": "+18095866240",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/screnovacion/",
+    "instagram": "screnovacion",
+    "lineup": [
+      "Taller de pintura — Sole Fermín (13–17 · 25 spots)",
+      "Cuentacuentos — Perla de Chance",
+      "Santa · Divertilindo Elf · hot chocolate · face painting"
+    ],
+    "imageEmoji": "📚"
+  },
+  {
+    "id": "la-quinta-rosa-gingerbread-house-2026-12-17",
+    "title": "La Quinta Rosa — The Gingerbread House · 17 Dic",
+    "description": "The Gingerbread House — decorate your casita de jengibre afterwork among friends at La Quinta Rosa (est. 1912), Calle 12 de Julio #88, Puerto Plata — Thursday 17 December 2026 at 6:00 PM. La Quinta Rosa Pop × UMO Candle. US$48 per person includes gingerbread decorating, first hot chocolate free (UMO), celebratory drinks, snacks, and instant photos by @snapmemoriesrd. Reserve via Instagram @laquintarosapop. Pink Victorian Christmas craft afterwork — not Mercadillo Fest Christmas Fest at the same house on 19–20 Dec, and not Brunch & Pumpkin × UMO on 25 Oct.",
+    "date": "2026-12-17",
+    "time": "6:00 PM",
+    "location": "Puerto Plata",
+    "venue": "La Quinta Rosa",
+    "venueSlug": "la-quinta-rosa",
+    "address": "Calle 12 de Julio #88, Puerto Plata",
+    "lat": 19.7948,
+    "lng": -70.6849,
+    "category": "christmas",
+    "categories": [
+      "food-drinks",
+      "culture"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "US$48",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/laquintarosapop/",
+    "instagram": "laquintarosapop",
+    "lineup": [
+      "UMO Candle",
+      "Gingerbread house decorating",
+      "Hot chocolate · drinks · picadera",
+      "Instant photos @snapmemoriesrd"
+    ],
+    "photoTags": [
+      "snapmemoriesrd"
+    ],
+    "imageEmoji": "🍪"
+  },
+  {
+    "id": "don-limon-3-anos-aniversario-2026-12-19",
+    "title": "Don Limón — 3 Años Aniversario · 19 Dic",
+    "description": "Don Limón Bar & Grill 3rd anniversary (Cumplimos 3 años) at Playa Cofresí — Saturday 19 December 2026 from 9:00 PM. Gran descarga de salsa y son on the beachfront Cuban restaurant patio. Cover not on the flyer — confirm @donlimon02 or +1 809-215-7676. Cofresí beach anniversary salsa night — not Mercadillo Fest at La Quinta Rosa the same weekend, and not Hard Rock’s Mágica Navidad in Sosúa.",
+    "date": "2026-12-19",
+    "time": "9:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Don Limón",
+    "venueSlug": "don-limon-cofresi",
+    "address": "Playa Cofresí, Puerto Plata",
+    "lat": 19.8220126,
+    "lng": -70.7301193,
+    "category": "parties",
+    "categories": [
+      "music",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18092157676",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/donlimon02/",
+    "instagram": "donlimon02",
+    "lineup": [
+      "3rd anniversary",
+      "Gran descarga de salsa y son"
+    ],
+    "imageEmoji": "🍋"
   }
 ]
