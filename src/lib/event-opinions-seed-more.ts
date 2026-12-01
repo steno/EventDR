@@ -7882,25 +7882,6 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     updatedAt: "2026-11-02T19:00:00.000Z",
   },
   {
-    eventId: "groundzero-viral-sosua-birthday-2026-12-01",
-    body: "Sunday 1 Dec Viral Sosúa birthday at Ground Zero with guest DJs, confirmed striper, Old Parr special, and first hookah free — reserve 829-804-5200; adults-only highway disco bill, not the 1 Nov DJ Flow birthday.",
-    localized: {
-      es: "Cumpleaños Viral Sosúa el domingo 1 dic en Ground Zero con DJs invitados, striper confirmada, especial Old Parr y primera hookah gratis — reserva 829-804-5200; cartel adultos en la disco de la carretera, no el cumpleaños DJ Flow del 1 nov.",
-      fr: "Anniversaire Viral Sosúa le dimanche 1er déc. au Ground Zero avec DJs invités, striper confirmée, spécial Old Parr et première chicha gratuite — réservez 829-804-5200 ; soirée adultes disco sur la route, pas l’anniversaire DJ Flow du 1er nov.",
-    },
-    priceFeel: "varies",
-    priceNote:
-      "Cover TBA · Old Parr special · 1st hookah free — WA +1 829-804-5200",
-    priceNoteLocalized: {
-      es: "Cover por confirmar · especial Old Parr · 1.ª hookah gratis — WA +1 829-804-5200",
-      fr: "Cover à confirmer · spécial Old Parr · 1re chicha gratuite — WA +1 829-804-5200",
-    },
-    attribution: "POP research · Viral Sosúa birthday Dec 1 flyer",
-    researchNotes:
-      "Editor flyer — Cumpleaños VIRALSOSUA; DOMINGO 1 DE DICIEMBRE; DJ INVITADOS; CONFIRMADA STRIPER; Especial Old Parr; Primera Hooka Gratis; WA 829-804-5200; Ground Zero; ageHint 18-plus.",
-    updatedAt: "2026-11-04T03:00:00.000Z",
-  },
-  {
     eventId: "end-blackouts-protest-plaza-independencia-2026-11-05",
     body: "Cancelled — do not go to Parque Central at 5:30 PM on 5 Nov; organizers stamped CANCELADO on the End Blackouts flyer; listing stays up as notice only.",
     localized: {
@@ -9832,21 +9813,22 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "santa-fe-nye-2026-12-31",
-    body: "New Year’s Eve at Santa Fe’s oceanfront fortress in Sosúa Ocean Village — fireworks, buffet, DJ, and Santa on the bill; book WhatsApp +1 829-345-1097 before you treat it like a day-pass walk-up, and don’t mix it with Restaurant Maria next door.",
+    body: "New Year’s Eve at Santa Fe’s Ocean Village pool — buffet from 9 PM is US$150 adults / US$75 kids (owners US$135 / US$65), or door-only from 10 PM at US$50 / US$30 (owners US$45 / US$25); book WhatsApp +1 829-345-1097, and don’t mix it with Hard Rock’s downtown hits night or Aura’s Gatsby NYE.",
     localized: {
-      es: "Año Nuevo en la fortaleza frente al mar de Santa Fe en Sosúa Ocean Village — fuegos, buffet, DJ y Santa en la cartelera; reserva WhatsApp +1 829-345-1097 antes de tratarlo como day pass walk-up, y no lo mezcles con Restaurant Maria al lado.",
-      fr: "Réveillon à la forteresse océanfront Santa Fe dans Sosúa Ocean Village — feux, buffet, DJ et Père Noël au programme ; réservez WhatsApp +1 829-345-1097 avant d’y aller comme un day pass walk-in, et ne confondez pas avec Restaurant Maria à côté.",
+      es: "Año Nuevo en la piscina de Santa Fe en Ocean Village — buffet desde las 9 PM a US$150 adultos / US$75 niños (propietarios US$135 / US$65), o solo entrada desde las 10 PM a US$50 / US$30 (propietarios US$45 / US$25); reserva WhatsApp +1 829-345-1097, y no lo mezcles con la noche de hits de Hard Rock en el centro ni el NYE Gatsby de Aura.",
+      fr: "Réveillon à la piscine Santa Fe à Ocean Village — buffet dès 21 h à US$150 adultes / US$75 enfants (propriétaires US$135 / US$65), ou entrée seule dès 22 h à US$50 / US$30 (propriétaires US$45 / US$25) ; réservez WhatsApp +1 829-345-1097, et ne le mélangez pas avec la nuit hits de Hard Rock en centre-ville ni le réveillon Gatsby d’Aura.",
     },
-    priceFeel: "moderate",
-    priceNote: "Admission TBA — WA +1 829-345-1097 · @santafesov",
+    priceFeel: "varies",
+    priceNote:
+      "Buffet adults US$150 (owners US$135) · door US$50 (owners US$45) · kids 3–12 lower — WA +1 829-345-1097",
     priceNoteLocalized: {
-      es: "Entrada por confirmar — WA +1 829-345-1097 · @santafesov",
-      fr: "Entrée à confirmer — WA +1 829-345-1097 · @santafesov",
+      es: "Buffet adultos US$150 (propietarios US$135) · entrada US$50 (propietarios US$45) · niños 3–12 más bajo — WA +1 829-345-1097",
+      fr: "Buffet adultes US$150 (propriétaires US$135) · entrée US$50 (propriétaires US$45) · enfants 3–12 moins cher — WA +1 829-345-1097",
     },
-    attribution: "POP research · @santafesov Happy New Year 2027 flyer + caption",
+    attribution: "POP research · @santafesov New Year’s Eve Party 2027 flyer",
     researchNotes:
-      "Editor flyer + IG caption @santafesov — 31 Dic 2026; Happy New Year 2027; fireworks, live DJ, Crazy Hour, buffet, Santa; WA +1 829-345-1097; venue phone 829-961-2269; affordable admission not priced on art.",
-    updatedAt: "2026-11-17T19:00:00.000Z",
+      "Editor flyer refresh -v2 — 31 Dec 2026; fireworks, live DJ, Hora Loca, buffet, Santa. Buffet 9PM–4AM public adults 13+ US$150 / kids 3–12 US$75; owners US$135 / US$65. Door 10PM–4AM public US$50 / US$30; owners US$45 / US$25. ageHint family. WA +1 829-345-1097 kept from prior IG caption.",
+    updatedAt: "2026-11-30T20:50:00.000Z",
   },
   {
     eventId: "aura-girls-in-glow-up-2026-12-05",
@@ -10952,25 +10934,6 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     updatedAt: "2026-11-26T21:45:00.000Z",
   },
   {
-    eventId: "renovacion-concurso-por-nuestro-pais-2027",
-    body: "47th Por Nuestro País Primero literary contest at Renovación on Duarte #41 — poetry, cuento, and ensayo for Adult writers, submissions through 28 Feb 2027 at 5 PM with RD$100,000 prizes in poetry and short story; deliver manuscripts, don’t treat it like a ticketed Salón Brugal night.",
-    localized: {
-      es: "47º concurso literario Por Nuestro País Primero en Renovación en Duarte #41 — poesía, cuento y ensayo para escritores Adultos, recepción hasta el 28 feb 2027 a las 5 PM con premios RD$100,000 en poesía y cuento; entrega manuscritos, no lo trates como una noche con boleto en el Salón Brugal.",
-      fr: "47e concours littéraire Por Nuestro País Primero à Renovación, Duarte #41 — poésie, cuento et ensayo pour auteurs Adultes, dépôts jusqu’au 28 févr. 2027 à 17 h avec prix RD$100,000 en poésie et nouvelle ; déposez des manuscrits, ne le traitez pas comme une soirée billetée au Salón Brugal.",
-    },
-    priceFeel: "free",
-    priceNote: "Free to submit · prizes RD$100,000 — @screnovacion · +1 809-586-6240",
-    priceNoteLocalized: {
-      es: "Gratis enviar · premios RD$100,000 — @screnovacion · +1 809-586-6240",
-      fr: "Dépôt gratuit · prix RD$100,000 — @screnovacion · +1 809-586-6240",
-    },
-    attribution:
-      "POP research · @screnovacion Por Nuestro País Primero 47ª edición flyer + caption",
-    researchNotes:
-      "Editor flyer + IG @screnovacion — 47 años por nuestro país primero; Géneros Poesía / Cuento / Ensayo; Categoría ADULTOS; fecha límite Domingo 28 de febrero 5 P.M. 2027; recepción desde 26 Nov 2026; Calle Duarte 41; premio RD$100,000 poesía y cuento. Multi-day submission window seed.",
-    updatedAt: "2026-11-26T21:30:00.000Z",
-  },
-  {
     eventId: "037-bar-meneo-agapito-2026-11-28",
     body: "Saturday 9 PM típica/bachata at 037 on Luperón #34A with Meneo La Voz and Agapito Almonte — Malecón seafood-bar night, not Twenty Flashback or VOYVOY Session the same Saturday; cover isn’t printed, so WhatsApp +1 849-785-1822 before you treat doors as walk-in free.",
     localized: {
@@ -11301,5 +11264,59 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — Sáb 19 Dic desde 9PM; Cumplimos 3 años (flyer art may read Baños typo); gran descarga salsa y son; Playa Cofresí; venue @donlimon02 +18092157676.",
     updatedAt: "2026-11-30T16:45:00.000Z",
+  },
+  {
+    eventId: "jose-flash-party-runner-charamicos-2026-12-26",
+    body: "Saturday 5:30 PM Party Runner at Los Charamicos with Jose Flash — RD$1,200 for the route, a DJ the whole way, two surprise stops, and a best-outfit gift; WhatsApp +1 809-761-0445, and don’t confuse it with El Prodigio at D’Ocean in Villa Isabela the same night.",
+    localized: {
+      es: "Sábado 5:30 PM Party Runner en Los Charamicos con Jose Flash — RD$1,200 por el trayecto, DJ todo el camino, dos paradas sorpresa y regalo al mejor outfit; WhatsApp +1 809-761-0445, y no lo confundas con El Prodigio en D’Ocean en Villa Isabela esa misma noche.",
+      fr: "Samedi 17 h 30 Party Runner à Los Charamicos avec Jose Flash — RD$1,200 pour le parcours, DJ tout du long, deux arrêts surprise et cadeau meilleur outfit ; WhatsApp +1 809-761-0445, et ne le confondez pas avec El Prodigio au D’Ocean à Villa Isabela le même soir.",
+    },
+    priceFeel: "moderate",
+    priceNote: "RD$1,200 — WA +1 809-761-0445 · @jose_flash_trainer29",
+    priceNoteLocalized: {
+      es: "RD$1,200 — WA +1 809-761-0445 · @jose_flash_trainer29",
+      fr: "RD$1,200 — WA +1 809-761-0445 · @jose_flash_trainer29",
+    },
+    attribution: "POP research · @jose_flash_trainer29 Party Runner flyer",
+    researchNotes:
+      "Editor flyer — Sáb 26 Dic 5:30 PM; Sosúa Los Charamicos; RD$1,200; regalos mejor outfit; 2 paradas sorpresa; DJ en todo el trayecto; WA 809-761-0445; @jose_flash_trainer29. photoTags jose_flash_trainer29. No age on art.",
+    updatedAt: "2026-11-30T19:00:00.000Z",
+  },
+  {
+    eventId: "037-lizandro-diaz-banda-tipica-2026-12-06",
+    body: "Sunday 9 PM típica at 037 on Luperón #34A with Lizandro Díaz y su Banda Típica — Malecón seafood-bar night, not Lokura’s Caballitos or Toscana’s DJ Joel the same Sunday; cover isn’t printed, so WhatsApp +1 849-785-1822 before you treat doors as walk-in free.",
+    localized: {
+      es: "Domingo 9 PM de típica en 037 en Luperón #34A con Lizandro Díaz y su Banda Típica — noche de bar de mariscos en el Malecón, no Caballitos de Lokura’s ni DJ Joel en Toscana ese mismo domingo; el cover no está impreso, así que WhatsApp +1 849-785-1822 antes de tratar la puerta como walk-in gratis.",
+      fr: "Dimanche 21 h típica au 037, Luperón #34A, avec Lizandro Díaz y su Banda Típica — soirée bar fruits de mer sur le Malecón, pas Caballitos chez Lokura’s ni DJ Joel à Toscana le même dimanche ; le cover n’est pas imprimé, donc WhatsApp +1 849-785-1822 avant de traiter la porte comme walk-in gratuit.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @037barrestaurant · WA +1 849-785-1822",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @037barrestaurant · WA +1 849-785-1822",
+      fr: "Cover à confirmer — @037barrestaurant · WA +1 849-785-1822",
+    },
+    attribution: "POP research · @037barrestaurant Lizandro Díaz flyer",
+    researchNotes:
+      "Editor flyer — Dom 6 Dic 9:00 PM; Lizandro Díaz y su Banda Típica; Av. Gregorio Luperón #34A Malecón. No cover/age on art. Distinct from 037-bar-meneo-agapito-2026-11-28.",
+    updatedAt: "2026-11-30T18:30:00.000Z",
+  },
+  {
+    eventId: "hard-rock-nye-hits-2026-12-31",
+    body: "Thursday 8 PM New Year 2027 Hits at Hard Rock Sosúa on Calle Duarte — countdown on the downtown stage, not Santa Fe’s Ocean Village NYE or Aura’s Gatsby night in Cabarete; cover isn’t on the art, so WhatsApp +1 849-505-7778 for a table.",
+    localized: {
+      es: "Jueves 8 PM New Year 2027 Hits en Hard Rock Sosúa en Calle Duarte — conteo en el escenario del centro, no el NYE de Santa Fe en Ocean Village ni la noche Gatsby de Aura en Cabarete; el cover no está en el arte, así que WhatsApp +1 849-505-7778 para mesa.",
+      fr: "Jeudi 20 h New Year 2027 Hits au Hard Rock Sosúa, Calle Duarte — compte à rebours sur la scène du centre, pas le réveillon Santa Fe à Ocean Village ni la nuit Gatsby d’Aura à Cabarete ; le cover n’est pas sur l’affiche, donc WhatsApp +1 849-505-7778 pour une table.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @hardrockcafepuertoplata · WA +1 849-505-7778",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @hardrockcafepuertoplata · WA +1 849-505-7778",
+      fr: "Cover à confirmer — @hardrockcafepuertoplata · WA +1 849-505-7778",
+    },
+    attribution: "POP research · @hardrockcafepuertoplata New Year 2027 Hits flyer",
+    researchNotes:
+      "Editor flyer — DECEMBER 31 8 PM; CELEBRATE THE NEW YEAR 2027 HITS; Hard Rock Cafe Puerto Plata. No cover/age on art. Distinct from santa-fe-nye-2026-12-31 and aura-gatsby-by-the-sea-nye-2026-12-31.",
+    updatedAt: "2026-11-30T18:00:00.000Z",
   },
 ];

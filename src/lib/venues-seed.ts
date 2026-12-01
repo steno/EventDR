@@ -2679,6 +2679,20 @@ export const SEED_VENUES: Venue[] = [
     phone: "+18494854027",
     instagram: "micampitobar",
   },
+  {
+    slug: "plaza-40",
+    name: "Plaza 40 (Casa 40)",
+    city: "Puerto Plata",
+    description:
+      "Victorian house restaurant, bar, and eco-store in the historic center — Calle Duarte #40, corner of Calle Imbert, across from Biblioteca Pública Renovación and two corners from Calle de las Sombrillas. Same place as Casa 40: recycled-art rooms and a patio. TripAdvisor’s managed listing puts the kitchen from 11:30 AM to 11:00 PM, with breakfast from 9:00 AM Saturday and Sunday. Phone +1 849-291-1300 (also +1 809-434-0072) · casa40rd.com · Instagram @plaza40rd.",
+    // Google place pin for Plaza 40 / Casa 40, Calle Duarte 40 esq. Imbert (next to Renovación).
+    lat: 19.79782,
+    lng: -70.69407,
+    emoji: "🍽️",
+    phone: "+18492911300",
+    instagram: "plaza40rd",
+    website: "https://www.casa40rd.com/",
+  },
 ];
 
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */
@@ -3360,6 +3374,10 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
     pattern:
       /mi\s*campito(\s*bar)?(\s*(&|y|and)?\s*piscina)?|micampitobar|sabores\s*del\s*alma/i,
     slug: "mi-campito-bar-piscina",
+  },
+  {
+    pattern: /plaza\s*40|casa\s*40\b|plaza40rd|casa40rd/i,
+    slug: "plaza-40",
   },
 ];
 

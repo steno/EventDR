@@ -9,6 +9,12 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
   "don-limon-3-anos-aniversario-2026-12-19":
     "don-limon-3-anos-aniversario-2026-12-19.jpg",
+  "jose-flash-party-runner-charamicos-2026-12-26":
+    "jose-flash-party-runner-charamicos-2026-12-26.jpg",
+  "037-lizandro-diaz-banda-tipica-2026-12-06":
+    "037-lizandro-diaz-banda-tipica-2026-12-06.jpg",
+  "hard-rock-nye-hits-2026-12-31":
+    "hard-rock-nye-hits-2026-12-31.jpg",
   "latin-disco-welcome-christmas-2026-12-04":
     "latin-disco-welcome-christmas-2026-12-04.jpg",
   "renovacion-navidad-libros-colores-2026-12-05":
@@ -74,8 +80,6 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "voyvoy-saturday-session-2026-11-28.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25":
     "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.jpg",
-  "renovacion-concurso-por-nuestro-pais-2027":
-    "renovacion-concurso-por-nuestro-pais-2027.jpg",
   "chameleon-perreo-poca-luz-h23-deeway-2026-11-13":
     "chameleon-perreo-poca-luz-h23-deeway-2026-11-13.jpg",
   "hecho-aqui-boxing-club-martin-lopez-2026-11-28":
@@ -323,8 +327,6 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "masters-surf-reunion-opening-natura-2026-11-06.jpg",
   "groundzero-viral-sosua-birthday-2026-11-01":
     "groundzero-viral-sosua-birthday-2026-11-01.jpg",
-  "groundzero-viral-sosua-birthday-2026-12-01":
-    "groundzero-viral-sosua-birthday-2026-12-01.jpg",
   "alex-rene-rancho-catalina-2026-11-08":
     "alex-rene-rancho-catalina-2026-11-08.jpg",
   "4to-dia-rancho-catalina-2026-11-15":
@@ -994,7 +996,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "los-primos-noche-de-perreo-dj-flaco-2026-11-28.jpg",
   "tiki-bar-retromix-poche-jaquez-2026-11-28":
     "tiki-bar-retromix-poche-jaquez-2026-11-28.jpg",
-  "santa-fe-nye-2026-12-31": "santa-fe-nye-2026-12-31.jpg",
+  "santa-fe-nye-2026-12-31": "santa-fe-nye-2026-12-31-v2.jpg",
   "aura-girls-in-glow-up-2026-12-05": "aura-girls-in-glow-up-2026-12-05.jpg",
   "aura-alice-wonderland-2026-11-14": "aura-alice-wonderland-2026-11-14.jpg",
   "casa-arte-sosua-morphy-legado-2026-11-14":
@@ -1238,7 +1240,6 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "mi-campito-rebels-gran-party-navideno-2026-12-27": "object-center",
   "voyvoy-saturday-session-2026-11-28": "object-center",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25": "object-center",
-  "renovacion-concurso-por-nuestro-pais-2027": "object-center",
   "037-bar-meneo-agapito-2026-11-28": "object-center",
   "evolution-2ble-k-bujia-planton-2026-12-19": "object-center",
   "los-primos-noche-de-perreo-dj-flaco-2026-11-28": "object-center",
@@ -1865,6 +1866,9 @@ export function getEventHeroObjectPosition(eventId: string): string {
 const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
   "don-limon-3-anos-aniversario-2026-12-19.jpg",
+  "jose-flash-party-runner-charamicos-2026-12-26.jpg",
+  "037-lizandro-diaz-banda-tipica-2026-12-06.jpg",
+  "hard-rock-nye-hits-2026-12-31.jpg",
   "latin-disco-welcome-christmas-2026-12-04.jpg",
   "renovacion-navidad-libros-colores-2026-12-05.jpg",
   "twenty-disco-colmadon-2026-11-29.jpg",
@@ -1901,7 +1905,6 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg",
   "voyvoy-saturday-session-2026-11-28.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.jpg",
-  "renovacion-concurso-por-nuestro-pais-2027.jpg",
   "ambar-lounge-reggaeton-la-residencia-2026-12.jpg",
   "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.jpg",
   "twenty-disco-money-heist-2026-11-21.jpg",
@@ -1922,7 +1925,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "evolution-2ble-k-bujia-planton-2026-12-19.jpg",
   "los-primos-noche-de-perreo-dj-flaco-2026-11-28.jpg",
   "tiki-bar-retromix-poche-jaquez-2026-11-28.jpg",
-  "santa-fe-nye-2026-12-31.jpg",
+  "santa-fe-nye-2026-12-31-v2.jpg",
   "aura-girls-in-glow-up-2026-12-05.jpg",
   "aura-alice-wonderland-2026-11-14.jpg",
   "casa-arte-sosua-morphy-legado-2026-11-14-v2.jpg",
@@ -2033,7 +2036,6 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "voramar-bbq-night-jac-2026-11-06.jpg",
   "aleva-color-vibe-la-lola-2026-12-20.jpg",
   "groundzero-viral-sosua-birthday-2026-11-01.jpg",
-  "groundzero-viral-sosua-birthday-2026-12-01.jpg",
   "alex-rene-rancho-catalina-2026-11-08.jpg",
   "4to-dia-rancho-catalina-2026-11-15.jpg",
   "euridis-mena-rancho-catalina-2026-11-22.jpg",

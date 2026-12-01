@@ -401,7 +401,6 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "vinoteca-banda-sin-limite-2026-11-14": "2026-11-04T00:00:00.000Z",
   "anahid-van-natura-cabana-2026-11-14": "2026-11-04T01:00:00.000Z",
   "frusty-balusti-natura-cabana-2026-11-21": "2026-11-04T02:00:00.000Z",
-  "groundzero-viral-sosua-birthday-2026-12-01": "2026-11-04T03:00:00.000Z",
   "alex-rene-rancho-catalina-2026-11-08": "2026-11-04T18:00:00.000Z",
   "leos-banana-fiesta-blanca-2026-11-27": "2026-11-04T19:00:00.000Z",
   "disco-club-pijama-party-2026-11-13": "2026-11-04T20:00:00.000Z",
@@ -567,7 +566,6 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "voyvoy-saturday-session-2026-11-28": "2026-11-26T22:00:00.000Z",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25":
     "2026-11-26T21:45:00.000Z",
-  "renovacion-concurso-por-nuestro-pais-2027": "2026-11-26T21:30:00.000Z",
   "037-bar-meneo-agapito-2026-11-28": "2026-11-27T16:00:00.000Z",
   "evolution-2ble-k-bujia-planton-2026-12-19": "2026-11-27T15:45:00.000Z",
   "los-primos-noche-de-perreo-dj-flaco-2026-11-28": "2026-11-27T15:30:00.000Z",
@@ -590,6 +588,9 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "renovacion-navidad-libros-colores-2026-12-05": "2026-11-30T15:00:00.000Z",
   "la-quinta-rosa-gingerbread-house-2026-12-17": "2026-11-30T17:00:00.000Z",
   "don-limon-3-anos-aniversario-2026-12-19": "2026-11-30T16:45:00.000Z",
+  "jose-flash-party-runner-charamicos-2026-12-26": "2026-11-30T19:00:00.000Z",
+  "037-lizandro-diaz-banda-tipica-2026-12-06": "2026-11-30T18:30:00.000Z",
+  "hard-rock-nye-hits-2026-12-31": "2026-11-30T18:00:00.000Z",
 };
 
 /** Fill missing `createdAt` from {@link SEED_CREATED_AT} (does not overwrite). */

@@ -265,7 +265,6 @@ export const CURATED_FREE_EVENTS = new Set<string>([
   "latin-disco-white-party-flaco-mc-2026-11-27",
   "lokuras-pop-caballitos-padre-jr-2026-12-06",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25",
-  "renovacion-concurso-por-nuestro-pais-2027",
   "chiche-almonte-vinoteca-2026-11-28",
   "salsa-sobre-las-olas-anfiteatro-2026-12-05",
   // Festivals & public

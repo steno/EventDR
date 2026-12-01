@@ -2344,6 +2344,17 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "plaza-40",
+    verdictKey: "reliable_visitor_pick",
+    crowdFit: ["visitor", "local", "mixed"],
+    axes: { recommend: 4.2, atmosphere: 4.5, value: 4.0, practical: 4.3 },
+    themes: [
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+      { key: "easy_to_find", sentiment: "positive" },
+      { key: "family_friendly", sentiment: "positive", audience: "family" },
+    ],
+  }),
+  editorial({
     venueSlug: "mi-campito-bar-piscina",
     verdictKey: "strong_local_nightlife",
     crowdFit: ["local", "nightlife", "mixed"],

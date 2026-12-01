@@ -423,8 +423,6 @@ const FILE_TO_EVENT_ID = {
     "masters-surf-reunion-10-2026",
   "groundzero-viral-sosua-birthday-2026-11-01.jpg":
     "groundzero-viral-sosua-birthday-2026-11-01",
-  "groundzero-viral-sosua-birthday-2026-12-01.jpg":
-    "groundzero-viral-sosua-birthday-2026-12-01",
   "alex-rene-rancho-catalina-2026-11-08.jpg":
     "alex-rene-rancho-catalina-2026-11-08",
   "4to-dia-rancho-catalina-2026-11-15.jpg":
@@ -1302,7 +1300,13 @@ const FILE_TO_VENUE_SLUG = {
     "la-quinta-rosa-gingerbread-house-2026-12-17",
   "don-limon-3-anos-aniversario-2026-12-19.jpg":
     "don-limon-3-anos-aniversario-2026-12-19",
+  "jose-flash-party-runner-charamicos-2026-12-26.jpg":
+    "jose-flash-party-runner-charamicos-2026-12-26",
+  "037-lizandro-diaz-banda-tipica-2026-12-06.jpg":
+    "037-lizandro-diaz-banda-tipica-2026-12-06",
+  "hard-rock-nye-hits-2026-12-31.jpg": "hard-rock-nye-hits-2026-12-31",
   "santa-fe-nye-2026-12-31.jpg": "santa-fe-nye-2026-12-31",
+  "santa-fe-nye-2026-12-31-v2.jpg": "santa-fe-nye-2026-12-31",
   "aura-girls-in-glow-up-2026-12-05.jpg": "aura-girls-in-glow-up-2026-12-05",
   "sociedad-cultural-renovacion-library.jpg":
     "sociedad-cultural-renovacion-library",
@@ -1370,8 +1374,6 @@ const FILE_TO_VENUE_SLUG = {
     "voyvoy-saturday-session-2026-11-28",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.jpg":
     "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25",
-  "renovacion-concurso-por-nuestro-pais-2027.jpg":
-    "renovacion-concurso-por-nuestro-pais-2027",
   "estudio-crea-cabarete-lounge.jpg": "estudio-crea-cabarete",
   "estudio-crea-cabarete-lounge-v2.jpg": "estudio-crea-cabarete",
   "estudio-crea-cabarete-lounge-v3.jpg": "estudio-crea-cabarete",
@@ -1395,6 +1397,7 @@ const FILE_TO_VENUE_SLUG = {
   "parque-de-la-libertad.jpg": "parque-de-la-libertad",
   "parque-de-la-libertad-v2.jpg": "parque-de-la-libertad",
   "the-grounds-cafe.jpg": "the-grounds-cafe",
+  "plaza-40-interior.jpg": "plaza-40",
   "037-bar-restaurant-entrance.jpg": "037-bar-restaurant",
   "goddess-la-diosa-cabarete-v2.jpg": "goddess-la-diosa-cabarete",
   "sociedad-cultural-renovacion-library.jpg":

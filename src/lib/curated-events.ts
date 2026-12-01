@@ -328,12 +328,6 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "ground-zero-disco",
     sourceUrl: "https://www.instagram.com/groundzero_disco/",
   },
-  "groundzero-viral-sosua-birthday-2026-12-01": {
-    callForPricing: true,
-    phone: "+18298045200",
-    venueSlug: "ground-zero-disco",
-    sourceUrl: "https://www.instagram.com/groundzero_disco/",
-  },
   "groundzero-gala-night-love-love-2026-11-29": {
     isFree: false,
     admissionPrice: "RD$1,200",
@@ -1107,7 +1101,8 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     sourceUrl: "https://www.instagram.com/d_oceanbar/",
   },
   "santa-fe-nye-2026-12-31": {
-    callForPricing: true,
+    isFree: false,
+    admissionPrice: "US$50–150",
     phone: "+18293451097",
     venueSlug: "santa-fe-sov",
     sourceUrl: "https://www.instagram.com/santafesov/",
@@ -1383,6 +1378,25 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     phone: "+18092157676",
     venueSlug: "don-limon-cofresi",
     sourceUrl: "https://www.instagram.com/donlimon02/",
+  },
+  "jose-flash-party-runner-charamicos-2026-12-26": {
+    isFree: false,
+    admissionPrice: "RD$1,200",
+    phone: "+18097610445",
+    venueSlug: "playa-los-charamicos",
+    sourceUrl: "https://www.instagram.com/jose_flash_trainer29/",
+  },
+  "037-lizandro-diaz-banda-tipica-2026-12-06": {
+    callForPricing: true,
+    phone: "+18497851822",
+    venueSlug: "037-bar-restaurant",
+    sourceUrl: "https://www.instagram.com/037barrestaurant/",
+  },
+  "hard-rock-nye-hits-2026-12-31": {
+    callForPricing: true,
+    phone: "+18495057778",
+    venueSlug: "hard-rock-sosua",
+    sourceUrl: "https://www.instagram.com/hardrockcafepuertoplata/",
   },
   "spotland-fit-fusion-night-volumen-2-2026-11-18": {
     venueSlug: "spotland-puerto-plata",

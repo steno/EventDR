@@ -1633,4 +1633,12 @@ export const VENUE_TIP_COPY: Record<
       fr: "Coworking + studio créatif au 2e étage au-dessus de Banco Popular dans Plaza Popular — bureaux lun–ven ~9 h–18 h, plus soirées art, podcasts, sets DJ et tatouages CREA Ink ; pas VOYVOY face à la baie ni Coconuts à Playa Encuentro.",
     },
   },
+  "plaza-40": {
+    body: "Historic-center house at Calle Duarte 40, two corners off Calle de las Sombrillas — recycled-art patio and eco shop (Plaza 40 / Casa 40), not the umbrella street itself; TripAdvisor’s managed hours run 11:30 AM–11 PM, breakfast from 9 AM Sat–Sun, so confirm @plaza40rd / +1 849-291-1300 before you walk over.",
+    localized: {
+      en: "Historic-center house at Calle Duarte 40, two corners off Calle de las Sombrillas — recycled-art patio and eco shop (Plaza 40 / Casa 40), not the umbrella street itself; TripAdvisor’s managed hours run 11:30 AM–11 PM, breakfast from 9 AM Sat–Sun, so confirm @plaza40rd / +1 849-291-1300 before you walk over.",
+      es: "Casa del centro histórico en Calle Duarte 40, a dos esquinas de la Calle de las Sombrillas — patio de arte reciclado y eco-tienda (Plaza 40 / Casa 40), no es la calle de las sombrillas; el horario gestionado en TripAdvisor es 11:30 AM–11 PM, desayuno desde las 9 AM sáb–dom, así que confirma @plaza40rd / +1 849-291-1300 antes de ir.",
+      fr: "Maison du centre historique au Calle Duarte 40, à deux coins de la Calle de las Sombrillas — patio d’art recyclé et éco-boutique (Plaza 40 / Casa 40), pas la rue des parapluies ; les horaires gérés sur Tripadvisor sont 11 h 30–23 h, petit-déjeuner dès 9 h sam–dim, donc confirmez @plaza40rd / +1 849-291-1300 avant d’y aller.",
+    },
+  },
 };

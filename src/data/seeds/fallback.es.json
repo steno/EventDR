@@ -9933,37 +9933,6 @@
     "imageEmoji": "🎧"
   },
   {
-    "id": "groundzero-viral-sosua-birthday-2026-12-01",
-    "date": "2026-12-01",
-    "location": "Sosúa",
-    "venue": "Ground Zero Discoteca",
-    "venueSlug": "ground-zero-disco",
-    "address": "Km 18, Carretera Puerto Plata–Sosúa, frente al Aeropuerto Gregorio Luperón",
-    "lat": 19.7497279,
-    "lng": -70.5630864,
-    "category": "parties",
-    "categories": [
-      "music",
-      "dance"
-    ],
-    "format": "physical",
-    "trending": true,
-    "callForPricing": true,
-    "phone": "+18298045200",
-    "sourceType": "flyer",
-    "sourceUrl": "https://www.instagram.com/groundzero_disco/",
-    "imageEmoji": "🎂",
-    "ageHint": "18-plus",
-    "title": "Ground Zero — Cumpleaños Viral Sosúa · 1 dic",
-    "description": "Cumpleaños de Viral Sosúa en Ground Zero Discoteca, Km 18 Carretera Puerto Plata–Sosúa frente al aeropuerto — domingo 1 de diciembre 2026 con DJs invitados y striper confirmada. Especial Old Parr; primera hookah gratis. Reservas WhatsApp +1 829-804-5200 · Instagram @groundzero_disco / Viral Sosúa. Cumpleaños de disco en la carretera — no es el cumpleaños Viral Sosúa del 1 nov con DJ Flow, ni solo Domingos de Hookah. Cartel solo adultos (striper confirmada).",
-    "lineup": [
-      "DJs invitados",
-      "Striper confirmada",
-      "Especial Old Parr",
-      "Primera hookah gratis"
-    ]
-  },
-  {
     "id": "alex-rene-rancho-catalina-2026-11-08",
     "title": "Alex René en vivo en Rancho La Catalina",
     "description": "Música en vivo con Alex René en Rancho La Catalina Restaurant, El Cupey, Puerto Plata — domingo 8 de noviembre 2026 a las 2:30 PM. Sin cover. Cena de rancho con set de tarde — el mismo slot domingo 2:30 de los carteles recientes de Catalina. Reservas +1 809-781-3737 · Instagram @rancholacatalina. No es una noche de club en el centro.",
@@ -12092,8 +12061,10 @@
   {
     "id": "santa-fe-nye-2026-12-31",
     "title": "Santa Fe — Happy New Year 2027 · 31 dic",
-    "description": "Año Nuevo en Santa Fe Club, Sosúa Ocean Village — jueves 31 de diciembre de 2026. Fuegos artificiales, DJ en vivo, Crazy Hour, cena buffet y visita de Santa Claus; entrada a precio accesible (confirma al reservar). Reservaciones WhatsApp +1 829-345-1097 · venue +1 829-961-2269 · Instagram @santafesov. Noche de Año Nuevo en la fortaleza/piscinas de Ocean Village — no es el day pass de Restaurant Maria, ni una cuenta regresiva en el mall de Playa Dorada.",
+    "description": "Fiesta de Año Nuevo en Santa Fe Club, Sosúa Ocean Village — jueves 31 de diciembre de 2026. Fuegos artificiales, DJ en vivo, Hora Loca, cena buffet y visita de Santa Claus. Party con buffet de 9:00 PM a 4:00 AM: público general adultos (13+) US$150, niños 3–12 US$75; propietarios e inquilinos de Santa Fe US$135 / US$65. Solo entrada de 10:00 PM a 4:00 AM: público general adultos US$50, niños US$30; propietarios e inquilinos US$45 / US$25. Reservaciones WhatsApp +1 829-345-1097 · venue +1 829-961-2269 · Instagram @santafesov. NYE en la piscina de Ocean Village — no es New Year 2027 Hits de Hard Rock en el centro de Sosúa, ni Gatsby by the Sea de Aura en Cabarete.",
     "date": "2026-12-31",
+    "time": "9:00 PM – 4:00 AM",
+    "ageHint": "family",
     "location": "Sosúa",
     "venue": "Santa Fe",
     "venueSlug": "santa-fe-sov",
@@ -12108,14 +12079,15 @@
     ],
     "format": "physical",
     "trending": true,
-    "callForPricing": true,
+    "isFree": false,
+    "admissionPrice": "US$50–150",
     "sourceType": "flyer",
     "sourceUrl": "https://www.instagram.com/santafesov/",
     "instagram": "santafesov",
     "lineup": [
       "Fuegos artificiales",
       "DJ en vivo",
-      "Crazy Hour",
+      "Hora Loca",
       "Cena buffet",
       "Santa Claus"
     ],
@@ -13948,37 +13920,6 @@
     "imageEmoji": "🎄"
   },
   {
-    "id": "renovacion-concurso-por-nuestro-pais-2027",
-    "title": "Renovación — Concurso Por Nuestro País Primero 2027",
-    "description": "47ª edición del concurso literario «Por Nuestro País Primero» para escritores dominicanos en el país y el exterior — poesía, cuento y ensayo, categoría Adultos. Recepción de trabajos: jueves 26 de noviembre 2026 hasta el domingo 28 de febrero 2027 a las 5:00 PM. Entrega en Sociedad Cultural Renovación, Calle Duarte núm. 41, San Felipe de Puerto Plata. Premios únicos RD$100,000 más certificado en poesía y cuento. Bases del concurso vía Instagram @screnovacion · +1 809-586-6240 · screnovacion.org. Ventana de recepción literaria — no es una noche con boleto en el Salón Brugal.",
-    "date": "2026-11-26",
-    "endDate": "2027-02-28",
-    "time": "Hasta las 5:00 PM (fecha límite)",
-    "location": "Puerto Plata",
-    "venue": "Sociedad Cultural Renovación",
-    "venueSlug": "sociedad-cultural-renovacion",
-    "address": "Calle Duarte núm. 41, San Felipe de Puerto Plata",
-    "lat": 19.797728,
-    "lng": -70.694135,
-    "phone": "+18095866240",
-    "category": "culture",
-    "format": "physical",
-    "trending": true,
-    "isFree": true,
-    "instagram": "screnovacion",
-    "sourceType": "flyer",
-    "sourceUrl": "https://www.instagram.com/screnovacion/",
-    "website": "https://www.screnovacion.org/",
-    "lineup": [
-      "Poesía",
-      "Cuento",
-      "Ensayo",
-      "Categoría Adultos",
-      "47ª edición"
-    ],
-    "imageEmoji": "✍️"
-  },
-  {
     "id": "037-bar-meneo-agapito-2026-11-28",
     "title": "037 Bar — Meneo La Voz y Agapito Almonte · 28 nov",
     "description": "Meneo La Voz y Agapito Almonte (El Swing Millonario) en vivo con típica y bachata en 037 Bar Restaurante, Av. Gregorio Luperón #34A, Malecón, Puerto Plata — sábado 28 de noviembre 2026 a las 9:00 PM. Noche de bar de mariscos en el Malecón — no es Flashback 2017 de Twenty Disco el mismo sábado en Playa Dorada Mall, ni Saturday Session de VOYVOY en Cabarete. Confirma cover en Instagram @037barrestaurant · WhatsApp +1 849-785-1822.",
@@ -14578,5 +14519,98 @@
       "Gran descarga de salsa y son"
     ],
     "imageEmoji": "🍋"
+  },
+  {
+    "id": "jose-flash-party-runner-charamicos-2026-12-26",
+    "title": "Los Charamicos — Party Runner Jose Flash · 26 dic",
+    "description": "Party Runner de fin de año de Jose Flash en Playa Los Charamicos, Sosúa — sábado 26 de diciembre 2026 a las 5:30 PM. RD$1,200 incluye DJ en todo el trayecto, dos paradas sorpresa y regalo al mejor outfit. Reserva WhatsApp +1 809-761-0445 · Instagram @jose_flash_trainer29. Carrera de fin de año en la playa de Charamicos — no es la noche típica de El Prodigio en D'Ocean el mismo sábado en Villa Isabela.",
+    "date": "2026-12-26",
+    "time": "5:30 PM",
+    "location": "Sosúa",
+    "venue": "Playa Los Charamicos",
+    "venueSlug": "playa-los-charamicos",
+    "address": "Playa Los Charamicos, Sosúa",
+    "lat": 19.7530055,
+    "lng": -70.5228086,
+    "category": "sports",
+    "categories": [
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$1,200",
+    "phone": "+18097610445",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/jose_flash_trainer29/",
+    "instagram": "jose_flash_trainer29",
+    "photoTags": [
+      "jose_flash_trainer29"
+    ],
+    "lineup": [
+      "Jose Flash",
+      "DJ en todo el trayecto",
+      "Dos paradas sorpresa",
+      "Regalo al mejor outfit"
+    ],
+    "imageEmoji": "🏃"
+  },
+  {
+    "id": "037-lizandro-diaz-banda-tipica-2026-12-06",
+    "title": "037 Bar — Lizandro Díaz Banda Típica · 6 dic",
+    "description": "Lizandro Díaz y su Banda Típica en vivo en 037 Bar Restaurante, Av. Gregorio Luperón #34A, Malecón, Puerto Plata — domingo 6 de diciembre 2026 a las 9:00 PM. Típica de calidad en el Malecón. El cover no está en el flyer — confirma @037barrestaurant · WhatsApp +1 849-785-1822. Noche de acordeón el domingo en Luperón — no es El Caballito en Lokura's Pop ese mismo domingo, ni el bill 80s/90s de DJ Joel en Toscana.",
+    "date": "2026-12-06",
+    "time": "9:00 PM",
+    "location": "Puerto Plata",
+    "venue": "037 Bar Restaurante",
+    "venueSlug": "037-bar-restaurant",
+    "address": "Av. Gregorio Luperón #34A, Malecón, Puerto Plata",
+    "lat": 19.7992,
+    "lng": -70.6904,
+    "phone": "+18497851822",
+    "category": "music",
+    "categories": [
+      "dance",
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/037barrestaurant/",
+    "instagram": "037barrestaurant",
+    "lineup": [
+      "Lizandro Díaz",
+      "Banda Típica"
+    ],
+    "imageEmoji": "🪗"
+  },
+  {
+    "id": "hard-rock-nye-hits-2026-12-31",
+    "title": "Hard Rock Sosúa — New Year 2027 Hits · 31 dic",
+    "description": "New Year 2027 Hits en Hard Rock Cafe Puerto Plata, Calle Duarte 7, Plaza Downtown, Sosúa — jueves 31 de diciembre 2026 a las 8:00 PM. Noche de hits para el conteo en el escenario de Hard Rock en el centro. El cover no está impreso — confirma @hardrockcafepuertoplata · WhatsApp +1 849-505-7778. NYE en Sosúa — no es Happy New Year de Santa Fe Club en Ocean Village, ni Gatsby by the Sea de Aura en Cabarete.",
+    "date": "2026-12-31",
+    "time": "8:00 PM",
+    "location": "Sosúa",
+    "venue": "Hard Rock Cafe Puerto Plata",
+    "venueSlug": "hard-rock-sosua",
+    "address": "Calle Duarte 7, Plaza Downtown, Sosúa",
+    "lat": 19.7634107,
+    "lng": -70.5162309,
+    "phone": "+18495057778",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/hardrockcafepuertoplata/",
+    "instagram": "hardrockcafepuertoplata",
+    "lineup": [
+      "New Year 2027 Hits"
+    ],
+    "imageEmoji": "🎸"
   }
 ]

@@ -1467,6 +1467,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Bar en plein air avec piscine à Vista Alegre, Navas (à l’ouest inland de Puerto Plata vers Los Hidalgos / Guananico) — soirées sous le pavillon, guirlandes et cafeteria Sabores del Alma by Mi Campito. Tél. / WhatsApp +1 849-485-4027 · Instagram @micampitobar.",
     },
   },
+  "plaza-40": {
+    name: {
+      es: "Plaza 40 (Casa 40)",
+      fr: "Plaza 40 (Casa 40)",
+    },
+    description: {
+      es: "Casa victoriana con restaurante, bar y eco-tienda en el centro histórico — Calle Duarte #40, esquina Calle Imbert, frente a la Biblioteca Pública Renovación y a dos esquinas de la Calle de las Sombrillas. El mismo lugar que Casa 40: salas de arte reciclado y patio. El listado gestionado en TripAdvisor pone la cocina de 11:30 AM a 11:00 PM, con desayuno desde las 9:00 AM sábado y domingo. Tel. +1 849-291-1300 (también +1 809-434-0072) · casa40rd.com · Instagram @plaza40rd.",
+      fr: "Maison victorienne avec restaurant, bar et éco-boutique dans le centre historique — Calle Duarte n° 40, angle Calle Imbert, en face de la Biblioteca Pública Renovación et à deux coins de la Calle de las Sombrillas. Le même lieu que Casa 40 : salles d’art recyclé et patio. La fiche gérée sur Tripadvisor place la cuisine de 11 h 30 à 23 h, petit-déjeuner dès 9 h le samedi et le dimanche. Tél. +1 849-291-1300 (aussi +1 809-434-0072) · casa40rd.com · Instagram @plaza40rd.",
+    },
+  },
 };
 
 export function localizeVenue(venue: Venue, locale: Locale): Venue {

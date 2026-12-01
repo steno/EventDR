@@ -272,6 +272,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "parque-de-la-libertad": "parque-de-la-libertad-v2.jpg",
   // POP-supplied daytime facade / storefront (Carretera Montellano).
   "the-grounds-cafe": "the-grounds-cafe.jpg",
+  // POP-supplied interior — recycled-art room / pallet lounge (Duarte 40).
+  "plaza-40": "plaza-40-interior.jpg",
 };
 
 /** Cache-busted URL for general venue thumbnails / JSON-LD. */
