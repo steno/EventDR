@@ -6489,8 +6489,8 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · @tikibarcabarete Catamaran Party flyer refresh",
     researchNotes:
-      "Editor flyer refresh — Sat Dec 5 2026 4–10 PM; Sosúa; OPEN BAR PREMIUM + SUSHI BAR ALL INCLUSIVE; Nattmusic · Lisa Oleinik; $100 US; ~40 people. Hero -v2.",
-    updatedAt: "2026-11-24T18:00:00.000Z",
+      "Editor flyer refresh — Sat Dec 5 2026 4–10 PM; Sosúa; OPEN BAR PREMIUM + SUSHI BAR ALL INCLUSIVE; Nattmusic · Lisa Oleinik; $100 US; ~40 people. Hero -v3 editorial restyle.",
+    updatedAt: "2026-12-01T22:00:00.000Z",
   },
   {
     eventId: "parada-el-choco-big-d-aperitivo-2026-10-27",

@@ -10928,10 +10928,10 @@
     "lng": -70.565,
     "phone": "+18494651313",
     "location": "Puerto Plata",
-    "category": "concert",
+    "category": "christmas",
     "categories": [
-      "parties",
-      "music"
+      "concert",
+      "parties"
     ],
     "format": "physical",
     "trending": true,

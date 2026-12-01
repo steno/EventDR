@@ -137,7 +137,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `ocean-world-terrace-karaoke-encuentro-2026-09-16.jpg` | POP-supplied — Un encuentro de talentos / Noche de Karaoke flyer ([@oceanworldterrace](https://www.instagram.com/oceanworldterrace/)) | Karaoke talent night Wed 16 Sep 2026 (editor-provided; filename bump); venue slug `ocean-world` |
 | `duo-maryem-rancho-catalina-2026-09-20.jpg` | POP-supplied — Dúo Maryem live flyer ([@rancholacatalina](https://www.instagram.com/p/DdUevS3TdVA/)) | Live music Sun 20 Sep 2026 2:30 PM no cover (editor-provided) |
 | `sosua-10k-road-race-2026.jpg` | [Sea Horse Ranch — Sosúa 10K Road Race](https://sea-horse-ranch.com/sosua-10k-road-race/) — official ADSS / Sea Horse 11º Sosúa 10K flyer | Authentic race flyer with date, distances, and sdctickets.do registration |
-| `sunset-cabarete-sessions-2026.jpg` | [Ticketplus — Sunset Cabarete Sessions](https://dominicana.myticketplus.com/events/sunset-cabarete-sessions) official event OG poster | Authentic Dec 5–6 Lux Beach Bar deep-house event art |
+| `sunset-cabarete-sessions-2026.jpg` | _(superseded)_ Ticketplus OG poster | Kept on disk; seed now uses `sunset-cabarete-sessions-2026-editorial.jpg` |
+| `sunset-cabarete-sessions-2026-editorial.jpg` | POP editorial restyle — type-only coral–amber field from Ticketplus Sunset Cabarete Sessions flyer | Dec 5 Lux Beach deep house (editor-provided; typography-heavy; filename bump) |
 | `puerto-plata-poker-experience-2026.png` | [CLSOP / torneos.poker — Puerto Plata Poker Experience](https://torneos.poker/evento/puerto-plata-poker-experience-ago-2026/) official festival flyer | Authentic Aug 28–Sep 6 Coral Reef Casino poker festival art |
 | `aventurate-rd-2026.jpg` | [Aventúrate RD](https://feriaaventuraterd.com/) official 2026 promo (dates + Hotel Marien) | Authentic fair promo — Sep 1–3, Hotel Marien Puerto Plata |
 | `todos-somos-luperon-2026-09-08.jpg` | Casa Museo General Gregorio Luperón / Teatro Escuela Ivan García — Semana Luperoniana 2026 flyer (editor-provided) | Authentic obra teatral flyer — Sep 8 Plaza Independencia, Puerto Plata |
@@ -184,20 +185,24 @@ Curated images under `public/events/` and `public/venues/`.
 | `ojo-latin-thursdays-ninafrika.jpg` | POP-supplied — Ninafrika Latin Thursdays flyer (Ojo Club / LAX Cabarete) | Prior weekly Thursday hero (superseded by `-v2`) |
 | `ojo-latin-thursdays-ninafrika-v2.jpg` | POP-supplied — Ninafrika *Latin Thursdays White & Tropical* flyer ([@ninafrikadance](https://www.instagram.com/ninafrikadance/)) | Weekly Thursday 9 PM; LAX Ojo (editor-provided; typography-heavy; filename bump) |
 | `ojo-pal-mambo-tuesday.jpg` | POP-supplied — Ninafrika Pal Mambo Tuesdays flyer (Ojo Club / LAX Cabarete) | Prior weekly Tuesday hero (superseded by `-v2`) |
-| `ojo-pal-mambo-tuesday-v2.jpg` | POP-supplied — Ninafrika *Pal Mambo Black Tuesday* flyer ([@ninafrikadance](https://www.instagram.com/ninafrikadance/)) | Weekly Tuesday 9 PM; LAX Ojo (editor-provided; typography-heavy; filename bump) |
+| `ojo-pal-mambo-tuesday-v2.jpg` | _(superseded)_ Ninafrika *Pal Mambo Black Tuesday* flyer — replaced by editorial `-v3` | Kept on disk only |
+| `ojo-pal-mambo-tuesday-v3.jpg` | POP editorial restyle — Ninafrika *Pal Mambo Black Tuesday* gold poster, from the [@ninafrikadance](https://www.instagram.com/ninafrikadance/) flyer | Weekly Tuesday 9 PM; LAX Ojo; filename bump; typography-heavy |
 | `lax-reggae-friday-crowd.png` | POP on-site photo — DJ overlooking packed LAX Cabarete dance floor | Friday Reggae Night crowd energy (filename bump) |
 | `ojo-weekend-dj-parties.jpg` | [Unsplash](https://unsplash.com/photos/cxOitA8mP78) (`photo-1682289385881`) — Unsplash License | DJ booth / club party action (was shared LAX reggae deck) |
 | `voyvoy-monday-night-terrace.jpg` | [Google Maps — Voy Voy Bar Restaurant](https://www.google.com/maps/place/Voy+Voy+Bar+Restaurant/@19.7502161,-70.4066784,17z) visitor photo | Night terrace cocktails and string lights on Cabarete Bay — archived Monday live place shot |
-| `voyvoy-karaoke-monday.jpg` | POP-supplied — VOYVOY *Karaoke Monday* flyer | Weekly Monday karaoke (editor-provided; typography-heavy) |
+| `voyvoy-karaoke-monday.jpg` | _(superseded)_ POP-supplied — VOYVOY *Karaoke Monday* flyer | Kept on disk only |
+| `voyvoy-karaoke-monday-v2.jpg` | POP editorial restyle of the VOYVOY *Karaoke Monday* flyer | Weekly Monday karaoke; filename bump; typography-heavy |
 | `voyvoy-sunday-open-mic.jpg` | POP-supplied — VOYVOY house-band stage (disco ball) | Sunday Open Mic & Jam scene shot (editor-provided) |
 | `voyvoy-soft-reopening-sunset-2026-10-09.jpg` | POP-supplied — VOYVOY Soft Reopening Sunset Session flyer (Luis De La Cruz) | Soft reopen Friday 9 Oct 2026 hero (typography-heavy) |
 | `voyvoy-soft-reopening-saturday-2026-10-10.jpg` | POP-supplied — VOYVOY Soft Reopening Saturday Session flyer (Fabrizio Paolucci / Andrew Encarnación / Zeoxx) | Soft reopen Saturday 10 Oct 2026 hero (typography-heavy) |
 | `voyvoy-soft-reopening-sunday-2026-10-11.jpg` | POP-supplied — VOYVOY Soft Reopening Sunday Session flyer (Luis De La Cruz) | Soft reopen Sunday 11 Oct 2026 hero (typography-heavy) |
 | `voyvoy-dominican-night-flow-dance-2026-10-27.jpg` | POP-supplied — Dominican Night at Voy Voy / Flow Dance flyer | Tue 27 Oct 2026 dated night (typography-heavy) |
-| `voyvoy-dominican-night-flow-dance-weekly.jpg` | POP-supplied — Dominican Night at VoyVoy / Flow Dance weekly flyer | Every Tuesday from 8:00 PM (editor-provided; typography-heavy) |
+| `voyvoy-dominican-night-flow-dance-weekly.jpg` | _(superseded)_ POP-supplied — Dominican Night at VoyVoy / Flow Dance weekly flyer | Kept on disk only |
+| `voyvoy-dominican-night-flow-dance-weekly-v2.jpg` | POP editorial restyle of the Dominican Night at VoyVoy / Flow Dance weekly flyer | Every Tuesday from 8:00 PM; filename bump; typography-heavy |
 | `rebeca-duque-aura-2026-10-29.jpg` | POP-supplied — Rebeca Duque Live Music flyer ([@auracabarete](https://www.instagram.com/auracabarete/)) | Thu 29 Oct 2026 8:00 PM (editor-provided; typography-heavy) |
 | `tiki-bar-catamaran-party-2026-12-05.jpg` | _(superseded)_ prior Catamaran Party crop | Kept on disk only |
-| `tiki-bar-catamaran-party-2026-12-05-v2.jpg` | POP-supplied — Tiki Bar Cabarete *Catamaran Party* flyer refresh ([@tikibarcabarete](https://www.instagram.com/tikibarcabarete/)) | Sat 5 Dec 2026 4–10 PM; US$100; Sosúa; filename bump; typography-heavy |
+| `tiki-bar-catamaran-party-2026-12-05-v2.jpg` | _(superseded)_ POP-supplied — Tiki Bar Cabarete *Catamaran Party* flyer refresh ([@tikibarcabarete](https://www.instagram.com/tikibarcabarete/)) | Kept on disk only |
+| `tiki-bar-catamaran-party-2026-12-05-v3.jpg` | POP editorial restyle of the Tiki Bar Cabarete *Catamaran Party* flyer ([@tikibarcabarete](https://www.instagram.com/tikibarcabarete/)) | Sat 5 Dec 2026 4–10 PM; US$100; Sosúa; filename bump; typography-heavy |
 | `isabela-food-fest-dj-melcocha-2026-12-20.jpg` | POP-supplied — Isabela Food Fest *DJ Melcocha* flyer ([@isabelafoodfest](https://www.instagram.com/isabelafoodfest/)) | Sun 20 Dec 2026 confirmed DJ (editor-provided; typography-heavy) |
 | `voyvoy-halloween-session-2026-10-31.jpg` | POP-supplied — VOYVOY Halloween Session flyer | Sat 31 Oct 2026 hero (typography-heavy) |
 | `venues/voyvoy-cabarete-bar.jpg` | TripAdvisor — Voyvoy Cabarete bar/dining interior | Venue place shot of the actual bar |
@@ -695,7 +700,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `aqualia-kids-rave-host-2026-12-19-incluye.jpg` | POP-supplied — Kids Rave *¿Qué incluye?* pricing slide | Gallery slide 2; typography-heavy |
 | `aqualia-kids-rave-host-2026-12-19-info.jpg` | POP-supplied — Kids Rave *The Info* rules slide | Gallery slide 3; typography-heavy |
 | `spotland-fit-fusion-night-volumen-2-2026-12-03.jpg` | POP-supplied — Spot Land *Fit Fusión Night Vol. 2* reschedule flyer ([@spotlandrd](https://www.instagram.com/spotlandrd/)) | Thu 3 Dec 2026 7 PM (was 18 Nov); typography-heavy |
-| `salsa-sobre-las-olas-anfiteatro-2026-12-05.jpg` | POP-supplied — *Salsa Sobre Las Olas* Anfiteatro flyer ([@exploringpuertoplata](https://www.instagram.com/exploringpuertoplata/) / eventfull.do) | Sat 5 Dec 2026 7 PM free; typography-heavy |
+| `salsa-sobre-las-olas-anfiteatro-2026-12-05.jpg` | POP-supplied — *Salsa Sobre Las Olas* Anfiteatro flyer ([@exploringpuertoplata](https://www.instagram.com/exploringpuertoplata/) / eventfull.do) | Sat 5 Dec 2026 7 PM free; typography-heavy; prior hero |
+| `salsa-sobre-las-olas-anfiteatro-2026-12-05-v2.jpg` | POP editorial restyle — *Salsa Sobre Las Olas* (from [@exploringpuertoplata](https://www.instagram.com/exploringpuertoplata/) / eventfull.do flyer) | Sat 5 Dec 2026 7 PM free; typography-heavy |
 | `el-patio-de-frida-friday-karaoke.jpg` | POP-supplied — El Patio de Frida *Noche de Karaoke* every Friday flyer ([@elpatiodefridard](https://www.instagram.com/elpatiodefridard/)) | Weekly Fri from 7 PM; 2x1 margaritas 6:30–9:30 (editor-provided; typography-heavy) |
 | `venues/el-patio-de-frida-mural.jpg` | POP-supplied — El Patio de Frida Frida Kahlo mural patio with papel picado | Venue place shot filename bump (editor-provided) |
 | `the-last-drink-domingo-de-pasarela.jpg` | POP-supplied — The Last Drink *Domingo de Pasarela* flyer | Weekly Sunday promo / drink specials near Puente de la Guinea (editor-provided; typography-heavy) |
@@ -828,14 +834,15 @@ Curated images under `public/events/` and `public/venues/`.
 | `parada-el-choco-los-frescos-aperitivo-2026-11-03.jpg` | POP-supplied — Parada El Choco *Aperitivo Los Frescos* flyer ([@paradaelchoco](https://www.instagram.com/paradaelchoco/)) | Prior hero (editor-provided; superseded by `-v2`) |
 | `parada-el-choco-los-frescos-aperitivo-2026-11-03-v2.jpg` | POP-supplied — Parada Choco *Los Frescos \| Aperitivo* terrace flyer ([@chocohouseofmusic](https://www.instagram.com/chocohouseofmusic/)) | Tue 3 Nov 2026 5–7 PM (editor-provided; typography-heavy) |
 | `vinoteca-banda-sin-limite-2026-11-14.jpg` | POP-supplied — Vinoteca *Banda Sin Límite* flyer ([@vinotecamarienpp](https://www.instagram.com/vinotecamarienpp/)) | Sat 14 Nov 2026 from 10 PM free (editor-provided; typography-heavy) |
-| `voyvoy-social-friday-flow-dance-weekly.jpg` | POP-supplied — VOYVOY *Social Friday* Flow Dance flyer ([@voyvoybar](https://www.instagram.com/voyvoybar/)) | Weekly Fri from 9 PM (editor-provided; typography-heavy) |
+| `voyvoy-social-friday-flow-dance-weekly.jpg` | POP-supplied — VOYVOY *Social Friday* Flow Dance flyer ([@voyvoybar](https://www.instagram.com/voyvoybar/)) | Kept on disk only |
+| `voyvoy-social-friday-flow-dance-weekly-v2.jpg` | POP editorial restyle of the Social Friday at VoyVoy / Flow Dance flyer | Weekly Fri from 9 PM; filename bump; typography-heavy |
 | `chiche-almonte-grand-prix-2026-11-06.jpg` | POP-supplied — Grand Prix *Chiche Almonte* flyer ([@grandprixrd](https://www.instagram.com/grandprixrd/)) | Fri 6 Nov 2026 La Javilla (editor-provided; typography-heavy) |
 | `meclao-tinder-party-2026-11-07.jpg` | POP-supplied — Mecla'o *Tinder Party* Sebastian Crozz flyer ([@meclaorooftop](https://www.instagram.com/meclaorooftop/)) | Sat 7 Nov 2026 (editor-provided; typography-heavy) |
 | `pregame-roof-rooftop-pong-2026-11-08.jpg` | POP-supplied — Pregame Roof *Rooftop Pong* Rafa Hernandez flyer ([@pregameroof](https://www.instagram.com/pregameroof/)) | Sun 8 Nov 2026 (editor-provided; typography-heavy) |
 | `parada-choco-banditalia-2026-11-10.jpg` | POP-supplied — Parada Choco *BandItalia Aperitivo* flyer ([@paradaelchoco](https://www.instagram.com/paradaelchoco/)) | Tue 10 Nov 2026 5–7 PM (editor-provided; typography-heavy) |
 | `art-of-scent-petit-francois-2026-11-22.jpg` | POP-supplied — Sapphire Events *The Art of Scent* workshop flyer at Le Petit François | Sun 22 Nov 2026 from 11 AM US$50 (editor-provided; typography-heavy) |
 | `rumble-in-paradise-14-2027-02-12.jpg` | POP-supplied — *Rumble in Paradise 14* boxing flyer (Chiro Boxing / Bar 39 / Tiki Wiki) | Fri 12 Feb 2027 Super Bowl weekend (editor-provided; typography-heavy) |
-| `el-colibri-fiesta-latina-fridays.jpg` | POP-supplied — El Colibri *Fiesta Latina!* Fridays flyer (DJ Blue) | Weekly Fri from 6 Nov 2026 (editor-provided; typography-heavy) |
+| `el-colibri-fiesta-latina-fridays-v2.jpg` | POP editorial restyle — El Colibri *Fiesta Latina!* Fridays (DJ Blue; from venue flyer) | Weekly Fri from 6 Nov 2026 (editor-provided; typography-heavy) |
 
 | `ambar-lounge-bandoleras-2026-11-13.jpg` | POP-supplied — Ambar Bandoleras Jhon Parra flyer | Fri 13 Nov 2026; editor-provided; typography-heavy |
 | `ambar-lounge-carlos-rivera-2026-11-14.jpg` | POP-supplied — Ambar Carlos Rivera Saturday flyer | Sat 14 Nov 2026; editor-provided; typography-heavy |
@@ -851,7 +858,7 @@ Curated images under `public/events/` and `public/venues/`.
 | `disco-club-gogo-dancers-2026-11-19.jpg` | POP-supplied — Latin Disco *Noche de Gogo Dancers* Angel Carela flyer ([@latindiscoclubpp](https://www.instagram.com/latindiscoclubpp/)) | Thu 19 Nov 2026; editor-provided; typography-heavy; 18+ |
 | `chiche-almonte-vinoteca-2026-11-28.jpg` | POP-supplied — Vinoteca *Fiesta con Chiche Almonte* Pre-Navidad flyer ([@vinotecamarienpp](https://www.instagram.com/vinotecamarienpp/)) | Sat 28 Nov 2026 10 PM free; editor-provided; typography-heavy |
 | `montellano-gran-dia-de-campo-2026-11-21.jpg` | POP-supplied — Asociación Ganaderos Montellano / D’emanuel *Gran Día de Campo* flyer ([@agmontellano](https://www.instagram.com/agmontellano/)) | Sat–Sun 21–22 Nov 2026 Villa Montellano; editor-provided; typography-heavy |
-| `docean-bar-la-insuperable-2026-12-25.jpg` | POP-supplied — D'Ocean Bar *La Insuperable* Christmas Day flyer ([@d_oceanbar](https://www.instagram.com/d_oceanbar/)) | Fri 25 Dec 2026 Villa Isabela; editor-provided; typography-heavy |
+| `docean-bar-la-insuperable-2026-12-25.jpg` | POP editorial restyle — D'Ocean Bar *La Insuperable* Christmas Day (from [@d_oceanbar](https://www.instagram.com/d_oceanbar/) flyer) | Fri 25 Dec 2026 Villa Isabela; solid crimson field; typography-heavy |
 | `docean-bar-el-prodigio-2026-12-26.jpg` | POP-supplied — D'Ocean Bar *El Prodigio (El Amarillo)* flyer ([@d_oceanbar](https://www.instagram.com/d_oceanbar/)) | Sat 26 Dec 2026 Villa Isabela; editor-provided; typography-heavy |
 | `docean-bar-el-prodigio-2026-12-26-v2.jpg` | POP-supplied — D'Ocean *El Prodigio Marca País* Christmas flyer (Malecón Seco; [@d_oceanbar](https://www.instagram.com/d_oceanbar/)) | Sat 26 Dec 2026; filename bump; typography-heavy |
 | `aura-alice-wonderland-2026-11-14.jpg` | POP-supplied — Aura Alice in Wonderland Show flyer | Sat 14 Nov 2026 10:30 PM; editor-provided; typography-heavy |
@@ -864,7 +871,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `toscana-nightclub-gran-apertura-2026-12-04.jpg` | POP-supplied — Toscana Nightclub Gran Apertura flyer | Fri 4 Dec 2026 from 6 PM; editor-provided; typography-heavy |
 | `chameleon-mananitas-kreizy-k-2026-12-05.jpg` | POP-supplied — Chameleon Mañanitas Kreizy K flyer | Sat 5 Dec 2026; editor-provided; typography-heavy |
 | `isabela-food-fest-la-perversa-2026-12-18.jpg` | POP-supplied — Isabela Food Fest La Perversa flyer | Fri 18 Dec 2026 free; editor-provided; typography-heavy |
-| `groundzero-omega-2026-12-18.jpg` | POP-supplied — Ground Zero Omega flyer | Fri 18 Dec 2026; editor-provided; typography-heavy |
+| `groundzero-omega-2026-12-18.jpg` | _(superseded)_ prior Ground Zero Omega flyer | Kept on disk; seed now uses `-v2` editorial restyle |
+| `groundzero-omega-2026-12-18-v2.jpg` | POP editorial restyle from Ground Zero Omega flyer | Fri 18 Dec 2026; filename bump; typography-heavy |
 | `groundzero-gala-night-love-love-2026-11-29.jpg` | POP-supplied — Ground Zero *Gala Night Love Love* / L WON flyer ([@groundzero_disco](https://www.instagram.com/groundzero_disco/)) | Sun 29 Nov 2026; RD$1,200; doors 9 PM (editor-provided; typography-heavy) |
 | `groundzero-gala-night-love-love-2026-11-29-junier-melo.jpg` | POP-supplied — Ground Zero DJ Junier & DJ Melo flyer ([@groundzero_disco](https://www.instagram.com/groundzero_disco/)) | Same Sun 29 Nov 2026; gallery slide 2 (editor-provided; typography-heavy) |
 | `hecho-aqui-cabarete-2026-11-21.jpg` | _(superseded)_ prior HECHO AQUÍ IV edition flyer | Kept on disk only |
@@ -884,8 +892,11 @@ Curated images under `public/events/` and `public/venues/`.
 | `venues/toscana-nightclub-facade.jpg` | POP-supplied — Toscana Nightclub glass facade wordmark | New venue place shot |
 | `geek-fest-kpop-random-dance-ref-2026-12-13.jpg` | POP-supplied — Geek Fest K-pop Random Dance flyer (folded into pasarela seed) | Ref asset 13 Dec 2026; typography-heavy |
 | `pedro-santana-sus-dias-contados-2026-11-24.jpg` | POP-supplied — Sociedad Cultural Renovación Sus días contados book-launch flyer | Tue 24 Nov 2026 6:30 PM; editor-provided; typography-heavy |
-| `toscana-nightclub-gran-apertura-2026-12-04-v2.jpg` | POP-supplied — Toscana Gran Apertura Deury Luciano × DJ Choco flyer | Fri 4 Dec 2026; filename bump; typography-heavy |
-| `voyvoy-sunday-open-mic-v3.jpg` | POP-supplied — VOYVOY Open Mic at Voyvoy / Lester Grant sunset flyer | Every Sun 5–8 PM; filename bump; typography-heavy |
+| `toscana-nightclub-gran-apertura-2026-12-04-v2.jpg` | _(superseded)_ Toscana Gran Apertura Deury Luciano × DJ Choco flyer — replaced by editorial `-v3` | Kept on disk only |
+| `toscana-nightclub-gran-apertura-2026-12-04-v3.jpg` | POP editorial restyle — Toscana Gran Apertura cool-violet poster, from the venue flyer | Fri 4 Dec 2026; filename bump; typography-heavy |
+| `voyvoy-sunday-open-mic-v3.jpg` | POP-supplied — VOYVOY Open Mic at Voyvoy / Lester Grant sunset flyer | Every Sun 5–8 PM; superseded by v4; typography-heavy |
+| `voyvoy-sunday-open-mic-v4.jpg` | POP-supplied — VOYVOY Open Mic editorial restyle (Lester Grant sunset source) | Every Sun 5–8 PM; superseded by v5; typography-heavy |
+| `voyvoy-sunday-open-mic-v5.jpg` | POP-supplied — OPEN MIC editorial restyle (VoyVoy / Lester Grant; no AT VOYVOY in giant type) | Every Sun 5–8 PM; filename bump; typography-heavy |
 | `los-guaos-gran-cabalgata-natural-2026-11-15.jpg` | POP-supplied — Los Guaos Gran Cabalgata Natural / DJ Monarka flyer (Team Pisacascaras) | Sun 15 Nov 2026 from 2 PM; editor-provided; typography-heavy |
 | `venues/los-guaos-veragua-field.jpg` | POP-supplied — Los Guaos Veragua pasture / field place shot (mug cropped) | New venue hero (editor-provided; scene-safe) |
 | `037-bar-karaoke-2026-11-13.jpg` | POP-supplied — 037 Bar Restaurante Noche de Karaoke flyer ([@037barrestaurant](https://www.instagram.com/037barrestaurant/)) | Fri 13 Nov 2026 from 7 PM; editor-provided; typography-heavy |
@@ -895,7 +906,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `ocean-world-terrace-graduation-bash-2026-11-20.jpg` | POP-supplied — Ocean World Terrace Graduation Bash flyer ([@oceanworldterrace](https://www.instagram.com/oceanworldterrace/)) | Fri 20 Nov 2026; UTESA; RD$200; gallery slide 2 (editor-provided; typography-heavy) |
 | `ocean-world-terrace-graduation-bash-2026-11-20-v2.jpg` | POP-supplied — Ocean World Terrace *Melving Swing — El Swing Diferente* flyer ([@oceanworldterrace](https://www.instagram.com/oceanworldterrace/)) | Fri 20 Nov 2026 from 8 PM; RD$200; card hero + gallery slide 1 (editor-provided; typography-heavy) |
 | `santa-fe-nye-2026-12-31.jpg` | _(superseded)_ early Happy New Year 2027 flyer without printed prices | Kept on disk only |
-| `santa-fe-nye-2026-12-31-v2.jpg` | POP-supplied — Santa Fe Club *New Year’s Eve Party 2027* flyer ([@santafesov](https://www.instagram.com/santafesov/)) | Thu 31 Dec 2026; buffet 9 PM US$150/US$75, door 10 PM US$50/US$30; filename bump; typography-heavy |
+| `santa-fe-nye-2026-12-31-v2.jpg` | _(superseded)_ Santa Fe Club *New Year’s Eve Party 2027* source flyer ([@santafesov](https://www.instagram.com/santafesov/)) | Kept on disk only |
+| `santa-fe-nye-2026-12-31-v3.jpg` | POP editorial restyle — gold field / giant type from Santa Fe Club *New Year’s Eve Party 2027* flyer ([@santafesov](https://www.instagram.com/santafesov/)) | Thu 31 Dec 2026; filename bump; typography-heavy |
 | `aura-girls-in-glow-up-2026-12-05.jpg` | POP-supplied — Orchid Beauty Spa *Girls in Glow Up* flyer ([@orchidspabeauty](https://www.instagram.com/orchidspabeauty/)) | Sat 5 Dec 2026 4 PM Aura Beach Club Cabarete VIP level; 20 spots; editor-provided; typography-heavy |
 | `el-liquito-deeway-2026-11-15.jpg` | POP-supplied — El Liquito Bar and Drink × Deeway en vivo flyer | Sun 15 Nov 2026; Cabarete Callejón de la Loma Calle 7; reservas 829-268-9174; editor-provided; typography-heavy; no venue seed |
 | `dominican-surf-festival-2026-12-10.jpg` | POP-supplied — Dominican Surf Festival / Hard Rock logo art ([@dominicansurffestival](https://www.instagram.com/dominicansurffestival/)) | Thu–Sun 10–13 Dec 2026 Playa Encuentro; editor-provided; typography-heavy |
@@ -915,7 +927,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `ivan-garcia-concierto-sinfonico-2026-11-19.jpg` | POP-supplied — Iván García *Gran Concierto Sinfónico* / Orquesta Sinfónica Juvenil de POP flyer | Thu 19 Nov 2026 7 PM free; Juan Melo × Geumsil Oh (editor-provided; typography-heavy) |
 | `evolution-viernes-contrabandista-weekly.jpg` | POP-supplied — Evolution *Viernes D' Contrabandista* Christmas BYOB flyer ([@evolution_disco_club146](https://www.instagram.com/evolution_disco_club146/)) | Weekly Fridays through holidays; Antigua Villana; editor-provided; typography-heavy |
 | `isabela-food-fest-carlos-el-gusto-2026-12-18.jpg` | POP-supplied — Isabela Food Fest *Carlos El Gusto de la Bachata* flyer ([@isabelafoodfest](https://www.instagram.com/isabelafoodfest/)) | Fri 18 Dec 2026 free; Parque Villa Isabela (editor-provided; typography-heavy) |
-| `toscana-nightclub-jacob-henriquez-2026-12-05.jpg` | POP-supplied — Toscana Jacob Henriquez × DJ Wakanda flyer ([@toscana_nightclub](https://www.instagram.com/toscana_nightclub/)) | Sat 5 Dec 2026; editor-provided; typography-heavy |
+| `toscana-nightclub-jacob-henriquez-2026-12-05.jpg` | _(superseded)_ Toscana Jacob Henriquez × DJ Wakanda flyer — replaced by editorial `-v2` | Kept on disk only |
+| `toscana-nightclub-jacob-henriquez-2026-12-05-v2.jpg` | POP editorial restyle — Toscana La Fiesta Sigue amber-gold poster, from the venue flyer ([@toscana_nightclub](https://www.instagram.com/toscana_nightclub/)) | Sat 5 Dec 2026; filename bump; typography-heavy |
 | `chameleon-sunday-on-fire-yosma-2026-11-15.jpg` | POP-supplied — Chameleon Sunday On Fire DJ Yosma flyer ([@chameleonsportbar](https://www.instagram.com/chameleonsportbar/)) | Sun 15 Nov 2026; editor-provided; typography-heavy |
 | `chameleon-vibras-party-monarka-2026-11-22.jpg` | POP-supplied — Chameleon *Vibras Party* DJ Monarka / El Therians flyer ([@chameleonsportbar](https://www.instagram.com/chameleonsportbar/)) | Sun 22 Nov 2026; editor-provided; typography-heavy |
 | `goddess-francesca-samuele-2026-11-27.jpg` | POP-supplied — Goddess La Diosa Francesca y Samuele flyer | Fri 27 Nov 2026 4–6 PM; editor-provided; typography-heavy |
@@ -935,7 +948,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `natura-cabana-thanksgiving-josh-sax-2026-11-26.jpg` | POP-supplied — Natura Cabana Thanksgiving *Josh Sax Night* flyer ([@naturacabana](https://www.instagram.com/naturacabana/)) | Thu 26 Nov 2026 from 6 PM; editor-provided; typography-heavy |
 | `novias-atlantico-letras-lienzos-2026-11-25.jpg` | _(superseded)_ prior Letras & Lienzos crop | Kept on disk only |
 | `novias-atlantico-letras-lienzos-2026-11-25-v2.jpg` | POP-supplied — Novias del Atlántico *Letras & Lienzos* exhibition flyer ([@novias_del_atlantico](https://www.instagram.com/novias_del_atlantico/)) | Wed 25 Nov 2026 6:30 PM free; filename bump; typography-heavy |
-| `hendry-fit-boxeo-puntilla-fridays.jpg` | POP-supplied — Hendry Fit *Entrenamiento Aire Libre / Clase de Boxeo* flyer ([@hendry_fit_](https://www.instagram.com/hendry_fit_/)) | Weekly Fridays 5:30 AM Anfiteatro La Puntilla; free; editor-provided; typography-heavy |
+| `hendry-fit-boxeo-puntilla-fridays.jpg` | _(superseded)_ prior Hendry Fit flyer crop | Kept on disk only |
+| `hendry-fit-boxeo-puntilla-fridays-v2.jpg` | POP editorial restyle — Hendry Fit *Clase de Boxeo* coral poster, from the [@hendry_fit_](https://www.instagram.com/hendry_fit_/) flyer | Weekly Fridays 5:30 AM Anfiteatro La Puntilla; free; filename bump; typography-heavy |
 | `grounds-mahjong-101-2026-11-27.jpg` | _(superseded)_ prior Mahjong crop | Kept on disk only |
 | `grounds-mahjong-101-2026-11-27-v2.jpg` | POP-supplied — Always Mahj × The Grounds *Mahjong 101* flyer ([@the.grounds.dr](https://www.instagram.com/the.grounds.dr/) / [@alwaysmahj](https://www.instagram.com/alwaysmahj/)) | Fri 27 Nov 2026 5:30 PM; filename bump; typography-heavy |
 | `grounds-bazar-navideno-2026-12-05.jpg` | POP-supplied — The Grounds *Bazar Navideño* flyer ([@the.grounds.dr](https://www.instagram.com/the.grounds.dr/)) | Sat 5 Dec 2026 10 AM–7 PM; editor-provided; typography-heavy |
@@ -948,7 +962,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `serie-121-viernes-descontrol-2026-11-27.jpg` | _(superseded)_ prior Descontrol crop | Kept on disk only |
 | `serie-121-viernes-descontrol-2026-11-27-v2.jpg` | POP-supplied — Serie 121 *Viernes de Descontrol* DJ Franky flyer | Fri 27 Nov 2026 Villa Isabela; filename bump; typography-heavy |
 | `serie-121-sabado-exclusivo-dj-mago-2026-11-28.jpg` | POP-supplied — Serie 121 *Sábado Exclusivo* DJ Mago flyer ([@serie121liquorstore](https://www.instagram.com/serie121liquorstore/)) | Sat 28 Nov 2026 Villa Isabela; typography-heavy |
-| `lokuras-pop-caballitos-padre-jr-2026-12-06.jpg` | POP-supplied — Lokura's Pop *El Padre & El Jr* / Caballitos flyer ([@lokuraspop](https://www.instagram.com/lokuraspop/)) | Sun 6 Dec 2026 from 6 PM; free típico; typography-heavy |
+| `lokuras-pop-caballitos-padre-jr-2026-12-06.jpg` | _(superseded)_ prior Lokura's Pop Caballitos flyer | Kept on disk only |
+| `lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg` | POP editorial restyle from Lokura's Pop *El Padre & El Jr* / Caballitos flyer ([@lokuraspop](https://www.instagram.com/lokuraspop/)) | Sun 6 Dec 2026 from 6 PM; free típico; filename bump; typography-heavy |
 | `cab-skateboarding-mini-ramp-jam-2026-12-12.jpg` | POP-supplied — CAB. Skateboarding *Mini Ramp Jam* flyer ([@cabareteskateboarding](https://www.instagram.com/cabareteskateboarding/); Hard Rock Dominican Surf Festival) | Sat 12 Dec 2026 4 PM Playa Encuentro; typography-heavy |
 | `mi-campito-rebels-gran-party-navideno-2026-12-27.jpg` | POP-supplied — Mi Campito / Promo REBELS *Gran Party* DJ Flow flyer ([@micampitobar](https://www.instagram.com/micampitobar/)) | Sun 27 Dec 2026 Vista Alegre; cover RD$100; typography-heavy |
 | `venues/mi-campito-bar-piscina.jpg` | POP-supplied — Mi Campito Bar & Piscina pavilion / bar place shot (Vista Alegre, Navas) | Venue place shot (editor-provided) |
@@ -964,7 +979,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `bazar-alnier-por-siempre-2026-12-05.jpg` | _(superseded)_ prior Alnier crop | Kept on disk only |
 | `bazar-alnier-por-siempre-2026-12-05-v2.jpg` | _(superseded)_ prior Alnier crop — replaced by `-v3` | Kept on disk only |
 | `bazar-alnier-por-siempre-2026-12-05-v3.jpg` | POP-supplied — *Bazar Alnier Por Siempre* Christmas market flyer | 5–6 Dec 2026 Parque de la Libertad; filename bump; typography-heavy |
-| `toscana-nightclub-dj-joel-2026-12-06.jpg` | POP-supplied — Toscana *DJ Joel 80s/90s* flyer ([@toscana_nightclub](https://www.instagram.com/toscana_nightclub/)) | Sun 6 Dec 2026; editor-provided; typography-heavy |
+| `toscana-nightclub-dj-joel-2026-12-06.jpg` | _(superseded)_ Toscana *DJ Joel 80s/90s* flyer — replaced by editorial `-v2` | Kept on disk only |
+| `toscana-nightclub-dj-joel-2026-12-06-v2.jpg` | POP editorial restyle — Toscana DJoel Entertainment electric-blue poster, from the venue flyer ([@toscana_nightclub](https://www.instagram.com/toscana_nightclub/)) | Sun 6 Dec 2026; filename bump; typography-heavy |
 | `disco-club-la-fucking-vibra-2-2026-12-15.jpg` | POP-supplied — Happy Tour *La Fucking Vibra 2* flyer ([@happytour02](https://www.instagram.com/happytour02/)) | Mon 15 Dec 2026 Latin Disco; editor-provided; typography-heavy |
 | `twenty-disco-afterglow-birthday-2026-12-27.jpg` | _(superseded)_ crossed with Mujeres — fixed via `-v2` | Kept on disk only |
 | `twenty-disco-afterglow-birthday-2026-12-27-v2.jpg` | POP-supplied — BSM × Santana *AfterGlow* Birthday Bash flyer ([@bsmentertainmentrd](https://www.instagram.com/bsmentertainmentrd/)) | Sat 27 Dec 2026 Twenty Disco; filename bump after swap fix; typography-heavy |
@@ -974,11 +990,18 @@ Curated images under `public/events/` and `public/venues/`.
 | `hecho-aqui-hill-van-gogh-2026-11-29.jpg` | POP-supplied — HECHO AQUÍ *Casa Museo Hill van Gogh* invitation flyer | Sun 29 Nov 2026 11 AM Callejón de la Loma; also CREA inauguration hero; typography-heavy |
 | `twenty-disco-colmadon-2026-11-29.jpg` | POP-supplied — Twenty Disco *TWENTY Colmadón* flyer ([@twenty_disco_lounge](https://www.instagram.com/twenty_disco_lounge/)) | Sun 29 Nov 2026; no cover; typography-heavy |
 | `popart-festival-arte-urbano-2026-12-03.jpg` | POP-supplied — *POPART* 1er Festival Internacional de Arte Urbano flyer ([@popart.festival](https://www.instagram.com/popart.festival/); art @humone_sf) | 3–10 Dec 2026 Puerto Plata; typography-heavy |
-| `latin-disco-welcome-christmas-2026-12-04.jpg` | POP-supplied — Latin Disco Club *Welcome, Christmas* flyer ([@latindiscoclubpp](https://www.instagram.com/latindiscoclubpp/)) | Fri 4 Dec 2026; no cover; typography-heavy |
+| `latin-disco-welcome-christmas-2026-12-04.jpg` | _(superseded)_ original Welcome Christmas flyer — replaced by editorial `-v2` / `-violet` | Kept on disk only |
+| `latin-disco-welcome-christmas-2026-12-04-v2.jpg` | POP editorial restyle — Latin Disco Club *Welcome Christmas* pink poster, from the [@latindiscoclubpp](https://www.instagram.com/latindiscoclubpp/) flyer | Fri 4 Dec 2026; card hero; filename bump; typography-heavy |
+| `latin-disco-welcome-christmas-2026-12-04-violet.jpg` | _(superseded)_ violet poster had a white rounded frame — replaced by `-violet-v2` | Kept on disk only |
+| `latin-disco-welcome-christmas-2026-12-04-violet-v2.jpg` | POP editorial restyle — violet poster, full bleed, detail gallery | Fri 4 Dec 2026; typography-heavy |
 | `renovacion-navidad-libros-colores-2026-12-05.jpg` | POP-supplied — Sociedad Cultural Renovación *Navidad entre Libros y Colores* flyer ([@screnovacion](https://www.instagram.com/screnovacion/)) | Sat 5 Dec 2026 9 AM–1 PM; typography-heavy |
 | `la-quinta-rosa-gingerbread-house-2026-12-17.jpg` | POP-supplied — La Quinta Rosa × UMO Candle *The Gingerbread House* flyer ([@laquintarosapop](https://www.instagram.com/laquintarosapop/)) | Thu 17 Dec 2026 6 PM; US$48; typography-heavy |
-| `don-limon-3-anos-aniversario-2026-12-19.jpg` | POP-supplied — Don Limón *3 años* anniversary salsa flyer ([@donlimon02](https://www.instagram.com/donlimon02/)) | Sat 19 Dec 2026 from 9 PM Cofresí; typography-heavy |
-| `jose-flash-party-runner-charamicos-2026-12-26.jpg` | POP-supplied — Jose Flash *Party Runner de fin de año* flyer ([@jose_flash_trainer29](https://www.instagram.com/jose_flash_trainer29/)) | Sat 26 Dec 2026 5:30 PM Los Charamicos; RD$1,200; typography-heavy |
-| `037-lizandro-diaz-banda-tipica-2026-12-06.jpg` | POP-supplied — 037 Bar *Lizandro Díaz y su Banda Típica* flyer ([@037barrestaurant](https://www.instagram.com/037barrestaurant/)) | Sun 6 Dec 2026 9 PM Malecón; typography-heavy |
+| `don-limon-3-anos-aniversario-2026-12-19.jpg` | _(superseded)_ original Don Limón *3 años* flyer — replaced by editorial `-v2` | Kept on disk only |
+| `don-limon-3-anos-aniversario-2026-12-19-v2.jpg` | POP editorial restyle — Don Limón *3 Años* lime/yellow poster, from the [@donlimon02](https://www.instagram.com/donlimon02/) flyer | Sat 19 Dec 2026 from 9 PM Cofresí; card hero; filename bump; typography-heavy |
+| `jose-flash-party-runner-charamicos-2026-12-26.jpg` | _(superseded)_ original Jose Flash *Party Runner* flyer | Kept on disk only |
+| `jose-flash-party-runner-charamicos-2026-12-26-v2.jpg` | POP editorial restyle — Jose Flash *Party Runner* poster, from the [@jose_flash_trainer29](https://www.instagram.com/jose_flash_trainer29/) flyer | Sat 26 Dec 2026 5:30 PM Los Charamicos; RD$1,200; filename bump; typography-heavy |
+| `037-lizandro-diaz-banda-tipica-2026-12-06.jpg` | _(superseded)_ original 037 Bar flyer — replaced by editorial `-v2` | Kept on disk only |
+| `037-lizandro-diaz-banda-tipica-2026-12-06-v2.jpg` | _(superseded)_ POP editorial blue poster — replaced by teal `-v3` | Kept on disk only |
+| `037-lizandro-diaz-banda-tipica-2026-12-06-v3.jpg` | POP editorial restyle — 037 Bar *Lizandro Díaz y su Banda Típica* teal poster (palette-diverse vs Toscana same night), from the [@037barrestaurant](https://www.instagram.com/037barrestaurant/) flyer | Sun 6 Dec 2026 9 PM Malecón; card hero; filename bump; typography-heavy |
 | `hard-rock-nye-hits-2026-12-31.jpg` | POP-supplied — Hard Rock Cafe Puerto Plata *New Year 2027 Hits* flyer ([@hardrockcafepuertoplata](https://www.instagram.com/hardrockcafepuertoplata/)) | Thu 31 Dec 2026 8 PM; typography-heavy |
 | `venues/plaza-40-interior.jpg` | POP-supplied — Plaza 40 / Casa 40 interior, Calle Duarte 40 ([@plaza40rd](https://www.instagram.com/plaza40rd/)) | Venue place shot (editor-provided; compressed) |

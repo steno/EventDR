@@ -90,4 +90,65 @@ describe("buildInstagramFeedCardJpeg", () => {
       });
     }
   });
+
+  it("tints the outer field from the flyer hue", async () => {
+    const flyer = await sharp({
+      create: {
+        width: 600,
+        height: 800,
+        channels: 3,
+        background: { r: 40, g: 90, b: 220 },
+      },
+    })
+      .jpeg()
+      .toBuffer();
+
+    const server = createServer((req, res) => {
+      if (req.url?.includes("blue-flyer")) {
+        res.writeHead(200, { "Content-Type": "image/jpeg" });
+        res.end(flyer);
+        return;
+      }
+      res.writeHead(404);
+      res.end();
+    });
+    await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
+    const { port } = server.address() as AddressInfo;
+    const origin = `http://127.0.0.1:${port}`;
+
+    try {
+      const jpeg = await buildInstagramFeedCardJpeg(
+        {
+          id: "blue-flyer-field-test",
+          title: "Blue Field Test",
+          description: "Hue sample",
+          date: "2026-12-01",
+          location: "Cabarete",
+          imageUrl: "/events/blue-flyer.jpg",
+          category: "music",
+          format: "physical",
+          sourceType: "seed",
+          status: "approved",
+        } as Event,
+        "en",
+        origin,
+      );
+
+      const { data } = await sharp(jpeg)
+        .extract({ left: 4, top: 4, width: 1, height: 1 })
+        .raw()
+        .toBuffer({ resolveWithObject: true });
+      const r = data[0] ?? 0;
+      const g = data[1] ?? 0;
+      const b = data[2] ?? 0;
+      assert.ok(
+        b > r && b >= g,
+        `expected cool field corner, got rgb(${r},${g},${b})`,
+      );
+    } finally {
+      await new Promise<void>((resolve, reject) => {
+        server.close((err) => (err ? reject(err) : resolve()));
+      });
+    }
+  });
 });

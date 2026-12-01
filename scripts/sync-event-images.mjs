@@ -34,6 +34,7 @@ const FILE_TO_EVENT_ID = {
     "ivan-garcia-tierra-de-paso-2026-10-15",
   "voyvoy-monday-night-terrace.jpg": "voyvoy-monday-live-music",
   "voyvoy-karaoke-monday.jpg": "voyvoy-karaoke-monday",
+  "voyvoy-karaoke-monday-v2.jpg": "voyvoy-monday-live-music",
   "sosua-jewish-museum-hours.jpg": "sosua-jewish-museum-hours",
   "sosua-diving-adventures-daily.jpg": "sosua-diving-adventures-daily",
 
@@ -471,6 +472,8 @@ const FILE_TO_EVENT_ID = {
     "sea-horse-holiday-night-market-2026-12-12",
   "voyvoy-social-friday-flow-dance-weekly.jpg":
     "voyvoy-social-friday-flow-dance-weekly",
+  "voyvoy-social-friday-flow-dance-weekly-v2.jpg":
+    "voyvoy-social-friday-flow-dance-weekly",
   "chiche-almonte-grand-prix-2026-11-06.jpg":
     "chiche-almonte-grand-prix-2026-11-06",
   "meclao-tinder-party-2026-11-07.jpg": "meclao-tinder-party-2026-11-07",
@@ -537,7 +540,8 @@ const FILE_TO_EVENT_ID = {
     "art-of-scent-petit-francois-2026-11-22",
   "rumble-in-paradise-14-2027-02-12.jpg":
     "rumble-in-paradise-14-2027-02-12",
-  "el-colibri-fiesta-latina-fridays.jpg": "el-colibri-fiesta-latina-fridays",
+  "el-colibri-fiesta-latina-fridays-v2.jpg":
+    "el-colibri-fiesta-latina-fridays",
   "end-blackouts-protest-plaza-independencia-2026-11-05-v2.jpg":
     "end-blackouts-protest-plaza-independencia-2026-11-05",
   "the-last-drink-sabado-negro-yosma-2026-11-29.jpg":
@@ -569,6 +573,8 @@ const FILE_TO_EVENT_ID = {
     "novias-atlantico-letras-lienzos-2026-11-25",
   "hendry-fit-boxeo-puntilla-fridays.jpg":
     "hendry-fit-boxeo-puntilla-fridays",
+  "hendry-fit-boxeo-puntilla-fridays-v2.jpg":
+    "hendry-fit-boxeo-puntilla-fridays",
   "team-animal-aguinaldo-5k-2026-11-28.jpg":
     "team-animal-aguinaldo-5k-2026-11-28",
   "team-animal-aguinaldo-5k-2026-11-28-v2.jpg":
@@ -594,6 +600,8 @@ const FILE_TO_EVENT_ID = {
   "bazar-alnier-por-siempre-2026-12-05-v3.jpg":
     "bazar-alnier-por-siempre-2026-12-05",
   "toscana-nightclub-dj-joel-2026-12-06.jpg":
+    "toscana-nightclub-dj-joel-2026-12-06",
+  "toscana-nightclub-dj-joel-2026-12-06-v2.jpg":
     "toscana-nightclub-dj-joel-2026-12-06",
   "disco-club-la-fucking-vibra-2-2026-12-15.jpg":
     "disco-club-la-fucking-vibra-2-2026-12-15",
@@ -797,6 +805,7 @@ const FILE_TO_EVENT_ID = {
   "guananico-san-miguel-patronales-2026.jpg":
     "guananico-san-miguel-patronales-2026",
   "sunset-cabarete-sessions-2026.jpg": "sunset-cabarete-sessions-2026",
+  "sunset-cabarete-sessions-2026-editorial.jpg": "sunset-cabarete-sessions-2026",
   "la-chabola-wednesday-open-mic-pizza-live.jpg": "la-chabola-wednesday-open-mic",
   "groundzero-domingos-pal-pueblo.jpg": "groundzero-domingos-pal-pueblo",
   "groundzero-domingos-de-hookah.jpg": "groundzero-domingos-pal-pueblo",
@@ -864,10 +873,14 @@ const FILE_TO_EVENT_ID = {
     "voyvoy-dominican-night-flow-dance-2026-10-27",
   "voyvoy-dominican-night-flow-dance-weekly.jpg":
     "voyvoy-dominican-night-flow-dance-weekly",
+  "voyvoy-dominican-night-flow-dance-weekly-v2.jpg":
+    "voyvoy-dominican-night-flow-dance-weekly",
   "rebeca-duque-aura-2026-10-29.jpg": "rebeca-duque-aura-2026-10-29",
   "tiki-bar-catamaran-party-2026-12-05.jpg":
     "tiki-bar-catamaran-party-2026-12-05",
   "tiki-bar-catamaran-party-2026-12-05-v2.jpg":
+    "tiki-bar-catamaran-party-2026-12-05",
+  "tiki-bar-catamaran-party-2026-12-05-v3.jpg":
     "tiki-bar-catamaran-party-2026-12-05",
   "voyvoy-halloween-session-2026-10-31.jpg":
     "voyvoy-halloween-session-2026-10-31",
@@ -1288,11 +1301,19 @@ const FILE_TO_VENUE_SLUG = {
     "spotland-fit-fusion-night-volumen-2-2026-12-03",
   "salsa-sobre-las-olas-anfiteatro-2026-12-05.jpg":
     "salsa-sobre-las-olas-anfiteatro-2026-12-05",
+  "salsa-sobre-las-olas-anfiteatro-2026-12-05-v2.jpg":
+    "salsa-sobre-las-olas-anfiteatro-2026-12-05",
   "twenty-disco-colmadon-2026-11-29.jpg":
     "twenty-disco-colmadon-2026-11-29",
   "popart-festival-arte-urbano-2026-12-03.jpg":
     "popart-festival-arte-urbano-2026-12-03",
   "latin-disco-welcome-christmas-2026-12-04.jpg":
+    "latin-disco-welcome-christmas-2026-12-04",
+  "latin-disco-welcome-christmas-2026-12-04-v2.jpg":
+    "latin-disco-welcome-christmas-2026-12-04",
+  "latin-disco-welcome-christmas-2026-12-04-violet.jpg":
+    "latin-disco-welcome-christmas-2026-12-04",
+  "latin-disco-welcome-christmas-2026-12-04-violet-v2.jpg":
     "latin-disco-welcome-christmas-2026-12-04",
   "renovacion-navidad-libros-colores-2026-12-05.jpg":
     "renovacion-navidad-libros-colores-2026-12-05",
@@ -1300,13 +1321,22 @@ const FILE_TO_VENUE_SLUG = {
     "la-quinta-rosa-gingerbread-house-2026-12-17",
   "don-limon-3-anos-aniversario-2026-12-19.jpg":
     "don-limon-3-anos-aniversario-2026-12-19",
+  "don-limon-3-anos-aniversario-2026-12-19-v2.jpg":
+    "don-limon-3-anos-aniversario-2026-12-19",
   "jose-flash-party-runner-charamicos-2026-12-26.jpg":
     "jose-flash-party-runner-charamicos-2026-12-26",
+  "jose-flash-party-runner-charamicos-2026-12-26-v2.jpg":
+    "jose-flash-party-runner-charamicos-2026-12-26",
   "037-lizandro-diaz-banda-tipica-2026-12-06.jpg":
+    "037-lizandro-diaz-banda-tipica-2026-12-06",
+  "037-lizandro-diaz-banda-tipica-2026-12-06-v2.jpg":
+    "037-lizandro-diaz-banda-tipica-2026-12-06",
+  "037-lizandro-diaz-banda-tipica-2026-12-06-v3.jpg":
     "037-lizandro-diaz-banda-tipica-2026-12-06",
   "hard-rock-nye-hits-2026-12-31.jpg": "hard-rock-nye-hits-2026-12-31",
   "santa-fe-nye-2026-12-31.jpg": "santa-fe-nye-2026-12-31",
   "santa-fe-nye-2026-12-31-v2.jpg": "santa-fe-nye-2026-12-31",
+  "santa-fe-nye-2026-12-31-v3.jpg": "santa-fe-nye-2026-12-31",
   "aura-girls-in-glow-up-2026-12-05.jpg": "aura-girls-in-glow-up-2026-12-05",
   "sociedad-cultural-renovacion-library.jpg":
     "sociedad-cultural-renovacion-library",
@@ -1326,7 +1356,11 @@ const FILE_TO_VENUE_SLUG = {
     "ocean-world-terrace-rubio-manon-2026-12-04",
   "toscana-nightclub-gran-apertura-2026-12-04-v2.jpg":
     "toscana-nightclub-gran-apertura-2026-12-04",
+  "toscana-nightclub-gran-apertura-2026-12-04-v3.jpg":
+    "toscana-nightclub-gran-apertura-2026-12-04",
   "toscana-nightclub-jacob-henriquez-2026-12-05.jpg":
+    "toscana-nightclub-jacob-henriquez-2026-12-05",
+  "toscana-nightclub-jacob-henriquez-2026-12-05-v2.jpg":
     "toscana-nightclub-jacob-henriquez-2026-12-05",
   "chameleon-sunday-on-fire-yosma-2026-11-15.jpg":
     "chameleon-sunday-on-fire-yosma-2026-11-15",
@@ -1345,6 +1379,7 @@ const FILE_TO_VENUE_SLUG = {
   "isabela-food-fest-la-perversa-2026-12-18.jpg":
     "isabela-food-fest-la-perversa-2026-12-18",
   "groundzero-omega-2026-12-18.jpg": "groundzero-omega-2026-12-18",
+  "groundzero-omega-2026-12-18-v2.jpg": "groundzero-omega-2026-12-18",
   "groundzero-gala-night-love-love-2026-11-29.jpg":
     "groundzero-gala-night-love-love-2026-11-29",
   "groundzero-gala-night-love-love-2026-11-29-junier-melo.jpg":
@@ -1367,6 +1402,8 @@ const FILE_TO_VENUE_SLUG = {
     "cab-skateboarding-mini-ramp-jam-2026-12-12",
   "lokuras-pop-caballitos-padre-jr-2026-12-06.jpg":
     "lokuras-pop-caballitos-padre-jr-2026-12-06",
+  "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg":
+    "lokuras-pop-caballitos-padre-jr-2026-12-06",
   "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg":
     "mi-campito-rebels-gran-party-navideno-2026-12-27",
   "mi-campito-bar-piscina.jpg": "mi-campito-bar-piscina",
@@ -1378,6 +1415,8 @@ const FILE_TO_VENUE_SLUG = {
   "estudio-crea-cabarete-lounge-v2.jpg": "estudio-crea-cabarete",
   "estudio-crea-cabarete-lounge-v3.jpg": "estudio-crea-cabarete",
   "voyvoy-sunday-open-mic-v3.jpg": "voyvoy-sunday-open-mic",
+  "voyvoy-sunday-open-mic-v4.jpg": "voyvoy-sunday-open-mic",
+  "voyvoy-sunday-open-mic-v5.jpg": "voyvoy-sunday-open-mic",
   "natura-cabana-yoga-daily-v2.jpg": "natura-cabana-yoga-daily",
 
   "tiki-bar-cabarete.jpg": "tiki-bar-cabarete",
@@ -1421,6 +1460,7 @@ const FILE_TO_VENUE_SLUG = {
     "evolution-papy-crish-2026-11-14",
   "ojo-latin-thursdays-ninafrika-v2.jpg": "ojo-latin-night-thursday",
   "ojo-pal-mambo-tuesday-v2.jpg": "ojo-pal-mambo-tuesday",
+  "ojo-pal-mambo-tuesday-v3.jpg": "ojo-pal-mambo-tuesday",
   "twenty-disco-kreizy-k-2026-12-05.jpg": "twenty-disco-kreizy-k-2026-12-05",
   "la-lola-dancing-weekend-2026-11-13.jpg": "la-lola-dancing-weekend-2026-11-13",
   "tyson-band-aura-2026-11-12.jpg": "tyson-band-aura-2026-11-12",

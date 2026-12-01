@@ -1,6 +1,11 @@
 import type { Locale } from "@/i18n/config";
 import type { Event } from "./types";
 import {
+  DEFAULT_STORY_FIELD,
+  storyFieldGradientFromPixels,
+  type StoryFieldGradient,
+} from "./instagram-story-card-field";
+import {
   CARD_RADIUS,
   CARD_W,
   CARD_Y,
@@ -20,6 +25,21 @@ function loadImage(src: string): Promise<HTMLImageElement> {
     img.onerror = () => reject(new Error(`story card image failed: ${src}`));
     img.src = src;
   });
+}
+
+function fieldGradientFromImage(img: HTMLImageElement): StoryFieldGradient {
+  const sample = document.createElement("canvas");
+  sample.width = 48;
+  sample.height = 48;
+  const sampleCtx = sample.getContext("2d", { willReadFrequently: true });
+  if (!sampleCtx) return DEFAULT_STORY_FIELD;
+  sampleCtx.drawImage(img, 0, 0, 48, 48);
+  try {
+    const { data } = sampleCtx.getImageData(0, 0, 48, 48);
+    return storyFieldGradientFromPixels(data, 4);
+  } catch {
+    return DEFAULT_STORY_FIELD;
+  }
 }
 
 function roundedRect(
@@ -50,15 +70,10 @@ export async function buildInstagramStoryPreviewBlob(
   const ctx = canvas.getContext("2d");
   if (!ctx) return null;
 
-  const bg = ctx.createLinearGradient(0, 0, STORY_W, STORY_H);
-  bg.addColorStop(0, STORY_COLORS.gradientFrom);
-  bg.addColorStop(1, STORY_COLORS.gradientTo);
-  ctx.fillStyle = bg;
-  ctx.fillRect(0, 0, STORY_W, STORY_H);
-
   let cardW = CARD_W;
   let cardH = IMAGE_H;
   let img: HTMLImageElement | null = null;
+  let field = DEFAULT_STORY_FIELD;
   const imageSrc = storyCardImageSrc(event.imageUrl);
   if (imageSrc) {
     try {
@@ -66,10 +81,17 @@ export async function buildInstagramStoryPreviewBlob(
       const scale = Math.min(CARD_W / img.naturalWidth, IMAGE_H / img.naturalHeight);
       cardW = Math.max(1, Math.round(img.naturalWidth * scale));
       cardH = Math.max(1, Math.round(img.naturalHeight * scale));
+      field = fieldGradientFromImage(img);
     } catch {
       img = null;
     }
   }
+
+  const bg = ctx.createLinearGradient(0, 0, STORY_W, STORY_H);
+  bg.addColorStop(0, field.from);
+  bg.addColorStop(1, field.to);
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, STORY_W, STORY_H);
 
   const cardX = Math.round((STORY_W - cardW) / 2);
   const cardY =

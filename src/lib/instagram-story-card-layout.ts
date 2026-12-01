@@ -64,9 +64,13 @@ export const CARD_H = IMAGE_H;
 /** Instagram feed still (4:5). Spotlight + /api/ig-card use this frame. */
 export const FEED_CARD_W = STORY_W;
 export const FEED_CARD_H = 1350;
-/** Inset so a thin brand gradient shows around the cream card. */
+/** Inset so a thin flyer-hue field shows around the cream card. */
 export const FEED_CARD_PAD = 56;
 
+/**
+ * Fallback / cream-card tokens. The outer field gradient is derived per flyer
+ * (`instagram-story-card-field`) — these oranges only apply when sampling fails.
+ */
 export const STORY_COLORS = {
   gradientFrom: "#f97316",
   gradientTo: "#be123c",
