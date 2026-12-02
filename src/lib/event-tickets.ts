@@ -381,6 +381,7 @@ export const CURATED_FREE_EVENTS = new Set<string>([
   "voyvoy-sunday-open-mic",
   "hard-rock-anne-live-2026-11-14",
   "hard-rock-allison-sade-2026-11-27",
+  "ivano-rancho-catalina-2026-12-06",
   "casa-arte-sosua-morphy-legado-2026-11-14",
   "isabela-food-fest-la-perversa-2026-12-18",
   "pedro-santana-sus-dias-contados-2026-11-24",

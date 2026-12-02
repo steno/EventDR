@@ -276,6 +276,11 @@ const PLACE_SEARCH_ALIASES: Record<string, string[]> = {
     "Sea Horse Ranch Sosúa",
     "Sea Horse Ranch Cabarete Dominican Republic",
   ],
+  "the-beach-club-sea-horse": [
+    "The Beach Club Sea Horse Ranch Sosúa",
+    "The Beach Club at Sea Horse Ranch Cabarete",
+    "Beach Club Sea Horse Ranch Dominican Republic",
+  ],
   "paseo-dona-blanca": [
     "Paseo de Doña Blanca Puerto Plata",
     "Paseo Dona Blanca Puerto Plata",

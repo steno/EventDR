@@ -14610,5 +14610,102 @@
       "New Year 2027 Hits"
     ],
     "imageEmoji": "🎸"
+  },
+  {
+    "id": "ivano-rancho-catalina-2026-12-06",
+    "title": "Ivano live au Rancho La Catalina · 6 déc.",
+    "description": "Musique live avec Ivano au Rancho La Catalina Restaurant, El Cupey, Puerto Plata — dimanche 6 décembre 2026 à 14 h 30. Pas de cover. Déjeuner ranch avec set d’après-midi — même créneau dimanche 14 h 30 que Nicole Espinal (29 nov.) et les récents bills Catalina. Réservations +1 809-781-3737 · Instagram @rancholacatalina · @ivanomusica. Après-midi ranch — pas la típica de Lizandro Díaz au 037 Bar sur le Malecón le même soir.",
+    "date": "2026-12-06",
+    "time": "14 h 30",
+    "location": "Puerto Plata",
+    "venue": "Rancho La Catalina",
+    "venueSlug": "rancho-catalina-puerto-plata",
+    "address": "El Cupey, Puerto Plata",
+    "lat": 19.7371866,
+    "lng": -70.7253286,
+    "category": "music",
+    "categories": [
+      "food-drinks",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18097813737",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/rancholacatalina/",
+    "instagram": "rancholacatalina",
+    "lineup": [
+      "Ivano"
+    ],
+    "photoTags": [
+      "ivanomusica"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "beach-club-allison-sade-2026-12-03",
+    "title": "The Beach Club — Allison Sade · 3 déc.",
+    "description": "Allison Sade en live au The Beach Club at Sea Horse Ranch, Carretera Principal Sosúa–Cabarete (Route 5) — jeudi 3 décembre 2026 à 19 h. Réservations recommandées +1 849-472-8330 · Instagram @thebeachclubshr · @allisonsadeofficial. Terrasse océanique derrière le portail de Sea Horse Ranch — dites à la sécurité que vous allez au The Beach Club. Live dîner sur falaise — pas son set Hard Rock Sosúa du vendredi précédent, ni les jeudis Aura Beach Club à Cabarete.",
+    "date": "2026-12-03",
+    "time": "19 h",
+    "location": "Sosúa",
+    "venue": "The Beach Club at Sea Horse Ranch",
+    "venueSlug": "the-beach-club-sea-horse",
+    "address": "Sea Horse Ranch, Carretera Principal Sosúa–Cabarete (Route 5)",
+    "lat": 19.783353,
+    "lng": -70.493088,
+    "category": "concert",
+    "categories": [
+      "music",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18494728330",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/thebeachclubshr/",
+    "instagram": "thebeachclubshr",
+    "lineup": [
+      "Allison Sade"
+    ],
+    "photoTags": [
+      "allisonsadeofficial"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "sapphic-poetry-night-crea-2026-12-19",
+    "title": "Sapphic Poetry Night — Estudio CREA · 19 déc.",
+    "description": "Sapphic Poetry Night à Estudio CREA, Plaza Popular (au-dessus de Banco Popular), Cabarete — samedi 19 décembre 2026 à 17 h 30. Poésie, acoustic jam, open mic, cocktails kombucha de Cian’s Apothecary et DJ set de clôture par Nattmusic (@_nattmusic). Avec @hija.de.atabey et @cians.apothecary. RD$200 RSVP · RD$300 à la porte ; RSVP et inscription performers via Instagram @estudiocrea.online. Soirée arts communautaire inclusive à l’étage — pas le Blanco Camilo Taveras d’Aura ni le 3e anniversaire de Don Limón le même samedi.",
+    "date": "2026-12-19",
+    "time": "17 h 30",
+    "location": "Cabarete",
+    "venue": "Estudio CREA",
+    "venueSlug": "estudio-crea-cabarete",
+    "address": "Plaza Popular, Carretera Principal, Cabarete",
+    "lat": 19.74897,
+    "lng": -70.41143,
+    "category": "culture",
+    "categories": [
+      "performances",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$200 RSVP · RD$300 door",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/estudiocrea.online/",
+    "instagram": "estudiocrea.online",
+    "lineup": [
+      "Poésie · acoustic jam · open mic",
+      "Cocktails kombucha — Cian’s Apothecary",
+      "DJ set de clôture — Nattmusic"
+    ],
+    "photoTags": [
+      "_nattmusic"
+    ],
+    "imageEmoji": "📝"
   }
 ]

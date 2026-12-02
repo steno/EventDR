@@ -11319,4 +11319,60 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — DECEMBER 31 8 PM; CELEBRATE THE NEW YEAR 2027 HITS; Hard Rock Cafe Puerto Plata. No cover/age on art. Distinct from santa-fe-nye-2026-12-31 and aura-gatsby-by-the-sea-nye-2026-12-31.",
     updatedAt: "2026-11-30T18:00:00.000Z",
   },
+  {
+    eventId: "ivano-rancho-catalina-2026-12-06",
+    body: "Sunday 2:30 PM ranch live with Ivano — no-cover El Cupey lunch slot like Nicole Espinal the week before; book a table for the set with the meal, not 037’s Lizandro Díaz típica on the Malecón later that night.",
+    localized: {
+      es: "Domingo 2:30 PM de live en el rancho con Ivano — el mismo slot sin cover de almuerzo en El Cupey que Nicole Espinal la semana anterior; reserva mesa si quieres el set con la comida, no la típica de Lizandro Díaz en 037 en el Malecón más tarde esa noche.",
+      fr: "Dimanche 14 h 30 live au ranch avec Ivano — même créneau déjeuner sans cover à El Cupey que Nicole Espinal la semaine d’avant ; réservez une table pour le set avec le repas, pas la típica de Lizandro Díaz au 037 sur le Malecón plus tard le même soir.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover — pay for ranch dining; +1 809-781-3737 / @rancholacatalina",
+    priceNoteLocalized: {
+      es: "Sin cover — pagas la comida del rancho; +1 809-781-3737 / @rancholacatalina",
+      fr: "Pas de cover — vous payez le repas ranch ; +1 809-781-3737 / @rancholacatalina",
+    },
+    attribution: "POP research · @rancholacatalina · Ivano flyer",
+    researchNotes:
+      "Editor flyer — Dic 6 2:30 PM; IVANO; NO COVER; Rancho La Catalina Restaurant. photoTags ivanomusica. Same Sunday as 037 Lizandro Díaz típica.",
+    updatedAt: "2026-12-01T16:00:00.000Z",
+  },
+  {
+    eventId: "beach-club-allison-sade-2026-12-03",
+    body: "Thursday 7 PM Allison Sade on the Sea Horse Ranch cliff terrace — reserve +1 849-472-8330 and tell the gate you’re going to The Beach Club; dinner live, not her Hard Rock Sosúa Friday or Aura Cabarete Thursdays.",
+    localized: {
+      es: "Jueves 7 PM Allison Sade en la terraza del acantilado de Sea Horse Ranch — reserva +1 849-472-8330 y dile al portón que vas a The Beach Club; live de cena, no su viernes en Hard Rock Sosúa ni los jueves de Aura en Cabarete.",
+      fr: "Jeudi 19 h Allison Sade sur la terrasse falaise de Sea Horse Ranch — réservez +1 849-472-8330 et dites au portail que vous allez au The Beach Club ; live dîner, pas son vendredi Hard Rock Sosúa ni les jeudis Aura à Cabarete.",
+    },
+    priceFeel: "varies",
+    priceNote: "Reservations +1 849-472-8330 · @thebeachclubshr / @allisonsadeofficial",
+    priceNoteLocalized: {
+      es: "Reservas +1 849-472-8330 · @thebeachclubshr / @allisonsadeofficial",
+      fr: "Réservations +1 849-472-8330 · @thebeachclubshr / @allisonsadeofficial",
+    },
+    attribution:
+      "POP research · The Beach Club × @allisonsadeofficial flyer",
+    researchNotes:
+      "Editor flyer — Thursday December 3 7:00 PM; ALLISON SADE LIVE MUSIC; The Beach Club; reservations recommended +1 (849) 472-8330. photoTags allisonsadeofficial. No cover/age on art.",
+    updatedAt: "2026-12-01T15:00:00.000Z",
+  },
+  {
+    eventId: "sapphic-poetry-night-crea-2026-12-19",
+    body: "Saturday 5:30 PM upstairs at Estudio CREA — poetry, open mic, kombucha cocktails, and Nattmusic closing; RD$200 RSVP / RD$300 door via @estudiocrea.online, not Aura Blanco or Don Limón the same night.",
+    localized: {
+      es: "Sábado 5:30 PM arriba en Estudio CREA — poesía, open mic, cócteles de kombucha y cierre de Nattmusic; RD$200 RSVP / RD$300 puerta vía @estudiocrea.online, no Aura Blanco ni Don Limón esa misma noche.",
+      fr: "Samedi 17 h 30 à l’étage d’Estudio CREA — poésie, open mic, cocktails kombucha et clôture Nattmusic ; RD$200 RSVP / RD$300 porte via @estudiocrea.online, pas Aura Blanco ni Don Limón la même nuit.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$200 RSVP · RD$300 door · @estudiocrea.online",
+    priceNoteLocalized: {
+      es: "RD$200 RSVP · RD$300 puerta · @estudiocrea.online",
+      fr: "RD$200 RSVP · RD$300 porte · @estudiocrea.online",
+    },
+    attribution:
+      "POP research · @estudiocrea.online Sapphic Poetry Night flyer + caption",
+    researchNotes:
+      "Editor flyer + IG caption — Sat 12/19 5:30 PM; Estudio Crea Cabarete; $200 RSVP / $300 door; poemas, acoustic jam, open mic, kombucha, closing DJ Nattmusic (@_nattmusic); collaborators @hija.de.atabey & @cians.apothecary. photoTags _nattmusic. No age on art.",
+    updatedAt: "2026-12-01T14:00:00.000Z",
+  },
 ];

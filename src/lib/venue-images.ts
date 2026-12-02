@@ -60,6 +60,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "ocean-world": "ocean-world-park.jpg",
   // Filename bump — Tennis Club patio (Saturday Market flyer stays off the venue).
   "sea-horse-ranch": "sea-horse-ranch-tennis-club.jpg",
+  // POP-supplied — oceanfront terrace dining (cliff railing + Atlantic).
+  "the-beach-club-sea-horse": "the-beach-club-sea-horse-terrace.jpg",
   // Filename bump — night entrance (Cadillac bar stays on the live listing).
   "senor-rock-playa-dorada": "senor-rock-playa-dorada-entrance.jpg",
   "cremo-cigar-bar": "cremo-cigar-bar.jpg",

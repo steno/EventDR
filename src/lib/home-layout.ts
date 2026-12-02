@@ -254,6 +254,7 @@ export const VENUE_AUDIENCE_POOLS: Record<
     "playa-sosua",
     "sosua-diving-center",
     "sea-horse-ranch",
+    "the-beach-club-sea-horse",
     "big-lees-beach-bar",
     "pingui-bar",
     "el-colibri-hotel",

@@ -18,7 +18,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "latin-disco-welcome-christmas-2026-12-04":
     "latin-disco-welcome-christmas-2026-12-04-v2.jpg",
   "renovacion-navidad-libros-colores-2026-12-05":
-    "renovacion-navidad-libros-colores-2026-12-05.jpg",
+    "renovacion-navidad-libros-colores-2026-12-05-v2.jpg",
   "twenty-disco-colmadon-2026-11-29":
     "twenty-disco-colmadon-2026-11-29.jpg",
   "popart-festival-arte-urbano-2026-12-03":
@@ -50,7 +50,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "aventureros-pop-mujeres-al-volante-2026-11-29":
     "aventureros-pop-mujeres-al-volante-2026-11-29-v2.jpg",
   "bazar-alnier-por-siempre-2026-12-05":
-    "bazar-alnier-por-siempre-2026-12-05-v3.jpg",
+    "bazar-alnier-por-siempre-2026-12-05-v4.jpg",
   // Filename bump — editorial restyle (electric-blue field).
   "toscana-nightclub-dj-joel-2026-12-06":
     "toscana-nightclub-dj-joel-2026-12-06-v2.jpg",
@@ -80,7 +80,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "voyvoy-saturday-session-2026-11-28":
     "voyvoy-saturday-session-2026-11-28.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25":
-    "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.jpg",
+    "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg",
   "chameleon-perreo-poca-luz-h23-deeway-2026-11-13":
     "chameleon-perreo-poca-luz-h23-deeway-2026-11-13.jpg",
   "hecho-aqui-boxing-club-martin-lopez-2026-11-28":
@@ -92,15 +92,15 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "ocean-world-terrace-graduation-bash-day-2026-12-04":
     "ocean-world-terrace-graduation-bash-day-2026-12-04.jpg",
   "esd-christmas-kids-flea-market-2026-12-05":
-    "esd-christmas-kids-flea-market-2026-12-05-v3.jpg",
+    "esd-christmas-kids-flea-market-2026-12-05-v4.jpg",
   "bellas-artes-muestra-didactica-navidad-2026-12-10":
-    "bellas-artes-muestra-didactica-navidad-2026-12-10.jpg",
+    "bellas-artes-muestra-didactica-navidad-2026-12-10-v2.jpg",
   "kite-street-son-de-keka-navidad-2026-12-12":
     "kite-street-son-de-keka-navidad-2026-12-12.jpg",
   "aura-blanco-camilo-taveras-2026-12-19":
     "aura-blanco-camilo-taveras-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
-    "green-one-xmas-pajama-brunch-2026-12-19.jpg",
+    "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "natura-market-holiday-2026-12-20":
     "natura-market-holiday-2026-12-20-v2.jpg",
   "chameleon-la-mas-doll-2026-12-19":
@@ -235,7 +235,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "todos-somos-luperon-montecristi-2026-11-14":
     "todos-somos-luperon-montecristi-2026-11-14.jpg",
   "petit-francois-sunday-brunch": "petit-francois-sunday-brunch.jpg",
-  "cremo-karaoke-tuesday": "cremo-karaoke-tuesday.jpg",
+  // Filename bump — POP editorial restyle of Martes de Karaoke flyer.
+  "cremo-karaoke-tuesday": "cremo-karaoke-tuesday-v2.jpg",
   "docean-bar-halloween-poeta-callejero-2026-10-31":
     "docean-bar-halloween-poeta-callejero-2026-10-31.jpg",
   "isabela-food-fest-2026-12-18": "isabela-food-fest-2026-12-18.jpg",
@@ -337,6 +338,12 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "euridis-mena-rancho-catalina-2026-11-22.jpg",
   "nicole-espinal-rancho-catalina-2026-11-29":
     "nicole-espinal-rancho-catalina-2026-11-29.jpg",
+  "ivano-rancho-catalina-2026-12-06":
+    "ivano-rancho-catalina-2026-12-06.jpg",
+  "beach-club-allison-sade-2026-12-03":
+    "beach-club-allison-sade-2026-12-03.jpg",
+  "sapphic-poetry-night-crea-2026-12-19":
+    "sapphic-poetry-night-crea-2026-12-19.jpg",
   "la-lola-dancing-weekend-2026-11-13":
     "la-lola-dancing-weekend-2026-11-13.jpg",
   "evolution-papy-crish-2026-11-14":
@@ -453,7 +460,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "la-quinta-rosa-call-you-later-2026-11-21":
     "la-quinta-rosa-call-you-later-2026-11-21.jpg",
   "luxury-club-lunes-de-body": "luxury-club-lunes-de-body.jpg",
-  "luxury-club-smoked-tuesday": "luxury-club-smoked-tuesday.jpg",
+  "luxury-club-smoked-tuesday": "luxury-club-smoked-tuesday-v2.jpg",
   "luxury-club-jueves-de-piranas": "luxury-club-jueves-de-piranas.jpg",
   "luxury-club-glam-saturday": "luxury-club-glam-saturday.jpg",
   "luxury-club-millionaire-sunday": "luxury-club-millionaire-sunday.jpg",
@@ -1040,7 +1047,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "groundzero-gala-night-love-love-2026-11-29":
     "groundzero-gala-night-love-love-2026-11-29.jpg",
   "hecho-aqui-cabarete-2026-11-21":
-    "hecho-aqui-cabarete-2026-11-21-v2.jpg",
+    "hecho-aqui-cabarete-2026-11-21-v3.jpg",
   "voyvoy-saturday-session-2026-11-21":
     "voyvoy-saturday-session-2026-11-21.jpg",
   "aura-gatsby-by-the-sea-nye-2026-12-31":
@@ -1484,6 +1491,9 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "4to-dia-rancho-catalina-2026-11-15": "object-center",
   "euridis-mena-rancho-catalina-2026-11-22": "object-center",
   "nicole-espinal-rancho-catalina-2026-11-29": "object-center",
+  "ivano-rancho-catalina-2026-12-06": "object-center",
+  "beach-club-allison-sade-2026-12-03": "object-center",
+  "sapphic-poetry-night-crea-2026-12-19": "object-center",
   "la-lola-dancing-weekend-2026-11-13": "object-center",
   "evolution-papy-crish-2026-11-14": "object-center",
   // Mid crop (not bare object-center — cards remap that to object-top).
@@ -1897,6 +1907,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "latin-disco-welcome-christmas-2026-12-04-violet.jpg",
   "latin-disco-welcome-christmas-2026-12-04-violet-v2.jpg",
   "renovacion-navidad-libros-colores-2026-12-05.jpg",
+  "renovacion-navidad-libros-colores-2026-12-05-v2.jpg",
   "twenty-disco-colmadon-2026-11-29.jpg",
   "popart-festival-arte-urbano-2026-12-03.jpg",
   "parada-choco-enrico-aperitivo-2026-11-24.jpg",
@@ -1916,6 +1927,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "aventureros-pop-mujeres-al-volante-2026-11-29-v2.jpg",
   "bazar-alnier-por-siempre-2026-12-05-v2.jpg",
   "bazar-alnier-por-siempre-2026-12-05-v3.jpg",
+  "bazar-alnier-por-siempre-2026-12-05-v4.jpg",
   "toscana-nightclub-dj-joel-2026-12-06.jpg",
   "toscana-nightclub-dj-joel-2026-12-06-v2.jpg",
   "disco-club-la-fucking-vibra-2-2026-12-15.jpg",
@@ -1935,7 +1947,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg",
   "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg",
   "voyvoy-saturday-session-2026-11-28.jpg",
-  "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.jpg",
+  "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg",
   "ambar-lounge-reggaeton-la-residencia-2026-12.jpg",
   "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.jpg",
   "twenty-disco-money-heist-2026-11-21.jpg",
@@ -1990,6 +2002,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "groundzero-gala-night-love-love-2026-11-29-junier-melo.jpg",
   "hecho-aqui-cabarete-2026-11-21.jpg",
   "hecho-aqui-cabarete-2026-11-21-v2.jpg",
+  "hecho-aqui-cabarete-2026-11-21-v3.jpg",
   "voyvoy-saturday-session-2026-11-21.jpg",
   "aura-gatsby-by-the-sea-nye-2026-12-31.jpg",
   "pedro-santana-sus-dias-contados-2026-11-24.jpg",
@@ -2008,11 +2021,14 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "esd-christmas-kids-flea-market-2026-12-05.jpg",
   "esd-christmas-kids-flea-market-2026-12-05-v2.jpg",
   "esd-christmas-kids-flea-market-2026-12-05-v3.jpg",
+  "esd-christmas-kids-flea-market-2026-12-05-v4.jpg",
   "bellas-artes-muestra-didactica-navidad-2026-12-10.jpg",
+  "bellas-artes-muestra-didactica-navidad-2026-12-10-v2.jpg",
   "kite-street-son-de-keka-navidad-2026-12-12.jpg",
   "aura-blanco-camilo-taveras-2026-12-19.jpg",
   "aura-blanco-camilo-taveras-2026-12-19-table-map.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
+  "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "natura-market-holiday-2026-12-20.jpg",
   "natura-market-holiday-2026-12-20-v2.jpg",
   "chameleon-la-mas-doll-2026-12-19.jpg",
@@ -2075,6 +2091,9 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "4to-dia-rancho-catalina-2026-11-15.jpg",
   "euridis-mena-rancho-catalina-2026-11-22.jpg",
   "nicole-espinal-rancho-catalina-2026-11-29.jpg",
+  "ivano-rancho-catalina-2026-12-06.jpg",
+  "beach-club-allison-sade-2026-12-03.jpg",
+  "sapphic-poetry-night-crea-2026-12-19.jpg",
   "la-lola-dancing-weekend-2026-11-13.jpg",
   "evolution-papy-crish-2026-11-14-v2.jpg",
   "tyson-band-aura-2026-11-12.jpg",
@@ -2147,6 +2166,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "todos-somos-luperon-montecristi-2026-11-14.jpg",
   "petit-francois-sunday-brunch.jpg",
   "cremo-karaoke-tuesday.jpg",
+  "cremo-karaoke-tuesday-v2.jpg",
   "docean-bar-halloween-poeta-callejero-2026-10-31.jpg",
   "isabela-food-fest-2026-12-18.jpg",
   "isabela-food-fest-bulin-47-2026-12-20.jpg",
@@ -2249,6 +2269,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "la-quinta-rosa-call-you-later-2026-11-21.jpg",
   "luxury-club-lunes-de-body.jpg",
   "luxury-club-smoked-tuesday.jpg",
+  "luxury-club-smoked-tuesday-v2.jpg",
   "luxury-club-jueves-de-piranas.jpg",
   "luxury-club-glam-saturday.jpg",
   "luxury-club-millionaire-sunday.jpg",
@@ -2799,26 +2820,4 @@ export function attachEventImages<
   T extends { id: string; imageUrl?: string; venueSlug?: string },
 >(events: T[], locale?: Locale): (T & { imageUrl?: string })[] {
   return events.map((event) => attachEventImage(event, locale));
-}
-
-/**
- * Food & Drinks category cards: prefer the venue place shot so the hub reads
- * as dining rooms / cafés / food parks, not flyer collage. Detail pages and
- * other categories keep curated event heroes. No venue photo → leave flyer.
- */
-export function preferVenueImageForFoodDrinksCategory<
-  T extends { imageUrl?: string; venueSlug?: string },
->(event: T): T {
-  const slug = event.venueSlug?.trim();
-  if (!slug) return event;
-  const venueImage = getVenueImageUrl(slug);
-  if (!venueImage) return event;
-  if (event.imageUrl === venueImage) return event;
-  return { ...event, imageUrl: venueImage };
-}
-
-export function preferVenueImagesForFoodDrinksCategory<
-  T extends { imageUrl?: string; venueSlug?: string },
->(events: T[]): T[] {
-  return events.map(preferVenueImageForFoodDrinksCategory);
 }

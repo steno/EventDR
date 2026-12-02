@@ -133,6 +133,9 @@ export const VENUE_STREET_ADDRESS: Readonly<Record<string, string>> = {
   "rio-martinico": "Madre Vieja",
   "rum-legacy-museum": "Calle Beller #11A",
   "santa-fe-sov": "Ocean Village Deluxe, Sosúa Ocean Village",
+  "sea-horse-ranch": "Carretera Principal Sosúa–Cabarete (Route 5)",
+  "the-beach-club-sea-horse":
+    "Sea Horse Ranch, Carretera Principal Sosúa–Cabarete (Route 5)",
   "senor-rock-playa-dorada": "Playa Dorada Plaza, C. Principal",
   "smileys-bar-sosua": "Calle Pedro Clisante",
   "sosua-diving-center": "La Puntilla 24",

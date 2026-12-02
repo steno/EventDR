@@ -24,7 +24,6 @@ import {
   type PriceFilter,
   type TimeRange,
 } from "@/lib/filters";
-import { preferVenueImagesForFoodDrinksCategory } from "@/lib/event-images";
 import { sortEventsForDisplay } from "@/lib/event-sort";
 import { LIST_PAGE_SIZE, SCOPE_LIST_LIMIT } from "@/lib/home-layout";
 import { pinSpecialEvents } from "@/lib/special-events";
@@ -436,12 +435,8 @@ export function FilteredEventList({
         : activeRange === "all"
           ? eventsInAllBrowseOrder(clustered)
           : clustered;
-    // Food & Drinks hub: venue place shots so the grid reads as dining.
-    if (categoryId === "food-drinks") {
-      return preferVenueImagesForFoodDrinksCategory(ordered);
-    }
     return ordered;
-  }, [filtered, clusterVenueRecurring, locale, dict, activeRange, categoryId]);
+  }, [filtered, clusterVenueRecurring, locale, dict, activeRange]);
 
   /** All + cards: dated day-fold cells (desktop xl) + weekly/daily tail. */
   const allBrowseSections = useMemo(

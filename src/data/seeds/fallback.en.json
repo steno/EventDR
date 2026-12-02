@@ -14612,5 +14612,102 @@
       "New Year 2027 Hits"
     ],
     "imageEmoji": "🎸"
+  },
+  {
+    "id": "ivano-rancho-catalina-2026-12-06",
+    "title": "Ivano Live at Rancho La Catalina · 6 Dec",
+    "description": "Live music with Ivano at Rancho La Catalina Restaurant, El Cupey, Puerto Plata — Sunday 6 December 2026 at 2:30 PM. No cover. Countryside ranch dining with an afternoon set — same Sunday 2:30 slot as Nicole Espinal (29 Nov) and recent Catalina bills. Reservations +1 809-781-3737 · Instagram @rancholacatalina · @ivanomusica. Ranch afternoon — not 037 Bar’s Lizandro Díaz típica on the Malecón the same evening.",
+    "date": "2026-12-06",
+    "time": "2:30 PM",
+    "location": "Puerto Plata",
+    "venue": "Rancho La Catalina",
+    "venueSlug": "rancho-catalina-puerto-plata",
+    "address": "El Cupey, Puerto Plata",
+    "lat": 19.7371866,
+    "lng": -70.7253286,
+    "category": "music",
+    "categories": [
+      "food-drinks",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18097813737",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/rancholacatalina/",
+    "instagram": "rancholacatalina",
+    "lineup": [
+      "Ivano"
+    ],
+    "photoTags": [
+      "ivanomusica"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "beach-club-allison-sade-2026-12-03",
+    "title": "The Beach Club — Allison Sade · 3 Dec",
+    "description": "Allison Sade live music at The Beach Club at Sea Horse Ranch, Carretera Principal Sosúa–Cabarete (Route 5) — Thursday 3 December 2026 at 7:00 PM. Reservations recommended +1 849-472-8330 · Instagram @thebeachclubshr · @allisonsadeofficial. Gated Sea Horse Ranch ocean terrace — tell security you’re going to The Beach Club. Cliffside dinner live — not her prior Hard Rock Sosúa Friday set, and not Aura Beach Club Thursday bills in Cabarete.",
+    "date": "2026-12-03",
+    "time": "7:00 PM",
+    "location": "Sosúa",
+    "venue": "The Beach Club at Sea Horse Ranch",
+    "venueSlug": "the-beach-club-sea-horse",
+    "address": "Sea Horse Ranch, Carretera Principal Sosúa–Cabarete (Route 5)",
+    "lat": 19.783353,
+    "lng": -70.493088,
+    "category": "concert",
+    "categories": [
+      "music",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18494728330",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/thebeachclubshr/",
+    "instagram": "thebeachclubshr",
+    "lineup": [
+      "Allison Sade"
+    ],
+    "photoTags": [
+      "allisonsadeofficial"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "sapphic-poetry-night-crea-2026-12-19",
+    "title": "Sapphic Poetry Night — Estudio CREA · 19 Dec",
+    "description": "Sapphic Poetry Night at Estudio CREA, Plaza Popular (above Banco Popular), Cabarete — Saturday 19 December 2026 at 5:30 PM. Poetry, acoustic jam, open mic, kombucha cocktails by Cian’s Apothecary, and a closing DJ set by Nattmusic (@_nattmusic). Hosted with @hija.de.atabey & @cians.apothecary. RD$200 RSVP · RD$300 at the door; RSVP and performer sign-up via Instagram @estudiocrea.online. Inclusive community arts night upstairs — not Aura’s Blanco Camilo Taveras bill or Don Limón’s 3-year anniversary the same Saturday.",
+    "date": "2026-12-19",
+    "time": "5:30 PM",
+    "location": "Cabarete",
+    "venue": "Estudio CREA",
+    "venueSlug": "estudio-crea-cabarete",
+    "address": "Plaza Popular, Carretera Principal, Cabarete",
+    "lat": 19.74897,
+    "lng": -70.41143,
+    "category": "culture",
+    "categories": [
+      "performances",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$200 RSVP · RD$300 door",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/estudiocrea.online/",
+    "instagram": "estudiocrea.online",
+    "lineup": [
+      "Poetry · acoustic jam · open mic",
+      "Kombucha cocktails — Cian’s Apothecary",
+      "Closing DJ set — Nattmusic"
+    ],
+    "photoTags": [
+      "_nattmusic"
+    ],
+    "imageEmoji": "📝"
   }
 ]

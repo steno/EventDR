@@ -345,6 +345,14 @@ export const VENUE_TIP_COPY: Record<
       fr: "Marché du samedi et pelouse communautaire sur le corridor Cabarete–Sosúa — de jour, family-friendly, plus pique-nique que fête.",
     },
   },
+  "the-beach-club-sea-horse": {
+    body: "Gated Sea Horse Ranch ocean terrace on Route 5 — tell security you're going to The Beach Club; reserve for sunset (+1 849-472-8330). Often closed Wednesdays in low season; this is the cliffside restaurant, not the Saturday market lawn or Tennis Club.",
+    localized: {
+      en: "Gated Sea Horse Ranch ocean terrace on Route 5 — tell security you're going to The Beach Club; reserve for sunset (+1 849-472-8330). Often closed Wednesdays in low season; this is the cliffside restaurant, not the Saturday market lawn or Tennis Club.",
+      es: "Terraza oceánica con acceso controlado en Sea Horse Ranch sobre la Ruta 5 — dile a seguridad que vas a The Beach Club; reserva para el atardecer (+1 849-472-8330). A menudo cerrado los miércoles en temporada baja; es el restaurante en el acantilado, no el césped del mercado del sábado ni el Tennis Club.",
+      fr: "Terrasse océanique derrière le portail de Sea Horse Ranch sur la Route 5 — dites à la sécurité que vous allez au The Beach Club ; réservez pour le coucher de soleil (+1 849-472-8330). Souvent fermé le mercredi en basse saison ; c'est le restaurant sur falaise, pas la pelouse du marché du samedi ni le Tennis Club.",
+    },
+  },
   "senor-rock-playa-dorada": {
     body: "When hotel guests need a sure dinner-and-live night in the plaza, this is a reliable send — resort energy, not a Sosúa disco crawl.",
     localized: {

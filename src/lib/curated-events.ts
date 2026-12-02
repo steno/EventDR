@@ -1741,6 +1741,23 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "rancho-catalina-puerto-plata",
     sourceUrl: "https://www.instagram.com/rancholacatalina/",
   },
+  "ivano-rancho-catalina-2026-12-06": {
+    isFree: true,
+    phone: "+18097813737",
+    venueSlug: "rancho-catalina-puerto-plata",
+    sourceUrl: "https://www.instagram.com/rancholacatalina/",
+  },
+  "beach-club-allison-sade-2026-12-03": {
+    callForPricing: true,
+    phone: "+18494728330",
+    venueSlug: "the-beach-club-sea-horse",
+    sourceUrl: "https://www.instagram.com/thebeachclubshr/",
+  },
+  "sapphic-poetry-night-crea-2026-12-19": {
+    admissionPrice: "RD$200 RSVP · RD$300 door",
+    venueSlug: "estudio-crea-cabarete",
+    sourceUrl: "https://www.instagram.com/estudiocrea.online/",
+  },
   "natalija-tumpej-aura-2026-11-26": {
     callForPricing: true,
     phone: "+18297870140",

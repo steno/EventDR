@@ -277,6 +277,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Resort résidentiel et club de tennis sur la Route 5 entre Cabarete et Sosúa, accueillant marchés locaux et rassemblements communautaires. Tennis Club tél. (809) 571-2902 · WhatsApp (809) 943-2940. Marché du samedi et Holiday Market WhatsApp (809) 467-8766.",
     },
   },
+  "the-beach-club-sea-horse": {
+    name: {
+      es: "The Beach Club at Sea Horse Ranch",
+      fr: "The Beach Club at Sea Horse Ranch",
+    },
+    description: {
+      es: "Restaurante gourmet frente al océano dentro de Sea Horse Ranch en la Carretera Principal Sosúa–Cabarete (Ruta 5) — terraza en el acantilado con vistas al Atlántico, platos de temporada mediterráneo–caribeños, ensaladas, pasta, mariscos a la parrilla, pizza y cócteles. Abierto al público para almuerzo y cena; niños bienvenidos. Horario típico lun–mar y jue–dom 12:00–10:00 PM (a menudo cerrado los miércoles en temporada baja/verano — confirma). Reservas recomendadas +1 849-472-8330 · restaurante +1 809-571-4995 · Instagram @thebeachclubshr · sea-horse-ranch.com.",
+      fr: "Restaurant gastronomique face à l’océan dans Sea Horse Ranch sur la Carretera Principal Sosúa–Cabarete (Route 5) — terrasse sur falaise avec vue Atlantique, carte de saison méditerranéenne–caraïbe, salades, pâtes, fruits de mer grillés, pizza et cocktails. Ouvert au public pour le déjeuner et le dîner ; enfants bienvenus. Horaires typiques lun–mar et jeu–dim 12 h–22 h (souvent fermé le mercredi en basse saison / été — confirmez). Réservations recommandées +1 849-472-8330 · restaurant +1 809-571-4995 · Instagram @thebeachclubshr · sea-horse-ranch.com.",
+    },
+  },
   "senor-rock-playa-dorada": {
     description: {
       es: "Bar y grill en Playa Dorada Plaza con bandas en vivo cada noche — rock, covers de pop y clásicos caribeños con cena y tragos.",

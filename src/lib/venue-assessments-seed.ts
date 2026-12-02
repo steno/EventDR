@@ -508,6 +508,18 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "the-beach-club-sea-horse",
+    verdictKey: "reliable_visitor_pick",
+    crowdFit: ["visitor", "family", "mixed"],
+    axes: { recommend: 4.4, atmosphere: 4.6, value: 3.9, practical: 4.0 },
+    themes: [
+      { key: "ocean_views", sentiment: "positive", audience: "visitor" },
+      { key: "sunset_views", sentiment: "positive", audience: "visitor" },
+      { key: "family_friendly", sentiment: "positive", audience: "family" },
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+    ],
+  }),
+  editorial({
     venueSlug: "senor-rock-playa-dorada",
     verdictKey: "strong_visitor_nightlife",
     crowdFit: ["visitor", "nightlife", "mixed"],

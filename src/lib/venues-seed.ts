@@ -480,6 +480,25 @@ export const SEED_VENUES: Venue[] = [
     phone: "+18095712902",
   },
   {
+    slug: "the-beach-club-sea-horse",
+    name: "The Beach Club at Sea Horse Ranch",
+    city: "Sosúa",
+    description:
+      "Oceanfront gourmet restaurant inside Sea Horse Ranch on Carretera Principal Sosúa–Cabarete (Route 5) — cliffside terrace dining with Atlantic views, seasonal Mediterranean–Caribbean plates, salads, pasta, grilled seafood, pizza, and cocktails. Open to the public for lunch and dinner; kids welcome. Typical hours Mon–Tue & Thu–Sun 12:00–10:00 PM (often closed Wednesdays in low/summer season — confirm). Reservations recommended +1 849-472-8330 · restaurant +1 809-571-4995 · Instagram @thebeachclubshr · sea-horse-ranch.com.",
+    // Google / Places pin for The Beach Club restaurant (ocean terrace), not the Tennis Club lawn.
+    lat: 19.783353,
+    lng: -70.493088,
+    emoji: "🍽️",
+    instagram: "thebeachclubshr",
+    website:
+      "https://sea-horse-ranch.com/amenities/the-beach-club-at-sea-horse-ranch/",
+    phone: "+18494728330",
+    facebookPlaceId: "193332067374691",
+    googleRating: 4.5,
+    googleReviewCount: 332,
+    googleRatingFetchedAt: "2026-12-01T12:00:00.000Z",
+  },
+  {
     slug: "senor-rock-playa-dorada",
     name: "Señor Rock Bar & Grill",
     city: "Playa Dorada",
@@ -3276,6 +3295,12 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
     // Local/expat name for Sea Horse Ranch Tennis Club (pickleball / courts).
     pattern: /cabarete\s*sports?\s*club/i,
     slug: "sea-horse-ranch",
+  },
+  {
+    // Oceanfront restaurant — distinct from Aura / Over / La Lola beach clubs.
+    pattern:
+      /the\s*beach\s*club(\s*(at\s*)?sea\s*horse(\s*ranch)?)?|beach\s*club\s*(at\s*)?sea\s*horse|thebeachclubshr/i,
+    slug: "the-beach-club-sea-horse",
   },
   {
     pattern: /terramar\s*pickleball|sv\s*terramar/i,

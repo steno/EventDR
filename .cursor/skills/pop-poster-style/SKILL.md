@@ -35,7 +35,7 @@ They say it in a new chat, with the flyer attached.
 
 The hue comes from the overall tone of the uploaded poster. A sunset-gold flyer gets a gold or amber field. A cool flyer gets a cool field. Do not default to the template pink or violet when the flyer is a different tone. The template only sets the layout and the intensity — not a license to keep a photographic sky like the soft studio washes in `template.jpg` if those read as photo plates; prefer flatter solid or a clean two-stop gradient at the same intensity.
 
-Same intensity means a saturated, mid-to-high lightness field, the strength of the template pink and violet or of the saturated bands in the POP logo. Do not use the muted slate behind the logo, a pastel, or black. Leave off the flyer's holiday clipart, calendar/clock/pin icons, and decorative script marks. Keep its color tone.
+Same intensity means a saturated, mid-to-high lightness field, the strength of the template pink and violet or of the saturated bands in the POP logo. Do not use the muted slate behind the logo, a pastel, or black. Leave off calendar/clock/pin icons and decorative script marks. Keep its color tone. Theme props from the flyer (Christmas gifts, ornaments, etc.) belong on the field as cutouts — see **Props / vibe objects** below — not as a photographic holiday backdrop.
 
 ### Palette diversity (required)
 
@@ -63,7 +63,9 @@ Read the flyer.
 
 **People / photos — keep them all as cutouts.** Every billed person or group cutout on the flyer should appear in the comp, restyled as gel-lit editorial photos (cool rim + warm key, high contrast) isolated on the solid/gradient field. Preserve group identity (who stands with whom). Do **not** collapse a multi-artist flyer into a single portrait. Only drop a face if it is unreadable or tiny background filler, not a billed act. Do **not** paste rectangular photo plates, vignettes, or mini scene cards (beach + sky still attached) onto the field — mask to the people/props only.
 
-**Logos — keep decent ones.** Carry over clear brand marks from the flyer: act/label logos (e.g. Fineta Records), billed group wordmarks, venue marks, ticket-platform marks, and any large tourism/destination logos that already read cleanly. Redraw them sharp and legible on the field — do not invent new brands. Skip tiny unreadable footer seal piles, QR codes, and decorative clipart suns/waves unless the user asks. If unsure whether a mark is “decent,” keep it when it is large and sharp on the source; drop it when it is a muddy footer strip.
+**Props / vibe objects — keep by default.** If the flyer’s theme rides on objects (Christmas gifts, gold baubles, evergreen sprigs, instruments, bottles, sports gear, etc.), carry a **sparse** set of those as cutouts on the field so the event still reads. Default for Christmas / Navidad / bazar navideño flyers: a few ornaments or evergreen accents near the top **and** a small gift cluster at the bottom — not a full holiday-card canopy or gift wall. People + giant type stay the hero; props frame them. Do not invent props the flyer never showed. Drop only pure UI chrome (calendar/clock/pin icons) and muddy filler doodles. If they ask for more/less vibe after the first comp, tweak density — do not ship a people-only flat field when the source was clearly themed.
+
+**Logos — keep decent ones.** Carry over clear brand marks from the flyer: act/label logos (e.g. Fineta Records), billed group wordmarks, venue marks, ticket-platform marks, and any large tourism/destination logos that already read cleanly. Redraw them sharp and legible on the field — do not invent new brands. Skip tiny unreadable footer seal piles, QR codes, and generic decorative suns/waves unless they ask or those marks are the theme. If unsure whether a mark is “decent,” keep it when it is large and sharp on the source; drop it when it is a muddy footer strip.
 
 The giant type is the event name only — either across the figures or behind them when that stack fits and stays legible. Small type is the venue, the date, the lineup, and cover status (for example NO COVER / ENTRADA GRATIS).
 
@@ -71,7 +73,7 @@ Leave off the phone and the street address unless they ask.
 
 Do not copy the faces in `template.jpg`. Portraits come from this flyer.
 
-The original flyer stays the source of truth. Generated small type is easy to get wrong. Read the comp before showing it. If a name, logo, or the date is wrong — or billed people/logos from the flyer are missing — regenerate.
+The original flyer stays the source of truth. Generated small type is easy to get wrong. Read the comp before showing it. If a name, logo, or the date is wrong — or billed people, theme props, or logos from the flyer are missing — regenerate.
 
 ## Two comps
 
@@ -80,8 +82,8 @@ Portrait, 3:4. Pass `template.jpg` and the uploaded flyer as references.
 1. Field in an allowed hue. Event name in huge condensed type straight across the figures, as on the left of the template.
 2. Same or a second allowed hue. Event name in huge type behind the figures, as on the right of the template — only when the type stays readable and the people still land. Full bleed, square corners.
 
-For **one poster**, ship only #1 (across) unless behind clearly fits better. Still include **all** billed people and decent logos in that single comp.
+For **one poster**, ship only #1 (across) unless behind clearly fits better. Still include **all** billed people, theme props, and decent logos in that single comp.
 
 ## After
 
-Tell them the absolute path and open the file. Chat preview is not enough. Stop for their review. Ask only if they want a tweak (logo set, second person emphasis, sponsor line) — do not offer a second full comp unless they ask.
+Tell them the absolute path and open the file. Chat preview is not enough. Stop for their review. Ask only if they want a tweak (prop density / Christmas vibe, logo set, second person emphasis, sponsor line) — do not offer a second full comp unless they ask.

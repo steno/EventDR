@@ -3,9 +3,7 @@ import { describe, it } from "node:test";
 import {
   attachEventImage,
   getEventImageUrl,
-  preferVenueImageForFoodDrinksCategory,
 } from "./event-images";
-import { getVenueImageUrl } from "./venue-images";
 
 describe("attachEventImage", () => {
   it("aliases ingest-deep-caves-tour to the curated El Choco cave photo", () => {
@@ -68,38 +66,5 @@ describe("attachEventImage", () => {
       attachEventImage({ id }, "es").imageUrl,
       getEventImageUrl(id, "es"),
     );
-  });
-});
-
-describe("preferVenueImageForFoodDrinksCategory", () => {
-  it("swaps a curated flyer for the venue place shot when one exists", () => {
-    const venueImage = getVenueImageUrl("parada-tipica-el-choco");
-    assert.ok(venueImage?.startsWith("/venues/"));
-
-    const swapped = preferVenueImageForFoodDrinksCategory({
-      id: "parada-el-choco-food-night-fixture",
-      venueSlug: "parada-tipica-el-choco",
-      imageUrl: "/events/parada-el-choco-food-night-fixture.jpg",
-    });
-    assert.equal(swapped.imageUrl, venueImage);
-  });
-
-  it("keeps the flyer when the venue has no place shot", () => {
-    const flyer = "/events/some-flyer.jpg";
-    const kept = preferVenueImageForFoodDrinksCategory({
-      id: "orphan-food-night",
-      venueSlug: "venue-with-no-mapped-photo-zzzz",
-      imageUrl: flyer,
-    });
-    assert.equal(kept.imageUrl, flyer);
-  });
-
-  it("keeps the flyer when there is no venueSlug", () => {
-    const flyer = "/events/some-flyer.jpg";
-    const kept = preferVenueImageForFoodDrinksCategory({
-      id: "no-venue-food-night",
-      imageUrl: flyer,
-    });
-    assert.equal(kept.imageUrl, flyer);
   });
 });

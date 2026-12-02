@@ -162,6 +162,7 @@ const FILE_TO_EVENT_ID = {
     "todos-somos-luperon-montecristi-2026-11-14",
   "petit-francois-sunday-brunch.jpg": "petit-francois-sunday-brunch",
   "cremo-karaoke-tuesday.jpg": "cremo-karaoke-tuesday",
+  "cremo-karaoke-tuesday-v2.jpg": "cremo-karaoke-tuesday",
   "cremo-salsa-friday.jpg": "cremo-salsa-friday",
   "docean-bar-halloween-poeta-callejero-2026-10-31.jpg":
     "docean-bar-halloween-poeta-callejero-2026-10-31",
@@ -275,6 +276,7 @@ const FILE_TO_EVENT_ID = {
     "la-quinta-rosa-call-you-later-2026-11-21",
   "luxury-club-lunes-de-body.jpg": "luxury-club-lunes-de-body",
   "luxury-club-smoked-tuesday.jpg": "luxury-club-smoked-tuesday",
+  "luxury-club-smoked-tuesday-v2.jpg": "luxury-club-smoked-tuesday",
   "luxury-club-jueves-de-piranas.jpg": "luxury-club-jueves-de-piranas",
   "luxury-club-glam-saturday.jpg": "luxury-club-glam-saturday",
   "luxury-club-millionaire-sunday.jpg": "luxury-club-millionaire-sunday",
@@ -432,6 +434,11 @@ const FILE_TO_EVENT_ID = {
     "euridis-mena-rancho-catalina-2026-11-22",
   "nicole-espinal-rancho-catalina-2026-11-29.jpg":
     "nicole-espinal-rancho-catalina-2026-11-29",
+  "ivano-rancho-catalina-2026-12-06.jpg": "ivano-rancho-catalina-2026-12-06",
+  "beach-club-allison-sade-2026-12-03.jpg":
+    "beach-club-allison-sade-2026-12-03",
+  "sapphic-poetry-night-crea-2026-12-19.jpg":
+    "sapphic-poetry-night-crea-2026-12-19",
   "leos-banana-fiesta-blanca-2026-11-27.jpg":
     "leos-banana-fiesta-blanca-2026-11-27",
   "leos-banana-enrico-music-live-2026-11-26.jpg":
@@ -501,7 +508,11 @@ const FILE_TO_EVENT_ID = {
     "esd-christmas-kids-flea-market-2026-12-05",
   "esd-christmas-kids-flea-market-2026-12-05-v3.jpg":
     "esd-christmas-kids-flea-market-2026-12-05",
+  "esd-christmas-kids-flea-market-2026-12-05-v4.jpg":
+    "esd-christmas-kids-flea-market-2026-12-05",
   "bellas-artes-muestra-didactica-navidad-2026-12-10.jpg":
+    "bellas-artes-muestra-didactica-navidad-2026-12-10",
+  "bellas-artes-muestra-didactica-navidad-2026-12-10-v2.jpg":
     "bellas-artes-muestra-didactica-navidad-2026-12-10",
   "kite-street-son-de-keka-navidad-2026-12-12.jpg":
     "kite-street-son-de-keka-navidad-2026-12-12",
@@ -510,6 +521,8 @@ const FILE_TO_EVENT_ID = {
   "aura-blanco-camilo-taveras-2026-12-19-table-map.jpg":
     "aura-blanco-camilo-taveras-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
+    "green-one-xmas-pajama-brunch-2026-12-19",
+  "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "natura-market-holiday-2026-12-20.jpg": "natura-market-holiday-2026-12-20",
   "natura-market-holiday-2026-12-20-v2.jpg":
@@ -598,6 +611,8 @@ const FILE_TO_EVENT_ID = {
   "bazar-alnier-por-siempre-2026-12-05-v2.jpg":
     "bazar-alnier-por-siempre-2026-12-05",
   "bazar-alnier-por-siempre-2026-12-05-v3.jpg":
+    "bazar-alnier-por-siempre-2026-12-05",
+  "bazar-alnier-por-siempre-2026-12-05-v4.jpg":
     "bazar-alnier-por-siempre-2026-12-05",
   "toscana-nightclub-dj-joel-2026-12-06.jpg":
     "toscana-nightclub-dj-joel-2026-12-06",
@@ -1098,6 +1113,8 @@ const FILE_TO_VENUE_SLUG = {
   "ocean-world-park.jpg": "ocean-world-park",
   // Filename bump — Tennis Club patio (Saturday Market flyer/action stay on the event).
   "sea-horse-ranch-tennis-club.jpg": "sea-horse-ranch-tennis-club",
+  // POP-supplied — The Beach Club ocean terrace (distinct from Tennis Club / market lawn).
+  "the-beach-club-sea-horse-terrace.jpg": "the-beach-club-sea-horse-terrace",
   // Filename bump — night entrance (Cadillac bar stays on the live listing).
   "senor-rock-playa-dorada-entrance.jpg": "senor-rock-playa-dorada-entrance",
   // Filename bump — Kite Beach school patio (official kite jump stays on the event).
@@ -1317,6 +1334,8 @@ const FILE_TO_VENUE_SLUG = {
     "latin-disco-welcome-christmas-2026-12-04",
   "renovacion-navidad-libros-colores-2026-12-05.jpg":
     "renovacion-navidad-libros-colores-2026-12-05",
+  "renovacion-navidad-libros-colores-2026-12-05-v2.jpg":
+    "renovacion-navidad-libros-colores-2026-12-05",
   "la-quinta-rosa-gingerbread-house-2026-12-17.jpg":
     "la-quinta-rosa-gingerbread-house-2026-12-17",
   "don-limon-3-anos-aniversario-2026-12-19.jpg":
@@ -1386,6 +1405,7 @@ const FILE_TO_VENUE_SLUG = {
     "groundzero-gala-night-love-love-2026-11-29",
   "hecho-aqui-cabarete-2026-11-21.jpg": "hecho-aqui-cabarete-2026-11-21",
   "hecho-aqui-cabarete-2026-11-21-v2.jpg": "hecho-aqui-cabarete-2026-11-21",
+  "hecho-aqui-cabarete-2026-11-21-v3.jpg": "hecho-aqui-cabarete-2026-11-21",
   "voyvoy-saturday-session-2026-11-21.jpg":
     "voyvoy-saturday-session-2026-11-21",
   "aura-gatsby-by-the-sea-nye-2026-12-31.jpg":
@@ -1410,6 +1430,8 @@ const FILE_TO_VENUE_SLUG = {
   "voyvoy-saturday-session-2026-11-28.jpg":
     "voyvoy-saturday-session-2026-11-28",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.jpg":
+    "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25",
+  "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg":
     "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25",
   "estudio-crea-cabarete-lounge.jpg": "estudio-crea-cabarete",
   "estudio-crea-cabarete-lounge-v2.jpg": "estudio-crea-cabarete",
