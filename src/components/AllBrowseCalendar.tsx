@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useState, type ReactNode, type Ref } from "react";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import type { FilterTimeRange } from "@/lib/filters";
@@ -53,6 +53,8 @@ interface AllBrowseCalendarProps {
   weeklyHeading: string;
   /** Trailing tiles under Weekly & daily (More, pads, end teaser). */
   weeklyTrailing?: ReactNode;
+  /** Measures CARD_GRID_CLASS tracks so Weekly & daily can fill leftover columns. */
+  weeklyGridRef?: Ref<HTMLDivElement>;
 }
 
 interface BrowseDayColumnProps {
@@ -178,6 +180,7 @@ export function AllBrowseCalendar({
   showEnlarge,
   weeklyHeading,
   weeklyTrailing,
+  weeklyGridRef,
 }: AllBrowseCalendarProps) {
   return (
     <div className="min-w-0 max-w-full">
@@ -215,7 +218,7 @@ export function AllBrowseCalendar({
               </span>
             </h2>
           ) : null}
-          <div className={`mt-2 ${CARD_GRID_CLASS}`}>
+          <div ref={weeklyGridRef} className={`mt-2 ${CARD_GRID_CLASS}`}>
             {recurring.map((event) => (
               <EventCard
                 key={event.id}

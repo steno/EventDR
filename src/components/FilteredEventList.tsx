@@ -468,8 +468,10 @@ export function FilteredEventList({
     Number.isFinite(eventCap) && displayEvents.length > visibleEvents.length;
 
   // Desktop All day-fold: dated cells stay complete; More pages weekly only.
+  // fillCardGridPage bumps the cap so the last weekly row is full before More.
+  const calendarRecurringTotal = allBrowseSections?.recurring.length ?? 0;
   const calendarRecurringCap = Number.isFinite(visibleCount)
-    ? visibleCount
+    ? fillCardGridPage(visibleCount, calendarRecurringTotal, columns)
     : UNBOUNDED;
   const calendarRecurring = allBrowseSections
     ? Number.isFinite(calendarRecurringCap)
@@ -479,7 +481,7 @@ export function FilteredEventList({
   const calendarHasMore =
     Boolean(allBrowseSections) &&
     Number.isFinite(calendarRecurringCap) &&
-    allBrowseSections!.recurring.length > calendarRecurring.length;
+    calendarRecurringTotal > calendarRecurring.length;
 
   /**
    * Truncated grids fill leftover columns with extra events so More events
@@ -764,6 +766,7 @@ export function FilteredEventList({
               onNavigate={setPendingId}
               showEnlarge={!categoryId}
               weeklyHeading={dict.events.weeklyAndDaily}
+              weeklyGridRef={gridRef}
               weeklyTrailing={
                 calendarHasMore ||
                 (showEndTeaser && !calendarHasMore) ||
@@ -806,7 +809,12 @@ export function FilteredEventList({
                         onClick={() =>
                           setVisibleCount((count) => {
                             if (!Number.isFinite(count)) return count;
-                            return count + pageSize;
+                            const shown = fillCardGridPage(
+                              count,
+                              calendarRecurringTotal,
+                              columns,
+                            );
+                            return shown + pageSize;
                           })
                         }
                       />

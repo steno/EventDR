@@ -1202,11 +1202,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "cabarete-boxing-club": {
-    body: "Cabarete ring with Thai plates on the side — kids class Tue/Thu/Sat, Friday open sparring + DJ, and Thursday movie nights on the Khong Kwan menu; confirm cover on @cabareteboxingclub before you go.",
+    body: "Cabarete ring with Thai plates on the side — full Wednesday class stack (fitness through women’s), kids class Tue/Thu/Sat, Friday open sparring + DJ, and Thursday movie nights on the Khong Kwan menu; confirm fees on @cabareteboxingclub before you go.",
     localized: {
-      en: "Cabarete ring with Thai plates on the side — kids class Tue/Thu/Sat, Friday open sparring + DJ, and Thursday movie nights on the Khong Kwan menu; confirm cover on @cabareteboxingclub before you go.",
-      es: "Ring en Cabarete con platos tailandeses al lado — kids class mar/jue/sáb, sparring abierto viernes + DJ, y cine los jueves con menú Khong Kwan; confirma cover en @cabareteboxingclub antes de ir.",
-      fr: "Ring à Cabarete avec assiettes thaï à côté — kids class mar/jeu/sam, open sparring vendredi + DJ, et ciné le jeudi avec menu Khong Kwan ; confirmez le cover sur @cabareteboxingclub avant d’y aller.",
+      en: "Cabarete ring with Thai plates on the side — full Wednesday class stack (fitness through women’s), kids class Tue/Thu/Sat, Friday open sparring + DJ, and Thursday movie nights on the Khong Kwan menu; confirm fees on @cabareteboxingclub before you go.",
+      es: "Ring en Cabarete con platos tailandeses al lado — stack completo de clases los miércoles (fitness hasta mujeres), kids class mar/jue/sáb, sparring abierto viernes + DJ, y cine los jueves con menú Khong Kwan; confirma tarifas en @cabareteboxingclub antes de ir.",
+      fr: "Ring à Cabarete avec assiettes thaï à côté — journée complète de cours le mercredi (fitness jusqu’au women’s), kids class mar/jeu/sam, open sparring vendredi + DJ, et ciné le jeudi avec menu Khong Kwan ; confirmez les tarifs sur @cabareteboxingclub avant d’y aller.",
     },
   },
   "tasty-food-park-puerto-plata": {

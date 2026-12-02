@@ -573,6 +573,48 @@ describe("nightlife does not inherit Food & Drinks from amenities", () => {
     );
   });
 
+  it("strips food-drinks from nightclub bills at a Food Park address", () => {
+    assert.equal(
+      resolveSecondaryCategories({
+        title: "Toscana Nightclub — DJ Joel 80s/90s",
+        description:
+          "DJ night at Toscana Nightclub, Plaza Siblings Food Park segundo nivel",
+        venue: "Toscana Nightclub",
+        category: "parties",
+        categories: ["music", "food-drinks"],
+      }).includes("food-drinks"),
+      false,
+    );
+    for (const id of [
+      "toscana-nightclub-gran-apertura-2026-12-04",
+      "toscana-nightclub-jacob-henriquez-2026-12-05",
+      "toscana-nightclub-dj-joel-2026-12-06",
+    ] as const) {
+      for (const locale of ["en", "es", "fr"] as const) {
+        const event = getFallbackEventById(id, locale);
+        assert.ok(event, `${id} ${locale}`);
+        assert.equal(
+          eventInCategory(withResolvedCategories(event), "food-drinks"),
+          false,
+          `${id} ${locale}`,
+        );
+      }
+    }
+  });
+
+  it("does not treat “not … Nightclub” disambiguation as a nightclub bill", () => {
+    assert.ok(
+      resolveSecondaryCategories({
+        title: "Aura Beach Club AMAREA brunch",
+        description:
+          "Beach brunch with live duo — not Toscana Nightclub’s grand opening downtown",
+        venue: "Aura Beach Club",
+        category: "parties",
+        categories: ["music", "food-drinks"],
+      }).includes("food-drinks"),
+    );
+  });
+
   it("drops Friday karaoke and Tiki DJ from the food hub across locales", () => {
     for (const id of [
       "petit-francois-friday-karaoke",

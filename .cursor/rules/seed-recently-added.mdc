@@ -57,7 +57,8 @@ When only adding events at an **existing** venue, refresh the tip if the new nig
    - disambiguation copy mentions another night’s “Aventura Edition”, or
    - bare words like “canopy” in “kite canopy street”
 5. Exception: nightlife that **is** a tour (e.g. trolley city tour) may list `adventure` explicitly when the copy has an outing signal (tour / boat / hike / etc.).
-6. Inference + resolve in `src/lib/categorize.ts` enforce the soft cap and nightlife→Adventure sanitizer; catalog invariants live in `src/lib/categorize-catalog.test.ts`. Do not weaken those blocks without updating the tests.
+6. **Food & Drinks** = food-led bills only (brunch, tasting, food fest/market, restaurant series, day-pass dining). **Never** tag `food-drinks` on nightclub / disco / club nights because the address is a Food Park or copy says “pay for food and drinks.” Venue landmark ≠ dining listing. Resolve + `categorize-catalog.test.ts` strip/guard this; do not re-add amenity tags.
+7. Inference + resolve in `src/lib/categorize.ts` enforce the soft cap, nightlife→Adventure sanitizer, and nightclub↛Food & Drinks guard; catalog invariants live in `src/lib/categorize-catalog.test.ts`. Do not weaken those blocks without updating the tests.
 
 ## 6. Age hint (when known)
 

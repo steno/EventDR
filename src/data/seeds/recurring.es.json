@@ -366,8 +366,7 @@
     "lng": -70.6909467,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -1039,9 +1038,6 @@
     "venueSlug": "el-carey-puerto-plata",
     "address": "Calle Reina Isabel, Costambar",
     "category": "performances",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "recurrence": "weekly",
     "recurrenceDay": 1,
@@ -1060,7 +1056,6 @@
     "address": "Calle Reina Isabel, Costambar",
     "category": "parties",
     "categories": [
-      "food-drinks",
       "music"
     ],
     "format": "physical",
@@ -1605,9 +1600,6 @@
     "venueSlug": "parada-tipica-el-choco",
     "address": "Carretera principal Sosúa–Cabarete (vis-à-vis Ocean Village / Plaza Buen Gusto)",
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "recurrence": "weekly",
     "recurrenceDay": 2,
@@ -1631,7 +1623,6 @@
     "lng": -70.677453,
     "category": "music",
     "categories": [
-      "food-drinks",
       "parties"
     ],
     "format": "physical",
@@ -1982,9 +1973,6 @@
     "venueSlug": "waterfront-playa-alicia",
     "address": "Calle Dr. Rosen, esq. Calle Sin Salida, El Batey",
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "recurrence": "weekly",
     "recurrenceDay": 5,
@@ -2133,9 +2121,6 @@
     "lat": 19.762737,
     "lng": -70.516376,
     "category": "sports",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "recurrence": "weekly",
     "recurrenceDay": 4,
@@ -2204,9 +2189,6 @@
     "lat": 19.762737,
     "lng": -70.516376,
     "category": "sports",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "recurrence": "weekly",
     "recurrenceDay": 0,
@@ -2297,8 +2279,7 @@
     "address": "Calle Reina Isabel, Costambar",
     "category": "music",
     "categories": [
-      "dance",
-      "food-drinks"
+      "dance"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -2346,8 +2327,7 @@
     "lng": -70.5162309,
     "category": "performances",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -2373,7 +2353,6 @@
     "lng": -70.4056606,
     "category": "parties",
     "categories": [
-      "food-drinks",
       "music"
     ],
     "format": "physical",
@@ -2475,8 +2454,7 @@
     "lng": -70.6909467,
     "category": "parties",
     "categories": [
-      "adventure",
-      "food-drinks"
+      "adventure"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -2502,8 +2480,7 @@
     "lng": -70.5081792,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -2644,8 +2621,7 @@
     "lng": -70.673639,
     "category": "performances",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -2669,8 +2645,7 @@
     "lng": -70.732062,
     "category": "performances",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -2865,8 +2840,7 @@
     "lng": -70.69395,
     "category": "performances",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -2892,8 +2866,7 @@
     "lng": -70.4167516,
     "category": "performances",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -2975,7 +2948,6 @@
     "lng": -70.413956,
     "category": "sports",
     "categories": [
-      "food-drinks",
       "parties"
     ],
     "format": "physical",
@@ -3062,8 +3034,7 @@
     "lng": -70.659702,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -3092,8 +3063,7 @@
     "lng": -70.659702,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -3184,8 +3154,7 @@
     "lng": -70.659702,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -3306,8 +3275,7 @@
     "lng": -70.693601,
     "category": "performances",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -3334,8 +3302,7 @@
     "lng": -70.695012,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -3364,8 +3331,7 @@
     "lng": -70.4167516,
     "category": "music",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -3393,9 +3359,6 @@
     "lat": 19.791224,
     "lng": -70.680629,
     "category": "sports",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "recurrence": "weekly",
     "recurrenceDays": [
@@ -3427,8 +3390,7 @@
     "lng": -70.6597699,
     "category": "music",
     "categories": [
-      "parties",
-      "food-drinks"
+      "parties"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -3637,8 +3599,7 @@
     "lng": -70.678834,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -3779,5 +3740,38 @@
       "Totalmente gratis"
     ],
     "imageEmoji": "🥊"
+  },
+  {
+    "id": "cabarete-boxing-club-wednesday",
+    "date": "2026-01-01",
+    "location": "Cabarete",
+    "venue": "Cabarete Boxing Club",
+    "venueSlug": "cabarete-boxing-club",
+    "address": "Cabarete, Puerto Plata",
+    "lat": 19.7494875,
+    "lng": -70.413956,
+    "category": "sports",
+    "categories": [
+      "health-wellness"
+    ],
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 3,
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/cabareteboxingclub/",
+    "instagram": "cabareteboxingclub",
+    "imageEmoji": "🥊",
+    "title": "Cabarete Boxing Club — Clases de miércoles",
+    "time": "6:00 AM – 6:30 PM+",
+    "description": "Cada miércoles en Cabarete Boxing Club — Boxing Fitness 6:00 AM; Semi-Privada con boxeadores profesionales locales 2:30 PM; Clase Comunitaria gratis para niños locales menores de 18 a las 4:00 PM; Todos los Niveles 5:30 PM; Clase de Mujeres 6:30 PM. Confirma tarifas sueltas y dirección por Instagram @cabareteboxingclub. Día de gym a mitad de semana en Cabarete — no es el Open Sparring del viernes, ni el bloque Kids Class de mar/jue/sáb.",
+    "lineup": [
+      "6:00 AM — Boxing Fitness",
+      "2:30 PM — Semi-Privada (pros locales)",
+      "4:00 PM — Clase Comunitaria (niños locales <18 · gratis)",
+      "5:30 PM — Todos los Niveles",
+      "6:30 PM — Clase de Mujeres"
+    ]
   }
 ]

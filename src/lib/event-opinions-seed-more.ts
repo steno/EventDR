@@ -45,8 +45,8 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     ratingCite: "Google 4.4",
     googleRating: 4.4,
     researchNotes:
-      "Editor flyer Nov 2026 v2: LATIN THURSDAY'S WHITE & TROPICAL EDITION; cada jueves desde 9 PM; LAX Ojo Club; Ninafrika Dance Team; dress code white & tropical optional.",
-    updatedAt: "2026-11-14T00:15:00.000Z",
+      "Editor flyer Dec 2026 v3 editorial restyle: LATIN THURSDAY'S WHITE & TROPICAL EDITION; cada jueves desde 9 PM; LAX Ojo Club; Ninafrika Dance Team; dress code white & tropical optional.",
+    updatedAt: "2026-12-02T12:00:00.000Z",
   },
   {
     eventId: "ojo-weekend-dj-parties",
@@ -11374,5 +11374,77 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer + IG caption — Sat 12/19 5:30 PM; Estudio Crea Cabarete; $200 RSVP / $300 door; poemas, acoustic jam, open mic, kombucha, closing DJ Nattmusic (@_nattmusic); collaborators @hija.de.atabey & @cians.apothecary. photoTags _nattmusic. No age on art.",
     updatedAt: "2026-12-01T14:00:00.000Z",
+  },
+  {
+    eventId: "serie-121-viernes-dj-franky-2026-12-04",
+    body: "Villa Isabela liquor-store Friday with DJ Franky and RD$100/150 bottle promos — west-of-city local night, not Latin Disco’s Welcome Christmas downtown the same Friday; pin @serie121liquorstore before you Uber from the coast.",
+    localized: {
+      es: "Viernes de licorería en Villa Isabela con DJ Franky y promos de botella RD$100/150 — noche local al oeste de la ciudad, no el Welcome Christmas de Latin Disco en el centro el mismo viernes; clava @serie121liquorstore antes del Uber desde la costa.",
+      fr: "Vendredi liquor store à Villa Isabela avec DJ Franky et promos bouteilles RD$100/150 — soirée locale à l’ouest de la ville, pas le Welcome Christmas du Latin Disco en centre-ville le même vendredi ; épinglez @serie121liquorstore avant l’Uber depuis la côte.",
+    },
+    priceFeel: "budget",
+    priceNote: "Pequeña RD$100 · Mediana RD$150 while supplies last · @serie121liquorstore",
+    priceNoteLocalized: {
+      es: "Pequeña RD$100 · Mediana RD$150 hasta agotar · @serie121liquorstore",
+      fr: "Pequeña RD$100 · Mediana RD$150 jusqu’à épuisement · @serie121liquorstore",
+    },
+    attribution: "POP research · Serie 121 Viernes DJ Franky flyer + editorial poster",
+    researchNotes:
+      "Editor flyer restyle — Vie 4 Dic 2026; Viernes de Serie 121; DJ Franky; Villa Isabela; pequeña 100 / mediana 150. Distinct from serie-121-viernes-descontrol-2026-11-27. Same Fri as latin-disco-welcome-christmas-2026-12-04.",
+    updatedAt: "2026-12-02T15:00:00.000Z",
+  },
+  {
+    eventId: "serie-121-exoticos-dj-demente-2026-12-05",
+    body: "Villa Isabela liquor-store Saturday branded Exóticos with DJ Demente and the same RD$100/150 bottle promos as Friday’s Franky night — west-of-city local bill; pin @serie121liquorstore before you Uber from the coast.",
+    localized: {
+      es: "Sábado de licorería en Villa Isabela bajo Exóticos con DJ Demente y las mismas promos de botella RD$100/150 que el viernes con Franky — noche local al oeste de la ciudad; clava @serie121liquorstore antes del Uber desde la costa.",
+      fr: "Samedi liquor store à Villa Isabela sous Exóticos avec DJ Demente et les mêmes promos bouteilles RD$100/150 que le vendredi avec Franky — soirée locale à l’ouest ; épinglez @serie121liquorstore avant l’Uber depuis la côte.",
+    },
+    priceFeel: "budget",
+    priceNote: "Pequeña RD$100 · Mediana RD$150 while supplies last · @serie121liquorstore",
+    priceNoteLocalized: {
+      es: "Pequeña RD$100 · Mediana RD$150 hasta agotar · @serie121liquorstore",
+      fr: "Pequeña RD$100 · Mediana RD$150 jusqu’à épuisement · @serie121liquorstore",
+    },
+    attribution: "POP research · Serie 121 Exóticos DJ Demente flyer + editorial poster",
+    researchNotes:
+      "Editor flyer restyle — Sáb 5 Dic 2026; EXÓTICOS; DJ Demente; Villa Isabela; pequeña 100 / mediana 150. Distinct from serie-121-sabado-exclusivo-dj-mago-2026-11-28. No explicit age on flyer — omit ageHint.",
+    updatedAt: "2026-12-02T16:00:00.000Z",
+  },
+  {
+    eventId: "grand-prix-banda-sin-limite-2026-12-04",
+    body: "La Javilla Friday típico with Banda Sin Límite at Grand Prix by Bomba — same Manolo Tavares pin as Saturday Bailable, not Serie 121’s Villa Isabela Franky night or Latin Disco’s Welcome Christmas downtown the same Friday; confirm cover on @grandprixrd.",
+    localized: {
+      es: "Típico de viernes en La Javilla con Banda Sin Límite en Grand Prix junto a Bomba — el mismo pin Manolo Tavares que el Sábado Bailable, no el Franky de Serie 121 en Villa Isabela ni el Welcome Christmas de Latin Disco en el centro el mismo viernes; confirma cover en @grandprixrd.",
+      fr: "Típico du vendredi à La Javilla avec Banda Sin Límite au Grand Prix près de Bomba — même pin Manolo Tavares que le Sábado Bailable, pas le Franky de Serie 121 à Villa Isabela ni le Welcome Christmas du Latin Disco en centre-ville le même vendredi ; confirmez le cover sur @grandprixrd.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover / doors TBA — @grandprixrd",
+    priceNoteLocalized: {
+      es: "Cover / puertas por confirmar — @grandprixrd",
+      fr: "Cover / portes à confirmer — @grandprixrd",
+    },
+    attribution: "POP research · Grand Prix Banda Sin Límite flyer",
+    researchNotes:
+      "Editor flyer — Vie 4 Dic 2026; BANDA SIN LÍMITE; Grand Prix Smart Shop La Javilla; Santa hat on logo only — not christmas primary. Same Fri as serie-121-viernes-dj-franky + latin-disco-welcome-christmas.",
+    updatedAt: "2026-12-02T17:00:00.000Z",
+  },
+  {
+    eventId: "cabarete-boxing-club-wednesday",
+    body: "Wednesday stack at Cabarete Boxing Club — 6 AM fitness through 6:30 PM women’s, with a free 4 PM community class for local kids under 18; midweek gym day, not Friday open sparring or the Tue/Thu/Sat kids block — confirm drop-in fees on @cabareteboxingclub.",
+    localized: {
+      es: "Stack de miércoles en Cabarete Boxing Club — fitness a las 6 AM hasta clase de mujeres a las 6:30 PM, con clase comunitaria gratis a las 4 PM para niños locales menores de 18; día de gym a mitad de semana, no el sparring del viernes ni el bloque kids de mar/jue/sáb — confirma tarifas en @cabareteboxingclub.",
+      fr: "Journée mercredi au Cabarete Boxing Club — fitness à 6 h jusqu’au women’s à 18 h 30, avec community class gratuite à 16 h pour enfants locaux de moins de 18 ans ; jour gym en milieu de semaine, pas l’open sparring du vendredi ni le bloc kids mar/jeu/sam — confirmez les tarifs sur @cabareteboxingclub.",
+    },
+    priceFeel: "varies",
+    priceNote: "Community kids class free · other drop-ins TBA — @cabareteboxingclub",
+    priceNoteLocalized: {
+      es: "Clase comunitaria kids gratis · otras tarifas por confirmar — @cabareteboxingclub",
+      fr: "Community kids gratuite · autres drop-ins à confirmer — @cabareteboxingclub",
+    },
+    attribution: "POP research · Cabarete Boxing Club Wednesday schedule flyer",
+    researchNotes:
+      "Editor flyer — WEDNESDAY/MIÉRCOLES schedule; 6AM Boxing Fitness; 2:30 Semi-Private with local PRO; 4PM Community Class free local kids under 18; 5:30 All Levels; 6:30 Women’s. recurrenceDay 3. Venue tip refreshed.",
+    updatedAt: "2026-12-02T14:00:00.000Z",
   },
 ];

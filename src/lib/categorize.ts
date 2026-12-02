@@ -613,9 +613,38 @@ export function isScreeningOrWatchParty(text: string): boolean {
   );
 }
 
+/** Title/venue identity terms — not description disambiguation (“not Toscana Nightclub”). */
+const NIGHTCLUB_IDENTITY_TERMS = [
+  "night club",
+  "nightclub",
+  "discoteca",
+  "disco club",
+  "disco bar",
+  "club nocturno",
+  "disco",
+] as const;
+
+/**
+ * Club / disco bills — a Food Park address is the building, not a dining listing.
+ * Uses title + venue only so “not … Nightclub” disambiguation copy cannot match.
+ */
+export function isNightclubBill(parts: {
+  title: string;
+  venue?: string;
+}): boolean {
+  const lower = `${parts.title} ${parts.venue ?? ""}`.toLowerCase();
+  return NIGHTCLUB_IDENTITY_TERMS.some((term) =>
+    textIncludesKeyword(lower, term),
+  );
+}
+
 /** True when nightlife/sports copy is food-led enough to keep a Food & Drinks tag. */
-export function hasNightlifeDiningKeepSignal(text: string): boolean {
+export function hasNightlifeDiningKeepSignal(
+  text: string,
+  identity?: { title: string; venue?: string },
+): boolean {
   if (isScreeningOrWatchParty(text)) return false;
+  if (identity && isNightclubBill(identity)) return false;
   return scoreCategory(text, NIGHTLIFE_DINING_KEEP_KEYWORDS) >= 2;
 }
 
@@ -726,10 +755,12 @@ export function inferSecondaryCategories(
 export function resolveSecondaryCategories(event: {
   title: string;
   description: string;
+  venue?: string;
   category: EventCategory;
   categories?: EventCategory[];
 }): EventCategory[] {
   const text = `${event.title} ${event.description}`;
+  const identity = { title: event.title, venue: event.venue };
   let explicit = [
     ...new Set(
       event.categories?.filter((category) => category !== event.category) ?? [],
@@ -746,9 +777,10 @@ export function resolveSecondaryCategories(event: {
 
   const stripFoodAmenity =
     explicit.includes("food-drinks") &&
-    !hasNightlifeDiningKeepSignal(text) &&
+    !hasNightlifeDiningKeepSignal(text, identity) &&
     (NIGHTLIFE_PRIMARIES.has(event.category) ||
       event.category === "sports" ||
+      isNightclubBill(identity) ||
       // Culture/festival screenings that only mention stall food
       isScreeningOrWatchParty(text));
   if (stripFoodAmenity) {

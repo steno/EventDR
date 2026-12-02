@@ -1335,6 +1335,26 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "serie-121-villa-isabela",
     sourceUrl: "https://www.instagram.com/serie121liquorstore/",
   },
+  "serie-121-viernes-dj-franky-2026-12-04": {
+    callForPricing: true,
+    venueSlug: "serie-121-villa-isabela",
+    sourceUrl: "https://www.instagram.com/serie121liquorstore/",
+  },
+  "serie-121-exoticos-dj-demente-2026-12-05": {
+    callForPricing: true,
+    venueSlug: "serie-121-villa-isabela",
+    sourceUrl: "https://www.instagram.com/serie121liquorstore/",
+  },
+  "grand-prix-banda-sin-limite-2026-12-04": {
+    callForPricing: true,
+    venueSlug: "grand-prix-puerto-plata",
+    sourceUrl: "https://www.instagram.com/grandprixrd/",
+  },
+  "cabarete-boxing-club-wednesday": {
+    callForPricing: true,
+    venueSlug: "cabarete-boxing-club",
+    sourceUrl: "https://www.instagram.com/cabareteboxingclub/",
+  },
   "fortaleza-san-felipe-encendido-luces-azules-2026-11-13": {
     isFree: true,
     venueSlug: "fortaleza-san-felipe",

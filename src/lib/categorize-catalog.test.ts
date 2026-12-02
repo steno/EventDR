@@ -5,6 +5,7 @@ import {
   eventInCategory,
   getEventCategoryList,
   hasAdventureOutingSignal,
+  isNightclubBill,
   MAX_SECONDARY_CATEGORIES,
   resolveSecondaryCategories,
   withResolvedCategories,
@@ -39,6 +40,26 @@ describe("catalog category invariants", () => {
         if (!eventInCategory(event, "adventure")) continue;
         const text = `${event.title} ${event.description}`;
         if (!hasAdventureOutingSignal(text)) {
+          violations.push(`${locale} ${event.id}: ${event.title}`);
+        }
+      }
+    }
+    assert.deepEqual(violations, []);
+  });
+
+  it("does not list nightclub / disco bills under Food & Drinks", () => {
+    const violations: string[] = [];
+    for (const locale of LOCALES) {
+      for (const event of getFallbackEvents(locale)) {
+        if (
+          !isNightclubBill({
+            title: event.title,
+            venue: event.venue,
+          })
+        ) {
+          continue;
+        }
+        if (eventInCategory(event, "food-drinks")) {
           violations.push(`${locale} ${event.id}: ${event.title}`);
         }
       }

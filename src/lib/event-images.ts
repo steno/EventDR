@@ -43,6 +43,14 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "serie-121-viernes-descontrol-2026-11-27-v2.jpg",
   "serie-121-sabado-exclusivo-dj-mago-2026-11-28":
     "serie-121-sabado-exclusivo-dj-mago-2026-11-28.jpg",
+  "serie-121-viernes-dj-franky-2026-12-04":
+    "serie-121-viernes-dj-franky-2026-12-04.jpg",
+  "serie-121-exoticos-dj-demente-2026-12-05":
+    "serie-121-exoticos-dj-demente-2026-12-05.jpg",
+  "grand-prix-banda-sin-limite-2026-12-04":
+    "grand-prix-banda-sin-limite-2026-12-04.jpg",
+  "cabarete-boxing-club-wednesday":
+    "cabarete-boxing-club-wednesday.jpg",
   "grounds-mahjong-101-2026-11-27":
     "grounds-mahjong-101-2026-11-27-v2.jpg",
   "grounds-bazar-navideno-2026-12-05":
@@ -112,7 +120,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "los-guaos-gran-cabalgata-natural-2026-11-15":
     "los-guaos-gran-cabalgata-natural-2026-11-15.jpg",
   "037-bar-karaoke-2026-11-13": "037-bar-karaoke-2026-11-13.jpg",
-  "el-parq-karaoke-kids": "el-parq-karaoke-kids-v2.jpg",
+  "el-parq-karaoke-kids": "el-parq-karaoke-kids-v3.jpg",
   "el-parq-karaoke-kids-2026-11-12": "el-parq-karaoke-kids-2026-11-12.jpg",
   "ocean-world-terrace-graduation-bash-2026-11-20":
     "ocean-world-terrace-graduation-bash-2026-11-20-v2.jpg",
@@ -156,8 +164,9 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "anahid-van-natura-cabana-2026-11-14.jpg",
   "frusty-balusti-natura-cabana-2026-11-21":
     "frusty-balusti-natura-cabana-2026-11-21.jpg",
+  // Filename bump — POP editorial restyle (palms/sky fade into magenta).
   "novus-flow-dance-noche-latina-weekly":
-    "novus-flow-dance-noche-latina-weekly.jpg",
+    "novus-flow-dance-noche-latina-weekly-v2.jpg",
   "natura-sunbar-sunset-sounds-ivan-ramirez-2026-11-05":
     "natura-sunbar-sunset-sounds-ivan-ramirez-2026-11-05.jpg",
   "natura-sunbar-sunset-sounds-aldenkings-2026-11-19":
@@ -165,7 +174,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "chill-grill-paul-naar-2026-11-18":
     "chill-grill-paul-naar-2026-11-18.jpg",
   "christmas-popup-market-calle-sombrillas-2026-12-20":
-    "christmas-popup-market-calle-sombrillas-2026-12-20.jpg",
+    "christmas-popup-market-calle-sombrillas-2026-12-20-v3.jpg",
   "parada-el-choco-los-frescos-aperitivo-2026-11-03":
     "parada-el-choco-los-frescos-aperitivo-2026-11-03-v2.jpg",
   "vinoteca-banda-sin-limite-2026-11-14":
@@ -248,7 +257,9 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "isabela-food-fest-kiry-curu-2026-12-19.jpg",
   "isabela-food-fest-el-nene-amenazzy-2026-12-19":
     "isabela-food-fest-el-nene-amenazzy-2026-12-19.jpg",
-  "el-patio-de-frida-friday-karaoke": "el-patio-de-frida-friday-karaoke.jpg",
+  // Filename bump — POP editorial restyle of Noche de Karaoke flyer.
+  "el-patio-de-frida-friday-karaoke":
+    "el-patio-de-frida-friday-karaoke-v2.jpg",
   "the-last-drink-domingo-de-pasarela":
     "the-last-drink-domingo-de-pasarela.jpg",
   "camara-taller-educacion-financiera-2026-10-27":
@@ -321,7 +332,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "disco-club-halloween-weekend-2026-10-31":
     "disco-club-halloween-weekend-2026-10-31.jpg",
   "aruma-flotando-party-2026-11-08": "aruma-flotando-party-2026-11-08.jpg",
-  "aruma-jueves-karaoke": "aruma-jueves-karaoke.jpg",
+  "aruma-jueves-karaoke": "aruma-jueves-karaoke-v2.jpg",
   "geek-fest-pasarela-cosplay-navidad-2026-12-13":
     "geek-fest-pasarela-cosplay-navidad-2026-12-13.jpg",
   "voramar-bbq-night-jac-2026-11-06": "voramar-bbq-night-jac-2026-11-06.jpg",
@@ -369,8 +380,9 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30.jpg",
   "spotland-fit-fusion-night-volumen-2-2026-11-18":
     "spotland-fit-fusion-night-volumen-2-2026-11-18.jpg",
+  // Filename bump — POP editorial restyle (crimson field, no meta).
   "spotland-fit-fusion-night-volumen-2-2026-12-03":
-    "spotland-fit-fusion-night-volumen-2-2026-12-03.jpg",
+    "spotland-fit-fusion-night-volumen-2-2026-12-03-v2.jpg",
   "aqualia-kids-rave-host-2026-12-19": "aqualia-kids-rave-host-2026-12-19.jpg",
   "salsa-sobre-las-olas-anfiteatro-2026-12-05":
     "salsa-sobre-las-olas-anfiteatro-2026-12-05-v2.jpg",
@@ -425,7 +437,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "drifter-last-sunset-halloween-2026-10-31.jpg",
   "los-primos-noche-de-terror-yosma-2026-10-31":
     "los-primos-noche-de-terror-yosma-2026-10-31.jpg",
-  "vinoteca-miercoles-karaoke": "vinoteca-miercoles-karaoke.jpg",
+  // Filename bump — POP editorial restyle of Miércoles de Karaoke flyer.
+  "vinoteca-miercoles-karaoke": "vinoteca-miercoles-karaoke-v2.jpg",
   "tiki-bar-flowdance-2026-10-30": "tiki-bar-flowdance-2026-10-30.jpg",
   "ambar-lounge-bandoleras-2026-10-30":
     "ambar-lounge-bandoleras-2026-10-30.jpg",
@@ -631,7 +644,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "serenade-mongolian-night-villa-taina-weekly-v3.jpg",
   "serenade-bbq-night-villa-taina-weekly":
     "serenade-bbq-night-villa-taina-weekly.jpg",
-  "luna-lounge-jueves-karaoke-weekly": "luna-lounge-jueves-karaoke-weekly.jpg",
+  "luna-lounge-jueves-karaoke-weekly":
+    "luna-lounge-jueves-karaoke-weekly-v2.jpg",
   "banda-modelo-vinoteca-2026-09-26": "banda-modelo-vinoteca-2026-09-26.jpg",
   "chiche-almonte-vinoteca-2026-10-17": "chiche-almonte-vinoteca-2026-10-17-v2.jpg",
   "aura-cinema-abigail-2026-10-06": "aura-cinema-abigail-2026-10-06.jpg",
@@ -953,8 +967,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "d-classico-merengue-nights": "d-classico-merengue-bar.jpg",
   // Filename bump — POP-supplied yoga-temple class photo (prior still stays as file).
   "natura-cabana-yoga-daily": "natura-cabana-yoga-daily-v2.jpg",
-  // Filename bump — Ninafrika Latin Thursdays White & Tropical flyer.
-  "ojo-latin-night-thursday": "ojo-latin-thursdays-ninafrika-v2.jpg",
+  // Filename bump — POP editorial restyle of Latin Thursdays White & Tropical flyer.
+  "ojo-latin-night-thursday": "ojo-latin-thursdays-ninafrika-v3.jpg",
   "ojo-pal-mambo-tuesday": "ojo-pal-mambo-tuesday-v3.jpg",
   "twenty-disco-kreizy-k-2026-12-05":
     "twenty-disco-kreizy-k-2026-12-05.jpg",
@@ -1922,6 +1936,10 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "team-animal-aguinaldo-5k-2026-11-28-v2.jpg",
   "serie-121-viernes-descontrol-2026-11-27-v2.jpg",
   "serie-121-sabado-exclusivo-dj-mago-2026-11-28.jpg",
+  "serie-121-viernes-dj-franky-2026-12-04.jpg",
+  "serie-121-exoticos-dj-demente-2026-12-05.jpg",
+  "grand-prix-banda-sin-limite-2026-12-04.jpg",
+  "cabarete-boxing-club-wednesday.jpg",
   "grounds-mahjong-101-2026-11-27-v2.jpg",
   "grounds-bazar-navideno-2026-12-05.jpg",
   "aventureros-pop-mujeres-al-volante-2026-11-29-v2.jpg",
@@ -2038,6 +2056,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "037-bar-karaoke-2026-11-13.jpg",
   "el-parq-karaoke-kids-2026-11-12.jpg",
   "el-parq-karaoke-kids-v2.jpg",
+  "el-parq-karaoke-kids-v3.jpg",
   "ocean-world-terrace-graduation-bash-2026-11-20.jpg",
   "ocean-world-terrace-graduation-bash-2026-11-20-v2.jpg",
   "el-liquito-deeway-2026-11-15.jpg",
@@ -2059,10 +2078,13 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "anahid-van-natura-cabana-2026-11-14.jpg",
   "frusty-balusti-natura-cabana-2026-11-21.jpg",
   "novus-flow-dance-noche-latina-weekly.jpg",
+  "novus-flow-dance-noche-latina-weekly-v2.jpg",
   "natura-sunbar-sunset-sounds-ivan-ramirez-2026-11-05.jpg",
   "natura-sunbar-sunset-sounds-aldenkings-2026-11-19.jpg",
   "chill-grill-paul-naar-2026-11-18.jpg",
   "christmas-popup-market-calle-sombrillas-2026-12-20.jpg",
+  "christmas-popup-market-calle-sombrillas-2026-12-20-v2.jpg",
+  "christmas-popup-market-calle-sombrillas-2026-12-20-v3.jpg",
   "parada-el-choco-los-frescos-aperitivo-2026-11-03.jpg",
   "parada-el-choco-los-frescos-aperitivo-2026-11-03-v2.jpg",
   "vinoteca-banda-sin-limite-2026-11-14.jpg",
@@ -2083,6 +2105,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "disco-club-halloween-weekend-2026-10-31.jpg",
   "aruma-flotando-party-2026-11-08.jpg",
   "aruma-jueves-karaoke.jpg",
+  "aruma-jueves-karaoke-v2.jpg",
   "geek-fest-pasarela-cosplay-navidad-2026-12-13.jpg",
   "voramar-bbq-night-jac-2026-11-06.jpg",
   "aleva-color-vibe-la-lola-2026-12-20.jpg",
@@ -2108,6 +2131,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "fortaleza-san-felipe-conversatorio-25-noviembre-2026-11-30.jpg",
   "spotland-fit-fusion-night-volumen-2-2026-11-18.jpg",
   "spotland-fit-fusion-night-volumen-2-2026-12-03.jpg",
+  "spotland-fit-fusion-night-volumen-2-2026-12-03-v2.jpg",
   "aqualia-kids-rave-host-2026-12-19.jpg",
   "aqualia-kids-rave-host-2026-12-19-incluye.jpg",
   "aqualia-kids-rave-host-2026-12-19-info.jpg",
@@ -2174,6 +2198,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "isabela-food-fest-kiry-curu-2026-12-19.jpg",
   "isabela-food-fest-el-nene-amenazzy-2026-12-19.jpg",
   "el-patio-de-frida-friday-karaoke.jpg",
+  "el-patio-de-frida-friday-karaoke-v2.jpg",
   "the-last-drink-domingo-de-pasarela.jpg",
   "camara-taller-educacion-financiera-2026-10-27.jpg",
   "camara-taller-marketing-digital-2026-11-05.jpg",
@@ -2214,6 +2239,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "drifter-last-sunset-halloween-2026-10-31.jpg",
   "los-primos-noche-de-terror-yosma-2026-10-31.jpg",
   "vinoteca-miercoles-karaoke.jpg",
+  "vinoteca-miercoles-karaoke-v2.jpg",
   "voyvoy-dominican-night-flow-dance-weekly.jpg",
   "voyvoy-dominican-night-flow-dance-weekly-v2.jpg",
   "rebeca-duque-aura-2026-10-29.jpg",
@@ -2341,6 +2367,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "hard-rock-rising-final-local-2026-09-23.jpg",
   "ojo-equinoccio-neon-party-2026-09-25.jpg",
   "ojo-latin-thursdays-ninafrika-v2.jpg",
+  "ojo-latin-thursdays-ninafrika-v3.jpg",
   "ojo-pal-mambo-tuesday-v2.jpg",
   "ojo-pal-mambo-tuesday-v3.jpg",
   "twenty-disco-kreizy-k-2026-12-05.jpg",
@@ -2488,6 +2515,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "serenade-mongolian-night-villa-taina-weekly-v3.jpg",
   "serenade-bbq-night-villa-taina-weekly.jpg",
   "luna-lounge-jueves-karaoke-weekly.jpg",
+  "luna-lounge-jueves-karaoke-weekly-v2.jpg",
   "allison-sade-aura-2026-09-17.jpg",
   "francesca-aura-2026-10-01.jpg",
   "aura-disco-dj-melvin-2026-09-19.jpg",

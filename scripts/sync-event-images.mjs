@@ -60,12 +60,18 @@ const FILE_TO_EVENT_ID = {
     "frusty-balusti-natura-cabana-2026-11-21",
   "novus-flow-dance-noche-latina-weekly.jpg":
     "novus-flow-dance-noche-latina-weekly",
+  "novus-flow-dance-noche-latina-weekly-v2.jpg":
+    "novus-flow-dance-noche-latina-weekly",
   "natura-sunbar-sunset-sounds-ivan-ramirez-2026-11-05.jpg":
     "natura-sunbar-sunset-sounds-ivan-ramirez-2026-11-05",
   "natura-sunbar-sunset-sounds-aldenkings-2026-11-19.jpg":
     "natura-sunbar-sunset-sounds-aldenkings-2026-11-19",
   "chill-grill-paul-naar-2026-11-18.jpg": "chill-grill-paul-naar-2026-11-18",
   "christmas-popup-market-calle-sombrillas-2026-12-20.jpg":
+    "christmas-popup-market-calle-sombrillas-2026-12-20",
+  "christmas-popup-market-calle-sombrillas-2026-12-20-v2.jpg":
+    "christmas-popup-market-calle-sombrillas-2026-12-20",
+  "christmas-popup-market-calle-sombrillas-2026-12-20-v3.jpg":
     "christmas-popup-market-calle-sombrillas-2026-12-20",
   "parada-el-choco-los-frescos-aperitivo-2026-11-03.jpg":
     "parada-el-choco-los-frescos-aperitivo-2026-11-03",
@@ -176,6 +182,7 @@ const FILE_TO_EVENT_ID = {
   "isabela-food-fest-kiry-curu-2026-12-19.jpg":
     "isabela-food-fest-kiry-curu-2026-12-19",
   "el-patio-de-frida-friday-karaoke.jpg": "el-patio-de-frida-friday-karaoke",
+  "el-patio-de-frida-friday-karaoke-v2.jpg": "el-patio-de-frida-friday-karaoke",
   "el-patio-de-frida-mural.jpg": "el-patio-de-frida",
   "the-last-drink-domingo-de-pasarela.jpg":
     "the-last-drink-domingo-de-pasarela",
@@ -246,6 +253,7 @@ const FILE_TO_EVENT_ID = {
   "los-primos-noche-de-terror-yosma-2026-10-31.jpg":
     "los-primos-noche-de-terror-yosma-2026-10-31",
   "vinoteca-miercoles-karaoke.jpg": "vinoteca-miercoles-karaoke",
+  "vinoteca-miercoles-karaoke-v2.jpg": "vinoteca-miercoles-karaoke",
   "kite-street-son-cubano-2026-10-25.jpg":
     "kite-street-son-cubano-2026-10-25",
   "jump-fit-rosa-beard-over-club-2026-10-31-v2.jpg":
@@ -416,6 +424,7 @@ const FILE_TO_EVENT_ID = {
     "disco-club-halloween-weekend-2026-10-31",
   "aruma-flotando-party-2026-11-08.jpg": "aruma-flotando-party-2026-11-08",
   "aruma-jueves-karaoke.jpg": "aruma-jueves-karaoke",
+  "aruma-jueves-karaoke-v2.jpg": "aruma-jueves-karaoke",
   "geek-fest-pasarela-cosplay-navidad-2026-12-13.jpg":
     "geek-fest-pasarela-cosplay-navidad-2026-12-13",
   "voramar-bbq-night-jac-2026-11-06.jpg": "voramar-bbq-night-jac-2026-11-06",
@@ -532,6 +541,7 @@ const FILE_TO_EVENT_ID = {
   "037-bar-karaoke-2026-11-13.jpg": "037-bar-karaoke-2026-11-13",
   "el-parq-karaoke-kids-2026-11-12.jpg": "el-parq-karaoke-kids",
   "el-parq-karaoke-kids-v2.jpg": "el-parq-karaoke-kids",
+  "el-parq-karaoke-kids-v3.jpg": "el-parq-karaoke-kids",
 
   "ocean-world-terrace-graduation-bash-2026-11-20.jpg":
     "ocean-world-terrace-graduation-bash-2026-11-20",
@@ -598,6 +608,14 @@ const FILE_TO_EVENT_ID = {
     "serie-121-viernes-descontrol-2026-11-27",
   "serie-121-sabado-exclusivo-dj-mago-2026-11-28.jpg":
     "serie-121-sabado-exclusivo-dj-mago-2026-11-28",
+  "serie-121-viernes-dj-franky-2026-12-04.jpg":
+    "serie-121-viernes-dj-franky-2026-12-04",
+  "serie-121-exoticos-dj-demente-2026-12-05.jpg":
+    "serie-121-exoticos-dj-demente-2026-12-05",
+  "grand-prix-banda-sin-limite-2026-12-04.jpg":
+    "grand-prix-banda-sin-limite-2026-12-04",
+  "cabarete-boxing-club-wednesday.jpg":
+    "cabarete-boxing-club-wednesday",
   "grounds-mahjong-101-2026-11-27.jpg": "grounds-mahjong-101-2026-11-27",
   "grounds-mahjong-101-2026-11-27-v2.jpg": "grounds-mahjong-101-2026-11-27",
   "grounds-bazar-navideno-2026-12-05.jpg":
@@ -948,6 +966,8 @@ const FILE_TO_EVENT_ID = {
   "serenade-bbq-night-villa-taina-weekly.jpg":
     "serenade-bbq-night-villa-taina-weekly",
   "luna-lounge-jueves-karaoke-weekly.jpg": "luna-lounge-jueves-karaoke-weekly",
+  "luna-lounge-jueves-karaoke-weekly-v2.jpg":
+    "luna-lounge-jueves-karaoke-weekly",
   "hard-rock-rising-final-local-2026-09-23.jpg":
     "hard-rock-rising-final-local-2026-09-23",
   "ojo-equinoccio-neon-party-2026-09-25.jpg":
@@ -1316,6 +1336,8 @@ const FILE_TO_VENUE_SLUG = {
     "aqualia-kids-rave-host-2026-12-19",
   "spotland-fit-fusion-night-volumen-2-2026-12-03.jpg":
     "spotland-fit-fusion-night-volumen-2-2026-12-03",
+  "spotland-fit-fusion-night-volumen-2-2026-12-03-v2.jpg":
+    "spotland-fit-fusion-night-volumen-2-2026-12-03",
   "salsa-sobre-las-olas-anfiteatro-2026-12-05.jpg":
     "salsa-sobre-las-olas-anfiteatro-2026-12-05",
   "salsa-sobre-las-olas-anfiteatro-2026-12-05-v2.jpg":
@@ -1481,6 +1503,7 @@ const FILE_TO_VENUE_SLUG = {
   "evolution-papy-crish-2026-11-14-v2.jpg":
     "evolution-papy-crish-2026-11-14",
   "ojo-latin-thursdays-ninafrika-v2.jpg": "ojo-latin-night-thursday",
+  "ojo-latin-thursdays-ninafrika-v3.jpg": "ojo-latin-night-thursday",
   "ojo-pal-mambo-tuesday-v2.jpg": "ojo-pal-mambo-tuesday",
   "ojo-pal-mambo-tuesday-v3.jpg": "ojo-pal-mambo-tuesday",
   "twenty-disco-kreizy-k-2026-12-05.jpg": "twenty-disco-kreizy-k-2026-12-05",

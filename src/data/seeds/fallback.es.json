@@ -114,8 +114,7 @@
     "lng": -70.565,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -1157,8 +1156,7 @@
     "lng": -70.71285,
     "category": "performances",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -1282,8 +1280,7 @@
     "lng": -70.6517978,
     "category": "performances",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "recurrence": "weekly",
@@ -1828,8 +1825,7 @@
     "lng": -70.732062,
     "category": "music",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "format": "physical",
     "trending": true,
@@ -1855,8 +1851,7 @@
     "lng": -70.5365,
     "category": "music",
     "categories": [
-      "festivals",
-      "food-drinks"
+      "festivals"
     ],
     "format": "physical",
     "trending": true,
@@ -1992,8 +1987,7 @@
     "lng": -70.680629,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -2048,8 +2042,7 @@
     "lng": -70.732062,
     "category": "performances",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -2245,8 +2238,7 @@
     "lng": -70.6597699,
     "category": "concert",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -2545,8 +2537,7 @@
     "lng": -70.4621124,
     "category": "music",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -2574,8 +2565,7 @@
     "lng": -70.4621124,
     "category": "concert",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -2683,8 +2673,7 @@
     "lng": -70.669808,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -2742,8 +2731,7 @@
     "lng": -70.669808,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -2773,8 +2761,7 @@
     "lng": -70.677613,
     "category": "music",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "format": "physical",
     "trending": true,
@@ -2800,7 +2787,6 @@
     "lng": -70.7253286,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -2956,7 +2942,6 @@
     "lng": -70.678059,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -3129,8 +3114,7 @@
     "lng": -70.669808,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -3241,7 +3225,6 @@
     "lng": -70.509873,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -3271,8 +3254,7 @@
     "lng": -70.7150884,
     "category": "concert",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -3443,8 +3425,7 @@
     "lng": -70.4621124,
     "category": "music",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -3471,8 +3452,7 @@
     "lng": -70.4621124,
     "category": "music",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -3742,7 +3722,6 @@
     "lng": -70.7253286,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -3934,8 +3913,7 @@
     "lng": -70.732062,
     "category": "music",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "format": "physical",
     "trending": true,
@@ -3961,8 +3939,7 @@
     "lng": -70.732062,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -4314,8 +4291,7 @@
     "lng": -70.677613,
     "category": "music",
     "categories": [
-      "parties",
-      "food-drinks"
+      "parties"
     ],
     "format": "physical",
     "trending": true,
@@ -4454,8 +4430,7 @@
     "lng": -70.4621124,
     "category": "music",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -4509,8 +4484,7 @@
     "lng": -70.4066784,
     "category": "music",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -4565,8 +4539,7 @@
     "lng": -70.4066784,
     "category": "music",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -4648,7 +4621,6 @@
     "lng": -70.4967789,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -4703,8 +4675,7 @@
     "lng": -70.7253286,
     "category": "halloween",
     "categories": [
-      "culture",
-      "food-drinks"
+      "culture"
     ],
     "format": "physical",
     "trending": true,
@@ -4816,8 +4787,7 @@
     "lng": -70.4621124,
     "category": "halloween",
     "categories": [
-      "parties",
-      "food-drinks"
+      "parties"
     ],
     "format": "physical",
     "trending": true,
@@ -4968,8 +4938,7 @@
     "lng": -70.4621124,
     "category": "concert",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -4999,8 +4968,7 @@
     "lng": -70.6597699,
     "category": "concert",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -5078,9 +5046,6 @@
     "lat": 19.7656127,
     "lng": -70.5182562,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -5134,7 +5099,6 @@
     "lng": -70.7253286,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -5630,9 +5594,6 @@
     "lat": 19.7634107,
     "lng": -70.5162309,
     "category": "sports",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -5719,8 +5680,7 @@
     "lng": -70.509873,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -5778,8 +5738,7 @@
     "lng": -70.5096794,
     "category": "halloween",
     "categories": [
-      "culture",
-      "food-drinks"
+      "culture"
     ],
     "format": "physical",
     "trending": true,
@@ -5978,9 +5937,6 @@
     "lat": 19.7371866,
     "lng": -70.7253286,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "isFree": true,
@@ -6035,9 +5991,6 @@
     "lat": 19.7500769,
     "lng": -70.4070417,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -6064,8 +6017,7 @@
     "lng": -70.5162309,
     "category": "music",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "format": "physical",
     "trending": true,
@@ -6151,8 +6103,7 @@
     "lng": -70.4621124,
     "category": "music",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -6397,9 +6348,6 @@
     "lat": 19.7833499,
     "lng": -70.4621124,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -6689,8 +6637,7 @@
     "lng": -70.732062,
     "category": "christmas",
     "categories": [
-      "festivals",
-      "food-drinks"
+      "festivals"
     ],
     "format": "physical",
     "trending": true,
@@ -6856,9 +6803,6 @@
     "lat": 19.762737,
     "lng": -70.516376,
     "category": "sports",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -6885,9 +6829,6 @@
     "lat": 19.762737,
     "lng": -70.516376,
     "category": "sports",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -7063,8 +7004,7 @@
     "lng": -70.4621124,
     "category": "music",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -7173,8 +7113,7 @@
     "lng": -70.4621124,
     "category": "music",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -7202,8 +7141,7 @@
     "lng": -70.732062,
     "category": "music",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "format": "physical",
     "trending": true,
@@ -7258,7 +7196,6 @@
     "lng": -70.7253286,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -7481,9 +7418,6 @@
     "lat": 19.7995463,
     "lng": -70.6909467,
     "category": "sports",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -7508,9 +7442,6 @@
     "lat": 19.7995463,
     "lng": -70.6909467,
     "category": "sports",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -7536,9 +7467,6 @@
     "lat": 19.7995463,
     "lng": -70.6909467,
     "category": "sports",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -7742,7 +7670,6 @@
     "lng": -70.4967789,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -7825,8 +7752,7 @@
     "lng": -70.417453,
     "category": "dance",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -8208,9 +8134,6 @@
     "lat": 19.75942,
     "lng": -70.51672,
     "category": "parties",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -8724,8 +8647,7 @@
     "sourceUrl": "https://naturacabana.com/event/events-sunset-and-sounds-cabarete/",
     "category": "halloween",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -9069,8 +8991,7 @@
     "lng": -70.677453,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -9127,8 +9048,7 @@
     "lng": -70.695012,
     "category": "halloween",
     "categories": [
-      "parties",
-      "food-drinks"
+      "parties"
     ],
     "format": "physical",
     "trending": true,
@@ -9214,9 +9134,6 @@
     "lat": 19.7371866,
     "lng": -70.7253286,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "isFree": true,
@@ -9243,8 +9160,7 @@
     "lng": -70.637766,
     "category": "halloween",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "format": "physical",
     "trending": true,
@@ -9330,9 +9246,6 @@
     "lat": 19.789103,
     "lng": -70.669808,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -9478,9 +9391,6 @@
     "lat": 19.7767518,
     "lng": -70.509873,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -9536,8 +9446,7 @@
     "lng": -70.4621124,
     "category": "sports",
     "categories": [
-      "festivals",
-      "food-drinks"
+      "festivals"
     ],
     "format": "physical",
     "trending": true,
@@ -9621,8 +9530,7 @@
     "lng": -70.695012,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -9651,8 +9559,7 @@
     "lng": -70.6517978,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -9743,9 +9650,6 @@
     "lat": 19.7833499,
     "lng": -70.4621124,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -9773,9 +9677,6 @@
     "phone": "+18492147010",
     "sourceUrl": "https://naturacabana.com/event/events-sunset-and-sounds-cabarete/",
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -9801,8 +9702,7 @@
     "category": "christmas",
     "categories": [
       "festivals",
-      "culture",
-      "food-drinks"
+      "culture"
     ],
     "format": "physical",
     "trending": true,
@@ -9832,7 +9732,6 @@
     "lng": -70.4967789,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -9861,9 +9760,6 @@
     "lat": 19.7768222,
     "lng": -70.6597699,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "isFree": true,
@@ -9884,9 +9780,6 @@
     "lat": 19.7833499,
     "lng": -70.4621124,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -9912,9 +9805,6 @@
     "lat": 19.7833499,
     "lng": -70.4621124,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -9946,7 +9836,6 @@
     "lng": -70.7253286,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -9974,8 +9863,7 @@
     "lng": -70.517299,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -10034,9 +9922,6 @@
     "lat": 19.789103,
     "lng": -70.669808,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -10295,7 +10180,6 @@
     "lng": -70.4893065,
     "category": "christmas",
     "categories": [
-      "food-drinks",
       "culture"
     ],
     "format": "physical",
@@ -10349,8 +10233,7 @@
     "lng": -70.678834,
     "category": "parties",
     "categories": [
-      "sports",
-      "food-drinks"
+      "sports"
     ],
     "format": "physical",
     "trending": true,
@@ -10378,7 +10261,6 @@
     "lng": -70.4967789,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -10485,8 +10367,7 @@
     "lng": -70.669808,
     "category": "music",
     "categories": [
-      "parties",
-      "food-drinks"
+      "parties"
     ],
     "format": "physical",
     "trending": true,
@@ -10813,8 +10694,7 @@
     "location": "Puerto Plata",
     "category": "music",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "format": "physical",
     "trending": true,
@@ -10842,8 +10722,7 @@
     "location": "Puerto Plata",
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -10989,7 +10868,6 @@
     "lng": -70.7253286,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -11017,8 +10895,7 @@
     "lng": -70.669808,
     "category": "music",
     "categories": [
-      "parties",
-      "food-drinks"
+      "parties"
     ],
     "format": "physical",
     "trending": true,
@@ -11108,8 +10985,7 @@
     "lng": -70.417453,
     "category": "dance",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -11342,8 +11218,7 @@
     "lng": -70.6904,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -11372,8 +11247,7 @@
     "phone": "+18295219736",
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -11732,8 +11606,7 @@
     "location": "Puerto Plata",
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -11792,8 +11665,7 @@
     "location": "Cabarete",
     "category": "music",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "format": "physical",
     "trending": true,
@@ -11951,8 +11823,7 @@
     "location": "Puerto Plata",
     "category": "concert",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -12074,7 +11945,6 @@
     "phone": "+18293451097",
     "category": "parties",
     "categories": [
-      "food-drinks",
       "festivals"
     ],
     "format": "physical",
@@ -12138,9 +12008,6 @@
     "phone": "+18492147010",
     "sourceUrl": "https://naturacabana.com/event/events-sunset-and-sounds-cabarete/",
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -12162,9 +12029,6 @@
     "lat": 19.7643646,
     "lng": -70.4890209,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -12193,9 +12057,6 @@
     "lat": 19.762218,
     "lng": -70.517299,
     "category": "music",
-    "categories": [
-      "food-drinks"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -12365,8 +12226,7 @@
     "lng": -70.677453,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -12458,7 +12318,6 @@
     "lng": -70.7253286,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -12579,8 +12438,7 @@
     "phone": "+18297870140",
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -12609,8 +12467,7 @@
     "phone": "+18099825850",
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -12669,8 +12526,7 @@
     "lng": -70.677453,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -12763,7 +12619,6 @@
     "lng": -70.4967789,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -12823,7 +12678,6 @@
     "lng": -70.4621124,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -12913,8 +12767,7 @@
     "lng": -71.056,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -13030,8 +12883,7 @@
     "lng": -70.673503,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -13133,8 +12985,7 @@
     "lng": -70.602516,
     "category": "christmas",
     "categories": [
-      "festivals",
-      "food-drinks"
+      "festivals"
     ],
     "format": "physical",
     "trending": true,
@@ -13228,7 +13079,6 @@
     "lng": -70.7253286,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -13257,8 +13107,7 @@
     "lng": -70.695012,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -13405,9 +13254,6 @@
     "date": "2026-12-04",
     "time": "12:00 PM – 6:00 PM",
     "category": "parties",
-    "categories": [
-      "food-drinks"
-    ],
     "callForPricing": true,
     "sourceUrl": "https://www.instagram.com/oceanworldterrace/",
     "instagram": "oceanworldterrace",
@@ -13589,7 +13435,6 @@
     "time": "4:00 PM – 8:30 PM",
     "category": "christmas",
     "categories": [
-      "food-drinks",
       "culture"
     ],
     "ageHint": "family",
@@ -13746,8 +13591,7 @@
     "lng": -71.056,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -13903,8 +13747,7 @@
     "phone": "+18097813737",
     "category": "christmas",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -14073,8 +13916,7 @@
     "time": "8:00 PM",
     "category": "music",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "isFree": true,
     "lineup": [
@@ -14103,8 +13945,7 @@
     "time": "8:00 PM",
     "category": "music",
     "categories": [
-      "performances",
-      "food-drinks"
+      "performances"
     ],
     "isFree": true,
     "lineup": [
@@ -14469,7 +14310,6 @@
     "lng": -70.6849,
     "category": "christmas",
     "categories": [
-      "food-drinks",
       "culture"
     ],
     "format": "physical",
@@ -14504,8 +14344,7 @@
     "lng": -70.7301193,
     "category": "parties",
     "categories": [
-      "music",
-      "food-drinks"
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -14627,7 +14466,6 @@
     "lng": -70.7253286,
     "category": "music",
     "categories": [
-      "food-drinks",
       "performances"
     ],
     "format": "physical",
@@ -14709,5 +14547,88 @@
       "_nattmusic"
     ],
     "imageEmoji": "📝"
+  },
+  {
+    "id": "serie-121-viernes-dj-franky-2026-12-04",
+    "title": "Serie 121 — Viernes DJ Franky · 4 dic",
+    "description": "Viernes de Serie 121 con DJ Franky en Serie 121 Liquor Store, Villa Isabela — viernes 4 de diciembre 2026. Promos del flyer: pequeña RD$100 / mediana RD$150 hasta agotar existencias. Viernes de licorería en Villa Isabela — no es el Welcome Christmas de Latin Disco Club la misma noche en la ciudad, ni el Exóticos con DJ Demente de Serie 121 al día siguiente. Confirma puertas en Instagram @serie121liquorstore.",
+    "date": "2026-12-04",
+    "venue": "Serie 121 Liquor Store",
+    "venueSlug": "serie-121-villa-isabela",
+    "address": "Villa Isabela, Puerto Plata",
+    "location": "Villa Isabela",
+    "lat": 19.818,
+    "lng": -71.056,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/serie121liquorstore/",
+    "instagram": "serie121liquorstore",
+    "imageEmoji": "🍾",
+    "lineup": [
+      "DJ Franky",
+      "Viernes de Serie 121",
+      "Pequeña RD$100 · Mediana RD$150"
+    ]
+  },
+  {
+    "id": "serie-121-exoticos-dj-demente-2026-12-05",
+    "title": "Serie 121 — Exóticos DJ Demente · 5 dic",
+    "description": "Sábado Exóticos con DJ Demente en Serie 121 Liquor Store, Villa Isabela — sábado 5 de diciembre 2026. Promos del flyer: pequeña RD$100 / mediana RD$150 hasta agotar existencias. Sábado de licorería en Villa Isabela — no es el Viernes DJ Franky de Serie 121 la noche anterior, ni las noches de club en el centro ese mismo fin de semana. Confirma puertas en Instagram @serie121liquorstore.",
+    "date": "2026-12-05",
+    "venue": "Serie 121 Liquor Store",
+    "venueSlug": "serie-121-villa-isabela",
+    "address": "Villa Isabela, Puerto Plata",
+    "location": "Villa Isabela",
+    "lat": 19.818,
+    "lng": -71.056,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/serie121liquorstore/",
+    "instagram": "serie121liquorstore",
+    "imageEmoji": "🍾",
+    "lineup": [
+      "DJ Demente",
+      "Exóticos",
+      "Pequeña RD$100 · Mediana RD$150"
+    ]
+  },
+  {
+    "id": "grand-prix-banda-sin-limite-2026-12-04",
+    "date": "2026-12-04",
+    "location": "Puerto Plata",
+    "venue": "Grand Prix Smart Shop",
+    "venueSlug": "grand-prix-puerto-plata",
+    "address": "Av. Manolo Tavares Justo esq. Presidente Caamaño #1, Edificio Grand Prix (Bomba Next), La Javilla, Puerto Plata",
+    "lat": 19.79096,
+    "lng": -70.70149,
+    "category": "music",
+    "categories": [
+      "parties",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/grandprixrd/",
+    "instagram": "grandprixrd",
+    "imageEmoji": "🪗",
+    "title": "Grand Prix — Banda Sin Límite · 4 dic",
+    "description": "Banda Sin Límite en vivo en Grand Prix Smart Shop, La Javilla, Puerto Plata — viernes 4 de diciembre 2026. Av. Manolo Tavares Justo esq. Presidente Caamaño #1, Edificio Grand Prix (junto a Bomba). Cover y hora de inicio no vienen en el flyer — confirma en Instagram @grandprixrd. Típico de viernes en La Javilla — no es el DJ Franky de Serie 121 en Villa Isabela el mismo viernes, ni el Welcome Christmas de Latin Disco Club en el centro.",
+    "lineup": [
+      "Banda Sin Límite"
+    ]
   }
 ]
