@@ -105,6 +105,26 @@ export function storyFieldGradientFromHue(hueDeg: number): StoryFieldGradient {
 }
 
 /**
+ * Curated outer share-frame field (behind the flyer card) when auto-sampled
+ * flyer hue is wrong for the night. Does not restyle the flyer itself.
+ */
+const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
+  // Twenty Disco Pijama Christmas — warm Christmas cardinal (more red than
+  // auto orange-red). Distinct from Grand Prix / Toscana deep crimson mats.
+  "twenty-disco-pijama-christmas-2026-12-04": {
+    from: "#d41f48",
+    to: "#8a102c",
+  },
+};
+
+export function getStoryFieldOverride(
+  eventId: string | undefined,
+): StoryFieldGradient | undefined {
+  if (!eventId) return undefined;
+  return STORY_FIELD_OVERRIDES[eventId];
+}
+
+/**
  * Weighted circular hue from raw RGB(A) pixels. Skips near-white / near-black
  * and low-sat samples so skin/gray plates do not flatten the field.
  * Predominantly light / white plates → ivory (not brand orange, not sparse accents).

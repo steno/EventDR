@@ -5,6 +5,7 @@ import { getEventCardObjectPosition } from "./event-images";
 import { SITE_URL } from "./site-url";
 import {
   DEFAULT_STORY_FIELD,
+  getStoryFieldOverride,
   storyFieldGradientFromPixels,
   type StoryFieldGradient,
 } from "./instagram-story-card-field";
@@ -85,7 +86,10 @@ function roundedRectSvg(
 
 async function fieldGradientFromFlyer(
   raw: Buffer | null,
+  eventId?: string,
 ): Promise<StoryFieldGradient> {
+  const override = getStoryFieldOverride(eventId);
+  if (override) return override;
   if (!raw) return DEFAULT_STORY_FIELD;
   try {
     const { data, info } = await sharp(raw)
@@ -168,7 +172,7 @@ async function composeBrandCard(opts: {
   const radius = Math.min(CARD_RADIUS, Math.floor(Math.min(cardW, cardH) / 8));
   const [hero, field] = await Promise.all([
     flyerCoverBuffer(raw, cardW, cardH, anchor),
-    fieldGradientFromFlyer(raw),
+    fieldGradientFromFlyer(raw, opts.event.id),
   ]);
 
   const roundMask = await sharp(

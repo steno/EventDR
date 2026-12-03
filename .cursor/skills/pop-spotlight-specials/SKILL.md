@@ -90,17 +90,25 @@ curl -sS -X POST "$SITE_URL/api/cron/meta-post" \
 # this post: "source":"manual","onlyEventIds":["event-id"],"locale":"es","dryRun":true
 ```
 
-### 2. Preview cards
+### 2. Preview cards (required every time)
 
 For each id: `https://pop-event.com/api/ig-card/{id}.jpg` (or localhost while
 iterating). Confirm flyer fills the cream card (no cream letterbox; orange
 frame only outside).
 
+**Always show the user a visual sample of the IG card before they say post /
+go live.** Do not stop at a URL alone — fetch/open the card image so they can
+see the cream frame + flyer in chat (or open the file). One-by-one “next”
+confirmations include this sample every time. No exceptions for “same as last
+batch” or prior posts of the same flyer.
+
 If the event art itself needs a restyle first (ugly AI brush / chrome party
 fonts), run `pop-poster-style` before spotlight. Poster field for IG-bound
 comps: **no earth tones** — saturated field that complements the flyer for
 max pop (expert color theory). No cursive or italic on generated type; logos
-exact; strip prices and street address from the restyle.
+exact; strip prices and street address from the restyle. After a restyle is
+**use it**’d onto the listing, re-show the `/api/ig-card/{id}.jpg` sample
+before go-live.
 
 ### 3. Assign locale + photo tags + location (required)
 
@@ -156,9 +164,10 @@ Send:
 1. Mode (today specials / tomorrow specials / this post)  
 2. Locale + photo-tag + location table  
 3. Sample `es` and/or `en` IG captions  
-4. Card URLs  
+4. **Visual IG card sample** (image in chat / opened file) **and** the card URL  
 
-Wait for explicit “post” / “go live”.
+Wait for explicit “post” / “go live”. Never treat a text-only confirm as
+enough — they must have seen the card sample.
 
 ### 5. Live post (batches by locale when needed)
 

@@ -3,6 +3,7 @@ import { describe, it } from "node:test";
 import {
   DEFAULT_STORY_FIELD,
   IVORY_STORY_FIELD,
+  getStoryFieldOverride,
   storyFieldGradientFromHue,
   storyFieldGradientFromPixels,
 } from "./instagram-story-card-field";
@@ -92,5 +93,17 @@ describe("storyFieldGradientFromHue", () => {
     assert.match(violet.from, /^#[0-9a-f]{6}$/);
     assert.match(violet.to, /^#[0-9a-f]{6}$/);
     assert.notEqual(violet.from, violet.to);
+  });
+});
+
+describe("getStoryFieldOverride", () => {
+  it("forces Christmas cardinal share mat for Twenty Disco pijama", () => {
+    const field = getStoryFieldOverride(
+      "twenty-disco-pijama-christmas-2026-12-04",
+    );
+    assert.ok(field);
+    assert.equal(field.from, "#d41f48");
+    assert.equal(field.to, "#8a102c");
+    assert.equal(getStoryFieldOverride("other-event"), undefined);
   });
 });

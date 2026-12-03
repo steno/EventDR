@@ -2,6 +2,7 @@ import type { Locale } from "@/i18n/config";
 import type { Event } from "./types";
 import {
   DEFAULT_STORY_FIELD,
+  getStoryFieldOverride,
   storyFieldGradientFromPixels,
   type StoryFieldGradient,
 } from "./instagram-story-card-field";
@@ -110,12 +111,12 @@ export async function buildInstagramStoryPreviewBlob(
 
   const { width: cardW, height: cardH } = posterCardSize(CARD_W, IMAGE_H);
   let img: HTMLImageElement | null = null;
-  let field = DEFAULT_STORY_FIELD;
+  let field = getStoryFieldOverride(event.id) ?? DEFAULT_STORY_FIELD;
   const imageSrc = storyCardImageSrc(event.imageUrl);
   if (imageSrc) {
     try {
       img = await loadImage(imageSrc);
-      field = fieldGradientFromImage(img);
+      field = getStoryFieldOverride(event.id) ?? fieldGradientFromImage(img);
     } catch {
       img = null;
     }
