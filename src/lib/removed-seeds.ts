@@ -124,6 +124,8 @@ export const REMOVED_SEED_EVENT_IDS = new Set([
   "luna-lounge-jueves-karaoke-weekly",
   "luna-lounge-noche-de-exitos-2026-09-19",
   "lizandro-diaz-luna-lounge-2026-10-11",
+  // Editor parked — Social Friday Flow Dance at VOYVOY (restore when back).
+  "voyvoy-social-friday-flow-dance-weekly",
 ]);
 
 /**
@@ -176,6 +178,7 @@ export const EVENT_PATH_REDIRECTS: Record<string, string> = {
   "luna-lounge-jueves-karaoke-weekly": "/city/puerto-plata",
   "luna-lounge-noche-de-exitos-2026-09-19": "/city/puerto-plata",
   "lizandro-diaz-luna-lounge-2026-10-11": "/city/puerto-plata",
+  "voyvoy-social-friday-flow-dance-weekly": "/venue/voyvoy-cabarete",
 };
 
 export function resolveEventPathRedirect(
