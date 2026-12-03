@@ -910,7 +910,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `geek-fest-kpop-random-dance-ref-2026-12-13.jpg` | POP-supplied — Geek Fest K-pop Random Dance flyer (folded into pasarela seed) | Ref asset 13 Dec 2026; typography-heavy |
 | `pedro-santana-sus-dias-contados-2026-11-24.jpg` | POP-supplied — Sociedad Cultural Renovación Sus días contados book-launch flyer | Tue 24 Nov 2026 6:30 PM; editor-provided; typography-heavy |
 | `toscana-nightclub-gran-apertura-2026-12-04-v2.jpg` | _(superseded)_ Toscana Gran Apertura Deury Luciano × DJ Choco flyer — replaced by editorial `-v3` | Kept on disk only |
-| `toscana-nightclub-gran-apertura-2026-12-04-v3.jpg` | POP editorial restyle — Toscana Gran Apertura cool-violet poster, from the venue flyer | Fri 4 Dec 2026; filename bump; typography-heavy |
+| `toscana-nightclub-gran-apertura-2026-12-04-v3.jpg` | _(superseded)_ Toscana Gran Apertura cool-violet poster — replaced by editorial `-v4` | Kept on disk only |
+| `toscana-nightclub-gran-apertura-2026-12-04-v4.jpg` | POP editorial restyle — Toscana Gran Apertura crimson poster, from the venue flyer | Fri 4 Dec 2026; filename bump; typography-heavy |
 | `voyvoy-sunday-open-mic-v3.jpg` | POP-supplied — VOYVOY Open Mic at Voyvoy / Lester Grant sunset flyer | Every Sun 5–8 PM; superseded by v4; typography-heavy |
 | `voyvoy-sunday-open-mic-v4.jpg` | POP-supplied — VOYVOY Open Mic editorial restyle (Lester Grant sunset source) | Every Sun 5–8 PM; superseded by v5; typography-heavy |
 | `voyvoy-sunday-open-mic-v5.jpg` | POP-supplied — OPEN MIC editorial restyle (VoyVoy / Lester Grant; no AT VOYVOY in giant type) | Every Sun 5–8 PM; filename bump; typography-heavy |

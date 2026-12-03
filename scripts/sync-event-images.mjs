@@ -1404,6 +1404,8 @@ const FILE_TO_VENUE_SLUG = {
     "toscana-nightclub-gran-apertura-2026-12-04",
   "toscana-nightclub-gran-apertura-2026-12-04-v3.jpg":
     "toscana-nightclub-gran-apertura-2026-12-04",
+  "toscana-nightclub-gran-apertura-2026-12-04-v4.jpg":
+    "toscana-nightclub-gran-apertura-2026-12-04",
   "toscana-nightclub-jacob-henriquez-2026-12-05.jpg":
     "toscana-nightclub-jacob-henriquez-2026-12-05",
   "toscana-nightclub-jacob-henriquez-2026-12-05-v2.jpg":

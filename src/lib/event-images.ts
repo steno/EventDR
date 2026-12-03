@@ -1044,9 +1044,9 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "hard-rock-allison-sade-2026-11-27": "hard-rock-allison-sade-2026-11-27.jpg",
   "ocean-world-terrace-rubio-manon-2026-12-04":
     "ocean-world-terrace-rubio-manon-2026-12-04.jpg",
-  // Filename bump — editorial restyle (cool violet field).
+  // Filename bump — editorial restyle (crimson field; v3 cool violet).
   "toscana-nightclub-gran-apertura-2026-12-04":
-    "toscana-nightclub-gran-apertura-2026-12-04-v3.jpg",
+    "toscana-nightclub-gran-apertura-2026-12-04-v4.jpg",
   // Filename bump — editorial restyle (amber-gold field).
   "toscana-nightclub-jacob-henriquez-2026-12-05":
     "toscana-nightclub-jacob-henriquez-2026-12-05-v2.jpg",
@@ -2028,6 +2028,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "ocean-world-terrace-rubio-manon-2026-12-04.jpg",
   "toscana-nightclub-gran-apertura-2026-12-04-v2.jpg",
   "toscana-nightclub-gran-apertura-2026-12-04-v3.jpg",
+  "toscana-nightclub-gran-apertura-2026-12-04-v4.jpg",
   "toscana-nightclub-jacob-henriquez-2026-12-05.jpg",
   "toscana-nightclub-jacob-henriquez-2026-12-05-v2.jpg",
   "chameleon-sunday-on-fire-yosma-2026-11-15.jpg",
