@@ -96,6 +96,12 @@ For each id: `https://pop-event.com/api/ig-card/{id}.jpg` (or localhost while
 iterating). Confirm flyer fills the cream card (no cream letterbox; orange
 frame only outside).
 
+If the event art itself needs a restyle first (ugly AI brush / chrome party
+fonts), run `pop-poster-style` before spotlight. Poster field for IG-bound
+comps: **no earth tones** — saturated field that complements the flyer for
+max pop (expert color theory). No cursive or italic on generated type; logos
+exact; strip prices and street address from the restyle.
+
 ### 3. Assign locale + photo tags + location (required)
 
 Before posting, build a table and show it to the user:

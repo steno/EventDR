@@ -30,7 +30,7 @@ Also:
 
 - Images: Maps, official site, ticket OG, press, Wikimedia, or a POP photo of this place. Instagram and Facebook are for discovery (`sourceUrl`) only. Policy: `public/events/ATTRIBUTIONS.md`.
 - Raster edits: PhotoCraft (`.cursor/rules/photocraft.mdc`).
-- Poster restyle: skill `pop-poster-style`. Code word **one poster** (one comp, new chat). Do not seed the restyle as the hero until they say **use it**.
+- Poster restyle: skill `pop-poster-style`. Code word **one poster** (one comp, new chat). Also auto-run when an uploaded flyer uses ugly AI brush / chrome / 3D party fonts (`dont-want/`). Strip prices + address; logos exact; no cursive or italic. Do not seed the restyle as the hero until they say **use it**.
 - Cinema week: `.cursor/rules/pop-cinemas-weekly.mdc`. One seed per week.
 - Natura dates: check naturacabana.com/events/ before writing a date.
 - Detail links: `/en/event/{id}` and `/en/venue/{slug}`.

@@ -12,11 +12,40 @@ import {
 } from "react";
 import { Play } from "lucide-react";
 
-/** Ni Un Ki Ki — Jey One & Yailin La Mas Viral — site-wide ambient. */
-const TRACK_API_URL = "https://api.soundcloud.com/tracks/1913764742";
-const TRACK_PAGE_URL =
-  "https://soundcloud.com/user-39028725/jey-one-yailin-la-mas-viral-ni";
-const TRACK_LABEL = "Ni Un Ki Ki — Jey One & Yailin La Mas Viral";
+type StationId = "popi" | "wawawa";
+
+type Station = {
+  id: StationId;
+  name: string;
+  blurb: string;
+  apiUrl: string;
+  pageUrl: string;
+  label: string;
+};
+
+/** Popi = previous ambient embed; Wawawa = current dembow embed. */
+const STATIONS: Record<StationId, Station> = {
+  popi: {
+    id: "popi",
+    name: "Popi",
+    blurb: "smooth chill",
+    apiUrl: "https://api.soundcloud.com/tracks/2399064840",
+    pageUrl: "https://soundcloud.com/stefan-asemota/mchny-instrumental",
+    label: "Popi — MCHNY instrumental",
+  },
+  wawawa: {
+    id: "wawawa",
+    name: "Wawawa",
+    blurb: "dembow heat",
+    apiUrl: "https://api.soundcloud.com/tracks/1913764742",
+    pageUrl:
+      "https://soundcloud.com/user-39028725/jey-one-yailin-la-mas-viral-ni",
+    label: "Wawawa — Ni Un Ki Ki",
+  },
+};
+
+const STATION_ORDER: StationId[] = ["popi", "wawawa"];
+const STATION_STORAGE_KEY = "pop-soundcloud-station";
 
 const WIDGET_API_SRC = "https://w.soundcloud.com/player/api.js";
 const IFRAME_ID = "pop-global-soundcloud";
@@ -48,17 +77,44 @@ declare global {
 type GlobalSoundCloudValue = {
   ready: boolean;
   playing: boolean;
+  stationId: StationId | null;
+  pickerOpen: boolean;
+  openPicker: () => void;
+  closePicker: () => void;
+  pickStation: (id: StationId) => void;
   toggle: () => void;
-  trackUrl: string;
+  trackUrl: string | null;
 };
 
 const GlobalSoundCloudContext = createContext<GlobalSoundCloudValue | null>(
   null,
 );
 
-function buildPlayerSrc(): string {
+function isStationId(value: string | null | undefined): value is StationId {
+  return value === "popi" || value === "wawawa";
+}
+
+function readStoredStation(): StationId | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.sessionStorage.getItem(STATION_STORAGE_KEY);
+    return isStationId(raw) ? raw : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeStoredStation(id: StationId) {
+  try {
+    window.sessionStorage.setItem(STATION_STORAGE_KEY, id);
+  } catch {
+    /* private mode — choice still works for this mount */
+  }
+}
+
+function buildPlayerSrc(apiUrl: string): string {
   const params = new URLSearchParams({
-    url: TRACK_API_URL,
+    url: apiUrl,
     color: "#e11d48",
     auto_play: "false",
     hide_related: "true",
@@ -138,10 +194,24 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
   const userRequestedRef = useRef(false);
   const [playing, setPlaying] = useState(false);
   const [ready, setReady] = useState(false);
+  const [stationId, setStationId] = useState<StationId | null>(null);
+  const [pickerOpen, setPickerOpen] = useState(false);
+  const [hydrated, setHydrated] = useState(false);
+
+  useEffect(() => {
+    setStationId(readStoredStation());
+    setHydrated(true);
+  }, []);
+
+  const station = stationId ? STATIONS[stationId] : null;
 
   useEffect(() => {
     const iframe = iframeRef.current;
-    if (!iframe) return;
+    if (!iframe || !station) {
+      widgetRef.current = null;
+      setReady(false);
+      return;
+    }
 
     let cancelled = false;
 
@@ -168,6 +238,9 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
       window.setTimeout(() => stopUnlessRequested(widget), 500);
       window.setTimeout(() => stopUnlessRequested(widget), 1500);
     }
+
+    setReady(false);
+    widgetRef.current = null;
 
     void (async () => {
       try {
@@ -224,31 +297,69 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
       cancelled = true;
       widgetRef.current = null;
     };
-  }, []);
+  }, [station]);
+
+  const openPicker = useCallback(() => setPickerOpen(true), []);
+  const closePicker = useCallback(() => setPickerOpen(false), []);
+
+  const pickStation = useCallback((id: StationId) => {
+    writeStoredStation(id);
+    setStationId(id);
+    setPickerOpen(false);
+    userRequestedRef.current = true;
+    playingRef.current = true;
+    setPlaying(true);
+
+    // Same station already loaded — play immediately.
+    if (stationId === id && widgetRef.current) {
+      widgetRef.current.play();
+    }
+  }, [stationId]);
 
   const toggle = useCallback(() => {
-    const widget = widgetRef.current;
-    if (!widget) {
-      // Widget still booting — play once it is ready. Do not start on load.
-      userRequestedRef.current = true;
+    if (!hydrated) return;
+
+    // Playing → pause. Not playing → always reopen the vibe picker (fun every time).
+    if (pickerOpen) {
+      setPickerOpen(false);
       return;
     }
+
     if (playingRef.current || userRequestedRef.current) {
+      const widget = widgetRef.current;
       userRequestedRef.current = false;
-      widget.pause();
       playingRef.current = false;
       setPlaying(false);
-    } else {
-      userRequestedRef.current = true;
-      widget.play();
-      playingRef.current = true;
-      setPlaying(true);
+      widget?.pause();
+      return;
     }
-  }, []);
+
+    setPickerOpen(true);
+  }, [hydrated, pickerOpen]);
 
   const value = useMemo(
-    () => ({ ready, playing, toggle, trackUrl: TRACK_PAGE_URL }),
-    [ready, playing, toggle],
+    () => ({
+      ready,
+      playing,
+      stationId,
+      pickerOpen,
+      openPicker,
+      closePicker,
+      pickStation,
+      toggle,
+      trackUrl: station?.pageUrl ?? null,
+    }),
+    [
+      ready,
+      playing,
+      stationId,
+      pickerOpen,
+      openPicker,
+      closePicker,
+      pickStation,
+      toggle,
+      station?.pageUrl,
+    ],
   );
 
   return (
@@ -258,60 +369,153 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
         needs measurable layout for Widget READY; off-screen left:-9999 can break play().
         allow=autoplay only lets the header button start this cross-origin frame.
         The URL keeps auto_play=false, and we pause unless that button was pressed.
+        Iframe mounts only after a station pick — first click is the vibe chooser.
       */}
-      <iframe
-        ref={iframeRef}
-        id={IFRAME_ID}
-        title={TRACK_LABEL}
-        width={300}
-        height={166}
-        scrolling="no"
-        frameBorder="no"
-        allow="autoplay; encrypted-media"
-        tabIndex={-1}
-        aria-hidden
-        className="pointer-events-none fixed bottom-0 left-0 z-[-1] h-[166px] w-[300px] opacity-[0.01]"
-        src={buildPlayerSrc()}
-      />
+      {station ? (
+        <iframe
+          key={station.id}
+          ref={iframeRef}
+          id={IFRAME_ID}
+          title={station.label}
+          width={300}
+          height={166}
+          scrolling="no"
+          frameBorder="no"
+          allow="autoplay; encrypted-media"
+          tabIndex={-1}
+          aria-hidden
+          className="pointer-events-none fixed bottom-0 left-0 z-[-1] h-[166px] w-[300px] opacity-[0.01]"
+          src={buildPlayerSrc(station.apiUrl)}
+        />
+      ) : null}
       {children}
     </GlobalSoundCloudContext.Provider>
   );
 }
 
-/** Header control — same chrome language as ThemeToggle. */
+/** Header control — same chrome language as ThemeToggle, plus a fun first-play vibe picker. */
 export function SoundCloudHeaderToggle() {
   const player = useGlobalSoundCloud();
+  const rootRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!player?.pickerOpen) return;
+
+    function onPointerDown(event: PointerEvent) {
+      const root = rootRef.current;
+      if (!root?.contains(event.target as Node)) {
+        player?.closePicker();
+      }
+    }
+
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") player?.closePicker();
+    }
+
+    window.addEventListener("pointerdown", onPointerDown);
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      window.removeEventListener("pointerdown", onPointerDown);
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [player]);
+
   if (!player) return null;
 
+  const station = player.stationId ? STATIONS[player.stationId] : null;
+  const label = station?.label ?? "Pick a vibe";
+  const ariaLabel = player.pickerOpen
+    ? "Close vibe picker"
+    : player.playing
+      ? `Pause ${label}`
+      : "Pick a vibe — Popi or Wawawa";
+
   return (
-    <button
-      type="button"
-      onClick={player.toggle}
-      aria-label={player.playing ? `Pause ${TRACK_LABEL}` : `Play ${TRACK_LABEL}`}
-      title={player.playing ? `Pause ${TRACK_LABEL}` : `Play ${TRACK_LABEL}`}
-      aria-pressed={player.playing}
-      aria-busy={!player.ready || undefined}
-      className={`
-        flex h-9 w-9 items-center justify-center rounded-full
-        bg-white/85 shadow-sm ring-1 backdrop-blur
-        transition-[color,box-shadow,ring-color] active:scale-95
-        dark:bg-neutral-800/85
-        ${
-          player.playing
-            ? "text-rose-600 ring-rose-400/70 hover:text-rose-700 dark:text-rose-300 dark:ring-rose-300/50 dark:hover:text-rose-200"
-            : "text-neutral-600 ring-neutral-200/70 hover:text-neutral-900 dark:text-neutral-300 dark:ring-neutral-700/70 dark:hover:text-neutral-100"
-        }
-      `}
-    >
-      {player.playing ? (
-        <span className="sc-eq" aria-hidden>
-          <span className="sc-eq__bar" />
-          <span className="sc-eq__bar" />
-          <span className="sc-eq__bar" />
-        </span>
-      ) : (
-        <Play className="h-4 w-4 translate-x-px" aria-hidden />
-      )}
-    </button>
+    <div ref={rootRef} className="relative shrink-0">
+      <button
+        type="button"
+        onClick={player.toggle}
+        aria-label={ariaLabel}
+        title={ariaLabel}
+        aria-pressed={player.playing}
+        aria-expanded={player.pickerOpen}
+        aria-haspopup="dialog"
+        aria-busy={Boolean(station) && !player.ready && player.playing}
+        className={`
+          flex h-9 w-9 items-center justify-center rounded-full
+          bg-white/85 shadow-sm ring-1 backdrop-blur
+          transition-[color,box-shadow,ring-color] active:scale-95
+          dark:bg-neutral-800/85
+          ${
+            player.playing || player.pickerOpen
+              ? "text-rose-600 ring-rose-400/70 hover:text-rose-700 dark:text-rose-300 dark:ring-rose-300/50 dark:hover:text-rose-200"
+              : "text-neutral-600 ring-neutral-200/70 hover:text-neutral-900 dark:text-neutral-300 dark:ring-neutral-700/70 dark:hover:text-neutral-100"
+          }
+        `}
+      >
+        {player.playing ? (
+          <span className="sc-eq" aria-hidden>
+            <span className="sc-eq__bar" />
+            <span className="sc-eq__bar" />
+            <span className="sc-eq__bar" />
+          </span>
+        ) : (
+          <Play className="h-4 w-4 translate-x-px" aria-hidden />
+        )}
+      </button>
+
+      {player.pickerOpen ? (
+        <div
+          role="dialog"
+          aria-label="Pick a vibe"
+          className="
+            sc-vibe-pop absolute right-0 top-full z-50 mt-2 w-[13.5rem]
+            origin-top-right rounded-2xl bg-white/95 p-2 shadow-lg
+            ring-1 ring-neutral-200/80 backdrop-blur
+            dark:bg-neutral-900/95 dark:ring-neutral-700/80
+          "
+        >
+          <p className="px-1.5 pb-1.5 pt-0.5 text-center text-[11px] font-semibold tracking-wide text-neutral-500 dark:text-neutral-400">
+            Who&apos;s on the aux?
+          </p>
+          <div className="grid gap-1.5">
+            {STATION_ORDER.map((id, index) => {
+              const option = STATIONS[id];
+              const selected = player.stationId === id;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => player.pickStation(id)}
+                  className={`
+                    sc-vibe-option group flex flex-col items-start rounded-xl px-3 py-2.5 text-left
+                    transition-[transform,background-color,box-shadow] active:scale-[0.98]
+                    ${
+                      selected
+                        ? "bg-rose-500 text-white shadow-sm shadow-rose-500/30"
+                        : "bg-neutral-100/90 text-neutral-800 hover:bg-rose-50 dark:bg-neutral-800/90 dark:text-neutral-100 dark:hover:bg-rose-950/50"
+                    }
+                  `}
+                  style={{ animationDelay: `${80 + index * 70}ms` }}
+                >
+                  <span className="text-sm font-bold tracking-tight">
+                    {option.name}
+                  </span>
+                  <span
+                    className={`text-[11px] leading-tight ${
+                      selected
+                        ? "text-white/85"
+                        : "text-neutral-500 dark:text-neutral-400"
+                    }`}
+                  >
+                    {option.blurb}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      ) : null}
+    </div>
   );
 }

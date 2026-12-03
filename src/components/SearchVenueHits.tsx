@@ -11,11 +11,11 @@ interface SearchVenueHitsProps {
   venues: Venue[];
   locale: Locale;
   title: string;
-  /** Inset under a single "Search results" heading (no second section title). */
+  /** Inset under search event results (no second page-level heading). */
   embedded?: boolean;
 }
 
-/** Compact venue rows shown above event search results. */
+/** Compact venue rows shown below event search results. */
 export function SearchVenueHits({
   venues,
   locale,
@@ -26,7 +26,7 @@ export function SearchVenueHits({
 
   return (
     <section
-      className={embedded ? "pb-1" : "mb-6"}
+      className={embedded ? "pt-4 pb-1" : "mb-6"}
       aria-label={title}
     >
       {embedded ? (

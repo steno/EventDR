@@ -480,7 +480,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `ivan-garcia-conciliar-sueno-libertad-2026-11-07.jpg` | POP-supplied — Conciliar un Sueño de Libertad flyer ([@teatroivangarcia](https://www.instagram.com/teatroivangarcia/)) | Sat 7 Nov 2026 7:30 PM; RD$200; +12 (editor-provided; typography-heavy) |
 | `aquagym-costambar-swim-classes.jpg` | POP-supplied — AquaGym Costambar swim/aquafitness Facebook flyer ([@aquagymrd](https://www.facebook.com/aquagymrd/)) | Recurring classes (editor-provided; typography-heavy) — **superseded by -v3** (was miswired Twenty Bichotas caption) |
 | `aquagym-costambar-swim-classes-v2.jpg` | POP-supplied — AquaGym Costambar Clases de Natación flyer at Los Mangos ([@aquagymrd](https://www.facebook.com/aquagymrd/)) | Recurring classes (editor-provided; typography-heavy) — **superseded by -v3** (localhost next/image cache) |
-| `aquagym-costambar-swim-classes-v3.jpg` | POP-supplied — AquaGym Costambar Clases de Natación flyer at Los Mangos ([@aquagymrd](https://www.facebook.com/aquagymrd/)) | Recurring classes (editor-provided; typography-heavy); same art as live -v2, new path to bust local image cache |
+| `aquagym-costambar-swim-classes-v3.jpg` | _(superseded)_ prior AquaGym Costambar Clases de Natación flyer | Kept on disk only |
+| `aquagym-costambar-swim-classes-v4.jpg` | POP editorial restyle — AquaGym Costambar Clases de Natación (from [@aquagymrd](https://www.facebook.com/aquagymrd/) flyer) | Recurring classes; filename bump; typography-heavy |
 | `venues/aquagym-costambar.jpg` | (obsolete stub — venue renamed to `los-mangos-costambar`) | — |
 | `venues/aquagym-costambar-v2.jpg` | (obsolete stub — venue renamed to `los-mangos-costambar`) | — |
 | `venues/los-mangos-costambar.jpg` | POP-supplied — Los Mangos Golf & Country Club pool + thatch clubhouse, Costambar ([costambar-losmangos.com](https://www.costambar-losmangos.com/)) | Venue place shot (editor-provided, not scraped) |
@@ -929,7 +930,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `aura-girls-in-glow-up-2026-12-05.jpg` | POP-supplied — Orchid Beauty Spa *Girls in Glow Up* flyer ([@orchidspabeauty](https://www.instagram.com/orchidspabeauty/)) | Sat 5 Dec 2026 4 PM Aura Beach Club Cabarete VIP level; 20 spots; editor-provided; typography-heavy |
 | `el-liquito-deeway-2026-11-15.jpg` | POP-supplied — El Liquito Bar and Drink × Deeway en vivo flyer | Sun 15 Nov 2026; Cabarete Callejón de la Loma Calle 7; reservas 829-268-9174; editor-provided; typography-heavy; no venue seed |
 | `dominican-surf-festival-2026-12-10.jpg` | POP-supplied — Dominican Surf Festival / Hard Rock logo art ([@dominicansurffestival](https://www.instagram.com/dominicansurffestival/)) | Thu–Sun 10–13 Dec 2026 Playa Encuentro; editor-provided; typography-heavy |
-| `aguinaldo-5k-navideno-2026-12-19.jpg` | POP-supplied — Aguinaldo 5K Navideño flyer ([@__iamanuel](https://www.instagram.com/__iamanuel/)) | Sat 19 Dec 2026 6 PM Letrero Malecón; RD$600; editor-provided; typography-heavy |
+| `aguinaldo-5k-navideno-2026-12-19.jpg` | _(superseded)_ prior Aguinaldo 5K Navideño flyer | Kept on disk only |
+| `aguinaldo-5k-navideno-2026-12-19-v2.jpg` | POP editorial restyle — Aguinaldo 5K Navideño (from [@__iamanuel](https://www.instagram.com/__iamanuel/) flyer) | Sat 19 Dec 2026 6 PM; filename bump; typography-heavy |
 | `venues/waterworks-sosua.jpg` | POP-supplied — Waterworks Sosúa aqua playground / pool overview (Casa Linda) | New venue place shot (editor-provided; scene-safe) |
 | `waterworks-sosua-daily.jpg` | POP-supplied — Waterworks Sosúa kids pool / slides place shot | Tue–Sun water park day listing (editor-provided; scene-safe) |
 | `grand-prix-deury-banda-2026-11-13.jpg` | POP-supplied — Grand Prix La Javilla Deury Banda flyer ([@grandprixrd](https://www.instagram.com/grandprixrd/)) | Fri 13 Nov 2026; editor-provided; typography-heavy |

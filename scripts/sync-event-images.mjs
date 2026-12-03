@@ -316,6 +316,7 @@ const FILE_TO_EVENT_ID = {
   "aquagym-costambar-swim-classes.jpg": "aquagym-costambar-swim-classes",
   "aquagym-costambar-swim-classes-v2.jpg": "aquagym-costambar-swim-classes",
   "aquagym-costambar-swim-classes-v3.jpg": "aquagym-costambar-swim-classes",
+  "aquagym-costambar-swim-classes-v4.jpg": "aquagym-costambar-swim-classes",
   "pop-cinemas-week-2026-10-15-posters.jpg": "pop-cinemas-week-2026-10-15",
   "pop-cinemas-week-2026-10-15-sacrificio.jpg":
     "pop-cinemas-week-2026-10-15-sacrificio",
@@ -551,6 +552,8 @@ const FILE_TO_EVENT_ID = {
   "dominican-surf-festival-2026-12-10.jpg":
     "dominican-surf-festival-2026-12-10",
   "aguinaldo-5k-navideno-2026-12-19.jpg": "aguinaldo-5k-navideno-2026-12-19",
+  "aguinaldo-5k-navideno-2026-12-19-v2.jpg":
+    "aguinaldo-5k-navideno-2026-12-19",
   "waterworks-sosua-daily.jpg": "waterworks-sosua-daily",
   "grand-prix-deury-banda-2026-11-13.jpg": "grand-prix-deury-banda-2026-11-13",
   "cedaky-show-navideno-2026-11-14.jpg": "cedaky-show-navideno-2026-11-14",

@@ -142,12 +142,12 @@ export function EventList({
   );
   const { view: preferredView, setView } = useEventListView();
   const isSearching = searchQuery.trim().length > 0;
-  /** Search starts on compact list; browse keeps the stored cards/list preference. */
+  /** Search defaults to cards; browse keeps the stored cards/list preference. */
   const [searchView, setSearchView] = useState<EventListView | null>(null);
   useEffect(() => {
     if (!isSearching) setSearchView(null);
   }, [isSearching]);
-  const listView = isSearching ? (searchView ?? "list") : preferredView;
+  const listView = isSearching ? (searchView ?? "cards") : preferredView;
   const setListView = useCallback(
     (next: EventListView) => {
       if (isSearching) setSearchView(next);
@@ -399,14 +399,6 @@ export function EventList({
           </div>
           <EventViewToggle value={listView} onChange={setListView} dict={dict} />
         </div>
-        {searchVenueRows.length > 0 ? (
-          <SearchVenueHits
-            venues={searchVenueRows}
-            locale={locale}
-            title={dict.search.places}
-            embedded
-          />
-        ) : null}
         <div
           className={
             listView === "cards" ? `${CARD_GRID_CLASS} pt-3` : "space-y-2.5 pt-3"
@@ -416,6 +408,14 @@ export function EventList({
             <EventCardSkeleton key={i} view={listView} />
           ))}
         </div>
+        {searchVenueRows.length > 0 ? (
+          <SearchVenueHits
+            venues={searchVenueRows}
+            locale={locale}
+            title={dict.search.places}
+            embedded
+          />
+        ) : null}
       </div>
     );
   }
@@ -520,14 +520,6 @@ export function EventList({
         )
       ) : hasSearchResults || filtered.length > 0 ? (
         <>
-          {searchVenueRows.length > 0 ? (
-            <SearchVenueHits
-              venues={searchVenueRows}
-              locale={locale}
-              title={dict.search.places}
-              embedded
-            />
-          ) : null}
           {visibleEvents.length > 0 || showEndTeaser || hasMore ? (
           <div
             ref={listView === "cards" ? gridRef : undefined}
@@ -603,6 +595,14 @@ export function EventList({
               />
             ) : null}
           </div>
+          ) : null}
+          {searchVenueRows.length > 0 ? (
+            <SearchVenueHits
+              venues={searchVenueRows}
+              locale={locale}
+              title={dict.search.places}
+              embedded
+            />
           ) : null}
         </>
       ) : null}

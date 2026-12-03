@@ -139,7 +139,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "dominican-surf-festival-2026-12-10":
     "dominican-surf-festival-2026-12-10.jpg",
   "aguinaldo-5k-navideno-2026-12-19":
-    "aguinaldo-5k-navideno-2026-12-19.jpg",
+    "aguinaldo-5k-navideno-2026-12-19-v2.jpg",
   "waterworks-sosua-daily": "waterworks-sosua-daily.jpg",
   "grand-prix-deury-banda-2026-11-13":
     "grand-prix-deury-banda-2026-11-13.jpg",
@@ -572,8 +572,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "voyvoy-social-heartz-2026-11-07": "voyvoy-social-heartz-2026-11-07.jpg",
   "ivan-garcia-conciliar-sueno-libertad-2026-11-07":
     "ivan-garcia-conciliar-sueno-libertad-2026-11-07.jpg",
-  // Filename bump — editor FB @aquagymrd Costambar flyer (v1 was Twenty Bichotas; v2 localhost next/image cache stuck on FB post crop).
-  "aquagym-costambar-swim-classes": "aquagym-costambar-swim-classes-v3.jpg",
+  // Filename bump — editor FB @aquagymrd Costambar flyer (v1 Twenty Bichotas; v2/v3 cache; v4 editorial one-poster).
+  "aquagym-costambar-swim-classes": "aquagym-costambar-swim-classes-v4.jpg",
   "monkeyland-puerto-plata-daily": "monkeyland-puerto-plata-daily.jpeg",
   "coconut-cove-ocean-zipline-daily": "coconut-cove-ocean-zipline-daily.jpg",
   "brugal-rum-center-weekdays": "brugal-rum-center-weekdays.jpg",
@@ -2087,6 +2087,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "el-liquito-deeway-2026-11-15.jpg",
   "dominican-surf-festival-2026-12-10.jpg",
   "aguinaldo-5k-navideno-2026-12-19.jpg",
+  "aguinaldo-5k-navideno-2026-12-19-v2.jpg",
   "grand-prix-deury-banda-2026-11-13.jpg",
   "grand-prix-caballitos-2026-11-20.jpg",
   "punto-frio-reapertura-gta-monarka-2026-11-21.jpg",
@@ -2295,6 +2296,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "aquagym-costambar-swim-classes.jpg",
   "aquagym-costambar-swim-classes-v2.jpg",
   "aquagym-costambar-swim-classes-v3.jpg",
+  "aquagym-costambar-swim-classes-v4.jpg",
   "voyvoy-social-heartz-jordy-sanchez-2026-11-07.jpg",
   "voyvoy-social-heartz-drea-2026-11-07.jpg",
   "voyvoy-social-heartz-ale-b2b-oily-2026-11-07.jpg",

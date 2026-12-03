@@ -714,6 +714,48 @@ button, a {
   }
 }
 
+/* First-play vibe picker — springy pop + staggered options. */
+@keyframes sc-vibe-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.92);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(1px) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes sc-vibe-option {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sc-vibe-pop {
+  animation: sc-vibe-pop 0.38s cubic-bezier(0.22, 1.2, 0.36, 1) both;
+}
+
+.sc-vibe-option {
+  animation: sc-vibe-option 0.32s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sc-vibe-pop,
+  .sc-vibe-option {
+    animation: none;
+  }
+}
+
 @keyframes glow-drift-a {
   0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.85; }
   50% { transform: translate(14px, 10px) scale(1.1); opacity: 1; }

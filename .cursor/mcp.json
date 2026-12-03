@@ -1,14 +1,18 @@
 {
   "mcpServers": {
     "photocraft": {
-      "command": "photocraft-cli",
+      "command": "/opt/homebrew/bin/photocraft-cli",
       "args": [
         "mcp",
         "--automation-read-root",
         "${workspaceFolder}/assets",
         "--automation-write-root",
         "${workspaceFolder}/raw-exports"
-      ]
+      ],
+      "env": {
+        "MCP_REV": "3",
+        "PATH": "/opt/homebrew/bin:/usr/bin:/bin"
+      }
     }
   }
 }

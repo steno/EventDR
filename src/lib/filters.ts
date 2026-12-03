@@ -215,10 +215,6 @@ export function filterByTimeRange<
   return matched;
 }
 
-function escapeRegExp(value: string): string {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-}
-
 /** Lowercase + strip diacritics so `beisbol` matches `Béisbol`. */
 export function foldSearchText(value: string): string {
   return value
@@ -370,51 +366,93 @@ function localizedSearchCopy(
 }
 
 /**
+ * Word-char test for folded haystacks (mostly ASCII after diacritic strip).
+ * Avoids compiling a Unicode RegExp on every token × event check.
+ */
+function isSearchWordCharCode(cp: number): boolean {
+  if (cp >= 97 && cp <= 122) return true; // a-z (folded)
+  if (cp >= 48 && cp <= 57) return true; // 0-9
+  if (cp >= 65 && cp <= 90) return true; // A-Z
+  if (cp < 128) return false;
+  return /\p{L}|\p{N}/u.test(String.fromCodePoint(cp));
+}
+
+/**
  * Token match that rejects mid-word hits (`aura` must not match `restaurant`).
  * Boundaries are any non-letter/digit (Unicode-aware), so `Aura Beach` and `Aura,`
  * still match. Haystack + token are expected already folded.
  */
 function haystackHasToken(hay: string, token: string): boolean {
   if (!token) return true;
-  const re = new RegExp(
-    `(^|[^\\p{L}\\p{N}])${escapeRegExp(token)}(?=[^\\p{L}\\p{N}]|$)`,
-    "iu",
-  );
-  return re.test(hay);
-}
-
-function haystackHasTokenOrSynonym(hay: string, token: string): boolean {
-  return searchTokenAlternatives(token).some((alt) => {
-    if (alt.includes(" ")) {
-      return foldSearchText(hay).includes(alt);
-    }
-    return haystackHasToken(hay, alt);
-  });
-}
-
-/**
- * Match a free-text query against an already-expanded haystack (no re-fold).
- * Used by {@link searchEvents} after caching per-event expansion once.
- */
-function matchesExpandedHaystack(hay: string, query: string): boolean {
-  const q = foldSearchText(query.trim());
-  if (!q) return true;
-  if (haystackHasTokenOrSynonym(hay, q)) return true;
-
-  const compactQ = q.replace(/\s+/g, "");
-  if (compactQ.length >= 6 && hay.replace(/\s+/g, "").includes(compactQ)) {
-    return true;
+  const tokenLen = token.length;
+  let from = 0;
+  while (from <= hay.length - tokenLen) {
+    const i = hay.indexOf(token, from);
+    if (i === -1) return false;
+    const beforeOk =
+      i === 0 || !isSearchWordCharCode(hay.charCodeAt(i - 1));
+    const after = i + tokenLen;
+    const afterOk =
+      after >= hay.length || !isSearchWordCharCode(hay.charCodeAt(after));
+    if (beforeOk && afterOk) return true;
+    from = i + 1;
   }
+  return false;
+}
 
-  const tokens = q
+function altMatchesHaystack(hay: string, alt: string): boolean {
+  if (alt.includes(" ")) return hay.includes(alt);
+  return haystackHasToken(hay, alt);
+}
+
+function anyAltMatches(hay: string, alts: readonly string[]): boolean {
+  for (const alt of alts) {
+    if (altMatchesHaystack(hay, alt)) return true;
+  }
+  return false;
+}
+
+/** Precomputed query bits so a catalog scan does not re-fold / re-lexicon per row. */
+type SearchMatchPlan = {
+  folded: string;
+  compact: string;
+  wholeAlts: readonly string[];
+  contentTokenAlts: readonly (readonly string[])[];
+};
+
+function prepareSearchMatchPlan(query: string): SearchMatchPlan | null {
+  const folded = foldSearchText(query.trim());
+  if (!folded) return null;
+  const contentTokens = folded
     .split(/\s+/)
     .filter(Boolean)
     .filter((token) => !SEARCH_STOPWORDS.has(token));
-  if (tokens.length === 0) return false;
-  if (tokens.length > 1) {
-    return tokens.every((token) => haystackHasTokenOrSynonym(hay, token));
+  return {
+    folded,
+    compact: folded.replace(/\s+/g, ""),
+    wholeAlts: searchTokenAlternatives(folded),
+    contentTokenAlts: contentTokens.map((token) =>
+      searchTokenAlternatives(token),
+    ),
+  };
+}
+
+function matchesSearchPlan(hay: string, plan: SearchMatchPlan): boolean {
+  if (anyAltMatches(hay, plan.wholeAlts)) return true;
+
+  if (
+    plan.compact.length >= 6 &&
+    hay.replace(/\s+/g, "").includes(plan.compact)
+  ) {
+    return true;
   }
-  return haystackHasTokenOrSynonym(hay, tokens[0]!);
+
+  const { contentTokenAlts } = plan;
+  if (contentTokenAlts.length === 0) return false;
+  if (contentTokenAlts.length > 1) {
+    return contentTokenAlts.every((alts) => anyAltMatches(hay, alts));
+  }
+  return anyAltMatches(hay, contentTokenAlts[0]!);
 }
 
 /**
@@ -424,7 +462,9 @@ function matchesExpandedHaystack(hay: string, query: string): boolean {
  * and multi-word AND (content tokens must appear; function words ignored).
  */
 export function textMatchesSearchQuery(haystack: string, query: string): boolean {
-  return matchesExpandedHaystack(expandSearchHaystack(haystack), query);
+  const plan = prepareSearchMatchPlan(query);
+  if (!plan) return true;
+  return matchesSearchPlan(expandSearchHaystack(haystack), plan);
 }
 
 /** Per-object expanded haystack — typing reuses this instead of rebuilding 700+ blobs. */
@@ -586,10 +626,12 @@ export function searchEvents<
 >(items: T[], query: string): T[] {
   const q = query.trim();
   if (!q) return items;
+  const plan = prepareSearchMatchPlan(q);
+  if (!plan) return items;
   const aliasSlug = matchVenueSlug(q);
   return items.filter((e) => {
     if (aliasSlug && e.venueSlug === aliasSlug) return true;
-    return matchesExpandedHaystack(eventSearchHaystack(e), q);
+    return matchesSearchPlan(eventSearchHaystack(e), plan);
   });
 }
 
@@ -602,28 +644,39 @@ export function searchVenues<
     description?: string;
   },
 >(items: T[], query: string): T[] {
-  const q = query.trim().toLowerCase();
+  const q = query.trim();
   if (!q) return items;
+  const plan = prepareSearchMatchPlan(q);
+  if (!plan) return items;
   const aliasSlug = matchVenueSlug(q);
   const hits = items.filter((v) => {
     if (aliasSlug && v.slug === aliasSlug) return true;
 
-    const haystack = [
-      v.name,
-      v.city,
-      v.slug.replace(/-/g, " "),
-      v.description ?? "",
-    ].join("\n");
+    const haystack = expandSearchHaystack(
+      [
+        v.name,
+        v.city,
+        v.slug.replace(/-/g, " "),
+        v.description ?? "",
+      ].join("\n"),
+    );
 
-    return textMatchesSearchQuery(haystack, q);
+    return matchesSearchPlan(haystack, plan);
   });
 
   // Prefer alias / name / slug hits so description noise ("restaurant") cannot bury the place.
   return hits.sort((a, b) => {
     const score = (v: (typeof hits)[number]) => {
       if (aliasSlug && v.slug === aliasSlug) return 0;
-      if (textMatchesSearchQuery(v.name, q)) return 1;
-      if (textMatchesSearchQuery(v.slug.replace(/-/g, " "), q)) return 2;
+      if (matchesSearchPlan(expandSearchHaystack(v.name), plan)) return 1;
+      if (
+        matchesSearchPlan(
+          expandSearchHaystack(v.slug.replace(/-/g, " ")),
+          plan,
+        )
+      ) {
+        return 2;
+      }
       return 3;
     };
     return score(a) - score(b);
@@ -653,9 +706,13 @@ export function pickSearchVenueHits<
   if (eventHitCount < SEARCH_VENUE_STRONG_EVENT_THRESHOLD) {
     return hits.slice(0, SEARCH_VENUE_DISPLAY_MAX);
   }
+  const plan = prepareSearchMatchPlan(q);
+  if (!plan) return [];
   const nameOrSlug = hits.filter((v) => {
-    const hay = [v.name, v.slug.replace(/-/g, " ")].join("\n");
-    return textMatchesSearchQuery(hay, q);
+    const hay = expandSearchHaystack(
+      [v.name, v.slug.replace(/-/g, " ")].join("\n"),
+    );
+    return matchesSearchPlan(hay, plan);
   });
   return nameOrSlug.slice(0, SEARCH_VENUE_DISPLAY_MAX_WITH_EVENTS);
 }

@@ -685,25 +685,24 @@ function HomeApp({
     }
   }
 
-  const isSearching = searchQuery.trim().length > 0;
-  // Fall back to live query while deferred catches up — empty deferred would
-  // otherwise show the full venue catalog as "Places" and skip event filtering.
-  const activeSearchQuery = (
-    deferredSearchQuery.trim() || searchQuery
-  ).trim();
-  const listSearchQuery = isSearching ? activeSearchQuery : "";
+  // SearchBar keeps a local draft; catalog work follows the deferred query so
+  // keystrokes stay ahead of filtering. Discover rails stay mounted (hidden)
+  // so search mode does not destroy/recreate the home image rails.
+  const activeSearchQuery = deferredSearchQuery.trim();
+  const isSearching = activeSearchQuery.length > 0;
+  const listSearchQuery = activeSearchQuery;
   const searchEventHitCount = useMemo(() => {
-    if (!isSearching || !activeSearchQuery) return 0;
+    if (!activeSearchQuery) return 0;
     return searchEvents(allEvents, activeSearchQuery).length;
-  }, [isSearching, allEvents, activeSearchQuery]);
+  }, [allEvents, activeSearchQuery]);
   const searchVenueHits = useMemo(() => {
-    if (!isSearching || !activeSearchQuery) return [];
+    if (!activeSearchQuery) return [];
     return pickSearchVenueHits(
       venues,
       activeSearchQuery,
       searchEventHitCount,
     );
-  }, [isSearching, venues, activeSearchQuery, searchEventHitCount]);
+  }, [venues, activeSearchQuery, searchEventHitCount]);
 
   return (
     <>
@@ -849,180 +848,168 @@ function HomeApp({
                   onAllAboardChange={setCruiseAllAboard}
                 />
               ) : null}
-              {!isSearching && !cruisePort && (
-                <TodayHighlights
-                  events={discoverLayout.specialEvents}
-                  locale={locale}
-                  dict={dict}
-                  prefiltered
-                  title={dict.events.todaysSpecials}
-                  limit={HOME_SPECIALS_LIMIT}
-                  seeAllHref={seeAllSpecialsHref}
-                  seeAllLabel={dict.events.seeAllSpecials}
-                  listTimeRange="all"
-                  returnTo={homePath}
-                  featurePromo
-                  storyCards
-                  onAddEvent={() => setSubmitOpen(true)}
-                  headerStart={
-                    <div className="flex w-full items-center gap-2 text-[1.5rem] font-extrabold leading-none sm:w-auto">
-                      <div className="min-w-0 flex-1 sm:flex-initial">
-                        <CityLocationPicker
-                          variant="hero"
-                          photoOverlay={false}
-                          {...areaPickerProps}
-                        />
+              {!cruisePort ? (
+                <div
+                  className={isSearching ? "hidden" : undefined}
+                  aria-hidden={isSearching || undefined}
+                  {...(isSearching ? { inert: true } : {})}
+                >
+                  <TodayHighlights
+                    events={discoverLayout.specialEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    title={dict.events.todaysSpecials}
+                    limit={HOME_SPECIALS_LIMIT}
+                    seeAllHref={seeAllSpecialsHref}
+                    seeAllLabel={dict.events.seeAllSpecials}
+                    listTimeRange="all"
+                    returnTo={homePath}
+                    featurePromo
+                    storyCards
+                    onAddEvent={() => setSubmitOpen(true)}
+                    headerStart={
+                      <div className="flex w-full items-center gap-2 text-[1.5rem] font-extrabold leading-none sm:w-auto">
+                        <div className="min-w-0 flex-1 sm:flex-initial">
+                          <CityLocationPicker
+                            variant="hero"
+                            photoOverlay={false}
+                            {...areaPickerProps}
+                          />
+                        </div>
+                        {showCruiseShipPill ? (
+                          <CruiseShipEntry
+                            variant="inline"
+                            dict={dict}
+                            locale={locale}
+                            onSelectPort={enterCruise}
+                          />
+                        ) : null}
                       </div>
-                      {showCruiseShipPill ? (
-                        <CruiseShipEntry
-                          variant="inline"
-                          dict={dict}
-                          locale={locale}
-                          onSelectPort={enterCruise}
-                        />
-                      ) : null}
-                    </div>
-                  }
-                />
-              )}
+                    }
+                  />
 
-              {!isSearching && !cruisePort && (
-                <TodayHighlights
-                  events={discoverLayout.todayEvents}
-                  locale={locale}
-                  dict={dict}
-                  prefiltered
-                  excludeEventIds={discoverLayout.heroExcludeIds}
-                  seeAllHref={seeAllTodayHref}
-                  returnTo={homePath}
-                  alerts={homeAlerts}
-                />
-              )}
+                  <TodayHighlights
+                    events={discoverLayout.todayEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    excludeEventIds={discoverLayout.heroExcludeIds}
+                    seeAllHref={seeAllTodayHref}
+                    returnTo={homePath}
+                    alerts={homeAlerts}
+                  />
 
-              {!isSearching && !cruisePort && (
-                <TodayHighlights
-                  events={discoverLayout.halloweenEvents}
-                  locale={locale}
-                  dict={dict}
-                  prefiltered
-                  title={dict.events.halloween}
-                  limit={HOME_HALLOWEEN_LIMIT}
-                  seeAllHref={categoryPath(
-                    locale,
-                    "halloween",
-                    selectedCity,
-                  )}
-                  seeAllLabel={dict.events.seeAllHalloween}
-                  listTimeRange="all"
-                  showDate
-                  mobilePairSlides
-                  denseDesktop
-                  hangingSpiders
-                  onAddEvent={() => setSubmitOpen(true)}
-                  returnTo={homePath}
-                />
-              )}
+                  <TodayHighlights
+                    events={discoverLayout.halloweenEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    title={dict.events.halloween}
+                    limit={HOME_HALLOWEEN_LIMIT}
+                    seeAllHref={categoryPath(
+                      locale,
+                      "halloween",
+                      selectedCity,
+                    )}
+                    seeAllLabel={dict.events.seeAllHalloween}
+                    listTimeRange="all"
+                    showDate
+                    mobilePairSlides
+                    denseDesktop
+                    hangingSpiders
+                    onAddEvent={() => setSubmitOpen(true)}
+                    returnTo={homePath}
+                  />
 
-              {!isSearching && !cruisePort && (
-                <TodayHighlights
-                  events={discoverLayout.christmasEvents}
-                  locale={locale}
-                  dict={dict}
-                  prefiltered
-                  title={dict.events.christmas}
-                  limit={HOME_CHRISTMAS_LIMIT}
-                  seeAllHref={categoryPath(
-                    locale,
-                    "christmas",
-                    selectedCity,
-                  )}
-                  seeAllLabel={dict.events.seeAllChristmas}
-                  listTimeRange="all"
-                  showDate
-                  mobilePairSlides
-                  denseDesktop
-                  hangingChristmas
-                  onAddEvent={() => setSubmitOpen(true)}
-                  returnTo={homePath}
-                />
-              )}
+                  <TodayHighlights
+                    events={discoverLayout.christmasEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    title={dict.events.christmas}
+                    limit={HOME_CHRISTMAS_LIMIT}
+                    seeAllHref={categoryPath(
+                      locale,
+                      "christmas",
+                      selectedCity,
+                    )}
+                    seeAllLabel={dict.events.seeAllChristmas}
+                    listTimeRange="all"
+                    showDate
+                    mobilePairSlides
+                    denseDesktop
+                    hangingChristmas
+                    onAddEvent={() => setSubmitOpen(true)}
+                    returnTo={homePath}
+                  />
 
-              {!isSearching && !cruisePort && (
-                <TodayHighlights
-                  events={discoverLayout.weekendEvents}
-                  locale={locale}
-                  dict={dict}
-                  prefiltered
-                  title={dict.events.thisWeekend}
-                  limit={HOME_WEEKEND_LIMIT}
-                  seeAllHref={seeAllWeekendHref}
-                  seeAllLabel={dict.events.seeAllWeekend}
-                  listTimeRange="weekend"
-                  showDate
-                  mobilePairSlides
-                  denseDesktop
-                  onAddEvent={() => setSubmitOpen(true)}
-                  returnTo={homePath}
-                />
-              )}
+                  <TodayHighlights
+                    events={discoverLayout.weekendEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    title={dict.events.thisWeekend}
+                    limit={HOME_WEEKEND_LIMIT}
+                    seeAllHref={seeAllWeekendHref}
+                    seeAllLabel={dict.events.seeAllWeekend}
+                    listTimeRange="weekend"
+                    showDate
+                    mobilePairSlides
+                    denseDesktop
+                    onAddEvent={() => setSubmitOpen(true)}
+                    returnTo={homePath}
+                  />
 
-              {!isSearching && !cruisePort && (
-                <RestaurantWeekPromo
-                  locale={locale}
-                  dict={dict}
-                  returnTo={homePath}
-                />
-              )}
+                  <RestaurantWeekPromo
+                    locale={locale}
+                    dict={dict}
+                    returnTo={homePath}
+                  />
 
-              {!isSearching && !cruisePort && (
-                <TodayHighlights
-                  events={discoverLayout.comingUpEvents}
-                  locale={locale}
-                  dict={dict}
-                  prefiltered
-                  title={dict.events.comingUp}
-                  hideSeeAll
-                  listTimeRange="all"
-                  showDate
-                  returnTo={homePath}
-                />
-              )}
+                  <TodayHighlights
+                    events={discoverLayout.comingUpEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    title={dict.events.comingUp}
+                    hideSeeAll
+                    listTimeRange="all"
+                    showDate
+                    returnTo={homePath}
+                  />
 
-              {!isSearching && !cruisePort && (
-                <TodayHighlights
-                  events={discoverLayout.newEvents}
-                  locale={locale}
-                  dict={dict}
-                  prefiltered
-                  title={dict.events.recentlyAdded}
-                  seeAllHref={
-                    selectedCity
-                      ? `/${locale}/city/${selectedCity}`
-                      : `/${locale}/events`
-                  }
-                  seeAllLabel={dict.events.moreEvents}
-                  listTimeRange="all"
-                  showDate
-                  mobilePairSlides
-                  denseDesktop
-                  onAddEvent={() => setSubmitOpen(true)}
-                  returnTo={homePath}
-                />
-              )}
+                  <TodayHighlights
+                    events={discoverLayout.newEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    title={dict.events.recentlyAdded}
+                    seeAllHref={
+                      selectedCity
+                        ? `/${locale}/city/${selectedCity}`
+                        : `/${locale}/events`
+                    }
+                    seeAllLabel={dict.events.moreEvents}
+                    listTimeRange="all"
+                    showDate
+                    mobilePairSlides
+                    denseDesktop
+                    onAddEvent={() => setSubmitOpen(true)}
+                    returnTo={homePath}
+                  />
 
-              {!isSearching && !cruisePort && (
-                <VenueAudienceCards
-                  locale={locale}
-                  dict={dict}
-                  initialVenues={venues}
-                  citySlug={selectedCity}
-                  engagementScores={venueEngagementScores}
-                />
-              )}
+                  <VenueAudienceCards
+                    locale={locale}
+                    dict={dict}
+                    initialVenues={venues}
+                    citySlug={selectedCity}
+                    engagementScores={venueEngagementScores}
+                  />
 
-              {!isSearching && !cruisePort && (
-                <NewsletterSignup locale={locale} dict={dict} />
-              )}
+                  <NewsletterSignup locale={locale} dict={dict} />
+                </div>
+              ) : null}
             </>
           )}
 

@@ -33,6 +33,13 @@ Do not invent posts, networks, or a daily cron.
 
 New events found while scanning still go through the catalog rules (`SEED_CREATED_AT`, opinion, images). Send what you drafted and ask them to confirm. Do not post or commit until they say so. Wait.
 
+## Poster uploads
+
+Ugly AI brush / chrome / 3D party-template flyers → Catalog skill
+`pop-poster-style` (auto **one poster**). Strip prices + address; logos
+exact; no cursive or italic; saturated non–earth-tone fields that complement
+the flyer. Negative examples live in that skill’s `dont-want/`.
+
 ## Analytics lean-in (do not invent campaigns)
 
 GA (late 2026): home **“N things to do in Puerto Plata | POP Events”** titles lead page views; **google / organic** and **chatgpt.com / ai-assistant** are real acquisition. When Marketing advice touches catalog quality, push seeding toward titles/descriptions that feed those snippets — Catalog skill § “Organic + ChatGPT”, not new landing pages or keyword-stuffed social.
