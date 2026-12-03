@@ -1020,8 +1020,9 @@ Curated images under `public/events/` and `public/venues/`.
 | `hecho-aqui-hill-van-gogh-2026-11-29.jpg` | POP-supplied — HECHO AQUÍ *Casa Museo Hill van Gogh* invitation flyer | Sun 29 Nov 2026 11 AM Callejón de la Loma; also CREA inauguration hero; typography-heavy |
 | `twenty-disco-colmadon-2026-11-29.jpg` | POP-supplied — Twenty Disco *TWENTY Colmadón* flyer ([@twenty_disco_lounge](https://www.instagram.com/twenty_disco_lounge/)) | Sun 29 Nov 2026; no cover; typography-heavy |
 | `popart-festival-arte-urbano-2026-12-03.jpg` | POP-supplied — *POPART* 1er Festival Internacional de Arte Urbano flyer ([@popart.festival](https://www.instagram.com/popart.festival/); art @humone_sf) | 3–10 Dec 2026 Puerto Plata; typography-heavy |
-| `latin-disco-welcome-christmas-2026-12-04.jpg` | _(superseded)_ original Welcome Christmas flyer — replaced by editorial `-v2` / `-violet` | Kept on disk only |
-| `latin-disco-welcome-christmas-2026-12-04-v2.jpg` | POP editorial restyle — Latin Disco Club *Welcome Christmas* pink poster, from the [@latindiscoclubpp](https://www.instagram.com/latindiscoclubpp/) flyer | Fri 4 Dec 2026; card hero; filename bump; typography-heavy |
+| `latin-disco-welcome-christmas-2026-12-04.jpg` | _(superseded)_ original Welcome Christmas flyer — replaced by editorial `-v2` / `-violet` / `-v3` | Kept on disk only |
+| `latin-disco-welcome-christmas-2026-12-04-v2.jpg` | _(superseded)_ pink poster — replaced by crimson `-v3` | Kept on disk only |
+| `latin-disco-welcome-christmas-2026-12-04-v3.jpg` | POP editorial restyle — Latin Disco Club *Welcome Christmas* crimson poster (type behind figures), from the [@latindiscoclubpp](https://www.instagram.com/latindiscoclubpp/) flyer | Fri 4 Dec 2026; card hero; filename bump; typography-heavy |
 | `latin-disco-welcome-christmas-2026-12-04-violet.jpg` | _(superseded)_ violet poster had a white rounded frame — replaced by `-violet-v2` | Kept on disk only |
 | `latin-disco-welcome-christmas-2026-12-04-violet-v2.jpg` | POP editorial restyle — violet poster, full bleed, detail gallery | Fri 4 Dec 2026; typography-heavy |
 | `renovacion-navidad-libros-colores-2026-12-05.jpg` | _(superseded)_ Sociedad Cultural Renovación *Navidad entre Libros y Colores* flyer ([@screnovacion](https://www.instagram.com/screnovacion/)) — replaced by editorial `-v2` | Kept on disk only |

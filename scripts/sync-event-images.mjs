@@ -1350,6 +1350,8 @@ const FILE_TO_VENUE_SLUG = {
     "latin-disco-welcome-christmas-2026-12-04",
   "latin-disco-welcome-christmas-2026-12-04-v2.jpg":
     "latin-disco-welcome-christmas-2026-12-04",
+  "latin-disco-welcome-christmas-2026-12-04-v3.jpg":
+    "latin-disco-welcome-christmas-2026-12-04",
   "latin-disco-welcome-christmas-2026-12-04-violet.jpg":
     "latin-disco-welcome-christmas-2026-12-04",
   "latin-disco-welcome-christmas-2026-12-04-violet-v2.jpg":

@@ -16,7 +16,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "hard-rock-nye-hits-2026-12-31":
     "hard-rock-nye-hits-2026-12-31.jpg",
   "latin-disco-welcome-christmas-2026-12-04":
-    "latin-disco-welcome-christmas-2026-12-04-v2.jpg",
+    "latin-disco-welcome-christmas-2026-12-04-v3.jpg",
   "renovacion-navidad-libros-colores-2026-12-05":
     "renovacion-navidad-libros-colores-2026-12-05-v2.jpg",
   "twenty-disco-colmadon-2026-11-29":
@@ -1866,9 +1866,9 @@ const EVENT_GALLERY_SLIDES: Record<
   ],
   "latin-disco-welcome-christmas-2026-12-04": [
     {
-      file: "latin-disco-welcome-christmas-2026-12-04-v2.jpg",
+      file: "latin-disco-welcome-christmas-2026-12-04-v3.jpg",
       venueSlug: "disco-club-brugal",
-      label: "Pink",
+      label: "Crimson",
     },
     {
       file: "latin-disco-welcome-christmas-2026-12-04-violet-v2.jpg",
@@ -1935,6 +1935,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "hard-rock-nye-hits-2026-12-31.jpg",
   "latin-disco-welcome-christmas-2026-12-04.jpg",
   "latin-disco-welcome-christmas-2026-12-04-v2.jpg",
+  "latin-disco-welcome-christmas-2026-12-04-v3.jpg",
   "latin-disco-welcome-christmas-2026-12-04-violet.jpg",
   "latin-disco-welcome-christmas-2026-12-04-violet-v2.jpg",
   "renovacion-navidad-libros-colores-2026-12-05.jpg",
