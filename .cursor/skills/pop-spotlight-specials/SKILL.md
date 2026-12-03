@@ -10,8 +10,8 @@ description: >-
 # Spotlight (specials + this post)
 
 Manual Meta posts (not Reels). Facebook album + one Instagram image post per
-event. Each IG still is `/api/ig-card/{id}.jpg` (orange frame, flyer fills a
-cream card — caption carries copy).
+event. Each IG still is `/api/ig-card/{id}.jpg` (3:4 frame, flyer cover-fills a
+fixed cream poster — caption carries copy).
 
 Do **not** invent events. Do **not** post until the user confirms the locale
 table and says to go live. Same rail already posted today → skip unless they

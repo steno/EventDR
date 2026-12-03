@@ -8,15 +8,37 @@ import {
 import {
   CARD_RADIUS,
   CARD_W,
+  CARD_X,
   CARD_Y,
   IMAGE_H,
   STORY_COLORS,
   STORY_H,
   STORY_W,
+  posterCardSize,
   storyCardImageSrc,
 } from "./instagram-story-card-layout";
 
 export { storyCardImageSrc, wrapTextLines } from "./instagram-story-card-layout";
+
+/** Draw img cover-cropped into dest (matches server flyerCoverBuffer). */
+function drawImageCover(
+  ctx: CanvasRenderingContext2D,
+  img: HTMLImageElement,
+  dx: number,
+  dy: number,
+  dw: number,
+  dh: number,
+): void {
+  const sw = img.naturalWidth;
+  const sh = img.naturalHeight;
+  if (sw < 1 || sh < 1 || dw < 1 || dh < 1) return;
+  const scale = Math.max(dw / sw, dh / sh);
+  const rw = sw * scale;
+  const rh = sh * scale;
+  const ox = dx + (dw - rw) / 2;
+  const oy = dy + (dh - rh) / 2;
+  ctx.drawImage(img, ox, oy, rw, rh);
+}
 
 function loadImage(src: string): Promise<HTMLImageElement> {
   return new Promise((resolve, reject) => {
@@ -55,7 +77,7 @@ function roundedRect(
 }
 
 /**
- * 9:16 page-preview — cream card sized to the flyer (no letterbox bars).
+ * 9:16 page-preview — fixed 3:4 cream poster (cover-cropped flyer).
  * Title/place go in the caption.
  */
 export async function buildInstagramStoryPreviewBlob(
@@ -70,17 +92,13 @@ export async function buildInstagramStoryPreviewBlob(
   const ctx = canvas.getContext("2d");
   if (!ctx) return null;
 
-  let cardW = CARD_W;
-  let cardH = IMAGE_H;
+  const { width: cardW, height: cardH } = posterCardSize(CARD_W, IMAGE_H);
   let img: HTMLImageElement | null = null;
   let field = DEFAULT_STORY_FIELD;
   const imageSrc = storyCardImageSrc(event.imageUrl);
   if (imageSrc) {
     try {
       img = await loadImage(imageSrc);
-      const scale = Math.min(CARD_W / img.naturalWidth, IMAGE_H / img.naturalHeight);
-      cardW = Math.max(1, Math.round(img.naturalWidth * scale));
-      cardH = Math.max(1, Math.round(img.naturalHeight * scale));
       field = fieldGradientFromImage(img);
     } catch {
       img = null;
@@ -93,9 +111,8 @@ export async function buildInstagramStoryPreviewBlob(
   ctx.fillStyle = bg;
   ctx.fillRect(0, 0, STORY_W, STORY_H);
 
-  const cardX = Math.round((STORY_W - cardW) / 2);
-  const cardY =
-    cardH === IMAGE_H ? CARD_Y : Math.round((STORY_H - cardH) / 2);
+  const cardX = cardW === CARD_W ? CARD_X : Math.round((STORY_W - cardW) / 2);
+  const cardY = cardH === IMAGE_H ? CARD_Y : Math.round((STORY_H - cardH) / 2);
   const radius = Math.min(CARD_RADIUS, Math.floor(Math.min(cardW, cardH) / 8));
 
   ctx.save();
@@ -111,7 +128,7 @@ export async function buildInstagramStoryPreviewBlob(
   roundedRect(ctx, cardX, cardY, cardW, cardH, radius);
   ctx.clip();
   if (img) {
-    ctx.drawImage(img, cardX, cardY, cardW, cardH);
+    drawImageCover(ctx, img, cardX, cardY, cardW, cardH);
   } else {
     ctx.fillStyle = STORY_COLORS.imageFallback;
     ctx.fillRect(cardX, cardY, cardW, cardH);

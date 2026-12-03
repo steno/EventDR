@@ -6,21 +6,23 @@ import { formatEventDateRange } from "./format-date";
 /** Shared 9:16 Instagram story / Reel card layout (matches Share → Instagram). */
 export const STORY_W = 1080;
 export const STORY_H = 1920;
+/**
+ * Fixed cream-card poster ratio for feed post + story/Reel (same silhouette
+ * every time — square and portrait flyers no longer reshape the card).
+ */
+export const POSTER_RATIO_W = 3;
+export const POSTER_RATIO_H = 4;
 export const CARD_PAD = 72;
 export const CARD_W = STORY_W - CARD_PAD * 2;
 export const CARD_X = CARD_PAD;
 /**
- * Card bottom stays ~1564 (same as the nudged layout). Top extends up into the
- * old “POP Events” band; IMAGE_H grows by the same amount so the flyer fills
- * that space — the whole card is not shifted up.
+ * Card top inset on the 9:16 story canvas. Height is locked to 3:4 of CARD_W
+ * so story/Reel posters match the feed still.
  */
 export const CARD_Y = 72;
 export const CARD_RADIUS = 48;
-/**
- * Hero slot inside the cream card. Tall enough for ~4:5 flyers; taller 9:16
- * art letterboxes (contain) instead of cover-cropping title/phone bands.
- */
-export const IMAGE_H = 1148;
+/** Fixed 3:4 hero slot inside the cream card on the story canvas. */
+export const IMAGE_H = Math.round((CARD_W * POSTER_RATIO_H) / POSTER_RATIO_W);
 /** Padding from hero bottom to first title line (server = glyph top; canvas ≈ baseline). */
 export const TEXT_PAD_TOP = 28;
 export const TITLE_LINE_STEP = 60;
@@ -61,11 +63,38 @@ export function storyCardHeight(titleLines: number, metaLines = 0): number {
 /** Flyer-filled cream card height on the 9:16 story canvas. */
 export const CARD_H = IMAGE_H;
 
-/** Instagram feed still (4:5). Spotlight + /api/ig-card use this frame. */
+/** Instagram feed still (3:4). Spotlight + /api/ig-card use this frame. */
 export const FEED_CARD_W = STORY_W;
-export const FEED_CARD_H = 1350;
-/** Inset so a thin flyer-hue field shows around the cream card. */
-export const FEED_CARD_PAD = 56;
+export const FEED_CARD_H = Math.round(
+  (FEED_CARD_W * POSTER_RATIO_H) / POSTER_RATIO_W,
+);
+/**
+ * Inset so the flyer-hue field shows as a frame around the 3:4 cream poster
+ * (same margin as story CARD_PAD — not edge-to-edge).
+ */
+export const FEED_CARD_PAD = CARD_PAD;
+
+/**
+ * Largest 3:4 box inside maxW×maxH — equal poster footprint for every event.
+ */
+export function posterCardSize(
+  maxW: number,
+  maxH: number,
+): { width: number; height: number } {
+  const widthCap = Math.max(1, Math.floor(maxW));
+  const heightCap = Math.max(1, Math.floor(maxH));
+  const byWidthH = Math.round((widthCap * POSTER_RATIO_H) / POSTER_RATIO_W);
+  if (byWidthH <= heightCap) {
+    return { width: widthCap, height: Math.max(1, byWidthH) };
+  }
+  return {
+    width: Math.max(
+      1,
+      Math.round((heightCap * POSTER_RATIO_W) / POSTER_RATIO_H),
+    ),
+    height: heightCap,
+  };
+}
 
 /**
  * Fallback / cream-card tokens. The outer field gradient is derived per flyer

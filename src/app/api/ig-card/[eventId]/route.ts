@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 const EVENT_ID = /^[a-zA-Z0-9._-]{1,160}$/;
 
 /**
- * Share → Instagram card as a 4:5 JPEG. Spotlight posts point Meta here so
+ * Share → Instagram card as a 3:4 JPEG. Spotlight posts point Meta here so
  * the feed photo matches the detail-page share design.
  *
  * Optional `?slide=N` (0-based) uses that curated gallery slide as the flyer

@@ -10,11 +10,12 @@ import {
   FEED_CARD_H,
   FEED_CARD_W,
   buildInstagramFeedCardJpeg,
+  posterCardSize,
 } from "./instagram-story-card-server";
-import { FEED_CARD_PAD } from "./instagram-story-card-layout";
+import { FEED_CARD_PAD, POSTER_RATIO_H, POSTER_RATIO_W } from "./instagram-story-card-layout";
 
 describe("buildInstagramFeedCardJpeg", () => {
-  it("renders a 4:5 flyer-only card", async () => {
+  it("renders a 3:4 flyer-only card", async () => {
     const jpeg = await buildInstagramFeedCardJpeg(
       {
         id: "card-test",
@@ -33,6 +34,7 @@ describe("buildInstagramFeedCardJpeg", () => {
     assert.equal(meta.format, "jpeg");
     assert.equal(meta.width, FEED_CARD_W);
     assert.equal(meta.height, FEED_CARD_H);
+    assert.equal(FEED_CARD_W * POSTER_RATIO_H, FEED_CARD_H * POSTER_RATIO_W);
     assert.ok((meta.size ?? 0) > 5_000);
   });
 
@@ -82,8 +84,15 @@ describe("buildInstagramFeedCardJpeg", () => {
         `expected embedded flyer bytes, got size=${meta.size}`,
       );
 
-      const cardH = FEED_CARD_H - FEED_CARD_PAD * 2;
-      assert.ok(cardH > 1100, `expected tall flyer card, got cardH=${cardH}`);
+      const poster = posterCardSize(
+        FEED_CARD_W - FEED_CARD_PAD * 2,
+        FEED_CARD_H - FEED_CARD_PAD * 2,
+      );
+      assert.equal(poster.width * POSTER_RATIO_H, poster.height * POSTER_RATIO_W);
+      assert.ok(
+        poster.height > 1200,
+        `expected tall 3:4 flyer card, got cardH=${poster.height}`,
+      );
     } finally {
       await new Promise<void>((resolve, reject) => {
         server.close((err) => (err ? reject(err) : resolve()));
@@ -166,6 +175,92 @@ describe("buildInstagramFeedCardJpeg", () => {
         !(r > 200 && g < 140 && b < 100),
         `did not expect orange field, got rgb(${r},${g},${b})`,
       );
+    } finally {
+      await new Promise<void>((resolve, reject) => {
+        server.close((err) => (err ? reject(err) : resolve()));
+      });
+    }
+  });
+
+  it("keeps square and portrait flyers on the same 3:4 canvas", async () => {
+    const square = await sharp({
+      create: {
+        width: 800,
+        height: 800,
+        channels: 3,
+        background: { r: 220, g: 80, b: 40 },
+      },
+    })
+      .jpeg()
+      .toBuffer();
+    const portrait = await sharp({
+      create: {
+        width: 600,
+        height: 900,
+        channels: 3,
+        background: { r: 40, g: 120, b: 200 },
+      },
+    })
+      .jpeg()
+      .toBuffer();
+
+    const server = createServer((req, res) => {
+      if (req.url?.includes("square-flyer")) {
+        res.writeHead(200, { "Content-Type": "image/jpeg" });
+        res.end(square);
+        return;
+      }
+      if (req.url?.includes("portrait-flyer")) {
+        res.writeHead(200, { "Content-Type": "image/jpeg" });
+        res.end(portrait);
+        return;
+      }
+      res.writeHead(404);
+      res.end();
+    });
+    await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
+    const { port } = server.address() as AddressInfo;
+    const origin = `http://127.0.0.1:${port}`;
+
+    try {
+      const base = {
+        description: "Equal format",
+        date: "2026-12-03",
+        location: "Puerto Plata",
+        category: "parties" as const,
+        format: "physical" as const,
+        sourceType: "seed" as const,
+        status: "approved" as const,
+      };
+      const [squareJpeg, portraitJpeg] = await Promise.all([
+        buildInstagramFeedCardJpeg(
+          {
+            ...base,
+            id: "square-format-test",
+            title: "Square Flyer",
+            imageUrl: "/events/square-flyer.jpg",
+          } as Event,
+          "en",
+          origin,
+        ),
+        buildInstagramFeedCardJpeg(
+          {
+            ...base,
+            id: "portrait-format-test",
+            title: "Portrait Flyer",
+            imageUrl: "/events/portrait-flyer.jpg",
+          } as Event,
+          "en",
+          origin,
+        ),
+      ]);
+
+      const squareMeta = await sharp(squareJpeg).metadata();
+      const portraitMeta = await sharp(portraitJpeg).metadata();
+      assert.equal(squareMeta.width, FEED_CARD_W);
+      assert.equal(squareMeta.height, FEED_CARD_H);
+      assert.equal(portraitMeta.width, FEED_CARD_W);
+      assert.equal(portraitMeta.height, FEED_CARD_H);
     } finally {
       await new Promise<void>((resolve, reject) => {
         server.close((err) => (err ? reject(err) : resolve()));

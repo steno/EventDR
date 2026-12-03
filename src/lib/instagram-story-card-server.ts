@@ -19,9 +19,16 @@ import {
   STORY_COLORS,
   STORY_H,
   STORY_W,
+  posterCardSize,
 } from "./instagram-story-card-layout";
 
-export { FEED_CARD_H, FEED_CARD_W } from "./instagram-story-card-layout";
+export {
+  FEED_CARD_H,
+  FEED_CARD_W,
+  POSTER_RATIO_H,
+  POSTER_RATIO_W,
+  posterCardSize,
+} from "./instagram-story-card-layout";
 
 function absoluteImageUrl(raw: string | undefined, origin = SITE_URL): string | undefined {
   const value = raw?.trim();
@@ -91,26 +98,7 @@ async function fieldGradientFromFlyer(
   }
 }
 
-/**
- * Largest box inside maxW×maxH that matches the flyer aspect — so the art can
- * fill the cream card with no letterbox bars (field gradient absorbs leftover).
- */
-function cardSizeForFlyer(
-  flyerW: number,
-  flyerH: number,
-  maxW: number,
-  maxH: number,
-): { width: number; height: number } {
-  const fw = Math.max(1, flyerW);
-  const fh = Math.max(1, flyerH);
-  const scale = Math.min(maxW / fw, maxH / fh);
-  return {
-    width: Math.max(1, Math.round(fw * scale)),
-    height: Math.max(1, Math.round(fh * scale)),
-  };
-}
-
-async function flyerFillBuffer(
+async function flyerCoverBuffer(
   raw: Buffer | null,
   width: number,
   height: number,
@@ -128,16 +116,16 @@ async function flyerFillBuffer(
       .toBuffer();
   }
 
-  // Exact card size matches flyer AR — fill, no cream bars.
+  // Cover into fixed 3:4 — equal grid silhouette (same idea as site poster tiles).
   return sharp(raw)
     .rotate()
-    .resize(width, height, { fit: "fill" })
+    .resize(width, height, { fit: "cover", position: "centre" })
     .png()
     .toBuffer();
 }
 
 /**
- * Flyer-hue field + cream-rounded flyer card sized to the art (no inner letterbox).
+ * Flyer-hue field + fixed 3:4 cream-rounded poster card (cover-cropped flyer).
  */
 async function composeBrandCard(opts: {
   event: Event;
@@ -146,28 +134,12 @@ async function composeBrandCard(opts: {
   canvasH: number;
   maxCardW: number;
   maxCardH: number;
-  /** Preferred top-left when the card is smaller than the max box (story). */
+  /** Preferred top-left when the card fills the max box (story). */
   preferCardX?: number;
   preferCardY?: number;
 }): Promise<Buffer> {
   const raw = await loadImageBuffer(opts.event.imageUrl, opts.origin);
-  let flyerW = opts.maxCardW;
-  let flyerH = opts.maxCardH;
-  if (raw) {
-    try {
-      const meta = await sharp(raw).rotate().metadata();
-      if (meta.width && meta.height) {
-        flyerW = meta.width;
-        flyerH = meta.height;
-      }
-    } catch {
-      /* use max box */
-    }
-  }
-
-  const { width: cardW, height: cardH } = cardSizeForFlyer(
-    flyerW,
-    flyerH,
+  const { width: cardW, height: cardH } = posterCardSize(
     opts.maxCardW,
     opts.maxCardH,
   );
@@ -182,7 +154,7 @@ async function composeBrandCard(opts: {
 
   const radius = Math.min(CARD_RADIUS, Math.floor(Math.min(cardW, cardH) / 8));
   const [hero, field] = await Promise.all([
-    flyerFillBuffer(raw, cardW, cardH),
+    flyerCoverBuffer(raw, cardW, cardH),
     fieldGradientFromFlyer(raw),
   ]);
 
@@ -225,7 +197,7 @@ async function composeBrandCard(opts: {
 }
 
 /**
- * Server-side 9:16 POP story card — flyer fills a cream card matched to its AR.
+ * Server-side 9:16 POP story / Reel card — fixed 3:4 cream poster on the field.
  */
 export async function buildInstagramStoryCardPng(
   event: Event,
@@ -245,7 +217,7 @@ export async function buildInstagramStoryCardPng(
 }
 
 /**
- * Feed photo (4:5). Cream card matches flyer aspect — no cream letterbox bars.
+ * Feed photo (3:4). Fixed cream poster — every spotlight still shares one format.
  */
 export async function buildInstagramFeedCardJpeg(
   event: Event,
