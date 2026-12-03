@@ -91,6 +91,88 @@ describe("buildInstagramFeedCardJpeg", () => {
     }
   });
 
+  it("uses an ivory field for a white typography flyer", async () => {
+    const flyer = await sharp({
+      create: {
+        width: 600,
+        height: 800,
+        channels: 3,
+        background: { r: 252, g: 252, b: 252 },
+      },
+    })
+      .composite([
+        {
+          input: await sharp({
+            create: {
+              width: 40,
+              height: 40,
+              channels: 3,
+              background: { r: 200, g: 40, b: 40 },
+            },
+          })
+            .png()
+            .toBuffer(),
+          top: 80,
+          left: 280,
+        },
+      ])
+      .jpeg()
+      .toBuffer();
+
+    const server = createServer((req, res) => {
+      if (req.url?.includes("white-flyer")) {
+        res.writeHead(200, { "Content-Type": "image/jpeg" });
+        res.end(flyer);
+        return;
+      }
+      res.writeHead(404);
+      res.end();
+    });
+    await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
+    const { port } = server.address() as AddressInfo;
+    const origin = `http://127.0.0.1:${port}`;
+
+    try {
+      const jpeg = await buildInstagramFeedCardJpeg(
+        {
+          id: "white-flyer-field-test",
+          title: "White Field Test",
+          description: "Ivory sample",
+          date: "2026-12-01",
+          location: "Puerto Plata",
+          imageUrl: "/events/white-flyer.jpg",
+          category: "parties",
+          format: "physical",
+          sourceType: "seed",
+          status: "approved",
+        } as Event,
+        "en",
+        origin,
+      );
+
+      const { data } = await sharp(jpeg)
+        .extract({ left: 4, top: 4, width: 1, height: 1 })
+        .raw()
+        .toBuffer({ resolveWithObject: true });
+      const r = data[0] ?? 0;
+      const g = data[1] ?? 0;
+      const b = data[2] ?? 0;
+      // Ivory — warm light beige, not brand orange (lighter than cream contrast only).
+      assert.ok(
+        r > 200 && g > 190 && b > 170 && r < 252 && Math.abs(r - g) < 30,
+        `expected ivory field corner, got rgb(${r},${g},${b})`,
+      );
+      assert.ok(
+        !(r > 200 && g < 140 && b < 100),
+        `did not expect orange field, got rgb(${r},${g},${b})`,
+      );
+    } finally {
+      await new Promise<void>((resolve, reject) => {
+        server.close((err) => (err ? reject(err) : resolve()));
+      });
+    }
+  });
+
   it("tints the outer field from the flyer hue", async () => {
     const flyer = await sharp({
       create: {

@@ -1007,7 +1007,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "ambar-lounge-darvin-estrella-2026-11-21":
     "ambar-lounge-darvin-estrella-2026-11-21.jpg",
   "ambar-lounge-reggaeton-la-residencia-2026-12":
-    "ambar-lounge-reggaeton-la-residencia-2026-12.jpg",
+    "ambar-lounge-reggaeton-la-residencia-2026-12-v2.jpg",
   "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14":
     "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.jpg",
   "twenty-disco-money-heist-2026-11-21":
@@ -1990,7 +1990,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg",
   "voyvoy-saturday-session-2026-11-28.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg",
-  "ambar-lounge-reggaeton-la-residencia-2026-12.jpg",
+  "ambar-lounge-reggaeton-la-residencia-2026-12-v2.jpg",
   "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.jpg",
   "twenty-disco-money-heist-2026-11-21.jpg",
   "twenty-disco-money-heist-felix-fire-2026-11-21.jpg",

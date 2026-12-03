@@ -12,6 +12,18 @@ export const DEFAULT_STORY_FIELD: StoryFieldGradient = {
   to: STORY_COLORS.gradientTo,
 };
 
+/**
+ * White / typography flyers: soft ivory field slightly darker than the cream
+ * card (`STORY_COLORS.card` #fff7ed) so the inset still reads without orange.
+ */
+export const IVORY_STORY_FIELD: StoryFieldGradient = {
+  from: "#f3ecdf",
+  to: "#ebe2d2",
+};
+
+/** Mostly light plate → ivory field (ignore sparse gift/logo accent pixels). */
+const LIGHT_PLATE_FRACTION = 0.55;
+
 type Hsl = { h: number; s: number; l: number };
 
 function clamp01(n: number): number {
@@ -95,6 +107,7 @@ export function storyFieldGradientFromHue(hueDeg: number): StoryFieldGradient {
 /**
  * Weighted circular hue from raw RGB(A) pixels. Skips near-white / near-black
  * and low-sat samples so skin/gray plates do not flatten the field.
+ * Predominantly light / white plates → ivory (not brand orange, not sparse accents).
  */
 export function storyFieldGradientFromPixels(
   data: ArrayLike<number>,
@@ -107,10 +120,15 @@ export function storyFieldGradientFromPixels(
   let sumSin = 0;
   let sumCos = 0;
   let weightSum = 0;
+  let opaque = 0;
+  let light = 0;
 
   for (let i = 0; i + channels - 1 < len; i += channels) {
     if (channels === 4 && (data[i + 3] ?? 255) < 32) continue;
+    opaque += 1;
     const { h, s, l } = rgbToHsl(data[i]!, data[i + 1]!, data[i + 2]!);
+    // Warm paper / cream counts as light even with a little gold tint.
+    if (l > 0.82 && s < 0.35) light += 1;
     if (l < 0.12 || l > 0.9 || s < 0.18) continue;
     // Prefer saturated mid tones (poster field intensity).
     const weight = s * s * (1 - Math.abs(l - 0.52) * 1.4);
@@ -121,6 +139,9 @@ export function storyFieldGradientFromPixels(
     weightSum += weight;
   }
 
+  if (opaque > 0 && light / opaque >= LIGHT_PLATE_FRACTION) {
+    return IVORY_STORY_FIELD;
+  }
   if (weightSum < 1e-6) return DEFAULT_STORY_FIELD;
   const hue = (Math.atan2(sumSin / weightSum, sumCos / weightSum) * 180) / Math.PI;
   return storyFieldGradientFromHue(hue);

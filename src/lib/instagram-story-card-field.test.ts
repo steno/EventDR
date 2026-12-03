@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
   DEFAULT_STORY_FIELD,
+  IVORY_STORY_FIELD,
   storyFieldGradientFromHue,
   storyFieldGradientFromPixels,
 } from "./instagram-story-card-field";
@@ -23,6 +24,21 @@ function fillRgb(
   return data;
 }
 
+/** Mostly white plate with a few saturated accent pixels (gift icons, etc.). */
+function whiteWithSparseAccents(): Uint8ClampedArray {
+  const count = 64;
+  const data = new Uint8ClampedArray(count * 4);
+  for (let i = 0; i < count; i++) {
+    const o = i * 4;
+    const accent = i < 6;
+    data[o] = accent ? 200 : 250;
+    data[o + 1] = accent ? 40 : 250;
+    data[o + 2] = accent ? 40 : 250;
+    data[o + 3] = 255;
+  }
+  return data;
+}
+
 describe("storyFieldGradientFromPixels", () => {
   it("falls back when pixels are gray", () => {
     assert.deepEqual(
@@ -31,9 +47,24 @@ describe("storyFieldGradientFromPixels", () => {
     );
   });
 
+  it("uses ivory for a white / paper flyer", () => {
+    assert.deepEqual(
+      storyFieldGradientFromPixels(fillRgb(250, 250, 250)),
+      IVORY_STORY_FIELD,
+    );
+  });
+
+  it("keeps ivory when a white flyer has sparse red accents", () => {
+    assert.deepEqual(
+      storyFieldGradientFromPixels(whiteWithSparseAccents()),
+      IVORY_STORY_FIELD,
+    );
+  });
+
   it("picks a cool field for saturated blue pixels", () => {
     const field = storyFieldGradientFromPixels(fillRgb(40, 90, 220));
     assert.notEqual(field.from, DEFAULT_STORY_FIELD.from);
+    assert.notEqual(field.from, IVORY_STORY_FIELD.from);
     // Blue-ish hex: G and B dominate over R on the light stop.
     const from = field.from.replace("#", "");
     const r = Number.parseInt(from.slice(0, 2), 16);
