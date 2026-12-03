@@ -1446,6 +1446,17 @@ const FILE_TO_VENUE_SLUG = {
     "lokuras-pop-caballitos-padre-jr-2026-12-06",
   "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg":
     "lokuras-pop-caballitos-padre-jr-2026-12-06",
+  "terraza-isla-caballitos-mao-2026-12-04.jpg":
+    "terraza-isla-caballitos-mao-2026-12-04",
+  "twenty-disco-pijama-christmas-2026-12-04.jpg":
+    "twenty-disco-pijama-christmas-2026-12-04",
+  "hard-rock-mj-tribute-dance-2026-12-11.jpg":
+    "hard-rock-mj-tribute-dance-2026-12-11",
+  "voyvoy-trivia-thursday.jpg": "voyvoy-trivia-thursday",
+  "rancho-catalina-tarde-santa-2026-12-12.jpg":
+    "rancho-catalina-tarde-santa-2026-12-12",
+  "rancho-catalina-tarde-santa-2026-12-12-v2.jpg":
+    "rancho-catalina-tarde-santa-2026-12-12",
   "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg":
     "mi-campito-rebels-gran-party-navideno-2026-12-27",
   "mi-campito-bar-piscina.jpg": "mi-campito-bar-piscina",

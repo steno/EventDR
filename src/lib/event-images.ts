@@ -83,6 +83,15 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "cab-skateboarding-mini-ramp-jam-2026-12-12.jpg",
   "lokuras-pop-caballitos-padre-jr-2026-12-06":
     "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg",
+  "terraza-isla-caballitos-mao-2026-12-04":
+    "terraza-isla-caballitos-mao-2026-12-04.jpg",
+  "twenty-disco-pijama-christmas-2026-12-04":
+    "twenty-disco-pijama-christmas-2026-12-04.jpg",
+  "hard-rock-mj-tribute-dance-2026-12-11":
+    "hard-rock-mj-tribute-dance-2026-12-11.jpg",
+  "voyvoy-trivia-thursday": "voyvoy-trivia-thursday.jpg",
+  "rancho-catalina-tarde-santa-2026-12-12":
+    "rancho-catalina-tarde-santa-2026-12-12-v2.jpg",
   "mi-campito-rebels-gran-party-navideno-2026-12-27":
     "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg",
   "voyvoy-saturday-session-2026-11-28":
@@ -1263,6 +1272,11 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "premios-ola-dorada-2026-12-05": "object-center",
   "lokuras-pop-percusion-latina-2026-10-25": "object-center",
   "lokuras-pop-caballitos-padre-jr-2026-12-06": "object-center",
+  "terraza-isla-caballitos-mao-2026-12-04": "object-top",
+  "twenty-disco-pijama-christmas-2026-12-04": "object-center",
+  "hard-rock-mj-tribute-dance-2026-12-11": "object-top",
+  "voyvoy-trivia-thursday": "object-top",
+  "rancho-catalina-tarde-santa-2026-12-12": "object-top",
   "cab-skateboarding-mini-ramp-jam-2026-12-12": "object-center",
   "mi-campito-rebels-gran-party-navideno-2026-12-27": "object-center",
   "voyvoy-saturday-session-2026-11-28": "object-center",
@@ -1963,6 +1977,12 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "surfskate-fest-encuentro-2026-12-11.jpg",
   "cab-skateboarding-mini-ramp-jam-2026-12-12.jpg",
   "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg",
+  "terraza-isla-caballitos-mao-2026-12-04.jpg",
+  "twenty-disco-pijama-christmas-2026-12-04.jpg",
+  "hard-rock-mj-tribute-dance-2026-12-11.jpg",
+  "voyvoy-trivia-thursday.jpg",
+  "rancho-catalina-tarde-santa-2026-12-12.jpg",
+  "rancho-catalina-tarde-santa-2026-12-12-v2.jpg",
   "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg",
   "voyvoy-saturday-session-2026-11-28.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg",

@@ -14630,5 +14630,133 @@
     "lineup": [
       "Banda Sin Límite"
     ]
+  },
+  {
+    "id": "terraza-isla-caballitos-mao-2026-12-04",
+    "title": "Terraza Isla — El Caballito de Mao & JR · 4 dic",
+    "description": "El Caballito de Mao y El Caballito Jr en vivo en Terraza Isla, Calle 12 de Julio No. 88 esquina 27 de Febrero, Puerto Plata — viernes 4 de diciembre 2026 desde las 8:00 PM (horario vie/sáb del local). Entrada gratis al público. Lounge arriba de las bombas Shell / Bomba Isla — no es el domingo de Caballitos en Lokura's (6 dic), ni el Banda Sin Límite del mismo viernes en Grand Prix La Javilla. Instagram @terrazaisla.",
+    "date": "2026-12-04",
+    "time": "8:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Terraza Isla",
+    "venueSlug": "terraza-isla-puerto-plata",
+    "address": "Calle 12 de Julio No. 88, esquina 27 de Febrero, Puerto Plata",
+    "lat": 19.79482,
+    "lng": -70.684878,
+    "category": "music",
+    "categories": [
+      "parties",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/terrazaisla/",
+    "instagram": "terrazaisla",
+    "photoTags": [
+      "los.caballitosal2x1"
+    ],
+    "lineup": [
+      "El Caballito de Mao",
+      "El Caballito Jr"
+    ],
+    "imageEmoji": "🪗"
+  },
+  {
+    "id": "hard-rock-mj-tribute-dance-2026-12-11",
+    "title": "Hard Rock Sosúa — Tributo Dance Michael Jackson · 11 dic",
+    "description": "Michael Jackson Tribute Show Dance de JMJ Producciones en Hard Rock Cafe Puerto Plata, Calle Duarte 7 / Plaza Downtown Sosúa — viernes 11 de diciembre 2026 a las 8:00 PM. Show de baile en vivo celebrando al Rey del Pop. Tickets y reservas +1 849-505-7778 · Instagram @hardrockcafepuertoplata · @jmj.productions_. Tributo del viernes en Hard Rock Sosúa — no es Route 5 Live del sábado anterior (5 dic), ni Morir Soñando el sábado siguiente (12 dic).",
+    "date": "2026-12-11",
+    "time": "8:00 PM",
+    "location": "Sosúa",
+    "venue": "Hard Rock Cafe Puerto Plata",
+    "venueSlug": "hard-rock-sosua",
+    "address": "Calle Duarte 7, Sosúa",
+    "lat": 19.7634107,
+    "lng": -70.5162309,
+    "category": "performances",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18495057778",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/hardrockcafepuertoplata/",
+    "instagram": "hardrockcafepuertoplata",
+    "photoTags": [
+      "jmj.productions_"
+    ],
+    "lineup": [
+      "Michael Jackson Tribute Show Dance",
+      "JMJ Producciones"
+    ],
+    "imageEmoji": "🕺"
+  },
+  {
+    "id": "twenty-disco-pijama-christmas-2026-12-04",
+    "title": "Twenty Disco — Pijama Christmas Edition · 4 dic",
+    "description": "Pijama Christmas Edition con Chris Placencia en vivo en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — viernes 4 de diciembre 2026. Sin cover; pan y chocolate de bienvenida. Grupos de 4 mujeres en pijama antes de las 11:00 PM reciben doble reserva gratis (según IG). Noche navideña de pijama en el mall — no es Caballitos en Terraza Isla el mismo viernes en el centro, ni Welcome Christmas en Latin Disco. Instagram @twenty_disco_lounge.",
+    "date": "2026-12-04",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "Chris Placencia",
+      "Pijama Christmas Edition",
+      "Pan y chocolate de bienvenida"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "rancho-catalina-tarde-santa-2026-12-12",
+    "title": "Rancho La Catalina — Tarde con Santa · 12 dic",
+    "description": "Una tarde mágica junto a Santa para los más pequeños en Rancho La Catalina, El Cupey, Puerto Plata — sábado 12 de diciembre 2026 a las 4:00 PM. Palomitas, algodón de azúcar, juegos y personajes navideños, fogata con marshmallows y sorpresas. Trae pijama navideña y cartita para Santa. Tarde familiar de niños en el rancho — no es Morir Soñando en Hard Rock esa misma noche en Sosúa, ni la Navidad con Daniel Galán el 25 dic en el mismo rancho. Confirma en Instagram @rancholacatalina · +1 809-781-3737.",
+    "date": "2026-12-12",
+    "time": "4:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Rancho La Catalina",
+    "venueSlug": "rancho-catalina-puerto-plata",
+    "address": "El Cupey, Puerto Plata",
+    "lat": 19.7371866,
+    "lng": -70.7253286,
+    "category": "christmas",
+    "categories": [
+      "family",
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "ageHint": "family",
+    "phone": "+18097813737",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/rancholacatalina/",
+    "instagram": "rancholacatalina",
+    "lineup": [
+      "Santa",
+      "Palomitas",
+      "Algodón de azúcar",
+      "Juegos y personajes navideños",
+      "Fogata con marshmallows"
+    ],
+    "imageEmoji": "🎅"
   }
 ]

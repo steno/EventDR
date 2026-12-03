@@ -1853,6 +1853,34 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "terraza-isla-puerto-plata",
     sourceUrl: "https://www.instagram.com/terrazaisla/",
   },
+  "terraza-isla-caballitos-mao-2026-12-04": {
+    isFree: true,
+    venueSlug: "terraza-isla-puerto-plata",
+    sourceUrl: "https://www.instagram.com/terrazaisla/",
+  },
+  "twenty-disco-pijama-christmas-2026-12-04": {
+    isFree: true,
+    venueSlug: "twenty-disco-lounge",
+    sourceUrl: "https://www.instagram.com/twenty_disco_lounge/",
+  },
+  "hard-rock-mj-tribute-dance-2026-12-11": {
+    callForPricing: true,
+    phone: "+18495057778",
+    venueSlug: "hard-rock-sosua",
+    sourceUrl: "https://www.instagram.com/hardrockcafepuertoplata/",
+  },
+  "voyvoy-trivia-thursday": {
+    isFree: true,
+    phone: "+18095710805",
+    venueSlug: "voyvoy-cabarete",
+    sourceUrl: "https://www.instagram.com/voyvoybar/",
+  },
+  "rancho-catalina-tarde-santa-2026-12-12": {
+    callForPricing: true,
+    phone: "+18097813737",
+    venueSlug: "rancho-catalina-puerto-plata",
+    sourceUrl: "https://www.instagram.com/rancholacatalina/",
+  },
   "aguaji-tiempo-de-las-mariposas-2026-11-21": {
     callForPricing: true,
     phone: "+18097061482",

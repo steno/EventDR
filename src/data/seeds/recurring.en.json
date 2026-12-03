@@ -3773,5 +3773,37 @@
       "5:30 PM — All Levels",
       "6:30 PM — Women’s Class"
     ]
+  },
+  {
+    "id": "voyvoy-trivia-thursday",
+    "title": "VOYVOY — Trivia Night (Thursdays)",
+    "description": "Every Thursday at 7:00 PM — Trivia Night at VOYVOY on Cabarete Beach, hosted by Lea Call. Bring a team or join as a solo; prizes for winners; all ages welcome. Enjoy daily specials while you play. Confirm via Instagram @voyvoybar · +1 809-571-0805. Weekly beach trivia — not Karaoke Monday, not Sunday Open Mic, and not Social Friday by Flow Dance at the same bayfront bar.",
+    "date": "2026-12-10",
+    "time": "7:00 PM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "category": "culture",
+    "categories": [
+      "parties"
+    ],
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 4,
+    "trending": true,
+    "isFree": true,
+    "ageHint": "all-ages",
+    "phone": "+18095710805",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "Lea Call",
+      "Trivia Night",
+      "Prize for the winners"
+    ],
+    "imageEmoji": "🧠"
   }
 ]

@@ -11430,6 +11430,98 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     updatedAt: "2026-12-02T17:00:00.000Z",
   },
   {
+    eventId: "twenty-disco-pijama-christmas-2026-12-04",
+    body: "No-cover Christmas pajama night at Twenty in Playa Dorada Mall with Chris Placencia live — pan y chocolate on arrival; mall disco Friday, not Terraza Isla Caballitos downtown the same night.",
+    localized: {
+      es: "Noche de pijama navideña sin cover en Twenty en Playa Dorada Mall con Chris Placencia en vivo — pan y chocolate al llegar; viernes de disco del mall, no Caballitos en Terraza Isla en el centro la misma noche.",
+      fr: "Soirée pyjama de Noël sans cover au Twenty dans Playa Dorada Mall avec Chris Placencia en live — pan y chocolate à l’arrivée ; vendredi disco du mall, pas les Caballitos à Terraza Isla en centre-ville la même nuit.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover · pan y chocolate — @twenty_disco_lounge",
+    priceNoteLocalized: {
+      es: "Sin cover · pan y chocolate — @twenty_disco_lounge",
+      fr: "Pas de cover · pan y chocolate — @twenty_disco_lounge",
+    },
+    attribution: "POP research · @twenty_disco_lounge Pijama Christmas Edition flyer + IG",
+    researchNotes:
+      "Editor flyer + IG @ruddydelossantos_ / @twenty_disco_lounge — Vie 04 Dic; PIJAMA Christmas Edition; Chris Placencia live; NO COVER; pan y chocolate; 4 mujeres en pijama antes 11 PM = doble reserva gratis. Christmas primary. Same Fri as terraza-isla-caballitos-mao-2026-12-04.",
+    updatedAt: "2026-12-02T19:00:00.000Z",
+  },
+  {
+    eventId: "hard-rock-mj-tribute-dance-2026-12-11",
+    body: "Friday 8 PM JMJ Michael Jackson tribute dance at Hard Rock Sosúa Plaza Downtown — call +1 849-505-7778 for tickets/tables before you treat it as free walk-in; not Route 5 the Saturday before or Morir Soñando the week after.",
+    localized: {
+      es: "Viernes 8 PM tributo dance a Michael Jackson de JMJ en Hard Rock Sosúa Plaza Downtown — llama +1 849-505-7778 por tickets/mesas antes de asumir walk-in gratis; no es Route 5 el sábado anterior ni Morir Soñando la semana siguiente.",
+      fr: "Vendredi 20 h hommage dance Michael Jackson de JMJ au Hard Rock Sosúa Plaza Downtown — appelez +1 849-505-7778 pour billets/tables avant d’assumer le walk-in gratuit ; pas Route 5 le samedi d’avant ni Morir Soñando la semaine d’après.",
+    },
+    priceFeel: "varies",
+    priceNote: "Tickets TBA — +1 849-505-7778 · @hardrockcafepuertoplata",
+    priceNoteLocalized: {
+      es: "Tickets por confirmar — +1 849-505-7778 · @hardrockcafepuertoplata",
+      fr: "Billets à confirmer — +1 849-505-7778 · @hardrockcafepuertoplata",
+    },
+    attribution:
+      "POP research · @hardrockcafepuertoplata MJ Tribute Dance flyer · JMJ Producciones",
+    researchNotes:
+      "Editor flyer + Hard Rock IG post — Vie 11 Dic 2026 8 PM; Michael Jackson Tribute Show Dance; JMJ PRODUCCIONES; Hard Rock Cafe Puerto Plata Sosúa; tickets/reservas 849-505-7778. Cover not printed (unlike Sep THE KING RD$1,300). Distinct title from hard-rock-the-king-mj-2026-09-19.",
+    updatedAt: "2026-12-02T19:30:00.000Z",
+  },
+  {
+    eventId: "rancho-catalina-tarde-santa-2026-12-12",
+    body: "Saturday 4 PM kids afternoon with Santa at Rancho La Catalina in El Cupey — pajamas and a letter for Santa; ranch family hour, not Hard Rock’s Morir Soñando the same evening, and not the ranch’s Dec 25 Galán Christmas dinner. Price isn’t on the flyer — confirm +1 809-781-3737.",
+    localized: {
+      es: "Sábado 4 PM tarde de niños con Santa en Rancho La Catalina en El Cupey — pijama y cartita para Santa; hora familiar en el rancho, no Morir Soñando en Hard Rock esa noche, ni la cena de Navidad con Galán el 25 dic. Precio no está en el flyer — confirma +1 809-781-3737.",
+      fr: "Samedi 16 h après-midi enfants avec Santa au Rancho La Catalina à El Cupey — pyjama et lettre pour Santa ; heure famille au ranch, pas Morir Soñando au Hard Rock le même soir, ni le dîner de Noël Galán le 25 déc. Prix absent de l’affiche — confirmez +1 809-781-3737.",
+    },
+    priceFeel: "varies",
+    priceNote: "Price TBA — +1 809-781-3737 · @rancholacatalina",
+    priceNoteLocalized: {
+      es: "Precio por confirmar — +1 809-781-3737 · @rancholacatalina",
+      fr: "Prix à confirmer — +1 809-781-3737 · @rancholacatalina",
+    },
+    attribution: "POP research · @rancholacatalina Tarde con Santa flyer + caption",
+    researchNotes:
+      "Editor flyer + IG caption — Sáb 12 Dic 2026 4 PM; Una tarde mágica junto a Santa; palomitas, algodón, juegos, fogata marshmallows; pijama + cartita; #Navidad2026. Christmas primary; ageHint family. Cover not printed.",
+    updatedAt: "2026-12-02T20:30:00.000Z",
+  },
+  {
+    eventId: "voyvoy-trivia-thursday",
+    seriesKey: "voyvoy-cabarete:weekly:4",
+    body: "Thursday 7 PM trivia with Lea Call on Cabarete Beach at VOYVOY — bring a team or join solo for prizes; all-ages bayfront quiz night, not Karaoke Monday or Sunday Open Mic at the same bar.",
+    localized: {
+      es: "Jueves 7 PM trivia con Lea Call en Cabarete Beach en VOYVOY — trae equipo o únete solo por premios; trivia frente a la bahía para todas las edades, no es Karaoke Monday ni el Open Mic del domingo en el mismo bar.",
+      fr: "Jeudi 19 h trivia avec Lea Call sur Cabarete Beach au VOYVOY — venez en équipe ou solo pour les prix ; quiz face à la baie tous âges, pas Karaoke Monday ni l’Open Mic du dimanche au même bar.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover on flyer — drinks/specials · @voyvoybar",
+    priceNoteLocalized: {
+      es: "Sin cover en el flyer — tragos/especiales · @voyvoybar",
+      fr: "Pas de cover sur le flyer — boissons/specials · @voyvoybar",
+    },
+    attribution: "POP research · VOYVOY Trivia Night flyer + Lea Call post",
+    researchNotes:
+      "Editor flyer Dec 10 + FB post — WEEKLY Thursday 7 PM; Hosted by Lea Call; prize for winners; All Ages / Teams welcome; Cabarete Beach. Recurring recurrenceDay 4.",
+    updatedAt: "2026-12-02T20:00:00.000Z",
+  },
+  {
+    eventId: "terraza-isla-caballitos-mao-2026-12-04",
+    body: "Free Friday accordion night upstairs at Terraza Isla over the Shell pumps — El Caballito de Mao & Jr from 8 PM; climb the station stairs at 12 de Julio #88, not La Quinta Rosa’s pink Victorian, and not Lokura’s Sunday Caballitos or Grand Prix’s same-Friday Banda Sin Límite.",
+    localized: {
+      es: "Viernes de acordeón gratis arriba en Terraza Isla sobre las bombas Shell — El Caballito de Mao y Jr desde las 8 PM; sube las escaleras de la estación en 12 de Julio #88, no la casa rosa de La Quinta Rosa, ni el domingo de Caballitos en Lokura’s ni el Banda Sin Límite del mismo viernes en Grand Prix.",
+      fr: "Vendredi accordéon gratuit en haut à Terraza Isla au-dessus des pompes Shell — El Caballito de Mao & Jr dès 20 h ; montez les escaliers de la station au 12 de Julio #88, pas la maison rose de La Quinta Rosa, ni les Caballitos du dimanche chez Lokura’s ni Banda Sin Límite le même vendredi au Grand Prix.",
+    },
+    priceFeel: "free",
+    priceNote: "Free entry — @terrazaisla · Shell / 12 de Julio #88 stairs",
+    priceNoteLocalized: {
+      es: "Entrada gratis — @terrazaisla · escaleras Shell / 12 de Julio #88",
+      fr: "Entrée gratuite — @terrazaisla · escaliers Shell / 12 de Julio #88",
+    },
+    attribution: "POP research · El Caballito de Mao & Jr flyer · Terraza Isla",
+    researchNotes:
+      "Editor flyer — Vie 4 Dic 2026; EL CABALLITO & EL CABALLITO JR DE MAO; ENTRADA GRATIS AL PÚBLICO; venue confirmed Terraza Isla (@terrazaisla). No start time on art — used venue Fri/Sat 8 PM hours from IG bio. Distinct from lokuras-pop-caballitos-padre-jr-2026-12-06 and grand-prix-banda-sin-limite-2026-12-04.",
+    updatedAt: "2026-12-02T18:00:00.000Z",
+  },
+  {
     eventId: "cabarete-boxing-club-wednesday",
     body: "Wednesday stack at Cabarete Boxing Club — 6 AM fitness through 6:30 PM women’s, with a free 4 PM community class for local kids under 18; midweek gym day, not Friday open sparring or the Tue/Thu/Sat kids block — confirm drop-in fees on @cabareteboxingclub.",
     localized: {
