@@ -162,11 +162,6 @@ export const INSTAGRAM_TIER_A: readonly InstagramAccount[] = [
     areas: ["Sosúa"],
   },
   {
-    handle: "lunaloungelcb",
-    label: "Luna Lounge LCB",
-    areas: ["Puerto Plata"],
-  },
-  {
     handle: "victrolart",
     label: "Victrola 037 Arte Café",
     areas: ["Puerto Plata"],
@@ -615,7 +610,6 @@ export function instagramSearchQueries(): string[] {
     "spotlandrd",
     "classiccarsrd",
     "trolleycitytours",
-    "lunaloungelcb",
     "teatroivangarcia",
     "oceanworldterrace",
     "sosuafoodmarket",
@@ -704,7 +698,7 @@ export function instagramSearchQueries(): string[] {
     `site:instagram.com (${culturalVenues}) concierto OR festival OR presentación`,
     `site:instagram.com (${touristInfo}) evento OR actividad OR fiesta`,
     `site:instagram.com (${institutional}) foro OR feria OR congreso OR "rueda de negocios"`,
-    `site:instagram.com victrolart OR cigartownpop OR laquintarosapop OR katzhomerd OR ambarloungepop OR pregameroof OR lokuraspop OR cinemaspop OR auracabarete OR eventospop037 OR novapuertoplata OR spotlandrd OR classiccarsrd OR trolleycitytours OR lunaloungelcb OR teatroivangarcia OR oceanworldterrace OR sosuafoodmarket OR paradaelchoco OR kitestreetpop OR "acapella.pop" OR vinotecamarienpp OR twenty_disco_lounge OR grandprixrd OR rancholacatalina OR "luxury.club.puerto_plata" OR ojoclubcabarete OR lalolabeachclub OR nueve_rd 2026`,
+    `site:instagram.com victrolart OR cigartownpop OR laquintarosapop OR katzhomerd OR ambarloungepop OR pregameroof OR lokuraspop OR cinemaspop OR auracabarete OR eventospop037 OR novapuertoplata OR spotlandrd OR classiccarsrd OR trolleycitytours OR teatroivangarcia OR oceanworldterrace OR sosuafoodmarket OR paradaelchoco OR kitestreetpop OR "acapella.pop" OR vinotecamarienpp OR twenty_disco_lounge OR grandprixrd OR rancholacatalina OR "luxury.club.puerto_plata" OR ojoclubcabarete OR lalolabeachclub OR nueve_rd 2026`,
     `site:instagram.com "Mojitos" OR "Jueves Social" OR "Sábado Bailable" OR Acústico Puerto Plata`,
 
     // Business & institutional

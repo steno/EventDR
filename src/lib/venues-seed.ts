@@ -2164,10 +2164,11 @@ export const SEED_VENUES: Venue[] = [
     city: "Puerto Plata",
     description:
       "Empanada patio on the Puerto Plata Malecón strip — crispy fried pastries including the Empanada de los Tres Golpes (mangú, salami, egg, cheese), outdoor tables under the Empanadas awning, and Komida App delivery. Instagram @maleconempanadas. Pin the Malecón boardwalk stop, not Empanadas Monumental on Separación.",
-    // Soft pin near Café Lángos / mid-Malecón — refine when Places pin is confirmed.
-    lat: 19.7975,
-    lng: -70.6886,
+    // Google Maps — Malecon Empanadas, Av. Gral. Gregorio Luperón (Q8X6+7F).
+    lat: 19.7981864,
+    lng: -70.688776,
     emoji: "🥟",
+    phone: "+18299775448",
     instagram: "maleconempanadas",
     website: "https://www.instagram.com/maleconempanadas/",
   },

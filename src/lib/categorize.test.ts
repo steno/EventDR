@@ -429,7 +429,6 @@ describe("parties keyword false positives", () => {
   it("does not pull karaoke performances into Parties from venue disco names", () => {
     for (const id of [
       "chill-and-grill-saturday-karaoke",
-      "luna-lounge-jueves-karaoke-weekly",
       "ocean-world-terrace-karaoke-wednesday",
     ] as const) {
       const event = getFallbackEventById(id, "en");
@@ -710,11 +709,8 @@ describe("Grand Prix venue name is not Sports", () => {
     );
   });
 
-  it("keeps Lizandro Luna Disco and Grand Prix nights off Sports across locales", () => {
-    for (const id of [
-      "lizandro-diaz-luna-lounge-2026-10-11",
-      "lizandro-diaz-grand-prix-2026-10-02",
-    ] as const) {
+  it("keeps Lizandro Grand Prix nights off Sports across locales", () => {
+    for (const id of ["lizandro-diaz-grand-prix-2026-10-02"] as const) {
       for (const locale of ["en", "es", "fr"] as const) {
         const event = getFallbackEventById(id, locale);
         assert.ok(event, `${id} ${locale}`);

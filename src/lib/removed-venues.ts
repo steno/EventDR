@@ -28,6 +28,8 @@ export const REMOVED_VENUE_SLUGS = new Set([
   "paella-pop-green-one",
   // Parked — SM stale since 2024; weekly nights unverified for 2026.
   "cheers-bar-sosua",
+  // Google Maps permanently closed (Dec 2026) — Luis Ginebra disco bar.
+  "luna-lounge-lcb",
 ]);
 
 /** Stub / alias slugs → canonical seed slug (301 on venue pages). */
@@ -54,6 +56,7 @@ export const REMOVED_VENUE_PATH_REDIRECTS: Record<string, string> = {
   "freestyle-catamaran": "/city/puerto-plata",
   "cacique-moncion": "/city/puerto-plata",
   "paella-pop-green-one": "/city/puerto-plata",
+  "luna-lounge-lcb": "/city/puerto-plata",
 };
 
 export function isRemovedVenueSlug(

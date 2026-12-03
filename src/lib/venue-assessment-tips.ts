@@ -1314,11 +1314,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "los-guaos-veragua": {
-    body: "Veragua countryside paraje (Los Guaos / Alto Grande) inland from Cabarete — cabalgata pasture days with local ranch crews, not a Cabarete beach club; pin the field, bring sun cover, and confirm the day’s meeting point with the hosts before you Uber from the strip.",
+    body: "Veragua countryside paraje (Los Guaos / Alto Grande) inland from Cabarete — cabalgata pasture days with local ranch crews, not a Cabarete beach club; Aguinaldo rides often meet at Cafetería La China (Veragua arriba hacia Los Guaos / Ovilio) — bring sun cover and confirm the day’s gate before you Uber from the strip.",
     localized: {
-      en: "Veragua countryside paraje (Los Guaos / Alto Grande) inland from Cabarete — cabalgata pasture days with local ranch crews, not a Cabarete beach club; pin the field, bring sun cover, and confirm the day’s meeting point with the hosts before you Uber from the strip.",
-      es: "Paraje de campo en Veragua (Los Guaos / Alto Grande) tierra adentro desde Cabarete — días de cabalgata en pastizal con cuadrillas de ranchos, no un beach club de Cabarete; clava el campo, lleva sombra, y confirma el punto de encuentro del día con los anfitriones antes del Uber desde la franja.",
-      fr: "Paraje de campagne à Veragua (Los Guaos / Alto Grande) à l’intérieur depuis Cabarete — journées de cabalgata au pâturage avec les équipes de ranchos, pas un beach club de Cabarete ; épinglez le champ, prévoyez de l’ombre, et confirmez le point de rendez-vous du jour avec les hôtes avant l’Uber depuis la bande.",
+      en: "Veragua countryside paraje (Los Guaos / Alto Grande) inland from Cabarete — cabalgata pasture days with local ranch crews, not a Cabarete beach club; Aguinaldo rides often meet at Cafetería La China (Veragua arriba hacia Los Guaos / Ovilio) — bring sun cover and confirm the day’s gate before you Uber from the strip.",
+      es: "Paraje de campo en Veragua (Los Guaos / Alto Grande) tierra adentro desde Cabarete — días de cabalgata en pastizal con cuadrillas de ranchos, no un beach club de Cabarete; los Aguinaldos suelen quedar en Cafetería La China (Veragua arriba hacia Los Guaos / Ovilio) — lleva sombra y confirma el portón del día antes del Uber desde la franja.",
+      fr: "Paraje de campagne à Veragua (Los Guaos / Alto Grande) à l’intérieur depuis Cabarete — journées de cabalgata au pâturage avec les équipes de ranchos, pas un beach club de Cabarete ; les Aguinaldos se donnent souvent rendez-vous à Cafetería La China (Veragua arriba hacia Los Guaos / Ovilio) — prévoyez de l’ombre et confirmez le portail du jour avant l’Uber depuis la bande.",
     },
   },
   "037-bar-restaurant": {

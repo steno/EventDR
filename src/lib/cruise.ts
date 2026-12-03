@@ -527,7 +527,6 @@ const VISIT_MINUTES_BY_SLUG: Record<string, number> = {
   "nova-salud-bienestar": 45,
   "camara-comercio-puerto-plata": 40,
   "ambar-lounge-pop": 40,
-  "luna-lounge-lcb": 45,
   "ivan-garcia-teatro-escuela": 35,
   "rum-legacy-museum": 45,
   "la-confluencia-museum": 40,

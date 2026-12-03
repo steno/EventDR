@@ -9469,7 +9469,7 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · @maleconempanadas Tres Golpes post + patio photo",
     researchNotes:
-      "Editor IG text + food + patio photos @maleconempanadas — Empanada de los Tres Golpes (mangú, salami, huevo, queso); Malecón Empanadas Puerto Plata; Komida App delivery. Soft Malecón pin near Café Lángos; refine when Places pin confirmed.",
+      "Editor IG text + food + patio photos @maleconempanadas — Empanada de los Tres Golpes (mangú, salami, huevo, queso); Malecón Empanadas Puerto Plata; Komida App delivery. Google Maps pin Av. Gral. Gregorio Luperón (Q8X6+7F) · +1 829-977-5448.",
     updatedAt: "2026-11-13T02:15:00.000Z",
   },
   {
@@ -11538,5 +11538,23 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — WEDNESDAY/MIÉRCOLES schedule; 6AM Boxing Fitness; 2:30 Semi-Private with local PRO; 4PM Community Class free local kids under 18; 5:30 All Levels; 6:30 Women’s. recurrenceDay 3. Venue tip refreshed.",
     updatedAt: "2026-12-02T14:00:00.000Z",
+  },
+  {
+    eventId: "calentamiento-aguinaldo-veragua-2026-12-13",
+    body: "Sunday 2 PM Aguinaldo cabalgata warm-up in Veragua with DJ Monarka — meet at Cafetería La China before the ride toward Los Guaos / Ovilio; countryside Christmas horse day, not Geek Fest’s cosplay runway the same Sunday in Puerto Plata.",
+    localized: {
+      es: "Domingo 2 PM calentamiento de Aguinaldo en Veragua con DJ Monarka — queda en Cafetería La China antes de la cabalgata hacia Los Guaos / Ovilio; día de caballos navideño de campo, no la pasarela cosplay de Geek Fest el mismo domingo en Puerto Plata.",
+      fr: "Dimanche 14 h échauffement d’Aguinaldo à Veragua avec DJ Monarka — rendez-vous à Cafetería La China avant la cabalgata vers Los Guaos / Ovilio ; journée cheval de Noël à la campagne, pas le défilé cosplay Geek Fest le même dimanche à Puerto Plata.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not on flyer — confirm with hosts / Team Pisa Cascara",
+    priceNoteLocalized: {
+      es: "Cover no está en el flyer — confirma con anfitriones / Team Pisa Cascara",
+      fr: "Cover absent de l’affiche — confirmez avec les hôtes / Team Pisa Cascara",
+    },
+    attribution: "POP research · Calentamiento de Aguinaldo Veragua / DJ Monarka flyer (SP RD)",
+    researchNotes:
+      "Editor flyer — DOMINGO 13 DE DICIEMBRE; Punto de Encuentro Cafetería LA CHINA; Veragua arriba después del arbolito hacia Los Guao dónde Ovilio; Hora de Salida 2:00 PM; DJ Monarka El Therian en vivo; Organizado por La Abogada, Ovilio, Team Los Pisa Cascara & DJ Monarka, Hacienda Luis Canela, ranchos Veragua/Tenares. Cleaned poster hero. Reused venue los-guaos-veragua. Christmas primary + adventure + music. Same Sunday as geek-fest-pasarela-cosplay-navidad-2026-12-13.",
+    updatedAt: "2026-12-02T21:00:00.000Z",
   },
 ];

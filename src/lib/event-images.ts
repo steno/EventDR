@@ -92,6 +92,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "voyvoy-trivia-thursday": "voyvoy-trivia-thursday.jpg",
   "rancho-catalina-tarde-santa-2026-12-12":
     "rancho-catalina-tarde-santa-2026-12-12-v2.jpg",
+  "calentamiento-aguinaldo-veragua-2026-12-13":
+    "calentamiento-aguinaldo-veragua-2026-12-13.jpg",
   "mi-campito-rebels-gran-party-navideno-2026-12-27":
     "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg",
   "voyvoy-saturday-session-2026-11-28":
@@ -1277,6 +1279,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "hard-rock-mj-tribute-dance-2026-12-11": "object-top",
   "voyvoy-trivia-thursday": "object-top",
   "rancho-catalina-tarde-santa-2026-12-12": "object-top",
+  "calentamiento-aguinaldo-veragua-2026-12-13": "object-top",
   "cab-skateboarding-mini-ramp-jam-2026-12-12": "object-center",
   "mi-campito-rebels-gran-party-navideno-2026-12-27": "object-center",
   "voyvoy-saturday-session-2026-11-28": "object-center",
@@ -1983,6 +1986,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "voyvoy-trivia-thursday.jpg",
   "rancho-catalina-tarde-santa-2026-12-12.jpg",
   "rancho-catalina-tarde-santa-2026-12-12-v2.jpg",
+  "calentamiento-aguinaldo-veragua-2026-12-13.jpg",
   "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg",
   "voyvoy-saturday-session-2026-11-28.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg",

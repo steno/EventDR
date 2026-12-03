@@ -25,6 +25,7 @@ describe("removed venues", () => {
         "cowork-cabarete",
         "freestyle-catamaran",
         "grecialand",
+        "luna-lounge-lcb",
         "paella-pop-green-one",
         "parque-de-beisbol-jose-briceno",
         "rafaella-s-studio",

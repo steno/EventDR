@@ -914,6 +914,7 @@ Curated images under `public/events/` and `public/venues/`.
 | `voyvoy-sunday-open-mic-v4.jpg` | POP-supplied — VOYVOY Open Mic editorial restyle (Lester Grant sunset source) | Every Sun 5–8 PM; superseded by v5; typography-heavy |
 | `voyvoy-sunday-open-mic-v5.jpg` | POP-supplied — OPEN MIC editorial restyle (VoyVoy / Lester Grant; no AT VOYVOY in giant type) | Every Sun 5–8 PM; filename bump; typography-heavy |
 | `los-guaos-gran-cabalgata-natural-2026-11-15.jpg` | POP-supplied — Los Guaos Gran Cabalgata Natural / DJ Monarka flyer (Team Pisacascaras) | Sun 15 Nov 2026 from 2 PM; editor-provided; typography-heavy |
+| `calentamiento-aguinaldo-veragua-2026-12-13.jpg` | POP editorial clean — Calentamiento de Aguinaldo Veragua / DJ Monarka (from SP RD flyer) | Sun 13 Dec 2026 from 2 PM; meetup Cafetería La China; typography-heavy |
 | `venues/los-guaos-veragua-field.jpg` | POP-supplied — Los Guaos Veragua pasture / field place shot (mug cropped) | New venue hero (editor-provided; scene-safe) |
 | `037-bar-karaoke-2026-11-13.jpg` | POP-supplied — 037 Bar Restaurante Noche de Karaoke flyer ([@037barrestaurant](https://www.instagram.com/037barrestaurant/)) | Fri 13 Nov 2026 from 7 PM; editor-provided; typography-heavy |
 | `venues/037-bar-restaurant-entrance.jpg` | POP-supplied — 037 Bar Restaurante neon entrance doors ([@037barrestaurant](https://www.instagram.com/037barrestaurant/)) | New venue place shot (editor-provided; compressed) |

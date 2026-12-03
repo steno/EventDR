@@ -152,7 +152,7 @@ export const VENUE_STREET_ADDRESS: Readonly<Record<string, string>> = {
   "los-primos-disco-bar-maimon":
     "Calle Principal, Maimón (inland — not Carretera Navarrete–Puerto Plata)",
   "los-guaos-veragua":
-    "Los Guaos / Alto Grande, Veragua (Distrito Municipal Veragua), Gaspar Hernández",
+    "Meetup often Cafetería La China — Veragua arriba / Los Guaos (Distrito Municipal Veragua), Gaspar Hernández",
   "punto-frio-life-bar":
     "C/ Duarte #51, Villa Progreso, Veragua (Distrito Municipal Veragua), Gaspar Hernández",
   "037-bar-restaurant":

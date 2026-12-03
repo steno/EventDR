@@ -14756,5 +14756,34 @@
       "Fogata con marshmallows"
     ],
     "imageEmoji": "🎅"
+  },
+  {
+    "id": "calentamiento-aguinaldo-veragua-2026-12-13",
+    "title": "Calentamiento de Aguinaldo — Veragua · 13 Dic",
+    "description": "Calentamiento de Aguinaldo cabalgata day in Veragua (Distrito Municipal Veragua / Gaspar Hernández, inland from Cabarete) — Sunday 13 December 2026, departure 2:00 PM. Meeting point: Cafetería La China (Veragua arriba después del arbolito, toward Los Guaos / Ovilio). Live DJ Monarka (El Therian); hosted with Team Los Pisa Cascara and local Veragua ranch crews. Cover not on the flyer. Christmas countryside horse ride — not Geek Fest’s Christmas cosplay runway the same Sunday in Puerto Plata, and not the Nov Los Guaos Gran Cabalgata Natural bill.",
+    "date": "2026-12-13",
+    "time": "2:00 PM",
+    "location": "Veragua",
+    "venue": "Los Guaos",
+    "venueSlug": "los-guaos-veragua",
+    "address": "Meetup Cafetería La China — Veragua arriba toward Los Guaos / Ovilio (Distrito Municipal Veragua), Gaspar Hernández",
+    "lat": 19.6203,
+    "lng": -70.3428,
+    "category": "christmas",
+    "categories": [
+      "adventure",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "lineup": [
+      "DJ Monarka (El Therian)",
+      "Team Los Pisa Cascara",
+      "Ovilio",
+      "Veragua ranch crews"
+    ],
+    "imageEmoji": "🎄"
   }
 ]

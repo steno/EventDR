@@ -120,6 +120,10 @@ export const REMOVED_SEED_EVENT_IDS = new Set([
   "liquid-blue-sunrise-yoga",
   // Editor removed — Spot Land Fit Fusion Night Vol. 2 (Wed 18 Nov).
   "spotland-fit-fusion-night-volumen-2-2026-11-18",
+  // Venue permanently closed (Google Maps Dec 2026) — Luna Lounge LCB.
+  "luna-lounge-jueves-karaoke-weekly",
+  "luna-lounge-noche-de-exitos-2026-09-19",
+  "lizandro-diaz-luna-lounge-2026-10-11",
 ]);
 
 /**
@@ -169,6 +173,9 @@ export const EVENT_PATH_REDIRECTS: Record<string, string> = {
   "liquid-blue-sunrise-yoga": "/venue/liquid-blue-cabarete",
   "spotland-fit-fusion-night-volumen-2-2026-11-18":
     "/venue/spotland-puerto-plata",
+  "luna-lounge-jueves-karaoke-weekly": "/city/puerto-plata",
+  "luna-lounge-noche-de-exitos-2026-09-19": "/city/puerto-plata",
+  "lizandro-diaz-luna-lounge-2026-10-11": "/city/puerto-plata",
 };
 
 export function resolveEventPathRedirect(

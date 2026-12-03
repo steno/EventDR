@@ -157,7 +157,6 @@ export const WALKABLE_POCKETS: readonly WalkablePocket[] = [
       "camara-comercio-puerto-plata",
       "ambar-lounge-pop",
       "pregame-roof-puerto-plata",
-      "luna-lounge-lcb",
       "ivan-garcia-teatro-escuela",
       "cigar-town-pop",
       "meclao-rooftop",

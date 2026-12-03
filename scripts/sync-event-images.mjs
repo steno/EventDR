@@ -1457,6 +1457,8 @@ const FILE_TO_VENUE_SLUG = {
     "rancho-catalina-tarde-santa-2026-12-12",
   "rancho-catalina-tarde-santa-2026-12-12-v2.jpg":
     "rancho-catalina-tarde-santa-2026-12-12",
+  "calentamiento-aguinaldo-veragua-2026-12-13.jpg":
+    "calentamiento-aguinaldo-veragua-2026-12-13",
   "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg":
     "mi-campito-rebels-gran-party-navideno-2026-12-27",
   "mi-campito-bar-piscina.jpg": "mi-campito-bar-piscina",

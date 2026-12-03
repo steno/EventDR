@@ -1881,6 +1881,10 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "rancho-catalina-puerto-plata",
     sourceUrl: "https://www.instagram.com/rancholacatalina/",
   },
+  "calentamiento-aguinaldo-veragua-2026-12-13": {
+    callForPricing: true,
+    venueSlug: "los-guaos-veragua",
+  },
   "aguaji-tiempo-de-las-mariposas-2026-11-21": {
     callForPricing: true,
     phone: "+18097061482",
