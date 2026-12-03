@@ -69,10 +69,11 @@ export const FEED_CARD_H = Math.round(
   (FEED_CARD_W * POSTER_RATIO_H) / POSTER_RATIO_W,
 );
 /**
- * Inset so the flyer-hue field shows as a frame around the 3:4 cream poster
- * (same margin as story CARD_PAD — not edge-to-edge).
+ * Field frame around the cream poster on the 3:4 feed still.
+ * Matched to the posted Vinoteca / Tasty / Cámara cards: 72 side → cream
+ * locked to 3:4 → ~96 top/bottom.
  */
-export const FEED_CARD_PAD = CARD_PAD;
+export const FEED_CARD_PAD = 72;
 
 /**
  * Largest 3:4 box inside maxW×maxH — equal poster footprint for every event.
@@ -94,6 +95,60 @@ export function posterCardSize(
     ),
     height: heightCap,
   };
+}
+
+/**
+ * Map card `object-*` classes (from getEventCardObjectPosition) to a sharp
+ * cover gravity / canvas draw anchor. Default top — same as site poster tiles.
+ */
+export type FlyerCoverAnchor =
+  | "top"
+  | "centre"
+  | "bottom"
+  | "left"
+  | "right"
+  | "northwest"
+  | "northeast"
+  | "southwest"
+  | "southeast";
+
+export function flyerCoverAnchorFromObjectPosition(
+  objectPosition: string | undefined,
+): FlyerCoverAnchor {
+  const raw = objectPosition?.trim() ?? "";
+  if (!raw || raw === "object-top" || raw.startsWith("object-top ")) {
+    return "top";
+  }
+  if (raw === "object-bottom" || raw.startsWith("object-bottom ")) {
+    return "bottom";
+  }
+  if (raw === "object-left" || raw.startsWith("object-left ")) {
+    return "left";
+  }
+  if (raw === "object-right" || raw.startsWith("object-right ")) {
+    return "right";
+  }
+  // object-[50%_42%] — vertical bias from the Y % (CSS object-position).
+  const pct = raw.match(/^object-\[(\d+(?:\.\d+)?)%_(\d+(?:\.\d+)?)%\]/);
+  if (pct) {
+    const x = Number(pct[1]);
+    const y = Number(pct[2]);
+    const xSide = x < 40 ? "west" : x > 60 ? "east" : "";
+    const ySide = y < 40 ? "north" : y > 60 ? "south" : "";
+    if (xSide && ySide) {
+      const corner = `${ySide}${xSide}` as FlyerCoverAnchor;
+      return corner;
+    }
+    if (ySide === "north") return "top";
+    if (ySide === "south") return "bottom";
+    if (xSide === "west") return "left";
+    if (xSide === "east") return "right";
+    return "centre";
+  }
+  if (raw.includes("object-center") || raw.includes("object-[50%_50%]")) {
+    return "centre";
+  }
+  return "top";
 }
 
 /**

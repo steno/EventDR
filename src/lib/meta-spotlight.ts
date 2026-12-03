@@ -708,6 +708,12 @@ export function buildSingleEventSpotlightCaption(
   return lines.join("\n").trim();
 }
 
+/**
+ * Bust param for Netlify durable CDN — bump when feed card geometry changes
+ * so Meta does not pull a day-old cached JPEG.
+ */
+export const IG_CARD_CACHE_BUST = "ar=3-4";
+
 /** Public JPEG of the Share → Instagram card, cropped for a feed post. */
 export function spotlightShareImageUrl(
   eventId: string,
@@ -715,10 +721,11 @@ export function spotlightShareImageUrl(
   gallerySlide?: number,
 ): string {
   const base = `${siteOrigin(origin)}/api/ig-card/${encodeURIComponent(eventId)}.jpg`;
-  if (gallerySlide == null || !Number.isInteger(gallerySlide) || gallerySlide < 0) {
-    return base;
+  const params = new URLSearchParams(IG_CARD_CACHE_BUST);
+  if (gallerySlide != null && Number.isInteger(gallerySlide) && gallerySlide >= 0) {
+    params.set("slide", String(gallerySlide));
   }
-  return `${base}?slide=${gallerySlide}`;
+  return `${base}?${params.toString()}`;
 }
 
 /**

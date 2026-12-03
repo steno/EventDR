@@ -88,10 +88,15 @@ describe("buildInstagramFeedCardJpeg", () => {
         FEED_CARD_W - FEED_CARD_PAD * 2,
         FEED_CARD_H - FEED_CARD_PAD * 2,
       );
-      assert.equal(poster.width * POSTER_RATIO_H, poster.height * POSTER_RATIO_W);
-      assert.ok(
-        poster.height > 1200,
-        `expected tall 3:4 flyer card, got cardH=${poster.height}`,
+      assert.equal(poster.width, 936);
+      assert.equal(poster.height, 1248);
+      assert.equal(
+        Math.round((FEED_CARD_W - poster.width) / 2),
+        72,
+      );
+      assert.equal(
+        Math.round((FEED_CARD_H - poster.height) / 2),
+        96,
       );
     } finally {
       await new Promise<void>((resolve, reject) => {

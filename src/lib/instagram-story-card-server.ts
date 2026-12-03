@@ -1,6 +1,7 @@
 import sharp from "sharp";
 import type { Locale } from "@/i18n/config";
 import type { Event } from "./types";
+import { getEventCardObjectPosition } from "./event-images";
 import { SITE_URL } from "./site-url";
 import {
   DEFAULT_STORY_FIELD,
@@ -19,7 +20,9 @@ import {
   STORY_COLORS,
   STORY_H,
   STORY_W,
+  flyerCoverAnchorFromObjectPosition,
   posterCardSize,
+  type FlyerCoverAnchor,
 } from "./instagram-story-card-layout";
 
 export {
@@ -102,6 +105,7 @@ async function flyerCoverBuffer(
   raw: Buffer | null,
   width: number,
   height: number,
+  anchor: FlyerCoverAnchor = "top",
 ): Promise<Buffer> {
   if (!raw) {
     return sharp({
@@ -119,13 +123,15 @@ async function flyerCoverBuffer(
   // Cover into fixed 3:4 — equal grid silhouette (same idea as site poster tiles).
   return sharp(raw)
     .rotate()
-    .resize(width, height, { fit: "cover", position: "centre" })
+    .resize(width, height, { fit: "cover", position: anchor })
     .png()
     .toBuffer();
 }
 
 /**
- * Flyer-hue field + fixed 3:4 cream-rounded poster card (cover-cropped flyer).
+ * Flyer-hue field + cream-rounded poster card (cover-cropped flyer).
+ * Feed: fill the padded box exactly (equal field on all sides).
+ * Story: lock the cream card to 3:4 inside the 9:16 canvas.
  */
 async function composeBrandCard(opts: {
   event: Event;
@@ -134,15 +140,19 @@ async function composeBrandCard(opts: {
   canvasH: number;
   maxCardW: number;
   maxCardH: number;
+  /** When true, shrink to a 3:4 cream card inside the max box (story/Reel). */
+  lockPosterRatio?: boolean;
   /** Preferred top-left when the card fills the max box (story). */
   preferCardX?: number;
   preferCardY?: number;
 }): Promise<Buffer> {
   const raw = await loadImageBuffer(opts.event.imageUrl, opts.origin);
-  const { width: cardW, height: cardH } = posterCardSize(
-    opts.maxCardW,
-    opts.maxCardH,
-  );
+  const { width: cardW, height: cardH } = opts.lockPosterRatio
+    ? posterCardSize(opts.maxCardW, opts.maxCardH)
+    : {
+        width: Math.max(1, Math.floor(opts.maxCardW)),
+        height: Math.max(1, Math.floor(opts.maxCardH)),
+      };
   const cardX =
     opts.preferCardX != null && cardW === opts.maxCardW
       ? opts.preferCardX
@@ -151,10 +161,13 @@ async function composeBrandCard(opts: {
     opts.preferCardY != null && cardH === opts.maxCardH
       ? opts.preferCardY
       : Math.round((opts.canvasH - cardH) / 2);
+  const anchor = flyerCoverAnchorFromObjectPosition(
+    getEventCardObjectPosition(opts.event.id),
+  );
 
   const radius = Math.min(CARD_RADIUS, Math.floor(Math.min(cardW, cardH) / 8));
   const [hero, field] = await Promise.all([
-    flyerCoverBuffer(raw, cardW, cardH),
+    flyerCoverBuffer(raw, cardW, cardH, anchor),
     fieldGradientFromFlyer(raw),
   ]);
 
@@ -211,13 +224,15 @@ export async function buildInstagramStoryCardPng(
     canvasH: STORY_H,
     maxCardW: CARD_W,
     maxCardH: IMAGE_H,
+    lockPosterRatio: true,
     preferCardX: CARD_X,
     preferCardY: CARD_Y,
   });
 }
 
 /**
- * Feed photo (3:4). Fixed cream poster — every spotlight still shares one format.
+ * Feed photo (3:4 canvas). Cream poster locked to 3:4 inside FEED_CARD_PAD
+ * (same measurements as the posted Vinoteca / Tasty / Cámara stills).
  */
 export async function buildInstagramFeedCardJpeg(
   event: Event,
@@ -231,6 +246,7 @@ export async function buildInstagramFeedCardJpeg(
     canvasH: FEED_CARD_H,
     maxCardW: FEED_CARD_W - FEED_CARD_PAD * 2,
     maxCardH: FEED_CARD_H - FEED_CARD_PAD * 2,
+    lockPosterRatio: true,
   });
 }
 

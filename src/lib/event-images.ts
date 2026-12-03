@@ -1523,7 +1523,8 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "euridis-mena-rancho-catalina-2026-11-22": "object-center",
   "nicole-espinal-rancho-catalina-2026-11-29": "object-center",
   "ivano-rancho-catalina-2026-12-06": "object-center",
-  "beach-club-allison-sade-2026-12-03": "object-center",
+  // Portrait LIVE flyer — face + ALLISON SADE sit upper-third; center crop chops the head.
+  "beach-club-allison-sade-2026-12-03": "object-top",
   "sapphic-poetry-night-crea-2026-12-19": "object-center",
   "la-lola-dancing-weekend-2026-11-13": "object-center",
   "evolution-papy-crish-2026-11-14": "object-center",
