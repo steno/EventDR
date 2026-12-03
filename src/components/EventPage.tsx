@@ -106,6 +106,7 @@ export function EventPage({
           backLabel={backLabel}
           onBack={handleClose}
           variant="detail"
+          showWeather
         />
 
         <EventDetailSheet

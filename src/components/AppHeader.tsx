@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { Map as MapIcon, Search, X } from "lucide-react";
@@ -17,11 +16,6 @@ import {
 } from "@/lib/onboarding";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-
-const WeatherWidget = dynamic(
-  () => import("@/components/WeatherWidget").then((m) => m.WeatherWidget),
-  { ssr: false, loading: () => <span className="h-9 w-9 shrink-0" aria-hidden /> },
-);
 
 interface AppHeaderProps {
   locale: Locale;
@@ -65,7 +59,7 @@ export function AppHeader({
   }, [onMap]);
 
   const brand = getBrandAssets();
-  /** Match ThemeToggle / weather / SoundCloud — not the older glass `white/7%` fill. */
+  /** Match ThemeToggle / SoundCloud — not the older glass `white/7%` fill. */
   const headerIconClass = `
     flex h-9 w-9 shrink-0 items-center justify-center rounded-full
     bg-white/85 shadow-sm ring-1 backdrop-blur
@@ -137,7 +131,6 @@ export function AppHeader({
             </span>
           ) : null}
         </Link>
-        <WeatherWidget locale={locale} dict={dict} />
         <SoundCloudHeaderToggle />
         <ThemeToggle dict={dict} />
         <LanguageSwitcher locale={locale} dict={dict} />

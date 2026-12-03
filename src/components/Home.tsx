@@ -710,7 +710,7 @@ function HomeApp({
       <main id="main-content" className="relative bg-background dark:bg-transparent pb-6">
         <div className={PAGE_SHELL_CLASS}>
           {cruisePort ? (
-            // Shore day is a scoped inner page: home + back, no logo/weather.
+            // Shore day is a scoped inner page: home + back, no logo.
             // Exit client-side (same as city chips) — Link remount was slow/stuck.
             <StickyListHeader
               locale={locale}

@@ -2,6 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, House } from "lucide-react";
 import { AppHeader } from "@/components/AppHeader";
@@ -23,6 +24,11 @@ import {
   SCROLL_CHROME_TRANSITION_CLASS,
   syncScrollChromeDom,
 } from "@/lib/scroll-chrome";
+
+const WeatherWidget = dynamic(
+  () => import("@/components/WeatherWidget").then((m) => m.WeatherWidget),
+  { ssr: false, loading: () => <span className="h-9 w-9 shrink-0" aria-hidden /> },
+);
 
 const STICKY_HEADER_HEIGHT_VAR = "--sticky-list-header-height";
 
@@ -113,16 +119,18 @@ type StickyListHeaderProps = {
    */
   flushBottom?: boolean;
   /**
-   * - default: list pages — home + slim back + theme/lang on mobile; logo/weather on `lg+`
+   * - default: list pages — home + slim back + theme/lang on mobile; logo on `lg+`
    * - compact: list pages without brand — same chrome at every breakpoint
    *   (events, when, city, category, browse)
-   * - detail: event/venue — always slim (home + back, no logo/weather)
+   * - detail: event/venue — always slim (home + back, no logo)
    *
    * Height is always published via ResizeObserver into `--sticky-list-header-height`
    * (even while hide-on-scroll translates the bar away) so sticky filters keep a
    * stable `top` — only the header slides; the filter stack does not teleport.
    */
   variant?: "default" | "compact" | "detail";
+  /** Weather icon — event detail pages only. */
+  showWeather?: boolean;
   /**
    * Client exit (e.g. leave cruise shore-day) — avoids a slow RSC remount of Home.
    * When set, home is a button instead of a Link.
@@ -141,12 +149,14 @@ function CompactChromeRow({
   backControl,
   locale,
   dict,
+  showWeather = false,
   className = "",
 }: {
   homeControl: ReactNode;
   backControl: ReactNode;
   locale: Locale;
   dict: Dictionary;
+  showWeather?: boolean;
   className?: string;
 }) {
   return (
@@ -160,6 +170,7 @@ function CompactChromeRow({
         <div className="min-w-0 flex-1">{backControl}</div>
       </div>
       <div className="ml-auto flex shrink-0 items-center gap-1.5 sm:gap-2">
+        {showWeather ? <WeatherWidget locale={locale} dict={dict} /> : null}
         <SoundCloudHeaderToggle />
         <ThemeToggle dict={dict} />
         <LanguageSwitcher locale={locale} dict={dict} />
@@ -177,6 +188,7 @@ export function StickyListHeader({
   onHome,
   flushBottom = false,
   variant = "default",
+  showWeather = false,
 }: StickyListHeaderProps) {
   const router = useRouter();
   const rootRef = useRef<HTMLDivElement>(null);
@@ -383,10 +395,11 @@ export function StickyListHeader({
           backControl={renderBackControl()}
           locale={locale}
           dict={dict}
+          showWeather={showWeather}
         />
       ) : (
         <>
-          {/* Mobile: logo/weather are redundant under sticky list chrome. */}
+          {/* Mobile: logo is redundant under sticky list chrome. */}
           <CompactChromeRow
             homeControl={renderHomeControl()}
             backControl={renderBackControl()}
@@ -394,7 +407,7 @@ export function StickyListHeader({
             dict={dict}
             className="lg:hidden"
           />
-          {/* Desktop: keep brand + weather above the back link. */}
+          {/* Desktop: keep brand above the back link. */}
           <div className="hidden lg:block">
             <AppHeader locale={locale} dict={dict} />
             {renderBackControl(true)}

@@ -12,10 +12,11 @@ import {
 } from "react";
 import { Play } from "lucide-react";
 
-/** MCHNY (instrumental) — Steno Music — site-wide ambient trial. */
-const TRACK_API_URL = "https://api.soundcloud.com/tracks/2399064840";
+/** Ni Un Ki Ki — Jey One & Yailin La Mas Viral — site-wide ambient. */
+const TRACK_API_URL = "https://api.soundcloud.com/tracks/1913764742";
 const TRACK_PAGE_URL =
-  "https://soundcloud.com/stefan-asemota/mchny-instrumental";
+  "https://soundcloud.com/user-39028725/jey-one-yailin-la-mas-viral-ni";
+const TRACK_LABEL = "Ni Un Ki Ki — Jey One & Yailin La Mas Viral";
 
 const WIDGET_API_SRC = "https://w.soundcloud.com/player/api.js";
 const IFRAME_ID = "pop-global-soundcloud";
@@ -261,7 +262,7 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
       <iframe
         ref={iframeRef}
         id={IFRAME_ID}
-        title="MCHNY (instrumental) — Steno Music"
+        title={TRACK_LABEL}
         width={300}
         height={166}
         scrolling="no"
@@ -286,16 +287,8 @@ export function SoundCloudHeaderToggle() {
     <button
       type="button"
       onClick={player.toggle}
-      aria-label={
-        player.playing
-          ? "Pause MCHNY instrumental"
-          : "Play MCHNY instrumental"
-      }
-      title={
-        player.playing
-          ? "Pause MCHNY instrumental"
-          : "Play MCHNY instrumental"
-      }
+      aria-label={player.playing ? `Pause ${TRACK_LABEL}` : `Play ${TRACK_LABEL}`}
+      title={player.playing ? `Pause ${TRACK_LABEL}` : `Play ${TRACK_LABEL}`}
       aria-pressed={player.playing}
       aria-busy={!player.ready || undefined}
       className={`
