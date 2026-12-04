@@ -61,8 +61,6 @@ export const CURATED_TICKET_URLS: Record<string, string> = {
   "sosua-10k-road-race-2026": "https://www.sdctickets.do/detail/479",
   "puerto-plata-poker-experience-2026": "https://www.clsop.com/",
   "aventurate-rd-2026": "https://feriaaventuraterd.com/registro",
-  "sunset-cabarete-sessions-2026":
-    "https://dominicana.myticketplus.com/events/sunset-cabarete-sessions",
   "los-event-trilogy-2026-09-03":
     "https://www.trilogylosevent.com/event-details/los-getaway-2026-puerto-plata-dominican-republic",
   "ingest-make-authentic-espadrilles-in-puerto-plata":
@@ -174,7 +172,6 @@ export const CURATED_ADMISSION_PRICES: Record<string, string> = {
   "ocean-world-terrace-rubio-manon-2026-12-04": "RD$1,000",
   "ocean-world-terrace-graduation-bash-2026-11-20": "RD$200",
   "casa-balcon-cooltura-mexico-eterno-2026-11-20": "RD$2,500",
-  "sunset-cabarete-sessions-2026": "from US$16",
   "puerto-plata-poker-experience-2026": "Main Event US$900 buy-in",
   "los-event-trilogy-2026-09-03": "from US$875",
 };

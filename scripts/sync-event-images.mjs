@@ -842,8 +842,6 @@ const FILE_TO_EVENT_ID = {
   "imbert-mercedes-patronales-2026.jpg": "imbert-mercedes-patronales-2026",
   "guananico-san-miguel-patronales-2026.jpg":
     "guananico-san-miguel-patronales-2026",
-  "sunset-cabarete-sessions-2026.jpg": "sunset-cabarete-sessions-2026",
-  "sunset-cabarete-sessions-2026-editorial.jpg": "sunset-cabarete-sessions-2026",
   "la-chabola-wednesday-open-mic-pizza-live.jpg": "la-chabola-wednesday-open-mic",
   "groundzero-domingos-pal-pueblo.jpg": "groundzero-domingos-pal-pueblo",
   "groundzero-domingos-de-hookah.jpg": "groundzero-domingos-pal-pueblo",

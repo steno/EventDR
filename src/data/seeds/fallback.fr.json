@@ -765,34 +765,6 @@
     "imageEmoji": "🌿"
   },
   {
-    "id": "sunset-cabarete-sessions-2026",
-    "title": "Sunset Cabarete Sessions",
-    "description": "Deux jours de deep house en bord de mer au Lux Beach Bar, Playa Cabarete (5–6 déc.) — kitesurf le jour, transition au coucher du soleil, DJs résidents et l'invité allemand Acid Pauli. Pieds nus, +18, bière artisanale locale ; 14 h–1 h. Billets dès 16 US$ sur Ticketplus.",
-    "date": "2026-12-05",
-    "endDate": "2026-12-06",
-    "time": "2:00 PM – 1:00 AM",
-    "location": "Cabarete",
-    "venue": "Lux Beach Bar",
-    "address": "Playa Cabarete, Cabarete",
-    "lat": 19.7502,
-    "lng": -70.4095,
-    "category": "parties",
-    "categories": [
-      "music"
-    ],
-    "format": "physical",
-    "trending": true,
-    "isFree": false,
-    "admissionPrice": "dès 16 US$",
-    "sourceUrl": "https://dominicana.myticketplus.com/events/sunset-cabarete-sessions",
-    "ticketUrl": "https://dominicana.myticketplus.com/events/sunset-cabarete-sessions",
-    "lineup": [
-      "Acid Pauli"
-    ],
-    "imageEmoji": "🎧",
-    "ageHint": "18-plus"
-  },
-  {
     "id": "womens-reconnection-kite-camp-2026",
     "title": "Women's Reconnection Kite Camp",
     "description": "Camp de kite de 7 nuits pour femmes en bord de mer à Cabarete — flow, reconnexion et sessions kite avec l'instructrice IKO Ariadna Rabasa. Places early bird disponibles.",

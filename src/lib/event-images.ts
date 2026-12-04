@@ -1169,7 +1169,6 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "restaurant-week-puerto-plata-2026":
     "restaurant-week-puerto-plata-2026-calendar.jpg",
   "masters-surf-reunion-10-2026": "masters-surf-reunion-10-2026-badge.jpg",
-  "sunset-cabarete-sessions-2026": "sunset-cabarete-sessions-2026-editorial.jpg",
   // Filename bump — pizza + live band night (not the branded FB pizza cover).
   "la-chabola-wednesday-open-mic": "la-chabola-wednesday-open-mic-pizza-live.jpg",
   // Filename bump — Domingos de Hookah flyer (rebrand of Pal Pueblo Sunday).
@@ -1954,7 +1953,6 @@ export function getEventHeroObjectPosition(eventId: string): string {
  * New flyer art must land here (or stay off {@link HOME_HERO_SCENE_FILES}).
  */
 const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
-  "sunset-cabarete-sessions-2026-editorial.jpg",
   "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
   "don-limon-3-anos-aniversario-2026-12-19.jpg",
   "don-limon-3-anos-aniversario-2026-12-19-v2.jpg",
@@ -2666,7 +2664,6 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "restaurant-week-puerto-plata-2026-teaser.jpg",
   "rumble-in-paradise-13.png",
   "sosua-10k-road-race-2026.jpg",
-  "sunset-cabarete-sessions-2026-editorial.jpg",
   "sunset-night-party-playa-encuentro-2026-07-25.jpg",
   "tasty-food-park-karaoke-wednesday.jpg",
   "tasty-food-park-show-de-magia-2026-09-13.jpg",
