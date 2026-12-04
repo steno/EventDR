@@ -433,7 +433,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "disco-club-pijama-party-2026-11-13":
     "disco-club-pijama-party-2026-11-13-v2.jpg",
   "samuel-gonzalez-la-lola-2026-12-05":
-    "samuel-gonzalez-la-lola-2026-12-05.jpg",
+    "samuel-gonzalez-la-lola-2026-12-05-v2.jpg",
   "twenty-disco-gran-noche-tipica-2026-11-08":
     "twenty-disco-gran-noche-tipica-2026-11-08.jpg",
   "ambar-lounge-bandoleras-fridays-weekly":
@@ -689,7 +689,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "cabarete-run-festival-5k-2026-11-08-v2.jpg",
   "latinwok-ramen-party-2026-09-17": "latinwok-ramen-party-2026-09-17.jpg",
   "hard-rock-karaoke-wednesday": "hard-rock-karaoke-wednesday-v2.jpg",
-  "hard-rock-route-5-live-2026-12-05": "hard-rock-route-5-live-2026-12-05.jpg",
+  "hard-rock-route-5-live-2026-12-05":
+    "hard-rock-route-5-live-2026-12-05-v2.jpg",
   "hard-rock-morir-sonando-2026-12-12": "hard-rock-morir-sonando-2026-12-12.jpg",
   "hard-rock-tribute-arjona-sebastian-alarcon-2027-02-13":
     "hard-rock-tribute-arjona-sebastian-alarcon-2027-02-13.jpg",
@@ -2066,6 +2067,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "hard-rock-allison-sade-2026-11-27.jpg",
   "hard-rock-karaoke-wednesday-v2.jpg",
   "hard-rock-route-5-live-2026-12-05.jpg",
+  "hard-rock-route-5-live-2026-12-05-v2.jpg",
   "hard-rock-morir-sonando-2026-12-12.jpg",
   "hard-rock-tribute-arjona-sebastian-alarcon-2027-02-13.jpg",
   "hard-rock-trio-los-panchos-alisha-2027-02-14.jpg",
@@ -2216,6 +2218,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "isabela-food-fest-dj-opg-2026-12-20.jpg",
   "disco-club-pijama-party-2026-11-13-v2.jpg",
   "samuel-gonzalez-la-lola-2026-12-05.jpg",
+  "samuel-gonzalez-la-lola-2026-12-05-v2.jpg",
   "twenty-disco-gran-noche-tipica-2026-11-08.jpg",
   "ambar-lounge-bandoleras-fridays-weekly.jpg",
   "ambar-lounge-bandoleras-fridays-weekly-v2.jpg",
@@ -2432,6 +2435,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "hard-rock-karaoke-wednesday.jpg",
   "hard-rock-karaoke-wednesday-v2.jpg",
   "hard-rock-route-5-live-2026-12-05.jpg",
+  "hard-rock-route-5-live-2026-12-05-v2.jpg",
   "hard-rock-morir-sonando-2026-12-12.jpg",
   "hard-rock-tribute-arjona-sebastian-alarcon-2027-02-13.jpg",
   "hard-rock-trio-los-panchos-alisha-2027-02-14.jpg",

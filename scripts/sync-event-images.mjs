@@ -467,6 +467,8 @@ const FILE_TO_EVENT_ID = {
     "disco-club-pijama-party-2026-11-13",
   "samuel-gonzalez-la-lola-2026-12-05.jpg":
     "samuel-gonzalez-la-lola-2026-12-05",
+  "samuel-gonzalez-la-lola-2026-12-05-v2.jpg":
+    "samuel-gonzalez-la-lola-2026-12-05",
   "twenty-disco-gran-noche-tipica-2026-11-08.jpg":
     "twenty-disco-gran-noche-tipica-2026-11-08",
   "ambar-lounge-bandoleras-fridays-weekly.jpg":
@@ -1328,6 +1330,7 @@ const FILE_TO_VENUE_SLUG = {
     "tiki-bar-retromix-poche-jaquez-2026-11-28",
   "hard-rock-karaoke-wednesday-v2.jpg": "hard-rock-karaoke-wednesday",
   "hard-rock-route-5-live-2026-12-05.jpg": "hard-rock-route-5-live-2026-12-05",
+  "hard-rock-route-5-live-2026-12-05-v2.jpg": "hard-rock-route-5-live-2026-12-05",
   "hard-rock-morir-sonando-2026-12-12.jpg": "hard-rock-morir-sonando-2026-12-12",
   "hard-rock-tribute-arjona-sebastian-alarcon-2027-02-13.jpg":
     "hard-rock-tribute-arjona-sebastian-alarcon-2027-02-13",

@@ -108,6 +108,9 @@ const nextConfig: NextConfig = {
     // Cache-Control per response (no-store when empty or ?refresh=true).
     // Media under /public is cached via netlify.toml + public/_headers.
     const assetCache = "public, max-age=31536000, immutable";
+    // Event heroes are often overwritten in place — avoid year-long immutable.
+    const eventImageCache =
+      "public, max-age=3600, stale-while-revalidate=86400";
     const iconCache = "public, max-age=3600, stale-while-revalidate=86400";
     const noStore = "no-store, max-age=0, must-revalidate";
     const listingHtml = LISTING_HTML_CACHE_CONTROL;
@@ -229,7 +232,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/events/:path*",
-        headers: [{ key: "Cache-Control", value: assetCache }],
+        headers: [{ key: "Cache-Control", value: eventImageCache }],
       },
       {
         source: "/og/events/:path*",

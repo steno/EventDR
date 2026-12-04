@@ -12,10 +12,8 @@
 /icons/*
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
-# Static media — filenames are stable; event/venue URLs also use ?v= for busting.
-/events/*
-  Cache-Control: public, max-age=31536000, immutable
-
+# Venue/city/category media — long immutable (stable filenames).
+# /events/* is declared again AFTER /*.jpg (Netlify last-match) — see bottom.
 /venues/*
   Cache-Control: public, max-age=31536000, immutable
 
@@ -43,7 +41,12 @@
 /*.svg
   Cache-Control: public, max-age=31536000, immutable
 
-# After /*.jpg so this wins for /og/events/*.jpg (Netlify last-match for Cache-Control).
+# After /*.jpg so these win for /events/*.jpg and /og/events/*.jpg
+# (Netlify last-match). Heroes: short SWR + vary on ?v= (in-place restyles).
+/events/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Netlify-Vary: query=v
+
 # Facebook OG crops — stable URL, shorter cache so new flyers replace old scrapes.
 /og/events/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800

@@ -44,11 +44,8 @@
 
 # Static files from /public are served by Netlify's CDN (not Next headers()).
 # Keep HTML/API no-store via next.config; cache versioned media aggressively.
-[[headers]]
-  for = "/events/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
+# /events/* is declared again AFTER /*.jpg (Netlify last-match) — heroes are
+# often overwritten in place; immutable year-long cache stuck old flyers.
 [[headers]]
   for = "/venues/*"
   [headers.values]
@@ -94,7 +91,15 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# After /*.jpg so this wins for /og/events/*.jpg (Netlify last-match for Cache-Control).
+# After /*.jpg so these win for /events/*.jpg and /og/events/*.jpg
+# (Netlify last-match for Cache-Control). Heroes get short SWR + query vary
+# so in-place restyles and ?v= app-version busts actually refresh on the CDN.
+[[headers]]
+  for = "/events/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
+    Netlify-Vary = "query=v"
+
 # OG share images keep a stable URL (no ?v=) so Facebook can cache them.
 [[headers]]
   for = "/og/events/*"
