@@ -1471,6 +1471,23 @@ const FILE_TO_VENUE_SLUG = {
   "mi-campito-bar-piscina.jpg": "mi-campito-bar-piscina",
   "voyvoy-saturday-session-2026-11-28.jpg":
     "voyvoy-saturday-session-2026-11-28",
+  "voyvoy-saturday-session-2026-12-05.jpg":
+    "voyvoy-saturday-session-2026-12-05",
+  "vinoteca-meneo-agapito-2026-12-19.jpg":
+    "vinoteca-meneo-agapito-2026-12-19",
+  "ambar-lounge-finetazo-carlos-rodriguez-2026-12-05.jpg":
+    "ambar-lounge-finetazo-carlos-rodriguez-2026-12-05",
+  "fortaleza-san-felipe-noche-larga-museos-navidad-2026-12-04.jpg":
+    "fortaleza-san-felipe-noche-larga-museos-navidad-2026-12-04",
+  "voyvoy-yvonne-band-alain-auclair-2026-12-11.jpg":
+    "voyvoy-yvonne-band-alain-auclair-2026-12-11",
+  "evolution-de-contrabando-dj-ricky-2026-12-04.jpg":
+    "evolution-de-contrabando-dj-ricky-2026-12-04",
+  "rancho-catalina-nye-2026-12-31.jpg": "rancho-catalina-nye-2026-12-31",
+  "parada-choco-manilos-band-2026-12-08.jpg":
+    "parada-choco-manilos-band-2026-12-08",
+  "parada-choco-manilos-band-2026-12-08-v2.jpg":
+    "parada-choco-manilos-band-2026-12-08",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.jpg":
     "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg":

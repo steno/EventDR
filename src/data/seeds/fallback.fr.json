@@ -14784,5 +14784,247 @@
       "Veragua ranch crews"
     ],
     "imageEmoji": "🎄"
+  },
+  {
+    "id": "voyvoy-saturday-session-2026-12-05",
+    "title": "VOYVOY Saturday Session — Justin Beatz & Andrew Encarnación · 5 déc",
+    "description": "Saturday Session au VOYVOY Cabarete le samedi 5 décembre 2026 — Justin Beatz et Andrew Encarnación. L’heure de début et le cover ne sont pas sur l’affiche ; énergie dance face à la baie jusqu’à tard (ouvert jusqu’à 3 h le samedi). Instagram @voyvoybar · +1 809-571-0805. Pas le bill du 28 novembre Paolucci / De la Cruz / Burgos, ni le Catamaran Party de Tiki Bar le même samedi depuis Sosúa.",
+    "date": "2026-12-05",
+    "time": "Until 3:00 AM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18095710805",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "Justin Beatz",
+      "Andrew Encarnación"
+    ],
+    "imageEmoji": "🪩"
+  },
+  {
+    "id": "vinoteca-meneo-agapito-2026-12-19",
+    "title": "Vinoteca — Meneo La Voz & Agapito Almonte · 19 déc",
+    "description": "Soirée típico de Noël avec Meneo La Voz et Agapito Almonte à Vinoteca Wine House, Carretera Luperón, Costa Dorada / Hotel Marien, Puerto Plata — samedi 19 décembre 2026 dès 22 h. Entrée gratuite. RSVP WhatsApp +1 849-451-1197 · Instagram @vinotecamarienpp. Live wine house à Costa Dorada — pas le bill 2BLE K d’Evolution le même samedi à San Marcos, ni la nuit Meneo & Agapito au 037 Bar du 28 nov.",
+    "date": "2026-12-19",
+    "time": "10:00 PM",
+    "venue": "Vinoteca Wine House",
+    "venueSlug": "vinoteca-wine-house",
+    "address": "Carretera Luperón, Costa Dorada / Hotel Marien, Puerto Plata",
+    "lat": 19.7768222,
+    "lng": -70.6597699,
+    "phone": "+18494511197",
+    "location": "Puerto Plata",
+    "category": "christmas",
+    "categories": [
+      "concert",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/vinotecamarienpp/",
+    "instagram": "vinotecamarienpp",
+    "lineup": [
+      "Meneo La Voz",
+      "Agapito Almonte"
+    ],
+    "imageEmoji": "🪗"
+  },
+  {
+    "id": "ambar-lounge-finetazo-carlos-rodriguez-2026-12-05",
+    "title": "Ambar Lounge — El Finetazo After Party · 5 déc",
+    "description": "El Finetazo After Party (no oficial) avec Carlos Rodríguez à Ambar Lounge POP, Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata — samedi 5 décembre 2026. Cover non indiqué — RSVP (809) 781-8677 · Instagram @ambarloungepop. After sur le rooftop Luis Ginebra — pas le Saturday Session de VOYVOY la même nuit à Cabarete, ni le bill Sebastián Crozz chez Ambar la semaine d’avant.",
+    "date": "2026-12-05",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "lineup": [
+      "Carlos Rodríguez",
+      "El Finetazo After Party"
+    ],
+    "imageEmoji": "🎧",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "location": "Puerto Plata",
+    "phone": "+18097818677"
+  },
+  {
+    "id": "fortaleza-san-felipe-noche-larga-museos-navidad-2026-12-04",
+    "title": "Fortaleza San Felipe — Noche Larga de Museos Navidad · 4–6 déc",
+    "description": "Noche Larga de Museos : Versión Navidad au Museo Fortaleza San Felipe, Av. Gral. Gregorio Luperón, Puerto Plata — vendredi 4 au dimanche 6 décembre 2026. Vendredi et samedi 9 h–21 h ; dimanche 9 h–18 h. Week-end musées de Noël de la Dirección General de Museos / Ministerio de Cultura sur La Puntilla — pas seulement les lumières d’Ocean World, ni l’Encendido de Luces Azules précédent de la forteresse. Confirmez via Instagram @museosanfelipe.",
+    "date": "2026-12-04",
+    "endDate": "2026-12-06",
+    "time": "Ven–sam 9 h–21 h · Dim 9 h–18 h",
+    "location": "Puerto Plata",
+    "venue": "Fortaleza San Felipe",
+    "venueSlug": "fortaleza-san-felipe",
+    "address": "Av. Gral. Gregorio Luperón, Puerto Plata",
+    "lat": 19.8041466,
+    "lng": -70.6958831,
+    "category": "christmas",
+    "categories": [
+      "culture",
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "ageHint": "all-ages",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/museosanfelipe/",
+    "instagram": "museosanfelipe",
+    "lineup": [
+      "Noche Larga de Museos",
+      "Versión Navidad",
+      "Dirección General de Museos",
+      "Ministerio de Cultura"
+    ],
+    "imageEmoji": "🏰"
+  },
+  {
+    "id": "voyvoy-yvonne-band-alain-auclair-2026-12-11",
+    "title": "VOYVOY — The Yvonne Band · 11 déc",
+    "description": "Friday Vibes avec The Yvonne Band à VOYVOY Cabarete Beach — vendredi 11 décembre 2026 à 19 h. Sans cover. Concert en mémoire d’Alain Auclair. Ouverture de la Live Music Season face à la baie — pas le Tribute Michael Jackson du Hard Rock le même vendredi à Puerto Plata, ni le Saturday Session de VOYVOY le week-end d’avant. Instagram @voyvoybar · +1 809-571-0805.",
+    "date": "2026-12-11",
+    "time": "7:00 PM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "category": "concert",
+    "categories": [
+      "music",
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18095710805",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "The Yvonne Band",
+      "In loving memory of Alain Auclair"
+    ],
+    "imageEmoji": "🎸"
+  },
+  {
+    "id": "evolution-de-contrabando-dj-ricky-2026-12-04",
+    "title": "Evolution — De Contrabando · DJ Ricky · 4 déc",
+    "description": "De Contrabando avec DJ Ricky et neveritas à Evolution Disco Club 146 (Antigua Villana), Calle Principal, San Marcos, Puerto Plata — vendredi 4 décembre 2026. Soirée disco vibe GTA VI — pas Welcome Christmas de Latin Disco ni Pijama Christmas de Twenty le même vendredi, ni le bill 2BLE K d’Evolution du 19 déc. Confirmez le cover via Instagram @evolution_disco_club146 · +1 849-253-5178.",
+    "date": "2026-12-04",
+    "location": "Puerto Plata",
+    "venue": "Evolution Disco Club",
+    "venueSlug": "evolution-disco-club-san-marcos",
+    "address": "Antigua Villana (ex La Villana), Calle Principal, San Marcos, Puerto Plata",
+    "lat": 19.792511,
+    "lng": -70.72019,
+    "phone": "+18492535178",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "instagram": "evolution_disco_club146",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/evolution_disco_club146/",
+    "lineup": [
+      "DJ Ricky",
+      "De Contrabando",
+      "Neveritas"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "rancho-catalina-nye-2026-12-31",
+    "title": "Rancho La Catalina — Happy New Year · 31 déc",
+    "description": "Happy New Year avec Ray Polanco, Henry Garcia, Charlie Rodriguez, Monchy Capricho et Raul Román au Rancho La Catalina Restaurant, El Cupey, Puerto Plata — jeudi 31 décembre 2026. Réservez +1 809-781-3737 · Instagram @rancholacatalina. Nouvel An live à la campagne — pas New Year 2027 Hits du Hard Rock Sosúa le même soir, ni le set de Noël avec Daniel Galán le 25 déc.",
+    "date": "2026-12-31",
+    "location": "Puerto Plata",
+    "venue": "Rancho La Catalina",
+    "venueSlug": "rancho-catalina-puerto-plata",
+    "address": "El Cupey, Puerto Plata",
+    "lat": 19.7371866,
+    "lng": -70.7253286,
+    "phone": "+18097813737",
+    "category": "parties",
+    "categories": [
+      "music",
+      "concert"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "instagram": "rancholacatalina",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/rancholacatalina/",
+    "lineup": [
+      "Ray Polanco",
+      "Henry Garcia",
+      "Charlie Rodriguez",
+      "Monchy Capricho",
+      "Raul Román"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "parada-choco-manilos-band-2026-12-08",
+    "title": "Parada Choco — Manilo's Band Aperitivo · 8 déc",
+    "description": "Aperitivo avec Manilo's Band à Parada Típica El Choco (Swiss Italian restaurant / House of Music), Plaza Buen Gusto sur la route Sosúa–Cabarete face à Ocean Village — mardi 8 décembre 2026, 17 h–19 h. Finger food gratuit à table. RSVP +1 809-804-2510 · Instagram @paradaelchoco. Aperitivo du mardi — pas Enrico Music Live du 24 nov., ni les soirées BandItalia.",
+    "date": "2026-12-08",
+    "time": "5:00 PM – 7:00 PM",
+    "location": "Sosúa",
+    "venue": "Parada Típica El Choco",
+    "venueSlug": "parada-tipica-el-choco",
+    "address": "Carretera principal Sosúa–Cabarete (vis-à-vis Ocean Village / Plaza Buen Gusto)",
+    "lat": 19.77269,
+    "lng": -70.4967789,
+    "category": "music",
+    "categories": [
+      "performances",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18098042510",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/paradaelchoco/",
+    "instagram": "paradaelchoco",
+    "lineup": [
+      "Manilo's Band",
+      "Finger food gratuit 17 h–19 h"
+    ],
+    "imageEmoji": "🎵"
   }
 ]

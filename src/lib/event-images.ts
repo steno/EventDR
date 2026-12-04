@@ -98,6 +98,21 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg",
   "voyvoy-saturday-session-2026-11-28":
     "voyvoy-saturday-session-2026-11-28.jpg",
+  "voyvoy-saturday-session-2026-12-05":
+    "voyvoy-saturday-session-2026-12-05.jpg",
+  "vinoteca-meneo-agapito-2026-12-19":
+    "vinoteca-meneo-agapito-2026-12-19.jpg",
+  "ambar-lounge-finetazo-carlos-rodriguez-2026-12-05":
+    "ambar-lounge-finetazo-carlos-rodriguez-2026-12-05.jpg",
+  "fortaleza-san-felipe-noche-larga-museos-navidad-2026-12-04":
+    "fortaleza-san-felipe-noche-larga-museos-navidad-2026-12-04.jpg",
+  "voyvoy-yvonne-band-alain-auclair-2026-12-11":
+    "voyvoy-yvonne-band-alain-auclair-2026-12-11.jpg",
+  "evolution-de-contrabando-dj-ricky-2026-12-04":
+    "evolution-de-contrabando-dj-ricky-2026-12-04.jpg",
+  "rancho-catalina-nye-2026-12-31": "rancho-catalina-nye-2026-12-31.jpg",
+  "parada-choco-manilos-band-2026-12-08":
+    "parada-choco-manilos-band-2026-12-08-v2.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25":
     "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg",
   "chameleon-perreo-poca-luz-h23-deeway-2026-11-13":
@@ -1283,6 +1298,15 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "cab-skateboarding-mini-ramp-jam-2026-12-12": "object-center",
   "mi-campito-rebels-gran-party-navideno-2026-12-27": "object-center",
   "voyvoy-saturday-session-2026-11-28": "object-center",
+  "voyvoy-saturday-session-2026-12-05": "object-center",
+  "vinoteca-meneo-agapito-2026-12-19": "object-center",
+  "ambar-lounge-finetazo-carlos-rodriguez-2026-12-05": "object-center",
+  "fortaleza-san-felipe-noche-larga-museos-navidad-2026-12-04":
+    "object-center",
+  "voyvoy-yvonne-band-alain-auclair-2026-12-11": "object-center",
+  "evolution-de-contrabando-dj-ricky-2026-12-04": "object-center",
+  "rancho-catalina-nye-2026-12-31": "object-center",
+  "parada-choco-manilos-band-2026-12-08": "object-center",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25": "object-center",
   "037-bar-meneo-agapito-2026-11-28": "object-center",
   "evolution-2ble-k-bujia-planton-2026-12-19": "object-center",
@@ -1991,6 +2015,15 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "calentamiento-aguinaldo-veragua-2026-12-13.jpg",
   "mi-campito-rebels-gran-party-navideno-2026-12-27.jpg",
   "voyvoy-saturday-session-2026-11-28.jpg",
+  "voyvoy-saturday-session-2026-12-05.jpg",
+  "vinoteca-meneo-agapito-2026-12-19.jpg",
+  "ambar-lounge-finetazo-carlos-rodriguez-2026-12-05.jpg",
+  "fortaleza-san-felipe-noche-larga-museos-navidad-2026-12-04.jpg",
+  "voyvoy-yvonne-band-alain-auclair-2026-12-11.jpg",
+  "evolution-de-contrabando-dj-ricky-2026-12-04.jpg",
+  "rancho-catalina-nye-2026-12-31.jpg",
+  "parada-choco-manilos-band-2026-12-08.jpg",
+  "parada-choco-manilos-band-2026-12-08-v2.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg",
   "ambar-lounge-reggaeton-la-residencia-2026-12-v2.jpg",
   "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.jpg",

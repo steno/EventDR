@@ -11540,6 +11540,24 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     updatedAt: "2026-12-02T14:00:00.000Z",
   },
   {
+    eventId: "voyvoy-saturday-session-2026-12-05",
+    body: "Bayfront Saturday Session at VOYVOY with Justin Beatz and Andrew Encarnación — next after the 28 Nov Paolucci night; start and cover aren’t on the art, so expect late dance energy until 3 AM and confirm the door before you call it free.",
+    localized: {
+      es: "Saturday Session frente a la bahía en VOYVOY con Justin Beatz y Andrew Encarnación — el siguiente tras la noche del 28 nov con Paolucci; la hora y el cover no están en el arte, así que espera baile tarde hasta las 3 AM y confirma puerta antes de decir que es gratis.",
+      fr: "Saturday Session face à la baie au VOYVOY avec Justin Beatz et Andrew Encarnación — après la nuit du 28 nov. Paolucci ; l’heure et le cover ne sont pas sur l’art, donc attendez-vous à danser tard jusqu’à 3 h et confirmez la porte avant de dire que c’est gratuit.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @voyvoybar · +1 809-571-0805",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @voyvoybar · +1 809-571-0805",
+      fr: "Cover à confirmer — @voyvoybar · +1 809-571-0805",
+    },
+    attribution: "POP research · @voyvoybar Saturday Session flyer (Justin Beatz lineup)",
+    researchNotes:
+      "Editor flyer — SATURDAY SESSION AT VOYVOY; Justin Beatz, Andrew Encarnación; Popovichu + VoyVoy logos; no date/start/cover on art. Next Saturday after 28 Nov session = 5 Dec 2026. Distinct title from voyvoy-saturday-session-2026-11-28. No confirmed DJ IG handles for photoTags.",
+    updatedAt: "2026-12-03T15:00:00.000Z",
+  },
+  {
     eventId: "calentamiento-aguinaldo-veragua-2026-12-13",
     body: "Sunday 2 PM Aguinaldo cabalgata warm-up in Veragua with DJ Monarka — meet at Cafetería La China before the ride toward Los Guaos / Ovilio; countryside Christmas horse day, not Geek Fest’s cosplay runway the same Sunday in Puerto Plata.",
     localized: {
@@ -11556,5 +11574,131 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — DOMINGO 13 DE DICIEMBRE; Punto de Encuentro Cafetería LA CHINA; Veragua arriba después del arbolito hacia Los Guao dónde Ovilio; Hora de Salida 2:00 PM; DJ Monarka El Therian en vivo; Organizado por La Abogada, Ovilio, Team Los Pisa Cascara & DJ Monarka, Hacienda Luis Canela, ranchos Veragua/Tenares. Cleaned poster hero. Reused venue los-guaos-veragua. Christmas primary + adventure + music. Same Sunday as geek-fest-pasarela-cosplay-navidad-2026-12-13.",
     updatedAt: "2026-12-02T21:00:00.000Z",
+  },
+  {
+    eventId: "vinoteca-meneo-agapito-2026-12-19",
+    body: "Free Christmas típico from 10 PM at Vinoteca / Hotel Marien Costa Dorada with Meneo La Voz and Agapito Almonte — wine-house accordion night, not Evolution’s 2BLE K club bill the same Saturday and not their 037 Malecón set on 28 Nov; WhatsApp +1 849-451-1197 for tables.",
+    localized: {
+      es: "Típico navideño gratis desde las 10 PM en Vinoteca / Hotel Marien Costa Dorada con Meneo La Voz y Agapito Almonte — noche de acordeón de vinoteca, no el cartel 2BLE K de Evolution el mismo sábado ni su set en 037 Malecón del 28 nov; WhatsApp +1 849-451-1197 para mesas.",
+      fr: "Típico de Noël gratuit dès 22 h à Vinoteca / Hotel Marien Costa Dorada avec Meneo La Voz et Agapito Almonte — soirée accordéon wine house, pas le bill 2BLE K d’Evolution le même samedi ni leur set au 037 Malecón du 28 nov. ; WhatsApp +1 849-451-1197 pour les tables.",
+    },
+    priceFeel: "free",
+    priceNote: "Free entry — WA +1 849-451-1197 · @vinotecamarienpp",
+    priceNoteLocalized: {
+      es: "Entrada gratis — WA +1 849-451-1197 · @vinotecamarienpp",
+      fr: "Entrée gratuite — WA +1 849-451-1197 · @vinotecamarienpp",
+    },
+    attribution: "POP research · @vinotecamarienpp Meneo & Agapito Christmas flyer",
+    researchNotes:
+      "Editor flyer + IG caption @vinotecamarienpp — Sáb 19 Dic 2026 from 10 PM; GRATIS; Meneo La Voz & Agapito Almonte; Carretera Luperón Costa Dorada; RSVP 849-451-1197; Christmas primary (Navidad / Santa hat). Distinct from 037-bar-meneo-agapito-2026-11-28 and chiche-almonte-vinoteca-2026-11-28.",
+    updatedAt: "2026-12-03T19:00:00.000Z",
+  },
+  {
+    eventId: "ambar-lounge-finetazo-carlos-rodriguez-2026-12-05",
+    body: "Unofficial Finetazo after with Carlos Rodríguez on the Luis Ginebra rooftop — café-con-ron late energy, not Bandoleras Friday and not VOYVOY’s Saturday Session the same night in Cabarete; RSVP (809) 781-8677 / @ambarloungepop before you treat it as walk-in.",
+    localized: {
+      es: "After no oficial El Finetazo con Carlos Rodríguez en el rooftop de Luis Ginebra — energía tarde de café con ron, no Bandoleras del viernes ni el Saturday Session de VOYVOY esa misma noche en Cabarete; RSVP (809) 781-8677 / @ambarloungepop antes de asumir walk-in.",
+      fr: "After non officiel El Finetazo avec Carlos Rodríguez sur le rooftop Luis Ginebra — énergie café-ron tardive, pas Bandoleras du vendredi ni le Saturday Session de VOYVOY la même nuit à Cabarete ; RSVP (809) 781-8677 / @ambarloungepop avant d’assumer un walk-in.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — RSVP (809) 781-8677 · @ambarloungepop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — RSVP (809) 781-8677 · @ambarloungepop",
+      fr: "Cover à confirmer — RSVP (809) 781-8677 · @ambarloungepop",
+    },
+    attribution: "POP research · @ambarloungepop El Finetazo After Party flyer",
+    researchNotes:
+      "Editor flyer + IG caption @ambarloungepop — Sáb 5 Dic 2026; AFTER PARTY EL FINETAZO NO OFICIAL; Carlos Rodríguez; Av. Luis Ginebra No. 45; RSVP (809) 781-8677. Same Sat as voyvoy-saturday-session-2026-12-05. Distinct from ambar-lounge-sebastian-crozz-2026-11-28.",
+    updatedAt: "2026-12-03T18:45:00.000Z",
+  },
+  {
+    eventId: "fortaleza-san-felipe-noche-larga-museos-navidad-2026-12-04",
+    body: "Christmas Noche Larga at Fortaleza San Felipe Fri–Sun with extended hours (to 9 PM Fri/Sat, 6 PM Sun) — La Puntilla museum weekend from Dirección General de Museos, not Ocean World’s Christmas lights alone and not the fortress’s earlier blue-lights diabetes encendido.",
+    localized: {
+      es: "Noche Larga Navidad en Fortaleza San Felipe vie–dom con horario extendido (hasta 9 PM vie/sáb, 6 PM dom) — fin de semana de museo en La Puntilla de la Dirección General de Museos, no solo las luces de Ocean World ni el encendido azul de diabetes anterior de la fortaleza.",
+      fr: "Noche Larga de Noël à Fortaleza San Felipe ven–dim avec horaires prolongés (jusqu’à 21 h ven/sam, 18 h dim) — week-end musée à La Puntilla de la Dirección General de Museos, pas seulement les lumières d’Ocean World ni l’allumage bleu diabète précédent de la forteresse.",
+    },
+    priceFeel: "varies",
+    priceNote: "Admission TBA — @museosanfelipe · museosrd.gob.do",
+    priceNoteLocalized: {
+      es: "Entrada por confirmar — @museosanfelipe · museosrd.gob.do",
+      fr: "Entrée à confirmer — @museosanfelipe · museosrd.gob.do",
+    },
+    attribution: "POP research · Museo Fortaleza San Felipe Noche Larga Navidad flyer",
+    researchNotes:
+      "Editor flyer — Noche Larga de Museos Versión Navidad; Museo Fortaleza San Felipe; 4, 5 y 6 diciembre 2026; Vie/Sáb 9 AM–9 PM; Dom 9 AM–6 PM; Dirección General de Museos + Ministerio de Cultura. Christmas primary + culture + festivals. ageHint all-ages. Distinct from fortaleza-san-felipe-encendido-luces-azules-2026-11-13.",
+    updatedAt: "2026-12-03T18:30:00.000Z",
+  },
+  {
+    eventId: "voyvoy-yvonne-band-alain-auclair-2026-12-11",
+    body: "Free 7 PM Friday Vibes with The Yvonne Band at VOYVOY Cabarete Beach in loving memory of Alain Auclair — Live Music Season open on the bay, not Hard Rock’s MJ Tribute the same Friday and not the Saturday Session dance night the weekend before.",
+    localized: {
+      es: "Friday Vibes gratis a las 7 PM con The Yvonne Band en VOYVOY Cabarete Beach en memoria de Alain Auclair — arranque de Live Music Season frente a la bahía, no el Tribute MJ de Hard Rock ese mismo viernes ni el Saturday Session del fin de semana anterior.",
+      fr: "Friday Vibes gratuit à 19 h avec The Yvonne Band à VOYVOY Cabarete Beach en mémoire d’Alain Auclair — ouverture de la Live Music Season face à la baie, pas le Tribute MJ du Hard Rock le même vendredi ni le Saturday Session du week-end d’avant.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover — @voyvoybar · +1 809-571-0805",
+    priceNoteLocalized: {
+      es: "Sin cover — @voyvoybar · +1 809-571-0805",
+      fr: "Sans cover — @voyvoybar · +1 809-571-0805",
+    },
+    attribution: "POP research · @voyvoybar The Yvonne Band / Alain Auclair flyer",
+    researchNotes:
+      "Editor flyer + FB Everything Cabarete post by voyvoy — Fri Dec 11 2026 7 PM; The Yvonne Band; in loving memory of Alain Auclair; NO COVER; Cabarete Beach. Distinct from voyvoy-saturday-session-2026-12-05 and hard-rock-mj-tribute-dance-2026-12-11.",
+    updatedAt: "2026-12-03T18:15:00.000Z",
+  },
+  {
+    eventId: "evolution-de-contrabando-dj-ricky-2026-12-04",
+    body: "Friday De Contrabando at Evolution in San Marcos with DJ Ricky and neveritas stacks — GTA VI–themed club night at Antigua Villana, not Latin Disco’s Welcome Christmas or Twenty’s Pijama Christmas the same Friday; confirm cover on @evolution_disco_club146.",
+    localized: {
+      es: "Viernes De Contrabando en Evolution San Marcos con DJ Ricky y neveritas — noche de club vibe GTA VI en Antigua Villana, no Welcome Christmas de Latin Disco ni Pijama Christmas de Twenty ese mismo viernes; confirma cover en @evolution_disco_club146.",
+      fr: "Vendredi De Contrabando à Evolution San Marcos avec DJ Ricky et neveritas — soirée club vibe GTA VI à Antigua Villana, pas Welcome Christmas de Latin Disco ni Pijama Christmas de Twenty le même vendredi ; confirmez le cover sur @evolution_disco_club146.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @evolution_disco_club146 · +1 849-253-5178",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @evolution_disco_club146 · +1 849-253-5178",
+      fr: "Cover à confirmer — @evolution_disco_club146 · +1 849-253-5178",
+    },
+    attribution: "POP research · @evolution_disco_club146 De Contrabando flyer",
+    researchNotes:
+      "Editor flyer — Vie 4 Dic 2026; DE CONTRABANDO; DJ RICKY + NEVERITAS; Evolution Disco Club 146 Antigua Villana; GTA VI art. Same Fri as latin-disco-welcome-christmas-2026-12-04 / twenty-disco-pijama-christmas-2026-12-04. Distinct from evolution-2ble-k-bujia-planton-2026-12-19.",
+    updatedAt: "2026-12-03T20:00:00.000Z",
+  },
+  {
+    eventId: "rancho-catalina-nye-2026-12-31",
+    body: "New Year’s Eve at Rancho La Catalina with Ray Polanco, Henry Garcia, Charlie Rodriguez, Monchy Capricho, and Raul Román — countryside live send-off in El Cupey, not Hard Rock Sosúa’s Hits countdown the same night; reserve +1 809-781-3737 before you assume walk-in.",
+    localized: {
+      es: "Año Nuevo en Rancho La Catalina con Ray Polanco, Henry Garcia, Charlie Rodriguez, Monchy Capricho y Raul Román — despedida en vivo en El Cupey, no el countdown Hits de Hard Rock Sosúa esa misma noche; reserva +1 809-781-3737 antes de asumir walk-in.",
+      fr: "Nouvel An au Rancho La Catalina avec Ray Polanco, Henry Garcia, Charlie Rodriguez, Monchy Capricho et Raul Román — soirée live à El Cupey, pas le countdown Hits du Hard Rock Sosúa la même nuit ; réservez +1 809-781-3737 avant d’assumer un walk-in.",
+    },
+    priceFeel: "varies",
+    priceNote: "Reserve +1 809-781-3737 · @rancholacatalina",
+    priceNoteLocalized: {
+      es: "Reserva +1 809-781-3737 · @rancholacatalina",
+      fr: "Réservez +1 809-781-3737 · @rancholacatalina",
+    },
+    attribution: "POP research · @rancholacatalina Happy New Year flyer",
+    researchNotes:
+      "Editor flyer + IG caption @rancholacatalina — 31 Dic 2026; Ray Polanco · Henry Garcia · Charlie Rodriguez · Monchy Capricho · Raul Román; Reserva 809.781.3737. Same night as hard-rock-nye-hits-2026-12-31. Distinct from rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.",
+    updatedAt: "2026-12-03T20:15:00.000Z",
+  },
+  {
+    eventId: "parada-choco-manilos-band-2026-12-08",
+    body: "Tuesday 5–7 PM Manilo's Band aperitivo at Parada Choco on the Sosúa–Cabarete road — free finger food at the table, Swiss-Italian House of Music energy, not Enrico’s Nov 24 guest set; RSVP +1 809-804-2510 / @paradaelchoco.",
+    localized: {
+      es: "Martes 5–7 PM aperitivo Manilo's Band en Parada Choco en la carretera Sosúa–Cabarete — finger food gratis en la mesa, energía House of Music suizo-italiana, no el set de Enrico del 24 nov; RSVP +1 809-804-2510 / @paradaelchoco.",
+      fr: "Mardi 17 h–19 h aperitivo Manilo's Band à Parada Choco sur la route Sosúa–Cabarete — finger food gratuit à table, énergie House of Music suisse-italienne, pas le set d’Enrico du 24 nov. ; RSVP +1 809-804-2510 / @paradaelchoco.",
+    },
+    priceFeel: "free",
+    priceNote: "Free finger food 5–7 PM — RSVP +1 809-804-2510 · @paradaelchoco",
+    priceNoteLocalized: {
+      es: "Finger food gratis 5–7 PM — RSVP +1 809-804-2510 · @paradaelchoco",
+      fr: "Finger food gratuit 17 h–19 h — RSVP +1 809-804-2510 · @paradaelchoco",
+    },
+    attribution: "POP research · @paradaelchoco Manilo's Band aperitivo flyer",
+    researchNotes:
+      "Editor flyer + IG @paradaelchoco — Tue Dec 8 2026 5–7p; MANILO'S BAND; free finger food; Plaza Buen Gusto; RSVP +1 809 804 2510. Distinct from parada-choco-enrico-aperitivo-2026-11-24. Hero is editorial restyle (`parada-choco-manilos-band-2026-12-08-v2.jpg`).",
+    updatedAt: "2026-12-03T20:30:00.000Z",
   },
 ];
