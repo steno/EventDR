@@ -1488,6 +1488,7 @@ const FILE_TO_VENUE_SLUG = {
     "parada-choco-manilos-band-2026-12-08",
   "parada-choco-manilos-band-2026-12-08-v2.jpg":
     "parada-choco-manilos-band-2026-12-08",
+  "tiki-bar-flowdance-2026-12-04.jpg": "tiki-bar-flowdance-2026-12-04",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.jpg":
     "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg":

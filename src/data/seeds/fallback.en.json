@@ -15027,5 +15027,34 @@
       "Free finger food 5–7 PM"
     ],
     "imageEmoji": "🎵"
+  },
+  {
+    "id": "tiki-bar-flowdance-2026-12-04",
+    "title": "Tiki Bar — Animación Flowdance · 4 Dec",
+    "description": "Animación Flowdance at Tiki Bar Cabarete, central Cabarete near Casino #1 — Friday 4 December 2026 from 9:00 PM. Tropical dance-floor energy at the thatched tiki bar — not Latin Disco Welcome Christmas or Evolution De Contrabando the same Friday in Puerto Plata, and not the earlier Oct 30 Flowdance one-off. Confirm doors and cover via Instagram @tikibarcabarete.",
+    "date": "2026-12-04",
+    "time": "9:00 PM",
+    "location": "Cabarete",
+    "venue": "Cabarete Tiki Bar",
+    "venueSlug": "tiki-bar-cabarete",
+    "address": "Central Cabarete, near Casino #1",
+    "lat": 19.750057,
+    "lng": -70.407041,
+    "category": "dance",
+    "categories": [
+      "music",
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "instagram": "tikibarcabarete",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/tikibarcabarete/",
+    "lineup": [
+      "Flowdance",
+      "Animación"
+    ],
+    "imageEmoji": "🎧"
   }
 ]

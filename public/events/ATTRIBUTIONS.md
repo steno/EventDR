@@ -1008,6 +1008,7 @@ Curated images under `public/events/` and `public/venues/`.
 | `rancho-catalina-nye-2026-12-31.jpg` | POP-supplied — Rancho La Catalina *Happy New Year* flyer ([@rancholacatalina](https://www.instagram.com/rancholacatalina/)) | Thu 31 Dec 2026; editor-provided; typography-heavy |
 | `parada-choco-manilos-band-2026-12-08.jpg` | _(superseded)_ prior Parada Choco *Manilo's Band* aperitivo flyer | Kept on disk only |
 | `parada-choco-manilos-band-2026-12-08-v2.jpg` | POP editorial restyle from Parada Choco *Manilo's Band* aperitivo flyer ([@paradaelchoco](https://www.instagram.com/paradaelchoco/)) | Tue 8 Dec 2026 5–7 PM; filename bump; typography-heavy |
+| `tiki-bar-flowdance-2026-12-04.jpg` | POP-supplied — Tiki Bar Cabarete *Animación Flowdance* flyer ([@tikibarcabarete](https://www.instagram.com/tikibarcabarete/)) | Fri 4 Dec 2026 9 PM; editor-provided; typography-heavy |
 | `rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.jpg` | _(superseded)_ prior Rancho La Catalina Navidad flyer | Kept on disk only |
 | `rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg` | POP editorial restyle from Rancho La Catalina *Navidad* Daniel Galán & Café Colao flyer ([@rancholacatalina](https://www.instagram.com/rancholacatalina/)) | Thu 25 Dec 2026 3 PM; no cover; filename bump; typography-heavy |
 | `037-bar-meneo-agapito-2026-11-28.jpg` | POP-supplied — 037 Bar *Meneo La Voz & Agapito Almonte* flyer ([@037barrestaurant](https://www.instagram.com/037barrestaurant/)) | Sat 28 Nov 2026 9 PM Malecón; typography-heavy |

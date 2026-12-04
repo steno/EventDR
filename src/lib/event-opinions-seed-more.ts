@@ -11701,4 +11701,22 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG @paradaelchoco — Tue Dec 8 2026 5–7p; MANILO'S BAND; free finger food; Plaza Buen Gusto; RSVP +1 809 804 2510. Distinct from parada-choco-enrico-aperitivo-2026-11-24. Hero is editorial restyle (`parada-choco-manilos-band-2026-12-08-v2.jpg`).",
     updatedAt: "2026-12-03T20:30:00.000Z",
   },
+  {
+    eventId: "tiki-bar-flowdance-2026-12-04",
+    body: "Friday 9 PM Flowdance is back for this night at the central Cabarete thatch bar near Casino #1 — tropical dance-floor energy, not Latin Disco Welcome Christmas or Evolution De Contrabando the same Friday; confirm doors on @tikibarcabarete.",
+    localized: {
+      es: "Viernes 9 PM Flowdance de vuelta esta noche en el bar tiki del centro de Cabarete cerca del Casino #1 — energía de pista tropical, no Welcome Christmas de Latin Disco ni De Contrabando de Evolution ese mismo viernes; confirma puertas en @tikibarcabarete.",
+      fr: "Vendredi 21 h Flowdance de retour pour cette soirée au bar tiki du centre de Cabarete près du Casino #1 — énergie dancefloor tropicale, pas Welcome Christmas de Latin Disco ni De Contrabando d’Evolution le même vendredi ; confirmez les portes sur @tikibarcabarete.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not on flyer — confirm @tikibarcabarete",
+    priceNoteLocalized: {
+      es: "Cover no está en el flyer — confirma @tikibarcabarete",
+      fr: "Cover absent de l’affiche — confirmez @tikibarcabarete",
+    },
+    attribution: "POP research · @tikibarcabarete Animación Flowdance flyer",
+    researchNotes:
+      "Editor flyer — 04/12 9 PM ANIMACIÓN FLOWDANCE @tikibarcabarete; one-off (not weekly). Distinct title from tiki-bar-flowdance-2026-10-30. Same Fri as latin-disco-welcome-christmas-2026-12-04 / evolution-de-contrabando-dj-ricky-2026-12-04.",
+    updatedAt: "2026-12-04T01:00:00.000Z",
+  },
 ];
