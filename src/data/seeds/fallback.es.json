@@ -15060,5 +15060,39 @@
       "Chocolate caliente · té"
     ],
     "imageEmoji": "🏃"
+  },
+  {
+    "id": "meclao-parranda-navidena-2026-12-05",
+    "date": "2026-12-05",
+    "location": "Puerto Plata",
+    "venue": "Mecla'o Rooftop Lounge",
+    "venueSlug": "meclao-rooftop",
+    "address": "Av. Luis Ginebra No. 49, Puerto Plata",
+    "lat": 19.788312,
+    "lng": -70.677453,
+    "phone": "+18293747028",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/meclaorooftop/",
+    "instagram": "meclaorooftop",
+    "photoTags": [
+      "sebastiancrozz",
+      "ch.17x"
+    ],
+    "lineup": [
+      "Sebastián Cross",
+      "DJ Choco",
+      "Parranda Navideña"
+    ],
+    "imageEmoji": "🎄",
+    "title": "Meclao — Parranda Navideña · 5 dic",
+    "description": "Parranda Navideña en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — sábado 5 de diciembre de 2026 con Sebastián Cross y DJ Choco. Dress code Navideño (brillo); welcome drink hasta las 10:00 PM. Reservas +1 829-374-7028 · Instagram @meclaorooftop. Fiesta navideña en el rooftop — no es El Finetazo After Party de Ambar Lounge ese mismo sábado a una puerta, ni el Sábado Latino anterior de Meclao con DJ Choco."
   }
 ]

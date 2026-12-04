@@ -1089,6 +1089,8 @@ const FILE_TO_EVENT_ID = {
   "flip-flop-nfl-thursday.jpg": "flip-flop-nfl-thursday",
   "trolley-party-saturday.jpg": "trolley-party-saturday",
   "castillo-mundo-king-daily.jpg": "castillo-mundo-king-daily",
+  "meclao-parranda-navidena-2026-12-05.jpg":
+    "meclao-parranda-navidena-2026-12-05",
 };
 
 /** Same venue, same photo — copy after primary sync. */

@@ -116,6 +116,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "parada-choco-manilos-band-2026-12-08":
     "parada-choco-manilos-band-2026-12-08-v2.jpg",
   "tiki-bar-flowdance-2026-12-04": "tiki-bar-flowdance-2026-12-04.jpg",
+  "meclao-parranda-navidena-2026-12-05":
+    "meclao-parranda-navidena-2026-12-05.jpg",
   "castillo-mundo-king-daily": "castillo-mundo-king-daily.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25":
     "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg",
@@ -1311,6 +1313,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "rancho-catalina-nye-2026-12-31": "object-center",
   "parada-choco-manilos-band-2026-12-08": "object-center",
   "tiki-bar-flowdance-2026-12-04": "object-center",
+  "meclao-parranda-navidena-2026-12-05": "object-center",
   "team-animal-aguinaldo-parque-flores-2026-12-05": "object-center",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25": "object-center",
   "037-bar-meneo-agapito-2026-11-28": "object-center",
@@ -2030,6 +2033,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "parada-choco-manilos-band-2026-12-08.jpg",
   "parada-choco-manilos-band-2026-12-08-v2.jpg",
   "tiki-bar-flowdance-2026-12-04.jpg",
+  "meclao-parranda-navidena-2026-12-05.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg",
   "ambar-lounge-reggaeton-la-residencia-2026-12-v2.jpg",
   "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.jpg",

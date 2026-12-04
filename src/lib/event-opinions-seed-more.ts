@@ -11757,4 +11757,22 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — Sábado 5; 5:30 a.m.; Parque las Flores El Batey; Sosúa Runners acompañando Team Animal; té / chocolate; gorros y pijama navideños; ageHint family. Venue parque-las-flores-sosua. Not team-animal-aguinaldo-5k-2026-11-28 / aguinaldo-5k-navideno-2026-12-19. Hero is editorial restyle.",
     updatedAt: "2026-12-04T17:00:00.000Z",
   },
+  {
+    eventId: "meclao-parranda-navidena-2026-12-05",
+    body: "Saturday Parranda Navideña at Meclao on Luis Ginebra 49 with Sebastián Cross and DJ Choco — Christmas dress (brillo) and welcome drink until 10 PM; rooftop holiday party, not Ambar’s Finetazo After Party the same night at No. 45; reserve +1 829-374-7028.",
+    localized: {
+      es: "Sábado Parranda Navideña en Meclao en Luis Ginebra 49 con Sebastián Cross y DJ Choco — dress code navideño (brillo) y welcome drink hasta las 10 PM; fiesta de rooftop, no el Finetazo After Party de Ambar la misma noche en el No. 45; reserva +1 829-374-7028.",
+      fr: "Samedi Parranda Navideña au Meclao, Luis Ginebra 49, avec Sebastián Cross et DJ Choco — dress code Noël (brillo) et welcome drink jusqu’à 22 h ; fête rooftop, pas le Finetazo After Party d’Ambar la même nuit au n° 45 ; réservez +1 829-374-7028.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · welcome drink until 10 PM — +1 829-374-7028 · @meclaorooftop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · welcome drink hasta 10 PM — +1 829-374-7028 · @meclaorooftop",
+      fr: "Cover à confirmer · welcome drink jusqu’à 22 h — +1 829-374-7028 · @meclaorooftop",
+    },
+    attribution: "POP research · @meclaorooftop Parranda Navideña flyer",
+    researchNotes:
+      "Editor flyer + IG caption @meclaorooftop — Sáb 5 Dic 2026; PARRANDA NAVIDEÑA; Sebastián Cross x DJ Choco (@sebastiancrozz x @ch.17x); dress code Navideño brillo; welcome drink hasta 10 PM; reservas 829-374-7028 (caption also typed 829-874-7028 — used flyer/venue 374). Christmas primary. Same Sat as ambar-lounge-finetazo-carlos-rodriguez-2026-12-05. Flyer hero; one-poster stays in raw-exports until use it.",
+    updatedAt: "2026-12-04T17:30:00.000Z",
+  },
 ];
