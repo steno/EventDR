@@ -104,11 +104,12 @@ batch” or prior posts of the same flyer.
 
 If the event art itself needs a restyle first (ugly AI brush / chrome party
 fonts), run `pop-poster-style` before spotlight. Poster field for IG-bound
-comps: **no earth tones** — saturated field that complements the flyer for
-max pop (expert color theory). No cursive or italic on generated type; logos
-exact; strip prices and street address from the restyle. After a restyle is
-**use it**’d onto the listing, re-show the `/api/ig-card/{id}.jpg` sample
-before go-live.
+comps: **no earth tones** — never muddy brown / taupe / olive / sand share
+mats (auto field sanitizes those hues). Saturated field that complements the
+flyer for max pop (expert color theory). No cursive or italic on generated
+type; logos exact; strip prices and street address from the restyle. After a
+restyle is **use it**’d onto the listing, re-show the `/api/ig-card/{id}.jpg`
+sample before go-live.
 
 ### 3. Assign locale + photo tags + location (required)
 

@@ -13,16 +13,29 @@ export const DEFAULT_STORY_FIELD: StoryFieldGradient = {
 };
 
 /**
- * White / typography flyers: soft ivory field slightly darker than the cream
- * card (`STORY_COLORS.card` #fff7ed) so the inset still reads without orange.
+ * White / typography flyers: cool paper mist behind the cream card — never
+ * beige / taupe / “editorial” brown (poster + spotlight: no earth mats).
  */
 export const IVORY_STORY_FIELD: StoryFieldGradient = {
-  from: "#f3ecdf",
-  to: "#ebe2d2",
+  from: "#eef2f7",
+  to: "#dce3ec",
 };
 
-/** Mostly light plate → ivory field (ignore sparse gift/logo accent pixels). */
+/** Mostly light plate → cool paper field (ignore sparse gift/logo accent pixels). */
 const LIGHT_PLATE_FRACTION = 0.55;
+
+/**
+ * Muddy brown / terracotta / sand / olive drab — never as the outer share mat.
+ * Remap to a vivid non-earth neighbor (poster-skill earth-tone ban).
+ */
+export function sanitizeStoryFieldHue(hueDeg: number): number {
+  const h = ((hueDeg % 360) + 360) % 360;
+  // Shit-brown / terracotta / dung / sand-amber → vivid coral-rose
+  if (h >= 15 && h < 42) return 8;
+  // Olive drab / khaki → emerald
+  if (h >= 55 && h < 85) return 152;
+  return h;
+}
 
 type Hsl = { h: number; s: number; l: number };
 
@@ -92,12 +105,15 @@ function rgbToHex(r: number, g: number, b: number): string {
 
 /**
  * Poster-skill field: saturated mid-to-high lightness, two close tones in the
- * same hue family (not a photographic wash).
+ * same hue family (not a photographic wash). Earth hues are sanitized first.
  */
 export function storyFieldGradientFromHue(hueDeg: number): StoryFieldGradient {
-  const h = ((hueDeg % 360) + 360) % 360;
+  const raw = ((hueDeg % 360) + 360) % 360;
+  const h = sanitizeStoryFieldHue(raw);
+  // Vivid gold/amber keeps a lifted dark stop so it stays gold, not chocolate.
+  const darkL = raw >= 42 && raw < 55 ? 0.46 : 0.38;
   const from = hslToRgb(h, 0.84, 0.56);
-  const to = hslToRgb(h, 0.78, 0.38);
+  const to = hslToRgb(h, 0.78, darkL);
   return {
     from: rgbToHex(from.r, from.g, from.b),
     to: rgbToHex(to.r, to.g, to.b),
@@ -115,6 +131,12 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#d41f48",
     to: "#8a102c",
   },
+  // Fortaleza Noche Larga Navidad — deep night-ocean navy from the flyer
+  // water/frame (not bright cyan; auto would pull warm fort lights).
+  "fortaleza-san-felipe-noche-larga-museos-navidad-2026-12-04": {
+    from: "#002444",
+    to: "#00142c",
+  },
 };
 
 export function getStoryFieldOverride(
@@ -127,7 +149,7 @@ export function getStoryFieldOverride(
 /**
  * Weighted circular hue from raw RGB(A) pixels. Skips near-white / near-black
  * and low-sat samples so skin/gray plates do not flatten the field.
- * Predominantly light / white plates → ivory (not brand orange, not sparse accents).
+ * Predominantly light / white plates → cool paper mist.
  */
 export function storyFieldGradientFromPixels(
   data: ArrayLike<number>,
@@ -150,6 +172,9 @@ export function storyFieldGradientFromPixels(
     // Warm paper / cream counts as light even with a little gold tint.
     if (l > 0.82 && s < 0.35) light += 1;
     if (l < 0.12 || l > 0.9 || s < 0.18) continue;
+    // Skip muddy earth samples (wood, dirt, skin-brown, olive mud).
+    if (h >= 15 && h < 42 && l < 0.58) continue;
+    if (h >= 55 && h < 85 && s < 0.5) continue;
     // Prefer saturated mid tones (poster field intensity).
     const weight = s * s * (1 - Math.abs(l - 0.52) * 1.4);
     if (weight <= 0) continue;

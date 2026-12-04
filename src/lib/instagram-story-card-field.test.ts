@@ -4,6 +4,7 @@ import {
   DEFAULT_STORY_FIELD,
   IVORY_STORY_FIELD,
   getStoryFieldOverride,
+  sanitizeStoryFieldHue,
   storyFieldGradientFromHue,
   storyFieldGradientFromPixels,
 } from "./instagram-story-card-field";
@@ -48,18 +49,24 @@ describe("storyFieldGradientFromPixels", () => {
     );
   });
 
-  it("uses ivory for a white / paper flyer", () => {
+  it("uses cool paper mist for a white / paper flyer", () => {
     assert.deepEqual(
       storyFieldGradientFromPixels(fillRgb(250, 250, 250)),
       IVORY_STORY_FIELD,
     );
   });
 
-  it("keeps ivory when a white flyer has sparse red accents", () => {
+  it("keeps cool paper mist when a white flyer has sparse red accents", () => {
     assert.deepEqual(
       storyFieldGradientFromPixels(whiteWithSparseAccents()),
       IVORY_STORY_FIELD,
     );
+  });
+
+  it("does not let muddy brown pixels own the share mat", () => {
+    // Chocolate / dung brown — must not become a brown field.
+    const field = storyFieldGradientFromPixels(fillRgb(92, 58, 28));
+    assert.deepEqual(field, DEFAULT_STORY_FIELD);
   });
 
   it("picks a cool field for saturated blue pixels", () => {
@@ -85,6 +92,22 @@ describe("storyFieldGradientFromPixels", () => {
   });
 });
 
+describe("sanitizeStoryFieldHue", () => {
+  it("remaps shit-brown / terracotta into coral-rose", () => {
+    assert.equal(sanitizeStoryFieldHue(28), 8);
+    assert.equal(sanitizeStoryFieldHue(36), 8);
+  });
+
+  it("remaps olive drab into emerald", () => {
+    assert.equal(sanitizeStoryFieldHue(70), 152);
+  });
+
+  it("leaves blues and violets alone", () => {
+    assert.equal(sanitizeStoryFieldHue(210), 210);
+    assert.equal(sanitizeStoryFieldHue(300), 300);
+  });
+});
+
 describe("storyFieldGradientFromHue", () => {
   it("keeps both stops in the same hue family", () => {
     const violet = storyFieldGradientFromHue(300);
@@ -93,6 +116,23 @@ describe("storyFieldGradientFromHue", () => {
     assert.match(violet.from, /^#[0-9a-f]{6}$/);
     assert.match(violet.to, /^#[0-9a-f]{6}$/);
     assert.notEqual(violet.from, violet.to);
+  });
+
+  it("never emits a muddy brown share mat from earth hues", () => {
+    const field = storyFieldGradientFromHue(28);
+    const from = field.from.replace("#", "");
+    const to = field.to.replace("#", "");
+    const fr = Number.parseInt(from.slice(0, 2), 16);
+    const fg = Number.parseInt(from.slice(2, 4), 16);
+    const fb = Number.parseInt(from.slice(4, 6), 16);
+    const tr = Number.parseInt(to.slice(0, 2), 16);
+    const tg = Number.parseInt(to.slice(2, 4), 16);
+    const tb = Number.parseInt(to.slice(4, 6), 16);
+    // Coral-rose: red leads; green is not a brown companion (g ≉ r*0.6).
+    assert.ok(fr > fg && fr > fb, `expected coral-rose light stop, got ${field.from}`);
+    assert.ok(tr > tg && tr > tb, `expected coral-rose dark stop, got ${field.to}`);
+    assert.ok(fg / fr < 0.72, `light stop still reads brownish, got ${field.from}`);
+    assert.ok(tg / tr < 0.72, `dark stop still reads brownish, got ${field.to}`);
   });
 });
 
@@ -105,5 +145,14 @@ describe("getStoryFieldOverride", () => {
     assert.equal(field.from, "#d41f48");
     assert.equal(field.to, "#8a102c");
     assert.equal(getStoryFieldOverride("other-event"), undefined);
+  });
+
+  it("forces deep night-ocean navy for Fortaleza Noche Larga Navidad", () => {
+    const field = getStoryFieldOverride(
+      "fortaleza-san-felipe-noche-larga-museos-navidad-2026-12-04",
+    );
+    assert.ok(field);
+    assert.equal(field.from, "#002444");
+    assert.equal(field.to, "#00142c");
   });
 });

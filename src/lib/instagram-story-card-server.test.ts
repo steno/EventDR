@@ -105,7 +105,7 @@ describe("buildInstagramFeedCardJpeg", () => {
     }
   });
 
-  it("uses an ivory field for a white typography flyer", async () => {
+  it("uses a cool paper mist field for a white typography flyer", async () => {
     const flyer = await sharp({
       create: {
         width: 600,
@@ -151,7 +151,7 @@ describe("buildInstagramFeedCardJpeg", () => {
         {
           id: "white-flyer-field-test",
           title: "White Field Test",
-          description: "Ivory sample",
+          description: "Cool paper mist sample",
           date: "2026-12-01",
           location: "Puerto Plata",
           imageUrl: "/events/white-flyer.jpg",
@@ -171,14 +171,18 @@ describe("buildInstagramFeedCardJpeg", () => {
       const r = data[0] ?? 0;
       const g = data[1] ?? 0;
       const b = data[2] ?? 0;
-      // Ivory — warm light beige, not brand orange (lighter than cream contrast only).
+      // Cool paper mist — light cool gray-blue, not beige/brown or brand orange.
       assert.ok(
-        r > 200 && g > 190 && b > 170 && r < 252 && Math.abs(r - g) < 30,
-        `expected ivory field corner, got rgb(${r},${g},${b})`,
+        r > 190 && g > 200 && b > 210 && b >= g && g >= r,
+        `expected cool paper mist field corner, got rgb(${r},${g},${b})`,
       );
       assert.ok(
         !(r > 200 && g < 140 && b < 100),
         `did not expect orange field, got rgb(${r},${g},${b})`,
+      );
+      assert.ok(
+        !(r > g + 15 && g > b + 10),
+        `did not expect beige/brown field, got rgb(${r},${g},${b})`,
       );
     } finally {
       await new Promise<void>((resolve, reject) => {
