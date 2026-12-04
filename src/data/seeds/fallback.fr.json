@@ -12870,8 +12870,8 @@
   },
   {
     "id": "toscana-nightclub-dj-joel-2026-12-06",
-    "title": "Toscana Nightclub — DJ Joel 80s/90s · 6 déc",
-    "description": "DJ Joel Entertainment en live — hits d’aujourd’hui vs meilleurs 80s/90s au Toscana Nightclub, Plaza Siblings Food Park 2e niveau, Av. Luis Ginebra, Puerto Plata (à côté du Palacio de Justicia) — dimanche 6 décembre 2026. Soirée générationnelle après le week-end d’ouverture 4–5 déc. Confirmez portes et cover sur Instagram @toscana_nightclub · @djjoelmixrd. Affiche nostalgie du dimanche — pas la gran apertura du vendredi ni Jacob Henriquez du samedi.",
+    "title": "Toscana Nightclub — DJ Joel Lizardo 80s/90s · 6 déc",
+    "description": "DJ Joel Lizardo en live — hits d’aujourd’hui vs meilleurs 80s/90s au Toscana Nightclub, Plaza Siblings Food Park 2e niveau, Av. Luis Ginebra, Puerto Plata (à côté du Palacio de Justicia) — dimanche 6 décembre 2026. Soirée générationnelle après le week-end d’ouverture 4–5 déc. Confirmez portes et cover sur Instagram @toscana_nightclub · @djjoelmixrd. Affiche nostalgie du dimanche — pas la gran apertura du vendredi ni Jacob Henriquez du samedi.",
     "date": "2026-12-06",
     "location": "Puerto Plata",
     "venue": "Toscana Nightclub",
@@ -12893,8 +12893,8 @@
       "djjoelmixrd"
     ],
     "lineup": [
-      "DJ Joel Entertainment",
-      "Ahora vs 80s/90s"
+      "DJ Joel Lizardo",
+      "De ahora vs 80s/90s"
     ],
     "imageEmoji": "🎧"
   },
@@ -15055,5 +15055,35 @@
       "Animación"
     ],
     "imageEmoji": "🎧"
+  },
+  {
+    "id": "team-animal-aguinaldo-parque-flores-2026-12-05",
+    "title": "Team Animal Aguinaldo — Parque Las Flores · 5 déc",
+    "description": "Aguinaldo Navideño Team Animal avec Sosúa Runners — samedi 5 décembre 2026 dès 5 h 30 au Parque Las Flores, El Batey, Sosúa. Course en chantant des musiques de Noël ; thé et chocolat chaud sur le parcours ; bonnets et pyjamas de Noël bienvenus. Course communautaire tôt à Sosúa — pas l’Aguinaldo du 28 nov à Plaza Charamicos, ni l’Aguinaldo 5K du 19 déc au Letrero du Malecón de Puerto Plata. Confirmez avec Team Animal / Sosúa Runners avant le matin de course.",
+    "date": "2026-12-05",
+    "time": "5:30 AM",
+    "location": "Sosúa",
+    "venue": "Parque Las Flores",
+    "venueSlug": "parque-las-flores-sosua",
+    "address": "Parque Las Flores, El Batey, Sosúa",
+    "lat": 19.762835,
+    "lng": -70.516708,
+    "category": "christmas",
+    "categories": [
+      "sports",
+      "health-wellness"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "ageHint": "family",
+    "sourceType": "flyer",
+    "lineup": [
+      "Sosúa Runners",
+      "Team Animal",
+      "Aguinaldo Navideño",
+      "Chocolate caliente · té"
+    ],
+    "imageEmoji": "🏃"
   }
 ]

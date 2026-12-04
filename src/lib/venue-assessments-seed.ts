@@ -2159,6 +2159,17 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "castillo-mundo-king",
+    verdictKey: "solid_local_culture",
+    crowdFit: ["visitor", "family", "mixed"],
+    axes: { recommend: 4.5, atmosphere: 4.8, reliability: 4.0, practical: 3.5 },
+    themes: [
+      { key: "heritage_site", sentiment: "positive", audience: "visitor" },
+      { key: "museum_visit", sentiment: "positive" },
+      { key: "photo_spot", sentiment: "positive", audience: "visitor" },
+    ],
+  }),
+  editorial({
     venueSlug: "la-quinta-rosa",
     verdictKey: "reliable_visitor_pick",
     crowdFit: ["visitor", "mixed", "local"],

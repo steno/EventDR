@@ -980,6 +980,7 @@ Curated images under `public/events/` and `public/venues/`.
 | `venues/the-grounds-cafe.jpg` | POP-supplied — The Grounds Coffee & Community daytime facade / storefront | New venue place shot (editor-provided; scene-safe) |
 | `team-animal-aguinaldo-5k-2026-11-28.jpg` | _(superseded)_ prior Team Animal crop | Kept on disk only |
 | `team-animal-aguinaldo-5k-2026-11-28-v2.jpg` | POP-supplied — Team Animal *Aguinaldo Navideño 5K* flyer | Sat 28 Nov 2026 5:30 AM Plaza Charamicos; filename bump; typography-heavy |
+| `team-animal-aguinaldo-parque-flores-2026-12-05.jpg` | POP editorial restyle — Team Animal × Sosúa Runners *Aguinaldos Navideños* flyer | Sat 5 Dec 2026 5:30 AM Parque Las Flores El Batey; typography-heavy |
 | `serie-121-viernes-descontrol-2026-11-27.jpg` | _(superseded)_ prior Descontrol crop | Kept on disk only |
 | `serie-121-viernes-descontrol-2026-11-27-v2.jpg` | POP-supplied — Serie 121 *Viernes de Descontrol* DJ Franky flyer | Fri 27 Nov 2026 Villa Isabela; filename bump; typography-heavy |
 | `serie-121-sabado-exclusivo-dj-mago-2026-11-28.jpg` | POP-supplied — Serie 121 *Sábado Exclusivo* DJ Mago flyer ([@serie121liquorstore](https://www.instagram.com/serie121liquorstore/)) | Sat 28 Nov 2026 Villa Isabela; typography-heavy |
@@ -1053,3 +1054,5 @@ Curated images under `public/events/` and `public/venues/`.
 | `beach-club-allison-sade-2026-12-03.jpg` | POP-supplied — The Beach Club *Allison Sade LIVE* flyer ([@thebeachclubshr](https://www.instagram.com/thebeachclubshr/) × [@allisonsadeofficial](https://www.instagram.com/allisonsadeofficial/)) | Thu 3 Dec 2026 7 PM Sea Horse Ranch; editor-provided; typography-heavy |
 | `sapphic-poetry-night-crea-2026-12-19.jpg` | POP-supplied — *Sapphic Poetry Night* flyer ([@estudiocrea.online](https://www.instagram.com/estudiocrea.online/)) | Sat 19 Dec 2026 5:30 PM Cabarete; RD$200/300; editor-provided; typography-heavy |
 | `venues/plaza-40-interior.jpg` | POP-supplied — Plaza 40 / Casa 40 interior, Calle Duarte 40 ([@plaza40rd](https://www.instagram.com/plaza40rd/)) | Venue place shot (editor-provided; compressed) |
+| `castillo-mundo-king-daily.jpg` | POP-supplied — Castillo Mundo King aerial / hilltop place shot (Camino del Llibre, Sosúa) | Daily museum visit; scene hero (editor-provided; compressed) |
+| `venues/castillo-mundo-king-facade.jpg` | POP-supplied — Castillo Mundo King facade / Mundo King sign | Venue place shot (editor-provided; compressed) |

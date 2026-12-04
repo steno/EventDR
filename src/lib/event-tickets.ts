@@ -128,6 +128,7 @@ export const CURATED_ADMISSION_PRICES: Record<string, string> = {
   "museo-ambar-weekdays": "RD$250",
   "museo-ambar-saturday": "RD$250",
   "sosua-jewish-museum-hours": "RD$100",
+  "castillo-mundo-king-daily": "RD$300",
   "fortaleza-san-felipe-daily": "RD$100",
   "templo-de-las-americas-daily": "RD$120",
   "gregorio-luperon-museum": "RD$50",

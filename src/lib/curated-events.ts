@@ -675,6 +675,10 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     isFree: false,
     admissionPrice: "RD$100",
   },
+  "castillo-mundo-king-daily": {
+    isFree: false,
+    admissionPrice: "RD$300",
+  },
   "fortaleza-san-felipe-daily": {
     isFree: false,
     admissionPrice: "RD$100",

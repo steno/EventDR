@@ -605,6 +605,8 @@ const FILE_TO_EVENT_ID = {
     "team-animal-aguinaldo-5k-2026-11-28",
   "team-animal-aguinaldo-5k-2026-11-28-v2.jpg":
     "team-animal-aguinaldo-5k-2026-11-28",
+  "team-animal-aguinaldo-parque-flores-2026-12-05.jpg":
+    "team-animal-aguinaldo-parque-flores-2026-12-05",
   "serie-121-viernes-descontrol-2026-11-27.jpg":
     "serie-121-viernes-descontrol-2026-11-27",
   "serie-121-viernes-descontrol-2026-11-27-v2.jpg":
@@ -1088,6 +1090,7 @@ const FILE_TO_EVENT_ID = {
   "flip-flop-nfl-sunday.jpg": "flip-flop-nfl-sunday",
   "flip-flop-nfl-thursday.jpg": "flip-flop-nfl-thursday",
   "trolley-party-saturday.jpg": "trolley-party-saturday",
+  "castillo-mundo-king-daily.jpg": "castillo-mundo-king-daily",
 };
 
 /** Same venue, same photo — copy after primary sync. */
@@ -1519,6 +1522,7 @@ const FILE_TO_VENUE_SLUG = {
   "parque-de-la-libertad-v2.jpg": "parque-de-la-libertad",
   "the-grounds-cafe.jpg": "the-grounds-cafe",
   "plaza-40-interior.jpg": "plaza-40",
+  "castillo-mundo-king-facade.jpg": "castillo-mundo-king-facade",
   "037-bar-restaurant-entrance.jpg": "037-bar-restaurant",
   "goddess-la-diosa-cabarete-v2.jpg": "goddess-la-diosa-cabarete",
   "sociedad-cultural-renovacion-library.jpg":

@@ -12872,8 +12872,8 @@
   },
   {
     "id": "toscana-nightclub-dj-joel-2026-12-06",
-    "title": "Toscana Nightclub — DJ Joel 80s/90s · 6 dic",
-    "description": "DJ Joel Entertainment en vivo — lo de ahora vs los mejores éxitos de los 80s y 90s en Toscana Nightclub, Plaza Siblings Food Park segundo nivel, Av. Luis Ginebra, Puerto Plata (junto al Palacio de Justicia) — domingo 6 de diciembre 2026. Noche generacional después del fin de semana de apertura 4–5 dic. Confirma puertas y cover en Instagram @toscana_nightclub · @djjoelmixrd. Cartel de nostalgia del domingo — no es la gran apertura del viernes ni Jacob Henriquez del sábado.",
+    "title": "Toscana Nightclub — DJ Joel Lizardo 80s/90s · 6 dic",
+    "description": "DJ Joel Lizardo en vivo — lo de ahora vs los mejores éxitos de los 80s y 90s en Toscana Nightclub, Plaza Siblings Food Park segundo nivel, Av. Luis Ginebra, Puerto Plata (junto al Palacio de Justicia) — domingo 6 de diciembre 2026. Noche generacional después del fin de semana de apertura 4–5 dic. Confirma puertas y cover en Instagram @toscana_nightclub · @djjoelmixrd. Cartel de nostalgia del domingo — no es la gran apertura del viernes ni Jacob Henriquez del sábado.",
     "date": "2026-12-06",
     "location": "Puerto Plata",
     "venue": "Toscana Nightclub",
@@ -12895,8 +12895,8 @@
       "djjoelmixrd"
     ],
     "lineup": [
-      "DJ Joel Entertainment",
-      "Ahora vs 80s/90s"
+      "DJ Joel Lizardo",
+      "De ahora vs 80s/90s"
     ],
     "imageEmoji": "🎧"
   },
@@ -15058,5 +15058,35 @@
       "Animación"
     ],
     "imageEmoji": "🎧"
+  },
+  {
+    "id": "team-animal-aguinaldo-parque-flores-2026-12-05",
+    "title": "Team Animal Aguinaldo — Parque Las Flores · 5 dic",
+    "description": "Aguinaldo Navideño de Team Animal con Sosúa Runners — sábado 5 de diciembre 2026 desde las 5:30 a. m. en Parque Las Flores, El Batey, Sosúa. Salen cantando y corriendo música navideña; té y chocolate caliente en el recorrido; ven con gorros y pijama navideños. Carrera comunitaria temprana en Sosúa — no es el Aguinaldo del 28 nov en Plaza Charamicos, ni el Aguinaldo 5K del 19 dic en el Letrero del Malecón de Puerto Plata. Confirma con Team Animal / Sosúa Runners antes de la mañana de carrera.",
+    "date": "2026-12-05",
+    "time": "5:30 AM",
+    "location": "Sosúa",
+    "venue": "Parque Las Flores",
+    "venueSlug": "parque-las-flores-sosua",
+    "address": "Parque Las Flores, El Batey, Sosúa",
+    "lat": 19.762835,
+    "lng": -70.516708,
+    "category": "christmas",
+    "categories": [
+      "sports",
+      "health-wellness"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "ageHint": "family",
+    "sourceType": "flyer",
+    "lineup": [
+      "Sosúa Runners",
+      "Team Animal",
+      "Aguinaldo Navideño",
+      "Chocolate caliente · té"
+    ],
+    "imageEmoji": "🏃"
   }
 ]

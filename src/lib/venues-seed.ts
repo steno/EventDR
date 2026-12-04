@@ -2449,6 +2449,19 @@ export const SEED_VENUES: Venue[] = [
     website: "https://www.facebook.com/CasaDeArteDeSosuaRepDom",
   },
   {
+    slug: "castillo-mundo-king",
+    name: "Castillo Mundo King",
+    city: "Sosúa",
+    description:
+      "Surreal five-story art castle and museum on Camino del Llibre in the Sosúa hills — visionary architecture by German artist Rolf Schulz (1990–2018), Haitian and Dominican sculptures, murals, and panoramic terraces over the bay. Open daily ~8 AM–6 PM; confirm +1 809-309-1888 · castillomundoking.com.",
+    // Google Places — Mundo King Art Museum, Cam. Del Llibre (QF4R+3JP).
+    lat: 19.75521,
+    lng: -70.50842,
+    emoji: "🏰",
+    phone: "+18093091888",
+    website: "https://castillomundoking.com/",
+  },
+  {
     slug: "parque-municipal-villa-isabela",
     name: "Parque Municipal Villa Isabela",
     city: "Puerto Plata",
@@ -3016,6 +3029,11 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
     pattern:
       /casa\s*de\s*arte(\s*de)?\s*sos[uú]a|casadeartedesosua/i,
     slug: "casa-de-arte-sosua",
+  },
+  {
+    pattern:
+      /castillo\s*mundo\s*king|mundo\s*king(\s*art)?(\s*museum)?|castillomundoking/i,
+    slug: "castillo-mundo-king",
   },
   {
     pattern:

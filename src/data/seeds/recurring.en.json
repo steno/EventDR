@@ -1367,6 +1367,23 @@
     "imageEmoji": "🥃"
   },
   {
+    "id": "castillo-mundo-king-daily",
+    "title": "Castillo Mundo King Art Museum — Sosúa",
+    "description": "Visit Castillo Mundo King on Camino del Llibre in the Sosúa hills — the five-story surreal castle-museum built by German artist Rolf Schulz, filled with Haitian and Dominican sculptures, murals, and terraces with bay views. Open daily ~8:00 AM–6:00 PM; typical door ~RD$300. Confirm hours via castillomundoking.com or +1 809-309-1888 — hilltop museum visit, not a beach-bar stop.",
+    "date": "2026-01-01",
+    "time": "8:00 AM – 6:00 PM",
+    "location": "Sosúa",
+    "venue": "Castillo Mundo King",
+    "venueSlug": "castillo-mundo-king",
+    "address": "Camino del Llibre, Sosúa",
+    "category": "culture",
+    "format": "physical",
+    "recurrence": "daily",
+    "trending": true,
+    "sourceUrl": "https://castillomundoking.com/",
+    "imageEmoji": "🏰"
+  },
+  {
     "id": "la-confluencia-museum-daily",
     "title": "La Confluencia Ethnographic Gallery",
     "description": "Bilingual ethnographic museum in downtown Puerto Plata — Taíno heritage, African roots, Dominican carnival, and the story of the Americas. Calle 12 de Julio #39; open daily 9:00 AM–5:00 PM.",

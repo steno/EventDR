@@ -1233,6 +1233,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Galerie communautaire et centre culturel au Calle Pedro Clisante n° 1 à l’entrée d’El Batey / baie de Sosúa — expositions tournantes, talks et éducation artistique. Horaires typiques lun–ven matin et après-midi, samedis matin (fermé dimanche) ; confirmez via Instagram @casadeartedesosua ou +1 809-571-2442.",
     },
   },
+  "castillo-mundo-king": {
+    name: {
+      es: "Castillo Mundo King",
+      fr: "Castillo Mundo King",
+    },
+    description: {
+      es: "Castillo-museo surrealista de cinco pisos en Camino del Llibre, en las colinas de Sosúa — arquitectura visionaria del artista alemán Rolf Schulz (1990–2018), esculturas haitianas y dominicanas, murales y terrazas panorámicas sobre la bahía. Abierto diario ~8 AM–6 PM; confirma +1 809-309-1888 · castillomundoking.com.",
+      fr: "Château-musée surréaliste de cinq étages sur Camino del Llibre, dans les collines de Sosúa — architecture visionnaire de l’artiste allemand Rolf Schulz (1990–2018), sculptures haïtiennes et dominicaines, murales et terrasses panoramiques sur la baie. Ouvert tous les jours ~8 h–18 h ; confirmez +1 809-309-1888 · castillomundoking.com.",
+    },
+  },
   "terraza-isla-puerto-plata": {
     name: {
       es: "Terraza Isla",

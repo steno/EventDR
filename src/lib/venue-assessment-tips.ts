@@ -1625,6 +1625,14 @@ export const VENUE_TIP_COPY: Record<
       fr: "Galerie El Batey au Pedro Clisante n° 1 à l’entrée de la baie — expositions tournantes et talks d’art, pas un crawl nightlife Pedro Clisante ; vérifiez @casadeartedesosua / +1 809-571-2442 pour l’expo en cours et les horaires du samedi matin (souvent fermé dimanche).",
     },
   },
+  "castillo-mundo-king": {
+    body: "Hilltop surreal castle-museum on Camino del Llibre — climb for terraces and bay views, not a beach-bar stop; ~RD$300 door and daily ~8 AM–6 PM, confirm +1 809-309-1888 before a taxi up.",
+    localized: {
+      en: "Hilltop surreal castle-museum on Camino del Llibre — climb for terraces and bay views, not a beach-bar stop; ~RD$300 door and daily ~8 AM–6 PM, confirm +1 809-309-1888 before a taxi up.",
+      es: "Castillo-museo surrealista en la cima de Camino del Llibre — sube por terrazas y vistas a la bahía, no es una parada de beach bar; ~RD$300 en puerta y diario ~8 AM–6 PM, confirma +1 809-309-1888 antes del taxi.",
+      fr: "Château-musée surréaliste en haut de Camino del Llibre — montez pour les terrasses et la vue baie, pas un arrêt beach bar ; ~RD$300 à l’entrée et tous les jours ~8 h–18 h, confirmez +1 809-309-1888 avant le taxi.",
+    },
+  },
   "la-quinta-rosa": {
     body: "Pink 1912 colonial on Calle 12 de Julio #88 — primarily a ticketed event host (talks, workshops, gatherings) by reservation, not a walk-up café; DM @laquintarosapop (or the flyer phone) before you assume open doors.",
     localized: {

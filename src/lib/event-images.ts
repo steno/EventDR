@@ -39,6 +39,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "hendry-fit-boxeo-puntilla-fridays-v2.jpg",
   "team-animal-aguinaldo-5k-2026-11-28":
     "team-animal-aguinaldo-5k-2026-11-28-v2.jpg",
+  "team-animal-aguinaldo-parque-flores-2026-12-05":
+    "team-animal-aguinaldo-parque-flores-2026-12-05.jpg",
   "serie-121-viernes-descontrol-2026-11-27":
     "serie-121-viernes-descontrol-2026-11-27-v2.jpg",
   "serie-121-sabado-exclusivo-dj-mago-2026-11-28":
@@ -114,6 +116,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "parada-choco-manilos-band-2026-12-08":
     "parada-choco-manilos-band-2026-12-08-v2.jpg",
   "tiki-bar-flowdance-2026-12-04": "tiki-bar-flowdance-2026-12-04.jpg",
+  "castillo-mundo-king-daily": "castillo-mundo-king-daily.jpg",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25":
     "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25-v2.jpg",
   "chameleon-perreo-poca-luz-h23-deeway-2026-11-13":
@@ -1309,6 +1312,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "rancho-catalina-nye-2026-12-31": "object-center",
   "parada-choco-manilos-band-2026-12-08": "object-center",
   "tiki-bar-flowdance-2026-12-04": "object-center",
+  "team-animal-aguinaldo-parque-flores-2026-12-05": "object-center",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25": "object-center",
   "037-bar-meneo-agapito-2026-11-28": "object-center",
   "evolution-2ble-k-bujia-planton-2026-12-19": "object-center",
@@ -1979,6 +1983,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "hendry-fit-boxeo-puntilla-fridays.jpg",
   "hendry-fit-boxeo-puntilla-fridays-v2.jpg",
   "team-animal-aguinaldo-5k-2026-11-28-v2.jpg",
+  "team-animal-aguinaldo-parque-flores-2026-12-05.jpg",
   "serie-121-viernes-descontrol-2026-11-27-v2.jpg",
   "serie-121-sabado-exclusivo-dj-mago-2026-11-28.jpg",
   "serie-121-viernes-dj-franky-2026-12-04.jpg",
@@ -2817,6 +2822,7 @@ const HOME_HERO_SCENE_FILES = new Set([
   "sosua-diving-adventures-daily.jpg",
   "sosua-food-market-daily-patio.jpg",
   "sosua-jewish-museum-hours-facade.jpg",
+  "castillo-mundo-king-daily.jpg",
   "sosua-pedro-clisante-food-nights.jpg",
   "sunset-grill-velero-beachfront-dining.jpg",
   "sunset-grill-velero-sushi-nights-patio.jpg",

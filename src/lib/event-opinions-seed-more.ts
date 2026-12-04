@@ -10421,7 +10421,7 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · @toscana_nightclub DJ Joel flyer",
     researchNotes:
-      "Editor flyer + IG caption — Dom 6 Dic; DJoel Entertainment; 80s/90s vs ahora; Plaza Siblings. photoTags djjoelmixrd.",
+      "Editor flyer refresh — Dom 6 Dic; DJ Joel Lizardo; De ahora vs 80s/90s; Plaza Siblings segundo nivel; Toscana crest. photoTags djjoelmixrd. Kept existing -v2 editorial hero.",
     updatedAt: "2026-11-24T15:30:00.000Z",
   },
   {
@@ -11718,5 +11718,43 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — 04/12 9 PM ANIMACIÓN FLOWDANCE @tikibarcabarete; one-off (not weekly). Distinct title from tiki-bar-flowdance-2026-10-30. Same Fri as latin-disco-welcome-christmas-2026-12-04 / evolution-de-contrabando-dj-ricky-2026-12-04.",
     updatedAt: "2026-12-04T01:00:00.000Z",
+  },
+  {
+    eventId: "castillo-mundo-king-daily",
+    seriesKey: "castillo-mundo-king:daily",
+    body: "Worth the hill taxi when you want weird architecture and bay terraces — plan stairs and heat, not a quick Pedro Clisante gallery hop.",
+    localized: {
+      es: "Vale el taxi a la colina si quieres arquitectura rara y terrazas a la bahía — planifica escaleras y calor, no un salto rápido de galería en Pedro Clisante.",
+      fr: "Ça vaut le taxi jusqu’à la colline pour l’architecture bizarre et les terrasses sur la baie — prévoyez marches et chaleur, pas un saut galerie rapide sur Pedro Clisante.",
+    },
+    priceFeel: "budget",
+    priceNote: "Typical door ~RD$300 — confirm at castillomundoking.com / +1 809-309-1888",
+    priceNoteLocalized: {
+      es: "Entrada típica ~RD$300 — confirma en castillomundoking.com / +1 809-309-1888",
+      fr: "Entrée typique ~RD$300 — confirmez sur castillomundoking.com / +1 809-309-1888",
+    },
+    attribution: "POP research · castillomundoking.com + editor place photos",
+    researchNotes:
+      "Official site Camino del Llibre +1 809-309-1888; visitor guides cite daily ~8–18h / RD$300. Rolf Schulz 1990–2018. Coords Google Places 19.75521,-70.50842. Discovery FB El tránsito en puerto plata; heroes are editor-supplied place shots (not FB scrapes).",
+    updatedAt: "2026-12-04T14:00:00.000Z",
+  },
+  {
+    eventId: "team-animal-aguinaldo-parque-flores-2026-12-05",
+    body: "5:30 AM Christmas carol run at Parque Las Flores with Sosúa Runners joining Team Animal — El Batey plaza start with hot chocolate, not the Nov Charamicos Aguinaldo and not the Dec 19 Malecón 5K; confirm the meeting point before you set an alarm.",
+    localized: {
+      es: "Carrera-aguinaldo a las 5:30 AM en Parque Las Flores con Sosúa Runners acompañando a Team Animal — salida en la plaza de El Batey con chocolate caliente, no el Aguinaldo de Charamicos en nov ni el 5K del Malecón el 19 dic; confirma el punto de encuentro antes de poner la alarma.",
+      fr: "Course-aguinaldo à 5 h 30 au Parque Las Flores avec Sosúa Runners aux côtés de Team Animal — départ sur la place d’El Batey avec chocolat chaud, pas l’Aguinaldo de Charamicos en nov. ni le 5K du Malecón le 19 déc. ; confirmez le point de rendez-vous avant de régler le réveil.",
+    },
+    priceFeel: "varies",
+    priceNote: "Registration TBA — Team Animal · Sosúa Runners · Parque Las Flores 5:30 AM",
+    priceNoteLocalized: {
+      es: "Inscripción por confirmar — Team Animal · Sosúa Runners · Parque Las Flores 5:30 AM",
+      fr: "Inscription à confirmer — Team Animal · Sosúa Runners · Parque Las Flores 5 h 30",
+    },
+    attribution:
+      "POP research · Team Animal / Sosúa Runners Aguinaldo flyer",
+    researchNotes:
+      "Editor flyer — Sábado 5; 5:30 a.m.; Parque las Flores El Batey; Sosúa Runners acompañando Team Animal; té / chocolate; gorros y pijama navideños; ageHint family. Venue parque-las-flores-sosua. Not team-animal-aguinaldo-5k-2026-11-28 / aguinaldo-5k-navideno-2026-12-19. Hero is editorial restyle.",
+    updatedAt: "2026-12-04T17:00:00.000Z",
   },
 ];

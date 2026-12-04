@@ -141,6 +141,7 @@ export const VENUE_STREET_ADDRESS: Readonly<Record<string, string>> = {
   "sosua-diving-center": "La Puntilla 24",
   "sosua-food-market": "Calle Anacaona & Calle Pablo Neruda",
   "sosua-jewish-museum": "Calle Alejo Martínez & Calle Rosen",
+  "castillo-mundo-king": "Camino del Llibre",
   "spotland-puerto-plata": "Av. Luis Ginebra",
   "sunset-grill-velero": "Calle La Punta 1, Velero Beach Resort",
   "tabacalera-cremo": "Calle San Felipe 8",

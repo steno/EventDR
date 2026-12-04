@@ -1367,6 +1367,23 @@
     "imageEmoji": "🥃"
   },
   {
+    "id": "castillo-mundo-king-daily",
+    "title": "Castillo Mundo King — Musée d'art · Sosúa",
+    "description": "Visitez Castillo Mundo King sur Camino del Llibre, dans les collines de Sosúa — le château-musée surréaliste de cinq étages de l’artiste allemand Rolf Schulz, avec sculptures haïtiennes et dominicaines, murales et terrasses sur la baie. Ouvert tous les jours ~8 h–18 h ; entrée typique ~RD$300. Confirmez les horaires sur castillomundoking.com ou +1 809-309-1888 — visite musée en hauteur, pas un arrêt beach bar.",
+    "date": "2026-01-01",
+    "time": "8:00 AM – 6:00 PM",
+    "location": "Sosúa",
+    "venue": "Castillo Mundo King",
+    "venueSlug": "castillo-mundo-king",
+    "address": "Camino del Llibre, Sosúa",
+    "category": "culture",
+    "format": "physical",
+    "recurrence": "daily",
+    "trending": true,
+    "sourceUrl": "https://castillomundoking.com/",
+    "imageEmoji": "🏰"
+  },
+  {
     "id": "la-confluencia-museum-daily",
     "title": "Galerie ethnographique La Confluencia",
     "description": "Musée ethnographique bilingue au centre de Puerto Plata — héritage taïno, racines africaines, carnaval dominicain et histoire des Amériques. Calle 12 de Julio #39 ; ouvert tous les jours 9 h–17 h.",
