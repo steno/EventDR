@@ -771,9 +771,11 @@ export const es: Dictionary = {
       "Nada en espera — mira En vivo para publicaciones comunitarias.",
     emptyLive: "No hay listados comunitarios recientes en vivo.",
     emptyRejected: "No hay listados comunitarios despublicados.",
+    emptyHidden: "No hay listados ocultos en vivo.",
     tabPending: "Pendientes",
     tabLive: "En vivo",
     tabRejected: "Despublicados",
+    tabHidden: "Ocultos",
     approve: "Aprobar",
     reject: "Rechazar",
     rejectConfirm:
@@ -785,6 +787,15 @@ export const es: Dictionary = {
     unpublishConfirm:
       "¿Despublicar este anuncio? Sale del sitio público y se puede restaurar después.",
     unpublished: "Despublicado — oculto del sitio",
+    hide: "Ocultar en vivo",
+    hideConfirm:
+      "¿Ocultar este anuncio del sitio ahora? Sirve para seeds y community — restáuralo cuando quieras desde Ocultos.",
+    hidden: "Oculto del sitio en vivo",
+    unhide: "Mostrar de nuevo",
+    unhidden: "Visible otra vez en el sitio",
+    hideIdLabel: "Ocultar cualquier anuncio por id o URL",
+    hideIdPlaceholder: "event-id o /es/event/…",
+    hideSubmit: "Ocultar ahora",
     deleteForever: "Borrar para siempre",
     deleteForeverConfirm:
       "¿Borrar este evento permanentemente? No se puede deshacer.",

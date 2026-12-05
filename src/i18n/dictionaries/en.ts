@@ -709,9 +709,11 @@ export type Dictionary = {
     emptyPendingHint: string;
     emptyLive: string;
     emptyRejected: string;
+    emptyHidden: string;
     tabPending: string;
     tabLive: string;
     tabRejected: string;
+    tabHidden: string;
     approve: string;
     reject: string;
     rejectConfirm: string;
@@ -721,6 +723,14 @@ export type Dictionary = {
     unpublish: string;
     unpublishConfirm: string;
     unpublished: string;
+    hide: string;
+    hideConfirm: string;
+    hidden: string;
+    unhide: string;
+    unhidden: string;
+    hideIdLabel: string;
+    hideIdPlaceholder: string;
+    hideSubmit: string;
     deleteForever: string;
     deleteForeverConfirm: string;
     deletedForever: string;
@@ -1529,9 +1539,11 @@ export const en: Dictionary = {
     emptyPendingHint: "Nothing waiting — check Live for published community posts.",
     emptyLive: "No recent live community listings.",
     emptyRejected: "No unpublished community listings.",
+    emptyHidden: "No live-hidden listings.",
     tabPending: "Pending",
     tabLive: "Live",
     tabRejected: "Unpublished",
+    tabHidden: "Hidden",
     approve: "Approve",
     reject: "Reject",
     rejectConfirm: "Reject this submission? It leaves the public site and can be restored later.",
@@ -1542,6 +1554,15 @@ export const en: Dictionary = {
     unpublishConfirm:
       "Unpublish this listing? It leaves the public site and can be restored later.",
     unpublished: "Unpublished — hidden from the site",
+    hide: "Hide live",
+    hideConfirm:
+      "Hide this listing from the public site now? Seeds and community posts both work — restore anytime from Hidden.",
+    hidden: "Hidden from the live site",
+    unhide: "Show again",
+    unhidden: "Shown again on the live site",
+    hideIdLabel: "Hide any listing by id or URL",
+    hideIdPlaceholder: "event-id or /en/event/…",
+    hideSubmit: "Hide now",
     deleteForever: "Delete forever",
     deleteForeverConfirm:
       "Permanently delete this event? This cannot be undone.",

@@ -14,6 +14,7 @@ import { localizeEventsForDisplay } from "./localized-text";
 import { localDateISO, materializeEventDates } from "./event-dates";
 import { withResolvedCategories } from "./categorize";
 import { EVENT_REVALIDATE_SECONDS } from "./http-cache";
+import { eventIsPubliclyVisible } from "./live-hidden-events";
 
 function finalizeEvent(event: Event, locale: Locale): Event | null {
   let [result] = attachVenueSlugs([event]);
@@ -76,6 +77,7 @@ export async function getEventById(
   id: string,
   locale: Locale,
 ): Promise<Event | null> {
+  if (!(await eventIsPubliclyVisible(id))) return null;
   const event = await getCachedEventById(id, locale, localDateISO());
   if (!event) return null;
   // Re-apply curated patches + heroes outside the cache so venue/copy/image

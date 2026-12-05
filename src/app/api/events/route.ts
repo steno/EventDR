@@ -39,6 +39,7 @@ import { slimEventsForList } from "@/lib/list-payload";
 import { eventsApiHeaders } from "@/lib/http-cache";
 import { attachSeedCreatedAt } from "@/lib/seed-created-at";
 import { eventListingDedupeKey } from "@/lib/event-listing-dedupe";
+import { filterLiveHiddenEvents } from "@/lib/live-hidden-events";
 
 // Render at origin; Cache-Control below lets the CDN hold non-empty catalogs.
 export const dynamic = "force-dynamic";
@@ -179,7 +180,8 @@ export async function GET(request: NextRequest) {
       if (cached?.length) {
         // Rematerialize on hit — in-memory entries can span midnight and would
         // otherwise keep yesterday's weekday occurrence as "Ended".
-        const events = finalizeEvents(cached);
+        // Live hide is applied after cache so unhide does not wait on TTL.
+        const events = await filterLiveHiddenEvents(finalizeEvents(cached));
         return NextResponse.json(
           {
             events,
@@ -226,8 +228,9 @@ export async function GET(request: NextRequest) {
         : getFallbackEvents(locale);
     }
 
-    events = finalizeEvents(events);
-    setCachedEvents(cacheKey, events);
+    const finalized = finalizeEvents(events);
+    setCachedEvents(cacheKey, finalized);
+    const visible = await filterLiveHiddenEvents(finalized);
 
     const source =
       dbEvents.length > 0 && crawlResults.length > 0
@@ -240,21 +243,23 @@ export async function GET(request: NextRequest) {
 
     return NextResponse.json(
       {
-        events,
+        events: visible,
         source,
         region: REGION_LABELS[locale],
         crawledAt: new Date().toISOString(),
         crawledSources: crawlResults.length,
         dbCount: dbEvents.length,
       },
-      { headers: listingHeaders(events, { refresh }) },
+      { headers: listingHeaders(visible, { refresh }) },
     );
   } catch (error) {
     console.error("Events API error:", error);
-    const events = finalizeEvents(
-      category
-        ? getFallbackForCategory(category, locale)
-        : getFallbackEvents(locale),
+    const events = await filterLiveHiddenEvents(
+      finalizeEvents(
+        category
+          ? getFallbackForCategory(category, locale)
+          : getFallbackEvents(locale),
+      ),
     );
     return NextResponse.json(
       {

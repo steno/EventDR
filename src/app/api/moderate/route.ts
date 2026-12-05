@@ -8,7 +8,15 @@ import {
   deleteEvent,
   isFirebaseConfigured,
 } from "@/lib/firebase/events";
+import {
+  hideEventLive,
+  listHiddenEvents,
+  unhideEventLive,
+} from "@/lib/firebase/hidden-events";
 import { findNearDuplicate } from "@/lib/ingest-dedupe";
+import { materializeEventDates } from "@/lib/event-dates";
+import { getFallbackEventById } from "@/lib/fallback-events";
+import { parseEventIdInput } from "@/lib/live-hidden-events";
 import type { Event } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
@@ -16,6 +24,11 @@ export const maxDuration = 60;
 
 const LIVE_LIMIT = 30;
 const REJECTED_LIMIT = 30;
+const HIDDEN_LIMIT = 100;
+
+function isCommunityListing(event: Event): boolean {
+  return event.sourceType === "community" || Boolean(event.communitySubmitted);
+}
 
 function unauthorizedResponse(reason: "not_configured" | "unauthorized") {
   if (reason === "not_configured") {
@@ -51,16 +64,19 @@ function withDuplicates(pending: Event[], approved: Event[]) {
   });
 }
 
-/** Prefer community submissions, then newest by id. */
+/**
+ * Live inbox = community submissions that are still upcoming/today.
+ * Do not fill with crawl/seed Firestore copies — those look like “old posts”.
+ */
 function pickLiveCommunity(approved: Event[], limit: number): Event[] {
-  const community = approved.filter(
-    (e) => e.sourceType === "community" || e.communitySubmitted,
-  );
-  const rest = approved.filter(
-    (e) => !(e.sourceType === "community" || e.communitySubmitted),
-  );
-  return [...community, ...rest]
-    .sort((a, b) => b.id.localeCompare(a.id))
+  const community = approved.filter(isCommunityListing);
+  const stillLive = materializeEventDates(community);
+  return stillLive
+    .sort((a, b) => {
+      const byDate = b.date.localeCompare(a.date);
+      if (byDate !== 0) return byDate;
+      return b.id.localeCompare(a.id);
+    })
     .slice(0, limit);
 }
 
@@ -70,16 +86,21 @@ export async function GET(request: NextRequest) {
   if (!isFirebaseConfigured()) {
     return NextResponse.json({ error: "Firebase not configured" }, { status: 503 });
   }
-  const [pending, approved, rejectedAll] = await Promise.all([
+  const [pending, approved, rejectedAll, hidden] = await Promise.all([
     fetchPendingEvents(),
     fetchApprovedEvents(),
     fetchRejectedEvents(80),
+    listHiddenEvents(HIDDEN_LIMIT),
   ]);
 
-  const events = withDuplicates(pending, approved);
+  // Drop ended one-offs from the pending inbox so stale submissions don't pile up.
+  const pendingFresh = materializeEventDates(pending, new Date(), {
+    includePastOneOffs: false,
+  });
+  const events = withDuplicates(pendingFresh, approved);
   const live = pickLiveCommunity(approved, LIVE_LIMIT);
   const rejected = rejectedAll
-    .filter((e) => e.sourceType === "community" || e.communitySubmitted)
+    .filter(isCommunityListing)
     .slice(0, REJECTED_LIMIT);
 
   return NextResponse.json({
@@ -87,9 +108,11 @@ export async function GET(request: NextRequest) {
     pending: events,
     live,
     rejected,
+    hidden,
     count: events.length,
     liveCount: live.length,
     rejectedCount: rejected.length,
+    hiddenCount: hidden.length,
   });
 }
 
@@ -102,7 +125,14 @@ export async function POST(request: NextRequest) {
 
   const body = (await request.json()) as {
     id?: string;
-    action?: "approve" | "reject" | "delete" | "reject-all-pending";
+    title?: string;
+    action?:
+      | "approve"
+      | "reject"
+      | "delete"
+      | "reject-all-pending"
+      | "hide"
+      | "unhide";
   };
   if (!body.action) {
     return NextResponse.json({ error: "Missing action" }, { status: 400 });
@@ -125,16 +155,38 @@ export async function POST(request: NextRequest) {
     });
   }
 
-  if (!body.id) {
+  const id = parseEventIdInput(body.id ?? "");
+  if (!id) {
     return NextResponse.json({ error: "Missing id or action" }, { status: 400 });
   }
 
+  if (body.action === "hide") {
+    const seed = getFallbackEventById(id, "en");
+    const title =
+      (typeof body.title === "string" && body.title.trim()) ||
+      seed?.title ||
+      id;
+    const ok = await hideEventLive(id, title);
+    if (!ok) {
+      return NextResponse.json({ error: "Hide failed" }, { status: 500 });
+    }
+    return NextResponse.json({ success: true, id, hidden: true, title });
+  }
+
+  if (body.action === "unhide") {
+    const ok = await unhideEventLive(id);
+    if (!ok) {
+      return NextResponse.json({ error: "Unhide failed" }, { status: 500 });
+    }
+    return NextResponse.json({ success: true, id, hidden: false });
+  }
+
   if (body.action === "delete") {
-    const ok = await deleteEvent(body.id);
+    const ok = await deleteEvent(id);
     if (!ok) {
       return NextResponse.json({ error: "Delete failed" }, { status: 500 });
     }
-    return NextResponse.json({ success: true, id: body.id, deleted: true });
+    return NextResponse.json({ success: true, id, deleted: true });
   }
 
   if (body.action !== "approve" && body.action !== "reject") {
@@ -142,9 +194,9 @@ export async function POST(request: NextRequest) {
   }
 
   const status = body.action === "approve" ? "approved" : "rejected";
-  const ok = await moderateEvent(body.id, status);
+  const ok = await moderateEvent(id, status);
   if (!ok) {
     return NextResponse.json({ error: "Moderation failed" }, { status: 500 });
   }
-  return NextResponse.json({ success: true, id: body.id, status });
+  return NextResponse.json({ success: true, id, status });
 }

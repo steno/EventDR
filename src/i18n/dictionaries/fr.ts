@@ -771,9 +771,11 @@ export const fr: Dictionary = {
       "Rien en attente — voyez En ligne pour les soumissions communautaires.",
     emptyLive: "Aucune fiche communautaire récente en ligne.",
     emptyRejected: "Aucune fiche communautaire dépubliée.",
+    emptyHidden: "Aucune fiche masquée en direct.",
     tabPending: "En attente",
     tabLive: "En ligne",
     tabRejected: "Dépubliés",
+    tabHidden: "Masqués",
     approve: "Approuver",
     reject: "Rejeter",
     rejectConfirm:
@@ -785,6 +787,15 @@ export const fr: Dictionary = {
     unpublishConfirm:
       "Dépublier cette fiche ? Elle quitte le site public et pourra être restaurée.",
     unpublished: "Dépublié — masqué du site",
+    hide: "Masquer en direct",
+    hideConfirm:
+      "Masquer cette fiche du site maintenant ? Seeds et community — restaurez depuis Masqués.",
+    hidden: "Masqué du site en direct",
+    unhide: "Réafficher",
+    unhidden: "De nouveau visible sur le site",
+    hideIdLabel: "Masquer une fiche par id ou URL",
+    hideIdPlaceholder: "event-id ou /fr/event/…",
+    hideSubmit: "Masquer maintenant",
     deleteForever: "Supprimer définitivement",
     deleteForeverConfirm:
       "Supprimer définitivement cet événement ? Irréversible.",

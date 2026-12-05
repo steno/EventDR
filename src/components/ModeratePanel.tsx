@@ -25,7 +25,13 @@ type PendingModerateEvent = Event & {
   } | null;
 };
 
-type ModerateTab = "pending" | "live" | "rejected";
+type ModerateTab = "pending" | "live" | "rejected" | "hidden";
+
+type HiddenListing = {
+  id: string;
+  title: string;
+  hiddenAt: string;
+};
 
 interface ModeratePanelProps {
   dict: Dictionary;
@@ -57,6 +63,7 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
   const [pending, setPending] = useState<PendingModerateEvent[]>([]);
   const [live, setLive] = useState<Event[]>([]);
   const [rejected, setRejected] = useState<Event[]>([]);
+  const [hidden, setHidden] = useState<HiddenListing[]>([]);
   const [loading, setLoading] = useState(true);
   const [needsKey, setNeedsKey] = useState(false);
   const [unauthorized, setUnauthorized] = useState(false);
@@ -64,6 +71,7 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
   const [firebaseDown, setFirebaseDown] = useState(false);
   const [actionMsg, setActionMsg] = useState<string | null>(null);
   const [keyDraft, setKeyDraft] = useState("");
+  const [hideDraft, setHideDraft] = useState("");
   const [unlocking, setUnlocking] = useState(false);
   const [busyId, setBusyId] = useState<string | null>(null);
   const [lastApprovedId, setLastApprovedId] = useState<string | null>(null);
@@ -83,6 +91,7 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
       setPending([]);
       setLive([]);
       setRejected([]);
+      setHidden([]);
       setNeedsKey(false);
       if (code === "not_configured") {
         setNotConfigured(true);
@@ -144,6 +153,7 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
           setPending([]);
           setLive([]);
           setRejected([]);
+          setHidden([]);
           setNeedsKey(true);
           setUnauthorized(false);
           setNotConfigured(false);
@@ -155,6 +165,7 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
         setPending([]);
         setLive([]);
         setRejected([]);
+        setHidden([]);
         return;
       }
       const data = (await res.json()) as {
@@ -162,10 +173,12 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
         events?: PendingModerateEvent[];
         live?: Event[];
         rejected?: Event[];
+        hidden?: HiddenListing[];
       };
       setPending(data.pending ?? data.events ?? []);
       setLive(data.live ?? []);
       setRejected(data.rejected ?? []);
+      setHidden(data.hidden ?? []);
       setUnauthorized(false);
       setNeedsKey(false);
       setNotConfigured(false);
@@ -173,6 +186,7 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
       setPending([]);
       setLive([]);
       setRejected([]);
+      setHidden([]);
     } finally {
       setLoading(false);
     }
@@ -223,12 +237,19 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
     setPending([]);
     setLive([]);
     setRejected([]);
+    setHidden([]);
     setNeedsKey(true);
     setUnauthorized(false);
   }
 
   async function postAction(
-    action: "approve" | "reject" | "delete" | "reject-all-pending",
+    action:
+      | "approve"
+      | "reject"
+      | "delete"
+      | "reject-all-pending"
+      | "hide"
+      | "unhide",
     id?: string,
   ): Promise<Record<string, unknown> | null> {
     const res = await fetch("/api/moderate", {
@@ -272,6 +293,45 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
     setPending((prev) => prev.filter((e) => e.id !== id));
     setLive((prev) => prev.filter((e) => e.id !== id));
     flash(asUnpublish ? dict.moderate.unpublished : dict.moderate.rejected);
+    await loadQueue();
+  }
+
+  async function hideLive(id: string) {
+    const confirmed = window.confirm(dict.moderate.hideConfirm);
+    if (!confirmed) return;
+    setBusyId(id);
+    const ok = await postAction("hide", id);
+    setBusyId(null);
+    if (!ok) return;
+    setLive((prev) => prev.filter((e) => e.id !== id));
+    setTab("hidden");
+    flash(dict.moderate.hidden);
+    await loadQueue();
+  }
+
+  async function hideFromDraft(e: FormEvent) {
+    e.preventDefault();
+    const value = hideDraft.trim();
+    if (!value) return;
+    const confirmed = window.confirm(dict.moderate.hideConfirm);
+    if (!confirmed) return;
+    setBusyId("__hide_draft__");
+    const ok = await postAction("hide", value);
+    setBusyId(null);
+    if (!ok) return;
+    setHideDraft("");
+    setTab("hidden");
+    flash(dict.moderate.hidden);
+    await loadQueue();
+  }
+
+  async function unhideLive(id: string) {
+    setBusyId(id);
+    const ok = await postAction("unhide", id);
+    setBusyId(null);
+    if (!ok) return;
+    setHidden((prev) => prev.filter((row) => row.id !== id));
+    flash(dict.moderate.unhidden);
     await loadQueue();
   }
 
@@ -364,6 +424,7 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
     { id: "pending", label: dict.moderate.tabPending, count: pending.length },
     { id: "live", label: dict.moderate.tabLive, count: live.length },
     { id: "rejected", label: dict.moderate.tabRejected, count: rejected.length },
+    { id: "hidden", label: dict.moderate.tabHidden, count: hidden.length },
   ];
 
   function renderMeta(event: Event) {
@@ -443,6 +504,29 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
           ) : null}
         </div>
       )}
+
+      <form
+        onSubmit={(e) => void hideFromDraft(e)}
+        className="rounded-2xl border border-neutral-200 bg-white p-4 dark:border-neutral-800 dark:bg-neutral-900"
+      >
+        <label className="block text-sm font-semibold text-neutral-800 dark:text-neutral-100">
+          {dict.moderate.hideIdLabel}
+          <input
+            type="text"
+            value={hideDraft}
+            onChange={(e) => setHideDraft(e.target.value)}
+            placeholder={dict.moderate.hideIdPlaceholder}
+            className="mt-1.5 w-full rounded-xl border border-neutral-200 bg-white px-3 py-2.5 text-sm text-neutral-900 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-100"
+          />
+        </label>
+        <button
+          type="submit"
+          disabled={busyId === "__hide_draft__" || !hideDraft.trim()}
+          className="mt-3 w-full rounded-xl bg-neutral-900 py-2.5 text-sm font-bold text-white disabled:opacity-60 dark:bg-white dark:text-neutral-900"
+        >
+          {dict.moderate.hideSubmit}
+        </button>
+      </form>
 
       {tab === "pending" && pending.length > 0 && (
         <button
@@ -580,6 +664,14 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
                 <button
                   type="button"
                   disabled={busyId === event.id}
+                  onClick={() => void hideLive(event.id)}
+                  className="flex-1 rounded-xl bg-neutral-900 text-white py-2.5 text-sm font-bold dark:bg-white dark:text-neutral-900 disabled:opacity-60"
+                >
+                  {dict.moderate.hide}
+                </button>
+                <button
+                  type="button"
+                  disabled={busyId === event.id}
                   onClick={() => void rejectOrUnpublish(event.id, true)}
                   className="flex-1 rounded-xl bg-neutral-100 text-neutral-700 py-2.5 text-sm font-bold dark:bg-neutral-800 dark:text-neutral-200 disabled:opacity-60"
                 >
@@ -597,45 +689,83 @@ export function ModeratePanel({ dict, locale }: ModeratePanelProps) {
             </article>
           ))
         )
-      ) : rejected.length === 0 ? (
+      ) : tab === "rejected" ? (
+        rejected.length === 0 ? (
+          <p className="text-center text-neutral-400 py-10 text-sm">
+            {dict.moderate.emptyRejected}
+          </p>
+        ) : (
+          rejected.map((event) => (
+            <article
+              key={event.id}
+              className="rounded-2xl bg-white border border-neutral-100 p-4 shadow-sm dark:bg-neutral-900 dark:border-neutral-800"
+            >
+              <div className="flex gap-3">
+                <EventThumb event={event} />
+                <div className="min-w-0 flex-1">
+                  <h3 className="font-bold text-neutral-900 dark:text-neutral-50">
+                    {event.title}
+                  </h3>
+                  <p className="text-sm text-neutral-600 dark:text-neutral-300 mt-1 line-clamp-2">
+                    {event.description}
+                  </p>
+                  {renderMeta(event)}
+                </div>
+              </div>
+              <div className="flex gap-2 mt-4">
+                <button
+                  type="button"
+                  disabled={busyId === event.id}
+                  onClick={() => void approve(event.id, true)}
+                  className="flex-1 rounded-xl bg-green-600 text-white py-2.5 text-sm font-bold disabled:opacity-60"
+                >
+                  {dict.moderate.restore}
+                </button>
+                <button
+                  type="button"
+                  disabled={busyId === event.id}
+                  onClick={() => void deleteForever(event.id)}
+                  className="flex-1 rounded-xl bg-red-50 text-red-700 py-2.5 text-sm font-bold dark:bg-red-950/40 dark:text-red-300 disabled:opacity-60"
+                >
+                  {dict.moderate.deleteForever}
+                </button>
+              </div>
+            </article>
+          ))
+        )
+      ) : hidden.length === 0 ? (
         <p className="text-center text-neutral-400 py-10 text-sm">
-          {dict.moderate.emptyRejected}
+          {dict.moderate.emptyHidden}
         </p>
       ) : (
-        rejected.map((event) => (
+        hidden.map((row) => (
           <article
-            key={event.id}
+            key={row.id}
             className="rounded-2xl bg-white border border-neutral-100 p-4 shadow-sm dark:bg-neutral-900 dark:border-neutral-800"
           >
-            <div className="flex gap-3">
-              <EventThumb event={event} />
-              <div className="min-w-0 flex-1">
-                <h3 className="font-bold text-neutral-900 dark:text-neutral-50">
-                  {event.title}
-                </h3>
-                <p className="text-sm text-neutral-600 dark:text-neutral-300 mt-1 line-clamp-2">
-                  {event.description}
-                </p>
-                {renderMeta(event)}
-              </div>
-            </div>
-            <div className="flex gap-2 mt-4">
+            <h3 className="font-bold text-neutral-900 dark:text-neutral-50">
+              {row.title}
+            </h3>
+            <p className="mt-1 text-xs text-neutral-400">{row.id}</p>
+            {row.hiddenAt ? (
+              <p className="mt-1 text-xs text-neutral-400">{row.hiddenAt}</p>
+            ) : null}
+            <div className="mt-4 flex gap-2">
               <button
                 type="button"
-                disabled={busyId === event.id}
-                onClick={() => void approve(event.id, true)}
-                className="flex-1 rounded-xl bg-green-600 text-white py-2.5 text-sm font-bold disabled:opacity-60"
+                disabled={busyId === row.id}
+                onClick={() => void unhideLive(row.id)}
+                className="flex-1 rounded-xl bg-green-600 py-2.5 text-sm font-bold text-white disabled:opacity-60"
               >
-                {dict.moderate.restore}
+                {dict.moderate.unhide}
               </button>
-              <button
-                type="button"
-                disabled={busyId === event.id}
-                onClick={() => void deleteForever(event.id)}
-                className="flex-1 rounded-xl bg-red-50 text-red-700 py-2.5 text-sm font-bold dark:bg-red-950/40 dark:text-red-300 disabled:opacity-60"
+              <Link
+                href={`/${locale}/event/${row.id}`}
+                className="inline-flex flex-1 items-center justify-center gap-1 rounded-xl bg-neutral-100 py-2.5 text-sm font-bold text-neutral-700 dark:bg-neutral-800 dark:text-neutral-200"
               >
-                {dict.moderate.deleteForever}
-              </button>
+                <ExternalLink className="h-3.5 w-3.5" />
+                {dict.moderate.viewListing}
+              </Link>
             </div>
           </article>
         ))

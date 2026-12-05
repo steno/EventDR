@@ -21,6 +21,7 @@ import { eventInCategory, withResolvedCategories } from "@/lib/categorize";
 import { LISTING_REVALIDATE_SECONDS } from "@/lib/http-cache";
 import { slimEventsForList } from "@/lib/list-payload";
 import { eventListingDedupeKey } from "@/lib/event-listing-dedupe";
+import { filterLiveHiddenEvents } from "@/lib/live-hidden-events";
 import type { Event, EventCategory } from "@/lib/types";
 
 export type PublicEventsFilter = {
@@ -176,11 +177,13 @@ export async function getPublicEvents(
     filter.when ?? "",
     filter.includePast ? "1" : "",
   );
+  // Live hide is applied outside the data cache so a hide lands ASAP.
+  const visible = await filterLiveHiddenEvents(events);
   // Re-apply scope + rematerialize outside the cache. Venue/city/category
   // must not leak if a cache entry was stored under the wrong key, and
   // occurrence dates can change without waiting for revalidate.
   return sortEventsForDisplay(
-    attachEventImages(applyScopeFilters(events, filter), filter.locale),
+    attachEventImages(applyScopeFilters(visible, filter), filter.locale),
     {
       recurringLast: true,
       oneTimeFirst: true,
@@ -195,7 +198,7 @@ export async function getPublicEvents(
 export async function getPublicEventsUncached(
   filter: PublicEventsFilter,
 ): Promise<Event[]> {
-  const events = await loadPublicEvents(filter);
+  const events = await filterLiveHiddenEvents(await loadPublicEvents(filter));
   return sortEventsForDisplay(
     attachEventImages(applyScopeFilters(events, filter), filter.locale),
     {
