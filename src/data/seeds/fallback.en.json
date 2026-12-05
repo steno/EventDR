@@ -15092,5 +15092,92 @@
     "imageEmoji": "🎄",
     "title": "Meclao — Parranda Navideña · 5 Dec",
     "description": "Parranda Navideña at Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — Saturday 5 December 2026 with Sebastián Cross and DJ Choco. Dress code Navideño (brillo); welcome drink until 10:00 PM. Reservations +1 829-374-7028 · Instagram @meclaorooftop. Christmas rooftop party — not Ambar Lounge El Finetazo After Party the same Saturday one door down, and not Meclao’s earlier Sábado Latino with DJ Choco."
+  },
+  {
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "id": "green-one-mitch-lopez-2026-12-26",
+    "title": "Green One — Mitch López Live · 26 Dec",
+    "description": "Live music with Mitch López at Green One Sports Bar & Restaurante (Green One Playa Dorada casa club / pool), Carretera Luperón Km 5 — Saturday 26 December 2026 at 8:00 PM. Corona invites. Guest access may be gated — confirm before you Uber · +1 829-521-8298 · greenoneplayadorada.com. Playa Dorada residential live-music Saturday — not the Green One XMAS Pajama Brunch earlier that month.",
+    "date": "2026-12-26",
+    "time": "8:00 PM",
+    "category": "music",
+    "categories": [
+      "parties"
+    ],
+    "callForPricing": true,
+    "sourceUrl": "https://www.greenoneplayadorada.com/",
+    "lineup": [
+      "Mitch López",
+      "Música en vivo",
+      "Corona"
+    ],
+    "imageEmoji": "🎸",
+    "venue": "Green One Sports Bar",
+    "venueSlug": "green-one-sports-bar",
+    "address": "Green One Playa Dorada, Carretera Luperón Km 5, Playa Dorada",
+    "lat": 19.766701,
+    "lng": -70.647332,
+    "location": "Playa Dorada",
+    "phone": "+18295218298"
+  },
+  {
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "id": "alcaldia-encendido-arbol-parque-central-2026-12-06",
+    "title": "Parque Central — Encendido del Árbol · 6 Dec",
+    "description": "Christmas tree lighting (Encendido del Árbol Navideño) at Parque Central / Plaza Independencia, Puerto Plata — Sunday 6 December 2026 at 6:30 PM. Invited by Mayor Roquelito García (Alcaldía de Puerto Plata) with PROPEEP. Free civic lighting under “Llegó la Navidad” — not the Alcaldía presentación musical at the same park on Thursday 10 Dec.",
+    "date": "2026-12-06",
+    "time": "6:30 PM",
+    "category": "christmas",
+    "categories": [
+      "culture",
+      "festivals"
+    ],
+    "isFree": true,
+    "ageHint": "family",
+    "lineup": [
+      "Encendido del Árbol Navideño",
+      "Alcaldía de Puerto Plata",
+      "PROPEEP",
+      "Roquelito García"
+    ],
+    "imageEmoji": "🎄",
+    "venue": "Plaza Independencia (Parque Central)",
+    "venueSlug": "plaza-independencia",
+    "address": "Parque Central / Plaza Independencia, Puerto Plata",
+    "lat": 19.7976623,
+    "lng": -70.6932862,
+    "location": "Puerto Plata"
+  },
+  {
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "id": "alcaldia-presentacion-musical-parque-central-2026-12-10",
+    "title": "Parque Central — Presentación Musical · 10 Dic",
+    "description": "Presentación musical at Parque Central / Plaza Independencia, Puerto Plata — Thursday 10 December 2026 (evening; start time not printed). Part of the Alcaldía de Puerto Plata “Llegó la Navidad” program with PROPEEP. Free civic park concert night — not the Christmas tree lighting at the same park on Sunday 6 Dec at 6:30 PM.",
+    "date": "2026-12-10",
+    "category": "christmas",
+    "categories": [
+      "music",
+      "culture"
+    ],
+    "isFree": true,
+    "ageHint": "family",
+    "lineup": [
+      "Presentación Musical",
+      "Alcaldía de Puerto Plata",
+      "Llegó la Navidad"
+    ],
+    "imageEmoji": "🎶",
+    "venue": "Plaza Independencia (Parque Central)",
+    "venueSlug": "plaza-independencia",
+    "address": "Parque Central / Plaza Independencia, Puerto Plata",
+    "lat": 19.7976623,
+    "lng": -70.6932862,
+    "location": "Puerto Plata"
   }
 ]

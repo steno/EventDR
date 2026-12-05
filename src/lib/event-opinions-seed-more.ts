@@ -11775,4 +11775,58 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG caption @meclaorooftop — Sáb 5 Dic 2026; PARRANDA NAVIDEÑA; Sebastián Cross x DJ Choco (@sebastiancrozz x @ch.17x); dress code Navideño brillo; welcome drink hasta 10 PM; reservas 829-374-7028 (caption also typed 829-874-7028 — used flyer/venue 374). Christmas primary. Same Sat as ambar-lounge-finetazo-carlos-rodriguez-2026-12-05. Flyer hero; one-poster stays in raw-exports until use it.",
     updatedAt: "2026-12-04T17:30:00.000Z",
   },
+  {
+    eventId: "green-one-mitch-lopez-2026-12-26",
+    body: "Saturday 8 PM Mitch López live at Green One’s Playa Dorada pool deck — gated residential sports-bar night with Corona; confirm guest access +1 829-521-8298 before you treat it like a public mall crawl, and don’t confuse it with the pajama brunch earlier in December.",
+    localized: {
+      es: "Sábado 8 PM Mitch López en vivo en el deck de piscina de Green One en Playa Dorada — noche de sports bar residencial con Corona; confirma acceso de invitados +1 829-521-8298 antes de tratarlo como un mall público, y no lo confundas con el pajama brunch a principios de diciembre.",
+      fr: "Samedi 20 h Mitch López en live sur le deck piscine Green One à Playa Dorada — soirée sports bar résidentielle avec Corona ; confirmez l’accès invités +1 829-521-8298 avant de le traiter comme un mall public, et ne le confondez pas avec le pajama brunch plus tôt en décembre.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — +1 829-521-8298 · greenoneplayadorada.com",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — +1 829-521-8298 · greenoneplayadorada.com",
+      fr: "Cover à confirmer — +1 829-521-8298 · greenoneplayadorada.com",
+    },
+    attribution: "POP research · Green One Mitch López flyer",
+    researchNotes:
+      "Editor flyer — Sáb 26 Dic 2026 8:00 PM; Green One Sports Bar & Restaurante; Música en vivo Mitch López; Invita Corona. callForPricing; guest access may be gated.",
+    updatedAt: "2026-12-05T16:00:00.000Z",
+  },
+  {
+    eventId: "alcaldia-encendido-arbol-parque-central-2026-12-06",
+    body: "Free Sunday 6:30 PM tree lighting in Parque Central under Alcaldía “Llegó la Navidad” — pin Plaza Independencia for the civic encendido, not the Alcaldía musical night at the same park on Thursday 10 Dec.",
+    localized: {
+      es: "Encendido gratis el domingo a las 6:30 PM en el Parque Central bajo “Llegó la Navidad” de la Alcaldía — clava Plaza Independencia para el encendido cívico, no la noche musical de la Alcaldía en el mismo parque el jueves 10 dic.",
+      fr: "Allumage gratuit dimanche à 18 h 30 au Parque Central sous « Llegó la Navidad » de l’Alcaldía — épinglez Plaza Independencia pour l’encendido civique, pas la soirée musicale de l’Alcaldía au même parc le jeudi 10 déc.",
+    },
+    priceFeel: "free",
+    priceNote: "Free civic tree lighting — Parque Central Puerto Plata",
+    priceNoteLocalized: {
+      es: "Encendido cívico gratis — Parque Central Puerto Plata",
+      fr: "Allumage civique gratuit — Parque Central Puerto Plata",
+    },
+    attribution: "POP research · Alcaldía Encendido del Árbol flyer",
+    researchNotes:
+      "Editor flyer — Dom 06 Dic 6:30 PM; Encendido del Árbol Navideño; Parque Central; Alcalde Roquelito García; PROPEEP. Christmas primary + culture + festivals. ageHint family. Distinct from alcaldia-presentacion-musical-parque-central-2026-12-10.",
+    updatedAt: "2026-12-05T15:00:00.000Z",
+  },
+  {
+    eventId: "alcaldia-presentacion-musical-parque-central-2026-12-10",
+    body: "Free Thursday park concert under the same Alcaldía “Llegó la Navidad” banner — Plaza Independencia pin; start time isn’t on the flyer, so go early after the Sunday 6 Dec tree lighting at the same plaza.",
+    localized: {
+      es: "Concierto gratis el jueves en el parque bajo el mismo lema “Llegó la Navidad” de la Alcaldía — pin Plaza Independencia; la hora no está en el flyer, así que llega temprano después del encendido del domingo 6 dic en la misma plaza.",
+      fr: "Concert gratuit le jeudi dans le parc sous la même bannière « Llegó la Navidad » de l’Alcaldía — épingle Plaza Independencia ; l’heure n’est pas sur l’affiche, donc arrivez tôt après l’allumage du dimanche 6 déc. sur la même place.",
+    },
+    priceFeel: "free",
+    priceNote: "Free civic park concert — start time TBA on flyer",
+    priceNoteLocalized: {
+      es: "Concierto cívico gratis — hora de inicio por confirmar en el flyer",
+      fr: "Concert civique gratuit — heure de début à confirmer sur l’affiche",
+    },
+    attribution: "POP research · Alcaldía Presentación Musical flyer",
+    researchNotes:
+      "Editor flyer — Jue 10 Dic; Presentación Musical; Parque Central; Llegó la Navidad / Alcaldía. No start time printed. Christmas primary + music + culture. ageHint family. Distinct from alcaldia-encendido-arbol-parque-central-2026-12-06.",
+    updatedAt: "2026-12-05T14:00:00.000Z",
+  },
 ];

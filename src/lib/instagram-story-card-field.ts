@@ -137,6 +137,9 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#002444",
     to: "#00142c",
   },
+  // Chameleon Mañanitas Kreizy K — snow/white Christmas plate; auto pulls
+  // holly/RSVP red for the outer mat. Cool paper mist fits the flyer.
+  "chameleon-mananitas-kreizy-k-2026-12-05": IVORY_STORY_FIELD,
 };
 
 export function getStoryFieldOverride(

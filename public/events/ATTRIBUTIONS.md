@@ -275,7 +275,9 @@ Curated images under `public/events/` and `public/venues/`.
 | `venues/twenty-disco-lounge-bar.jpg` | POP-supplied — Twenty Disco Lounge bar shelves + neon lounge interior | Venue place shot (editor-provided) |
 | `venues/disco-club-brugal.jpg` | [Unsplash](https://unsplash.com/photos/people-having-a-concert-photo-1540039155733) (`photo-1540039155733`) — Unsplash License | Superseded by interior place shot |
 | `el-parq-karaoke-thursday-shaka.jpg` | POP-supplied — Shaka Bar Karaoke Night flyer (hosted by Francesca, every Thursday 7:30–9:30 PM at El Parq) | Weekly karaoke at El Parq / Encuentro (editor-provided; filename bump after replacing Unsplash stock) |
-| `el-parq-latin-friday-poster.png` | POP-supplied — Ninafrika Dance School *Noche Latina* flyer (Encuentro Food Park, Fridays 7 PM) | Event flyer filename bump (replaces Unsplash dancing stock) |
+| `el-parq-latin-friday-poster.png` | _(superseded)_ POP-supplied — Ninafrika Dance School *Noche Latina* flyer (Encuentro Food Park, Fridays 7 PM) | Kept on disk only |
+| `el-parq-latin-friday-v2.jpg` | _(superseded)_ editor-provided *Friday Latino* source flyer — replaced by editorial `-v3` | Kept on disk only |
+| `el-parq-latin-friday-v3.jpg` | POP editorial restyle — Ninafrika *Friday Latino / Viernes Latino* crimson poster, from the editor flyer | Recurring Fridays from Dec 8–11 PM Encuentro Food Park; card hero; filename bump; typography-heavy |
 | `venues/ninafrika-dance-school-cabarete-beach.jpg` | POP-supplied — Ninafrika Dance School / Cabarete beach class location (daytime palapa + terrace) | Venue place shot filename bump (replaces Ojo/LAX night fallback) |
 | `parada-tipica-el-choco-tuesday-live.jpg` | [Sosúa News](https://www.sosuanews.com/news_pictures/2012/02/02-27_elchoco_9.jpg) — party night at Parada Típica El Choco / Chalet Suizo | Tuesday live nights at the actual Sosúa–Cabarete road venue (replaces Puerto Plata Malecón band shot) |
 | `venues/parada-tipica-el-choco.jpg` | [Sosúa News](https://www.sosuanews.com/news_pictures/2012/02/02-27_elchoco_13.jpg) — night patio / thatched entrance | Venue place photo (replaces unrelated Unsplash lakeside patio) |
@@ -1057,3 +1059,6 @@ Curated images under `public/events/` and `public/venues/`.
 | `venues/plaza-40-interior.jpg` | POP-supplied — Plaza 40 / Casa 40 interior, Calle Duarte 40 ([@plaza40rd](https://www.instagram.com/plaza40rd/)) | Venue place shot (editor-provided; compressed) |
 | `castillo-mundo-king-daily.jpg` | POP-supplied — Castillo Mundo King aerial / hilltop place shot (Camino del Llibre, Sosúa) | Daily museum visit; scene hero (editor-provided; compressed) |
 | `venues/castillo-mundo-king-facade.jpg` | POP-supplied — Castillo Mundo King facade / Mundo King sign | Venue place shot (editor-provided; compressed) |
+| `green-one-mitch-lopez-2026-12-26.jpg` | POP-supplied — Green One Sports Bar *Mitch López* live flyer | Sat 26 Dec 2026 8 PM; editor-provided; typography-heavy |
+| `alcaldia-encendido-arbol-parque-central-2026-12-06.jpg` | POP-supplied — Alcaldía de Puerto Plata *Encendido del Árbol Navideño* flyer | Sun 6 Dec 2026 6:30 PM Parque Central; editor-provided; typography-heavy |
+| `alcaldia-presentacion-musical-parque-central-2026-12-10.jpg` | POP-supplied — Alcaldía de Puerto Plata *Presentación Musical / Llegó la Navidad* flyer | Thu 10 Dec 2026 Parque Central; editor-provided; typography-heavy |

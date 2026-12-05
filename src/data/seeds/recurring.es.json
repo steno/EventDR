@@ -1549,21 +1549,36 @@
   },
   {
     "id": "el-parq-latin-friday",
-    "title": "Noche Latina by Ninafrika Dance School",
-    "description": "Todos los viernes desde las 7 PM en Encuentro Food Park (El Parq) — Noche Latina de Ninafrika Dance School Cabarete. Aprende y baila bachata, salsa, merengue y kizomba entre los puestos al aire libre. Llama o WhatsApp primero para confirmar: +1 849-854-9692. Web: ninafrikadance.com · Instagram @ninafrikadance / @ninafrika_kameroruskova.",
+    "title": "El Parq — Viernes Latino · Ninafrika",
+    "description": "Friday Latino / Viernes Latino todos los viernes a partir de diciembre en Encuentro Food Park (El Parq), Cabarete — 8:00–11:00 PM con Ninafrika Dance School Cabarete. Baila salsa, bachata, merengue y kizomba con el equipo Ninafrika; música por Ninafrika. Llama o WhatsApp primero para confirmar: +1 849-854-9692. Web: ninafrikadance.com · Instagram @ninafrikadance / @ninafrika_kameroruskova. Social al aire libre en el food park — no son las noches de martes/jueves de Ninafrika en Ojo.",
     "date": "2026-01-01",
-    "time": "7:00 PM",
+    "time": "8:00 PM – 11:00 PM",
     "location": "Cabarete",
     "venue": "Ninafrika Dance School at El Parq Foodpark",
     "venueSlug": "ninafrika-dance-school-cabarete",
     "lat": 19.7739371,
     "lng": -70.4446512,
     "category": "dance",
+    "categories": [
+      "music"
+    ],
     "format": "physical",
     "recurrence": "weekly",
     "recurrenceDay": 5,
     "phone": "+18498549692",
-    "sourceUrl": "https://www.facebook.com/elparqcabarete/posts/-our-weekly-schedule-karaoke-thursday-with-francesca-every-week-starting-at-730p/122262237740173757/",
+    "instagram": "ninafrikadance",
+    "photoTags": [
+      "ninafrikadance"
+    ],
+    "sourceUrl": "https://ninafrikadance.com",
+    "lineup": [
+      "Ninafrika Dance School",
+      "Salsa",
+      "Bachata",
+      "Merengue",
+      "Kizomba",
+      "Música por Ninafrika"
+    ],
     "imageEmoji": "💃"
   },
   {

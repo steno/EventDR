@@ -619,6 +619,12 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "team-animal-aguinaldo-parque-flores-2026-12-05":
     "2026-12-04T17:00:00.000Z",
   "meclao-parranda-navidena-2026-12-05": "2026-12-04T17:30:00.000Z",
+  "green-one-mitch-lopez-2026-12-26": "2026-12-05T16:00:00.000Z",
+  "alcaldia-encendido-arbol-parque-central-2026-12-06":
+    "2026-12-05T15:00:00.000Z",
+  "alcaldia-presentacion-musical-parque-central-2026-12-10":
+    "2026-12-05T14:00:00.000Z",
+  "el-parq-latin-friday": "2026-12-05T13:00:00.000Z",
 };
 
 /** Fill missing `createdAt` from {@link SEED_CREATED_AT} (does not overwrite). */

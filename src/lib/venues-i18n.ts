@@ -151,8 +151,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
   },
   "el-parq-cabarete": {
     description: {
-      es: "Food park al aire libre cerca de Encuentro (también Encuentro Food Park) — puestos de comida callejera, mesas comunes, Big Day Karaoke Kids con Francesca el 2.º y 4.º jueves 5:00–7:00 PM, karaoke de Shaka Bar los jueves 7:30–9:30 PM, Noche Latina de Ninafrika Dance School Cabarete los viernes desde las 7 PM y bandas en vivo los sábados.",
-      fr: "Food park en plein air près d'Encuentro (aussi Encuentro Food Park) — stands de street food, tables partagées, Big Day Karaoke Kids avec Francesca les 2e et 4e jeudis 17 h–19 h, karaoké de Shaka Bar le jeudi 19 h 30–21 h 30, Noche Latina de Ninafrika Dance School Cabarete le vendredi dès 19 h et groupes live le samedi.",
+      es: "Food park al aire libre cerca de Encuentro (también Encuentro Food Park) — puestos de comida callejera, mesas comunes, Big Day Karaoke Kids con Francesca el 2.º y 4.º jueves 5:00–7:00 PM, karaoke de Shaka Bar los jueves 7:30–9:30 PM, Friday Latino de Ninafrika Dance School Cabarete los viernes 8:00–11:00 PM a partir de diciembre y bandas en vivo los sábados.",
+      fr: "Food park en plein air près d'Encuentro (aussi Encuentro Food Park) — stands de street food, tables partagées, Big Day Karaoke Kids avec Francesca les 2e et 4e jeudis 17 h–19 h, karaoké de Shaka Bar le jeudi 19 h 30–21 h 30, Friday Latino de Ninafrika Dance School Cabarete le vendredi 20 h–23 h à partir de décembre et groupes live le samedi.",
     },
   },
   "ninafrika-dance-school-cabarete": {
@@ -161,8 +161,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Ninafrika Dance School",
     },
     description: {
-      es: "Escuela de baile latino en Cabarete dirigida por Ninafrika — bachata, salsa, merengue y kizomba. Pal Mambo los martes y Latin Thursdays desde las 9 PM en Ojo Club (LAX Cabarete); Noche Latina los viernes desde las 7 PM en El Parq / Encuentro Food Park. Llama o WhatsApp primero para confirmar: +1 849-854-9692. Web: ninafrikadance.com. Instagram: @ninafrikadance (escuela) y @ninafrika_kameroruskova.",
-      fr: "École de danse latine à Cabarete dirigée par Ninafrika — bachata, salsa, merengue et kizomba. Pal Mambo le mardi et Latin Thursdays dès 21 h à Ojo Club (LAX Cabarete) ; Noche Latina le vendredi dès 19 h à El Parq / Encuentro Food Park. Appelez ou WhatsApp d'abord pour confirmer : +1 849-854-9692. Site : ninafrikadance.com. Instagram : @ninafrikadance (école) et @ninafrika_kameroruskova.",
+      es: "Escuela de baile latino en Cabarete dirigida por Ninafrika — bachata, salsa, merengue y kizomba. Pal Mambo los martes y Latin Thursdays desde las 9 PM en Ojo Club (LAX Cabarete); Friday Latino / Viernes Latino 8:00–11:00 PM a partir de diciembre en El Parq / Encuentro Food Park. Llama o WhatsApp primero para confirmar: +1 849-854-9692. Web: ninafrikadance.com. Instagram: @ninafrikadance (escuela) y @ninafrika_kameroruskova.",
+      fr: "École de danse latine à Cabarete dirigée par Ninafrika — bachata, salsa, merengue et kizomba. Pal Mambo le mardi et Latin Thursdays dès 21 h à Ojo Club (LAX Cabarete) ; Friday Latino / Viernes Latino 20 h–23 h à partir de décembre à El Parq / Encuentro Food Park. Appelez ou WhatsApp d'abord pour confirmer : +1 849-854-9692. Site : ninafrikadance.com. Instagram : @ninafrikadance (école) et @ninafrika_kameroruskova.",
     },
   },
   "parada-tipica-el-choco": {

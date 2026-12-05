@@ -141,6 +141,12 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "aura-blanco-camilo-taveras-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
+  "green-one-mitch-lopez-2026-12-26":
+    "green-one-mitch-lopez-2026-12-26.jpg",
+  "alcaldia-encendido-arbol-parque-central-2026-12-06":
+    "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg",
+  "alcaldia-presentacion-musical-parque-central-2026-12-10":
+    "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg",
   "natura-market-holiday-2026-12-20":
     "natura-market-holiday-2026-12-20-v2.jpg",
   "chameleon-la-mas-doll-2026-12-19":
@@ -1138,8 +1144,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   // Filename bump — daytime foodpark stalls (not the night patio still).
   "el-parq-live-bands-saturday": "el-parq-saturday-foodpark-day.jpg",
   "el-parq-karaoke-thursday": "el-parq-karaoke-thursday-shaka.jpg",
-  // Filename bump — POP-supplied Ninafrika Noche Latina flyer (not Unsplash dancing stock).
-  "el-parq-latin-friday": "el-parq-latin-friday-poster.png",
+  // Filename bump — POP editorial Friday Latino restyle (not prior Noche Latina flyer).
+  "el-parq-latin-friday": "el-parq-latin-friday-v3.jpg",
   "parada-tipica-el-choco-tuesday-live": "parada-tipica-el-choco-tuesday-live.jpg",
   "atleticos-pp-vs-capitanes-2026-07-11": "atleticos-pp-vs-capitanes-2026-07-11.jpg",
   "atleticos-pp-vs-mangueros-2026-07-17": "atleticos-pp-vs-mangueros-2026-07-17.jpg",
@@ -1370,6 +1376,10 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "kite-street-son-de-keka-navidad-2026-12-12": "object-center",
   "aura-blanco-camilo-taveras-2026-12-19": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
+  "green-one-mitch-lopez-2026-12-26": "object-center",
+  "el-parq-latin-friday": "object-center",
+  "alcaldia-encendido-arbol-parque-central-2026-12-06": "object-center",
+  "alcaldia-presentacion-musical-parque-central-2026-12-10": "object-center",
   "natura-market-holiday-2026-12-20": "object-center",
   "chameleon-vibras-party-monarka-2026-11-22": "object-center",
   "el-liquito-deeway-2026-11-15": "object-center",
@@ -1977,6 +1987,12 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "popart-festival-arte-urbano-2026-12-03.jpg",
   "parada-choco-enrico-aperitivo-2026-11-24.jpg",
   "parada-choco-enrico-aperitivo-2026-11-24-v2.jpg",
+  "green-one-mitch-lopez-2026-12-26.jpg",
+  "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg",
+  "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg",
+  "el-parq-latin-friday-v2.jpg",
+  "el-parq-latin-friday-v3.jpg",
+  "el-parq-latin-friday-poster.png",
   "manny-ultimo-del-ano-2026-12-07.jpg",
   "hecho-aqui-hill-van-gogh-2026-11-29.jpg",
   "disco-club-gogo-dancers-2026-11-26-v2.jpg",
@@ -2119,6 +2135,11 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "aura-blanco-camilo-taveras-2026-12-19-table-map.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
+  "green-one-mitch-lopez-2026-12-26.jpg",
+  "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg",
+  "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg",
+  "el-parq-latin-friday-v2.jpg",
+  "el-parq-latin-friday-v3.jpg",
   "natura-market-holiday-2026-12-20.jpg",
   "natura-market-holiday-2026-12-20-v2.jpg",
   "chameleon-la-mas-doll-2026-12-19.jpg",
@@ -2394,6 +2415,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "el-carey-sabado-de-son.jpg",
   "el-carey-wc2026.jpg",
   "el-parq-latin-friday-poster.png",
+  "el-parq-latin-friday-v2.jpg",
+  "el-parq-latin-friday-v3.jpg",
   "el-cuarteto-del-swing-zona-acapella-2026-09-13.jpg",
   "los-caballitos-zona-acapella-2026-09-20.jpg",
   "chiche-almonte-zona-acapella-2026-10-04.jpg",

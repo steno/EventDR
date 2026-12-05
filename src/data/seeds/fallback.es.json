@@ -15094,5 +15094,92 @@
     "imageEmoji": "🎄",
     "title": "Meclao — Parranda Navideña · 5 dic",
     "description": "Parranda Navideña en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — sábado 5 de diciembre de 2026 con Sebastián Cross y DJ Choco. Dress code Navideño (brillo); welcome drink hasta las 10:00 PM. Reservas +1 829-374-7028 · Instagram @meclaorooftop. Fiesta navideña en el rooftop — no es El Finetazo After Party de Ambar Lounge ese mismo sábado a una puerta, ni el Sábado Latino anterior de Meclao con DJ Choco."
+  },
+{
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "id": "green-one-mitch-lopez-2026-12-26",
+    "title": "Green One — Mitch López en vivo · 26 dic",
+    "description": "Música en vivo con Mitch López en Green One Sports Bar & Restaurante (casa club / piscina Green One Playa Dorada), Carretera Luperón Km 5 — sábado 26 de diciembre 2026 a las 8:00 PM. Invita Corona. El acceso de invitados puede ser controlado — confirma antes del Uber · +1 829-521-8298 · greenoneplayadorada.com. Sábado de música en vivo residencial en Playa Dorada — no es el XMAS Pajama Brunch de Green One a principios de ese mes.",
+    "date": "2026-12-26",
+    "time": "8:00 PM",
+    "category": "music",
+    "categories": [
+      "parties"
+    ],
+    "callForPricing": true,
+    "sourceUrl": "https://www.greenoneplayadorada.com/",
+    "lineup": [
+      "Mitch López",
+      "Música en vivo",
+      "Corona"
+    ],
+    "imageEmoji": "🎸",
+    "venue": "Green One Sports Bar",
+    "venueSlug": "green-one-sports-bar",
+    "address": "Green One Playa Dorada, Carretera Luperón Km 5, Playa Dorada",
+    "lat": 19.766701,
+    "lng": -70.647332,
+    "location": "Playa Dorada",
+    "phone": "+18295218298"
+  },
+  {
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "id": "alcaldia-encendido-arbol-parque-central-2026-12-06",
+    "title": "Parque Central — Encendido del Árbol · 6 dic",
+    "description": "Encendido del Árbol Navideño en el Parque Central / Plaza Independencia, Puerto Plata — domingo 6 de diciembre 2026 a las 6:30 PM. Invita el alcalde Roquelito García (Alcaldía de Puerto Plata) con PROPEEP. Encendido cívico gratis bajo “Llegó la Navidad” — no es la presentación musical de la Alcaldía en el mismo parque el jueves 10 dic.",
+    "date": "2026-12-06",
+    "time": "6:30 PM",
+    "category": "christmas",
+    "categories": [
+      "culture",
+      "festivals"
+    ],
+    "isFree": true,
+    "ageHint": "family",
+    "lineup": [
+      "Encendido del Árbol Navideño",
+      "Alcaldía de Puerto Plata",
+      "PROPEEP",
+      "Roquelito García"
+    ],
+    "imageEmoji": "🎄",
+    "venue": "Plaza Independencia (Parque Central)",
+    "venueSlug": "plaza-independencia",
+    "address": "Parque Central / Plaza Independencia, Puerto Plata",
+    "lat": 19.7976623,
+    "lng": -70.6932862,
+    "location": "Puerto Plata"
+  },
+  {
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "id": "alcaldia-presentacion-musical-parque-central-2026-12-10",
+    "title": "Parque Central — Presentación Musical · 10 dic",
+    "description": "Presentación musical en el Parque Central / Plaza Independencia, Puerto Plata — jueves 10 de diciembre 2026 (noche; la hora de inicio no está en el flyer). Parte del programa “Llegó la Navidad” de la Alcaldía de Puerto Plata con PROPEEP. Concierto cívico gratis en el parque — no es el encendido del árbol en el mismo parque el domingo 6 dic a las 6:30 PM.",
+    "date": "2026-12-10",
+    "category": "christmas",
+    "categories": [
+      "music",
+      "culture"
+    ],
+    "isFree": true,
+    "ageHint": "family",
+    "lineup": [
+      "Presentación Musical",
+      "Alcaldía de Puerto Plata",
+      "Llegó la Navidad"
+    ],
+    "imageEmoji": "🎶",
+    "venue": "Plaza Independencia (Parque Central)",
+    "venueSlug": "plaza-independencia",
+    "address": "Parque Central / Plaza Independencia, Puerto Plata",
+    "lat": 19.7976623,
+    "lng": -70.6932862,
+    "location": "Puerto Plata"
   }
 ]

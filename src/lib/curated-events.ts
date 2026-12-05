@@ -41,26 +41,25 @@ type CuratedPatch = Partial<
 /** Stable id patches (preferred over title key). */
 const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
   "el-parq-latin-friday": {
-    title: "Noche Latina by Ninafrika Dance School",
+    title: "El Parq — Friday Latino · Ninafrika",
     venue: "Ninafrika Dance School at El Parq Foodpark",
     venueSlug: "ninafrika-dance-school-cabarete",
     phone: "+18498549692",
     lat: 19.7739371,
     lng: -70.4446512,
-    sourceUrl:
-      "https://www.facebook.com/elparqcabarete/posts/-our-weekly-schedule-karaoke-thursday-with-francesca-every-week-starting-at-730p/122262237740173757/",
+    sourceUrl: "https://ninafrikadance.com",
     description:
-      "Every Friday from 7 PM at Encuentro Food Park (El Parq) — Noche Latina by Ninafrika Dance School Cabarete. Learn and social-dance bachata, salsa, merengue, and kizomba among the open-air stalls. Call or WhatsApp first to confirm: +1 849-854-9692. Web: ninafrikadance.com · Instagram @ninafrikadance / @ninafrika_kameroruskova.",
+      "Friday Latino / Viernes Latino every Friday from December at Encuentro Food Park (El Parq), Cabarete — 8:00–11:00 PM with Ninafrika Dance School Cabarete. Dance salsa, bachata, merengue, and kizomba with the Ninafrika team; music by Ninafrika herself. Call or WhatsApp first to confirm: +1 849-854-9692. Web: ninafrikadance.com · Instagram @ninafrikadance / @ninafrika_kameroruskova. Open-air food-park social — not Ninafrika’s Tuesday/Thursday nights at Ojo.",
     localized: {
       title: {
-        en: "Noche Latina by Ninafrika Dance School",
-        es: "Noche Latina by Ninafrika Dance School",
-        fr: "Noche Latina by Ninafrika Dance School",
+        en: "El Parq — Friday Latino · Ninafrika",
+        es: "El Parq — Viernes Latino · Ninafrika",
+        fr: "El Parq — Friday Latino · Ninafrika",
       },
       description: {
-        en: "Every Friday from 7 PM at Encuentro Food Park (El Parq) — Noche Latina by Ninafrika Dance School Cabarete. Learn and social-dance bachata, salsa, merengue, and kizomba among the open-air stalls. Call or WhatsApp first to confirm: +1 849-854-9692. Web: ninafrikadance.com · Instagram @ninafrikadance / @ninafrika_kameroruskova.",
-        es: "Todos los viernes desde las 7 PM en Encuentro Food Park (El Parq) — Noche Latina de Ninafrika Dance School Cabarete. Aprende y baila bachata, salsa, merengue y kizomba entre los puestos al aire libre. Llama o WhatsApp primero para confirmar: +1 849-854-9692. Web: ninafrikadance.com · Instagram @ninafrikadance / @ninafrika_kameroruskova.",
-        fr: "Tous les vendredis dès 19 h à Encuentro Food Park (El Parq) — Noche Latina de Ninafrika Dance School Cabarete. Apprenez et dansez bachata, salsa, merengue et kizomba parmi les stands en plein air. Appelez ou WhatsApp d'abord pour confirmer : +1 849-854-9692. Site : ninafrikadance.com · Instagram @ninafrikadance / @ninafrika_kameroruskova.",
+        en: "Friday Latino / Viernes Latino every Friday from December at Encuentro Food Park (El Parq), Cabarete — 8:00–11:00 PM with Ninafrika Dance School Cabarete. Dance salsa, bachata, merengue, and kizomba with the Ninafrika team; music by Ninafrika herself. Call or WhatsApp first to confirm: +1 849-854-9692. Web: ninafrikadance.com · Instagram @ninafrikadance / @ninafrika_kameroruskova. Open-air food-park social — not Ninafrika’s Tuesday/Thursday nights at Ojo.",
+        es: "Friday Latino / Viernes Latino todos los viernes a partir de diciembre en Encuentro Food Park (El Parq), Cabarete — 8:00–11:00 PM con Ninafrika Dance School Cabarete. Baila salsa, bachata, merengue y kizomba con el equipo Ninafrika; música por Ninafrika. Llama o WhatsApp primero para confirmar: +1 849-854-9692. Web: ninafrikadance.com · Instagram @ninafrikadance / @ninafrika_kameroruskova. Social al aire libre en el food park — no son las noches de martes/jueves de Ninafrika en Ojo.",
+        fr: "Friday Latino / Viernes Latino tous les vendredis à partir de décembre à Encuentro Food Park (El Parq), Cabarete — 20 h–23 h avec Ninafrika Dance School Cabarete. Dansez salsa, bachata, merengue et kizomba avec l’équipe Ninafrika ; musique par Ninafrika. Appelez ou WhatsApp d’abord pour confirmer : +1 849-854-9692. Site : ninafrikadance.com · Instagram @ninafrikadance / @ninafrika_kameroruskova. Social en plein air au food park — pas les soirs mardi/jeudi de Ninafrika à Ojo.",
       },
     },
   },
@@ -1833,6 +1832,19 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     callForPricing: true,
     phone: "+18295218298",
     venueSlug: "green-one-sports-bar",
+  },
+  "green-one-mitch-lopez-2026-12-26": {
+    callForPricing: true,
+    phone: "+18295218298",
+    venueSlug: "green-one-sports-bar",
+  },
+  "alcaldia-encendido-arbol-parque-central-2026-12-06": {
+    isFree: true,
+    venueSlug: "plaza-independencia",
+  },
+  "alcaldia-presentacion-musical-parque-central-2026-12-10": {
+    isFree: true,
+    venueSlug: "plaza-independencia",
   },
   "natura-market-holiday-2026-12-20": {
     isFree: true,

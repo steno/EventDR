@@ -536,6 +536,11 @@ const FILE_TO_EVENT_ID = {
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
+  "green-one-mitch-lopez-2026-12-26.jpg": "green-one-mitch-lopez-2026-12-26",
+  "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg":
+    "alcaldia-encendido-arbol-parque-central-2026-12-06",
+  "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg":
+    "alcaldia-presentacion-musical-parque-central-2026-12-10",
   "natura-market-holiday-2026-12-20.jpg": "natura-market-holiday-2026-12-20",
   "natura-market-holiday-2026-12-20-v2.jpg":
     "natura-market-holiday-2026-12-20",
@@ -831,6 +836,8 @@ const FILE_TO_EVENT_ID = {
   "plaza-independencia-weekend-culture.jpg": "plaza-independencia-weekend-culture",
   "el-parq-karaoke-thursday-shaka.jpg": "el-parq-karaoke-thursday",
   "el-parq-latin-friday-poster.png": "el-parq-latin-friday",
+  "el-parq-latin-friday-v2.jpg": "el-parq-latin-friday",
+  "el-parq-latin-friday-v3.jpg": "el-parq-latin-friday",
   "ElChocoTuesdayLive.jpg": "parada-tipica-el-choco-tuesday-live",
   "puerto-plata-golf-classic-2026.jpg": "puerto-plata-golf-classic-2026",
   "cac-games-surf-playa-encuentro-2026.jpg": "cac-games-surf-playa-encuentro-2026",

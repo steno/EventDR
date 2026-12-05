@@ -155,4 +155,13 @@ describe("getStoryFieldOverride", () => {
     assert.equal(field.from, "#002444");
     assert.equal(field.to, "#00142c");
   });
+
+  it("forces cool paper mist for Chameleon Mañanitas Kreizy K", () => {
+    const field = getStoryFieldOverride(
+      "chameleon-mananitas-kreizy-k-2026-12-05",
+    );
+    assert.ok(field);
+    assert.equal(field.from, IVORY_STORY_FIELD.from);
+    assert.equal(field.to, IVORY_STORY_FIELD.to);
+  });
 });

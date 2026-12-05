@@ -99,10 +99,10 @@ export const SEED_EVENT_OPINIONS_BASE: EventOpinion[] = [
   {
     eventId: "el-parq-latin-friday",
     seriesKey: "ninafrika-dance-school-cabarete:weekly:5",
-    body: "Call or WhatsApp first (+1 849-854-9692) — then wear shoes you can dance in. Ninafrika runs learn + social bachata, salsa, merengue, and kizomba at the food park, not a VIP bottle-table scene.",
+    body: "From December, Friday Latino runs 8–11 PM at Encuentro Food Park with Ninafrika on the decks — WhatsApp +1 849-854-9692 first, wear dance shoes, and don’t mix it with her Ojo Tue/Thu nights.",
     localized: {
-      es: "Llama o WhatsApp primero (+1 849-854-9692) — luego usa zapatos para bailar. Ninafrika mezcla clase y social de bachata, salsa, merengue y kizomba en el food park, no una escena de mesa VIP.",
-      fr: "Appelez ou WhatsApp d'abord (+1 849-854-9692) — puis portez des chaussures à danser. Ninafrika mélange apprentissage et social bachata, salsa, merengue et kizomba au food park, pas une scène de table VIP.",
+      es: "Desde diciembre, Viernes Latino corre 8–11 PM en Encuentro Food Park con Ninafrika en las decks — WhatsApp +1 849-854-9692 primero, zapatos de baile, y no lo mezcles con sus noches de mar/jue en Ojo.",
+      fr: "Dès décembre, Friday Latino tourne 20 h–23 h à Encuentro Food Park avec Ninafrika aux platines — WhatsApp +1 849-854-9692 d’abord, chaussures de danse, et ne confondez pas avec ses soirs mar/jeu à Ojo.",
     },
     priceFeel: "budget",
     priceNote: "Food-stall night out — far cheaper than resort clubs",
@@ -110,9 +110,10 @@ export const SEED_EVENT_OPINIONS_BASE: EventOpinion[] = [
       es: "Noche de puestos — mucho más barato que clubes de resort",
       fr: "Soirée food stalls — bien moins cher que les clubs de resort",
     },
-    attribution: "POP research · El Parq FB schedule + Ninafrika flyer",
-    researchNotes: "El Parq weekly schedule (Feb 2026) + POP-supplied Noche Latina flyer. Venue page is the dance school; pin stays at El Parq.",
-    updatedAt: AT,
+    attribution: "POP research · Ninafrika Friday Latino flyer",
+    researchNotes:
+      "Editor flyer Dec 2026 — Friday Latino / Viernes Latino; todos los viernes a partir de diciembre; 8 PM–11 PM; Encuentro Food Park Cabarete; salsa/bachata/merengue/kizomba; music by Ninafrika. Time bump from prior 7 PM Noche Latina. Venue page is the dance school; pin stays at El Parq. Hero is editorial restyle `-v3`.",
+    updatedAt: "2026-12-05T13:00:00.000Z",
   },
   {
     eventId: "el-parq-live-bands-saturday",

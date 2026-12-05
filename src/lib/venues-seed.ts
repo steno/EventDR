@@ -266,7 +266,7 @@ export const SEED_VENUES: Venue[] = [
     name: "El Parq Foodpark",
     city: "Cabarete",
     description:
-      "Open-air food park near Encuentro (also billed Encuentro Food Park) — street-food vendors, communal tables, Big Day Karaoke Kids with Francesca on the 2nd & 4th Thursday 5:00–7:00 PM, Shaka Bar Thursday karaoke 7:30–9:30 PM, Ninafrika Dance School Cabarete Friday Noche Latina from 7 PM, and live bands on Saturdays.",
+      "Open-air food park near Encuentro (also billed Encuentro Food Park) — street-food vendors, communal tables, Big Day Karaoke Kids with Francesca on the 2nd & 4th Thursday 5:00–7:00 PM, Shaka Bar Thursday karaoke 7:30–9:30 PM, Ninafrika Dance School Cabarete Friday Latino 8:00–11:00 PM from December, and live bands on Saturdays.",
     lat: 19.7739371,
     lng: -70.4446512,
     emoji: "🍔",
@@ -276,7 +276,7 @@ export const SEED_VENUES: Venue[] = [
     name: "Ninafrika Dance School",
     city: "Cabarete",
     description:
-      "Cabarete Latin dance school led by Ninafrika — bachata, salsa, merengue, and kizomba. Pal Mambo Tuesdays and Latin Thursdays from 9 PM at Ojo Club (LAX Cabarete); Friday Noche Latina from 7 PM at El Parq / Encuentro Food Park. Call or WhatsApp first to confirm: +1 849-854-9692. Website: ninafrikadance.com. Instagram: @ninafrikadance (school) and @ninafrika_kameroruskova.",
+      "Cabarete Latin dance school led by Ninafrika — bachata, salsa, merengue, and kizomba. Pal Mambo Tuesdays and Latin Thursdays from 9 PM at Ojo Club (LAX Cabarete); Friday Latino / Viernes Latino 8:00–11:00 PM from December at El Parq / Encuentro Food Park. Call or WhatsApp first to confirm: +1 849-854-9692. Website: ninafrikadance.com. Instagram: @ninafrikadance (school) and @ninafrika_kameroruskova.",
     lat: 19.7503643,
     lng: -70.406125,
     emoji: "💃",
