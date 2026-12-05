@@ -61,8 +61,8 @@ export async function GET(
         "Content-Type": "image/jpeg",
         "Cache-Control": "public, max-age=86400, s-maxage=86400",
         "Netlify-CDN-Cache-Control": "public, durable, s-maxage=86400",
-        // Let ?ar= / ?slide= miss the durable object (spotlight cache-bust).
-        "Netlify-Vary": "query=ar|slide",
+        // Let ?ar= / ?slide= / ?v= miss the durable object (spotlight cache-bust).
+        "Netlify-Vary": "query=ar|slide|v",
       },
     });
   } catch (error) {

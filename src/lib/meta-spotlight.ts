@@ -709,10 +709,10 @@ export function buildSingleEventSpotlightCaption(
 }
 
 /**
- * Bust param for Netlify durable CDN — bump when feed card geometry changes
- * so Meta does not pull a day-old cached JPEG.
+ * Bust params for Netlify durable CDN + Meta image cache — bump `v` when a
+ * share mat / geometry change must not reuse a day-old JPEG at the same URL.
  */
-export const IG_CARD_CACHE_BUST = "ar=3-4";
+export const IG_CARD_CACHE_BUST = "ar=3-4&v=2";
 
 /** Public JPEG of the Share → Instagram card, cropped for a feed post. */
 export function spotlightShareImageUrl(

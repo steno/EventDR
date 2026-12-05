@@ -800,14 +800,14 @@ describe("spotlightShareImageUrl", () => {
   it("points Meta at the share-card JPEG with CDN bust", () => {
     assert.equal(
       spotlightShareImageUrl("parada-choco-banditalia-2026-10-06"),
-      "https://pop-event.com/api/ig-card/parada-choco-banditalia-2026-10-06.jpg?ar=3-4",
+      "https://pop-event.com/api/ig-card/parada-choco-banditalia-2026-10-06.jpg?ar=3-4&v=2",
     );
   });
 
   it("appends ?slide=N for gallery-expanded cards", () => {
     assert.equal(
       spotlightShareImageUrl("twenty-disco-money-heist-2026-11-21", undefined, 2),
-      "https://pop-event.com/api/ig-card/twenty-disco-money-heist-2026-11-21.jpg?ar=3-4&slide=2",
+      "https://pop-event.com/api/ig-card/twenty-disco-money-heist-2026-11-21.jpg?ar=3-4&v=2&slide=2",
     );
   });
 });
