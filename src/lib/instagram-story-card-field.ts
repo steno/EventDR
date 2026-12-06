@@ -140,6 +140,12 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
   // Chameleon Mañanitas Kreizy K — snow/white Christmas plate; auto pulls
   // holly/RSVP red for the outer mat. Cool paper mist fits the flyer.
   "chameleon-mananitas-kreizy-k-2026-12-05": IVORY_STORY_FIELD,
+  // AquaGym Costambar swim classes — brighter pool-blue share mat (auto sample
+  // #31bced → #1585ac read dull teal; push a luminous electric azure).
+  "aquagym-costambar-swim-classes": {
+    from: "#2fd6ff",
+    to: "#0f8fe8",
+  },
 };
 
 export function getStoryFieldOverride(
