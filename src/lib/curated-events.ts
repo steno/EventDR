@@ -1056,7 +1056,25 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "ambar-lounge-pop",
     sourceUrl: "https://www.instagram.com/ambarloungepop/",
   },
-  "ambar-lounge-reggaeton-la-residencia-2026-12": {
+  "ambar-lounge-reggaeton-la-residencia-2026-12-03": {
+    callForPricing: true,
+    phone: "+18097818677",
+    venueSlug: "ambar-lounge-pop",
+    sourceUrl: "https://www.instagram.com/ambarloungepop/",
+  },
+  "ambar-lounge-reggaeton-la-residencia-2026-12-10": {
+    callForPricing: true,
+    phone: "+18097818677",
+    venueSlug: "ambar-lounge-pop",
+    sourceUrl: "https://www.instagram.com/ambarloungepop/",
+  },
+  "ambar-lounge-reggaeton-la-residencia-2026-12-17": {
+    callForPricing: true,
+    phone: "+18097818677",
+    venueSlug: "ambar-lounge-pop",
+    sourceUrl: "https://www.instagram.com/ambarloungepop/",
+  },
+  "ambar-lounge-reggaeton-la-residencia-2026-12-25": {
     callForPricing: true,
     phone: "+18097818677",
     venueSlug: "ambar-lounge-pop",

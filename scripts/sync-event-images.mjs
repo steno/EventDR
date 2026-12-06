@@ -1302,8 +1302,8 @@ const FILE_TO_VENUE_SLUG = {
   "ambar-lounge-carlos-rivera-2026-11-14.jpg": "ambar-lounge-carlos-rivera-2026-11-14",
   "ambar-lounge-darvin-estrella-2026-11-21.jpg":
     "ambar-lounge-darvin-estrella-2026-11-21",
-  "ambar-lounge-reggaeton-la-residencia-2026-12-v2.jpg":
-    "ambar-lounge-reggaeton-la-residencia-2026-12",
+  "ambar-lounge-reggaeton-la-residencia-2026-12.jpg":
+    "ambar-lounge-reggaeton-la-residencia-2026-12-03",
   "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.jpg":
     "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14",
   "twenty-disco-money-heist-2026-11-21.jpg":

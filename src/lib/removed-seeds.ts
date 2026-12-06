@@ -134,6 +134,9 @@ export const REMOVED_SEED_EVENT_IDS = new Set([
  */
 export const EVENT_PATH_REDIRECTS: Record<string, string> = {
   // Renamed / rescheduled ids
+  // Ambar La Residencia single series card split into four dated nights (2026-12-06)
+  "ambar-lounge-reggaeton-la-residencia-2026-12":
+    "/event/ambar-lounge-reggaeton-la-residencia-2026-12-03",
   "nueve-80s-90s-por-siempre-2026-10-10":
     "/event/nueve-80s-90s-por-siempre-2026-10-24",
   "disney-dream-taino-bay-2026-10-08": "/event/disney-dream-taino-bay-2026-10-06",

@@ -9567,11 +9567,11 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     updatedAt: "2026-11-14T02:00:00.000Z",
   },
   {
-    eventId: "ambar-lounge-reggaeton-la-residencia-2026-12",
-    body: "One December Reggaeton La Residencia card for Ambar’s four nights (3 / 10 / 17 / 25 Dic) — check the lineup for which DJ owns which date; tickets on TIX, RSVP (809) 781-8677, and don’t confuse it with Bandoleras Friday or Mecla'o at No. 49.",
+    eventId: "ambar-lounge-reggaeton-la-residencia-2026-12-03",
+    body: "Thursday opener of Ambar's December reggaeton run — Ramón x Raúl. Tickets go through TIX, not the door, and no cover is printed, so buy ahead before you walk down Luis Ginebra.",
     localized: {
-      es: "Una sola ficha de Reggaeton La Residencia en diciembre para las cuatro noches de Ambar (3 / 10 / 17 / 25 dic) — mira el lineup para saber qué DJ toca cada fecha; tickets en TIX, RSVP (809) 781-8677, y no lo confundas con Bandoleras Friday ni Mecla'o en el n.º 49.",
-      fr: "Une seule fiche Reggaeton La Residencia en décembre pour les quatre soirées d’Ambar (3 / 10 / 17 / 25 déc) — vérifiez le lineup pour le DJ de chaque date ; billets sur TIX, RSVP (809) 781-8677, et ne confondez pas avec Bandoleras Friday ni Mecla'o au n° 49.",
+      es: "Noche inaugural del jueves del ciclo de reggaetón de diciembre en Ambar — Ramón x Raúl. Los boletos van por TIX, no por la puerta, y el cover no aparece impreso; compra antes de caminar por Luis Ginebra.",
+      fr: "Ouverture du jeudi du cycle reggaeton de décembre chez Ambar — Ramón x Raúl. Les billets passent par TIX, pas par la porte, et aucun cover n’est imprimé ; achetez avant de descendre Luis Ginebra.",
     },
     priceFeel: "varies",
     priceNote: "Tickets on TIX — cover TBA · (809) 781-8677 / @ambarloungepop",
@@ -9580,9 +9580,59 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       fr: "Billets sur TIX — cover à confirmer · (809) 781-8677 / @ambarloungepop",
     },
     attribution: "POP research · @ambarloungepop Reggaeton La Residencia flyer",
-    researchNotes:
-      "Editor flyer + IG caption — Reggaeton LA RESIDENCIA; 3/10/17/25 DIC; 4 funciones: Ramón x Raúl, @djmikedizla, @mannyfigueroa_, @djcamilotaveras B2B @yonaramzmusic; TIX; Brugal. Single series seed per editor (not four dated cards).",
-    updatedAt: "2026-11-14T01:00:00.000Z",
+    researchNotes: "Catalog split 2026-12-06 from the single La Residencia series listing into four dated nights (3 / 10 / 17 / 25 Dic). Flyer prints 3 DIC + TIX + Brugal; DJ per date from editor lineup.",
+    updatedAt: "2026-12-06T16:00:00.000Z",
+  },
+  {
+    eventId: "ambar-lounge-reggaeton-la-residencia-2026-12-10",
+    body: "Second Thursday of Ambar's run, with DJ Mike Dizla on the decks. The art gives no start time or cover, so confirm entry on TIX or with @ambarloungepop before you plan the night around it.",
+    localized: {
+      es: "Segundo jueves del ciclo de Ambar, con DJ Mike Dizla en la cabina. El arte no trae hora de inicio ni cover; confirma la entrada en TIX o con @ambarloungepop antes de armar la noche alrededor de esto.",
+      fr: "Deuxième jeudi du cycle Ambar, avec DJ Mike Dizla aux platines. L’affiche ne donne ni heure d’ouverture ni cover ; confirmez l’entrée sur TIX ou avec @ambarloungepop avant de caler la soirée dessus.",
+    },
+    priceFeel: "varies",
+    priceNote: "Tickets on TIX — cover TBA · (809) 781-8677 / @ambarloungepop",
+    priceNoteLocalized: {
+      es: "Tickets en TIX — cover por confirmar · (809) 781-8677 / @ambarloungepop",
+      fr: "Billets sur TIX — cover à confirmer · (809) 781-8677 / @ambarloungepop",
+    },
+    attribution: "POP research · @ambarloungepop Reggaeton La Residencia flyer",
+    researchNotes: "Catalog split 2026-12-06 from the single La Residencia series listing into four dated nights (3 / 10 / 17 / 25 Dic). Flyer prints 3 DIC + TIX + Brugal; DJ per date from editor lineup.",
+    updatedAt: "2026-12-06T15:00:00.000Z",
+  },
+  {
+    eventId: "ambar-lounge-reggaeton-la-residencia-2026-12-17",
+    body: "Third Thursday with Manny Figueroa, the penultimate date of the Ambar run. Tickets go through TIX, and the RSVP line (809) 781-8677 handles table questions, so message before you count on a walk-in spot.",
+    localized: {
+      es: "Tercer jueves con Manny Figueroa, la penúltima fecha del ciclo de Ambar. Los tickets van por TIX y la línea RSVP (809) 781-8677 atiende las mesas; escribe antes de contar con un lugar de walk-in.",
+      fr: "Troisième jeudi avec Manny Figueroa, l’avant-dernière date du cycle Ambar. Les billets passent par TIX et la ligne RSVP (809) 781-8677 gère les tables ; écrivez avant de compter sur une place walk-in.",
+    },
+    priceFeel: "varies",
+    priceNote: "Tickets on TIX — cover TBA · (809) 781-8677 / @ambarloungepop",
+    priceNoteLocalized: {
+      es: "Tickets en TIX — cover por confirmar · (809) 781-8677 / @ambarloungepop",
+      fr: "Billets sur TIX — cover à confirmer · (809) 781-8677 / @ambarloungepop",
+    },
+    attribution: "POP research · @ambarloungepop Reggaeton La Residencia flyer",
+    researchNotes: "Catalog split 2026-12-06 from the single La Residencia series listing into four dated nights (3 / 10 / 17 / 25 Dic). Flyer prints 3 DIC + TIX + Brugal; DJ per date from editor lineup.",
+    updatedAt: "2026-12-06T14:00:00.000Z",
+  },
+  {
+    eventId: "ambar-lounge-reggaeton-la-residencia-2026-12-25",
+    body: "Christmas Friday closes the Ambar run with DJ Camilo Taveras B2B Yona Ramz — the holiday-dated night of the four. Buy on TIX ahead rather than planning a walk-up.",
+    localized: {
+      es: "El viernes de Navidad cierra el ciclo de Ambar con DJ Camilo Taveras B2B Yona Ramz — la noche con fecha navideña de las cuatro. Compra en TIX con anticipación en vez de planear llegar sin entrada.",
+      fr: "Le vendredi de Noël clôt le cycle Ambar avec DJ Camilo Taveras B2B Yona Ramz — la soirée à date de Noël parmi les quatre. Achetez sur TIX à l’avance plutôt que de prévoir une entrée sur place.",
+    },
+    priceFeel: "varies",
+    priceNote: "Tickets on TIX — cover TBA · (809) 781-8677 / @ambarloungepop",
+    priceNoteLocalized: {
+      es: "Tickets en TIX — cover por confirmar · (809) 781-8677 / @ambarloungepop",
+      fr: "Billets sur TIX — cover à confirmer · (809) 781-8677 / @ambarloungepop",
+    },
+    attribution: "POP research · @ambarloungepop Reggaeton La Residencia flyer",
+    researchNotes: "Catalog split 2026-12-06 from the single La Residencia series listing into four dated nights (3 / 10 / 17 / 25 Dic). Flyer prints 3 DIC + TIX + Brugal; DJ per date from editor lineup.",
+    updatedAt: "2026-12-06T13:00:00.000Z",
   },
   {
     eventId: "toscana-nightclub-jacob-henriquez-2026-12-05",
@@ -10930,7 +10980,7 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     attribution:
       "POP research · @rancholacatalina Navidad Daniel Galán & Café Colao flyer",
     researchNotes:
-      "Editor flyer — Navidad al ritmo de Música en vivo; DANIEL GALAN • CAFÉ COLAO; 25 DIC | 3:00PM; NO COVER; Rancho LA CATALINA RESTAURANT. Christmas primary. Distinct from ambar-lounge-reggaeton-la-residencia Dec 25 night.",
+      "Editor flyer — Navidad al ritmo de Música en vivo; DANIEL GALAN • CAFÉ COLAO; 25 DIC | 3:00PM; NO COVER; Rancho LA CATALINA RESTAURANT. Christmas primary. Distinct from ambar-lounge-reggaeton-la-residencia-2026-12-25 night.",
     updatedAt: "2026-11-26T21:45:00.000Z",
   },
   {

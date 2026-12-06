@@ -11534,22 +11534,16 @@
     "imageEmoji": "🪩"
   },
   {
-    "id": "ambar-lounge-reggaeton-la-residencia-2026-12",
-    "title": "Ambar Lounge — Reggaeton La Residencia · dic",
-    "description": "Reggaeton — La Residencia: cuatro noches de perreo (no todos los días) en Ambar Lounge POP, Av. Luis Ginebra n.º 45, segundo y tercer nivel, Puerto Plata — jueves 3 de diciembre (Ramón x Raúl), jueves 10 de diciembre (DJ Mike Dizla), jueves 17 de diciembre (Manny Figueroa) y viernes 25 de diciembre (DJ Camilo Taveras B2B Yona Ramz). Una sola ficha de serie por ahora — no cuatro tarjetas. Tickets en TIX; RSVP (809) 781-8677 · Instagram @ambarloungepop. Brugal. Residencia en Luis Ginebra — no es Bandoleras Fridays, ni Mecla'o Rooftop en el n.º 49.",
+    "id": "ambar-lounge-reggaeton-la-residencia-2026-12-03",
+    "title": "Ambar Lounge Reggaetón — Ramón x Raúl · 3 dic",
+    "description": "Reggaetón La Residencia, noche uno: Ramón x Raúl en Ambar Lounge POP, Av. Luis Ginebra n.º 45 (segundo y tercer nivel), Puerto Plata — jueves 3 de diciembre de 2026. Tickets en TIX; RSVP (809) 781-8677 · Instagram @ambarloungepop. Brugal. Noche en el centro, Luis Ginebra — no es Bandoleras Fridays ni Mecla'o Rooftop en el n.º 49.",
     "date": "2026-12-03",
-    "endDate": "2026-12-25",
     "location": "Puerto Plata",
     "venue": "Ambar Lounge POP",
     "venueSlug": "ambar-lounge-pop",
     "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata 57000",
     "lat": 19.7894021,
     "lng": -70.678834,
-    "category": "parties",
-    "categories": [
-      "music",
-      "dance"
-    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -11557,13 +11551,99 @@
     "sourceType": "flyer",
     "sourceUrl": "https://www.instagram.com/ambarloungepop/",
     "instagram": "ambarloungepop",
-    "lineup": [
-      "3 dic — Ramón x Raúl",
-      "10 dic — DJ Mike Dizla",
-      "17 dic — Manny Figueroa",
-      "25 dic — DJ Camilo Taveras B2B Yona Ramz"
+    "imageEmoji": "🎄",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
     ],
-    "imageEmoji": "🎄"
+    "lineup": [
+      "Ramón x Raúl"
+    ]
+  },
+  {
+    "id": "ambar-lounge-reggaeton-la-residencia-2026-12-10",
+    "title": "Ambar Lounge Reggaetón — DJ Mike Dizla · 10 dic",
+    "description": "Reggaetón La Residencia el jueves 10 de diciembre de 2026: DJ Mike Dizla en Ambar Lounge POP, Av. Luis Ginebra n.º 45 (segundo y tercer nivel), Puerto Plata. Tickets en TIX; RSVP (809) 781-8677 · Instagram @ambarloungepop. Brugal. Noche en el centro, Luis Ginebra — no es Bandoleras Fridays ni Mecla'o Rooftop en el n.º 49.",
+    "date": "2026-12-10",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata 57000",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18097818677",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "imageEmoji": "🎄",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "lineup": [
+      "DJ Mike Dizla"
+    ]
+  },
+  {
+    "id": "ambar-lounge-reggaeton-la-residencia-2026-12-17",
+    "title": "Ambar Lounge Reggaetón — Manny Figueroa · 17 dic",
+    "description": "Reggaetón La Residencia el jueves 17 de diciembre de 2026: Manny Figueroa en Ambar Lounge POP, Av. Luis Ginebra n.º 45 (segundo y tercer nivel), Puerto Plata. Tickets en TIX; RSVP (809) 781-8677 · Instagram @ambarloungepop. Brugal. Noche en el centro, Luis Ginebra — no es Bandoleras Fridays ni Mecla'o Rooftop en el n.º 49.",
+    "date": "2026-12-17",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata 57000",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18097818677",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "imageEmoji": "🎄",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "lineup": [
+      "Manny Figueroa"
+    ]
+  },
+  {
+    "id": "ambar-lounge-reggaeton-la-residencia-2026-12-25",
+    "title": "Ambar Lounge Reggaetón de Navidad — Camilo B2B Yona · 25 dic",
+    "description": "Viernes de Navidad en Ambar Lounge POP, Av. Luis Ginebra n.º 45 (segundo y tercer nivel), Puerto Plata — viernes 25 de diciembre de 2026 con DJ Camilo Taveras B2B Yona Ramz. Tickets en TIX; RSVP (809) 781-8677 · Instagram @ambarloungepop. Brugal. Noche en el centro, Luis Ginebra — no es el set navideño de Rancho La Catalina en El Cupey, ni Mecla'o Rooftop en el n.º 49.",
+    "date": "2026-12-25",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata 57000",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18097818677",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "imageEmoji": "🎄",
+    "category": "christmas",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "lineup": [
+      "DJ Camilo Taveras B2B Yona Ramz"
+    ]
   },
   {
     "id": "toscana-nightclub-jacob-henriquez-2026-12-05",
