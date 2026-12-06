@@ -9,6 +9,12 @@ type VenueCopy = {
 
 /** Localized venue copy — English defaults live in venues-seed.ts. */
 export const VENUE_I18N: Record<string, VenueCopy> = {
+  "ultra-infinity-cabarete": {
+    description: {
+      es: "Restaurante y bar frente al mar en el Ultra Infinity Boutique Hotel, en la Calle Principal de Cabarete — terraza abierta con vista al mar, todos los días de 8:00 AM a 11:00 PM, con música en vivo al atardecer de miércoles a viernes.",
+      fr: "Restaurant et bar face à la mer à l’hôtel boutique Ultra Infinity, Calle Principal à Cabarete — terrasse ouverte avec vue sur la mer, tous les jours de 8 h à 23 h, avec musique live au coucher du soleil du mercredi au vendredi.",
+    },
+  },
   "lax-cabarete": {
     description: {
       es: "Bar frente al mar en la bahía de Cabarete, con Ojo Club arriba. Pal Mambo de Ninafrika los martes y Latin Thursdays desde las 9 PM, más reggae los viernes, conciertos y sesiones al atardecer.",

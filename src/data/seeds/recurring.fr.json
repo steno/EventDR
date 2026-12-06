@@ -3837,5 +3837,77 @@
       "Prize for the winners"
     ],
     "imageEmoji": "🧠"
+  },
+  {
+    "id": "ultra-infinity-natalija-tumpej-thursdays-weekly",
+    "title": "Ultra Infinity Musique live — Natalija Tumpej",
+    "description": "Live Music Nights chaque jeudi, 19 h–21 h, sur la terrasse ouverte face à la mer d’Ultra Infinity Restaurant & Bar, Calle Principal n° 5, Cabarete, avec la chanteuse Natalija Tumpej. Set au coucher du soleil sur la terrasse. Cover non imprimé ; appelez le +1 809-480-2698.",
+    "date": "2026-01-01",
+    "time": "7:00 PM – 9:00 PM",
+    "location": "Cabarete",
+    "venue": "Ultra Infinity Restaurant & Bar",
+    "venueSlug": "ultra-infinity-cabarete",
+    "address": "Calle Principal No. 5, Cabarete 57000",
+    "category": "music",
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 4,
+    "callForPricing": true,
+    "phone": "+18094802698",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ultrainfinitycabarete/",
+    "instagram": "ultrainfinitycabarete",
+    "lineup": [
+      "Natalija Tumpej"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "ultra-infinity-nick-levesque-wednesdays-weekly",
+    "title": "Ultra Infinity Musique live — Nick Levesque",
+    "description": "Musique live chaque mercredi, 19 h–21 h, à partir du 16 décembre 2026 : Nick Levesque (The Cavalier Son) à la guitare acoustique à Ultra Infinity Restaurant & Bar, Calle Principal n° 5, Cabarete, sur la terrasse au coucher du soleil. Cover non imprimé ; appelez le +1 809-480-2698.",
+    "date": "2026-12-16",
+    "time": "7:00 PM – 9:00 PM",
+    "location": "Cabarete",
+    "venue": "Ultra Infinity Restaurant & Bar",
+    "venueSlug": "ultra-infinity-cabarete",
+    "address": "Calle Principal No. 5, Cabarete 57000",
+    "category": "music",
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 3,
+    "callForPricing": true,
+    "phone": "+18094802698",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ultrainfinitycabarete/",
+    "instagram": "ultrainfinitycabarete",
+    "lineup": [
+      "Nick Levesque (The Cavalier Son)"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "ultra-infinity-francesca-samu-fridays-weekly",
+    "title": "Ultra Infinity Musique live — Francesca & Samu",
+    "description": "Musique live chaque vendredi, 19 h–21 h, avec le duo Francesca & Samu à Ultra Infinity Restaurant & Bar, Calle Principal n° 5, Cabarete — set assis à l’heure du dîner sur la terrasse face à la mer. Cover non imprimé ; appelez le +1 809-480-2698.",
+    "date": "2026-01-01",
+    "time": "7:00 PM – 9:00 PM",
+    "location": "Cabarete",
+    "venue": "Ultra Infinity Restaurant & Bar",
+    "venueSlug": "ultra-infinity-cabarete",
+    "address": "Calle Principal No. 5, Cabarete 57000",
+    "category": "music",
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 5,
+    "callForPricing": true,
+    "phone": "+18094802698",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ultrainfinitycabarete/",
+    "instagram": "ultrainfinitycabarete",
+    "lineup": [
+      "Francesca & Samu"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

@@ -9,6 +9,14 @@ export const VENUE_TIP_COPY: Record<
     localized: { en: string; es: string; fr: string };
   }
 > = {
+  "ultra-infinity-cabarete": {
+    body: "Open-air sea-view terrace on Calle Principal — open daily 8 AM–11 PM, with live music Wed–Fri 7–9 PM (Nick Levesque from 16 Dec, Natalija Tumpej Thursdays, Francesca & Samu Fridays). Call +1 809-480-2698 for a terrace table before the sets.",
+    localized: {
+      en: "Open-air sea-view terrace on Calle Principal — open daily 8 AM–11 PM, with live music Wed–Fri 7–9 PM (Nick Levesque from 16 Dec, Natalija Tumpej Thursdays, Francesca & Samu Fridays). Call +1 809-480-2698 for a terrace table before the sets.",
+      es: "Terraza abierta con vista al mar en Calle Principal — abierto todos los días de 8:00 AM a 11:00 PM, con música en vivo de miércoles a viernes de 7 a 9 PM (Nick Levesque desde el 16 de dic, Natalija Tumpej los jueves, Francesca & Samu los viernes). Llama al +1 809-480-2698 para una mesa en la terraza antes de los sets.",
+      fr: "Terrasse ouverte avec vue sur la mer, Calle Principal — ouvert tous les jours de 8 h à 23 h, avec musique live du mercredi au vendredi de 19 h à 21 h (Nick Levesque dès le 16 déc, Natalija Tumpej les jeudis, Francesca & Samu les vendredis). Appelez le +1 809-480-2698 pour une table en terrasse avant les sets.",
+    },
+  },
   "lax-cabarete": {
     body: "Tuesday and Thursday are Ninafrika's Latin dance nights at Ojo from 9 PM; Friday is still the late reggae bay night. Don't expect a quiet dinner — the food service is hit-or-miss.",
     localized: {

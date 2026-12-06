@@ -1062,3 +1062,6 @@ Curated images under `public/events/` and `public/venues/`.
 | `green-one-mitch-lopez-2026-12-26.jpg` | POP-supplied — Green One Sports Bar *Mitch López* live flyer | Sat 26 Dec 2026 8 PM; editor-provided; typography-heavy |
 | `alcaldia-encendido-arbol-parque-central-2026-12-06.jpg` | POP-supplied — Alcaldía de Puerto Plata *Encendido del Árbol Navideño* flyer | Sun 6 Dec 2026 6:30 PM Parque Central; editor-provided; typography-heavy |
 | `alcaldia-presentacion-musical-parque-central-2026-12-10.jpg` | POP-supplied — Alcaldía de Puerto Plata *Presentación Musical / Llegó la Navidad* flyer | Thu 10 Dec 2026 Parque Central; editor-provided; typography-heavy |
+| `ultra-infinity-natalija-tumpej-thursdays.jpg` | POP-supplied — Ultra Infinity *Live Music Nights* Natalija Tumpej flyer | Thu 7–9 PM weekly; editor-provided; typography-heavy |
+| `ultra-infinity-nick-levesque-wednesdays.jpg` | POP-supplied — Ultra Infinity *Live Music* Nick Levesque flyer | Wed 7–9 PM from 16 Dec 2026; editor-provided; typography-heavy |
+| `ultra-infinity-francesca-samu-fridays.jpg` | POP-supplied — Ultra Infinity *Live Music* Francesca & Samu flyer | Fri 7–9 PM weekly; editor-provided; typography-heavy |

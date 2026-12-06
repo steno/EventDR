@@ -482,6 +482,9 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "ambar-lounge-reggaeton-la-residencia-2026-12-10": "2026-12-06T15:00:00.000Z",
   "ambar-lounge-reggaeton-la-residencia-2026-12-17": "2026-12-06T14:00:00.000Z",
   "ambar-lounge-reggaeton-la-residencia-2026-12-25": "2026-12-06T13:00:00.000Z",
+  "ultra-infinity-natalija-tumpej-thursdays-weekly": "2026-12-06T16:00:00.000Z",
+  "ultra-infinity-nick-levesque-wednesdays-weekly": "2026-12-06T15:00:00.000Z",
+  "ultra-infinity-francesca-samu-fridays-weekly": "2026-12-06T14:00:00.000Z",
   "voyvoy-saturday-session-2026-11-14": "2026-11-14T02:00:00.000Z",
   "toscana-nightclub-jacob-henriquez-2026-12-05":
     "2026-11-15T17:30:00.000Z",

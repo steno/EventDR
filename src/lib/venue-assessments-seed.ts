@@ -44,6 +44,17 @@ function editorial(
  */
 export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
   editorial({
+    venueSlug: "ultra-infinity-cabarete",
+    verdictKey: "reliable_visitor_pick",
+    crowdFit: ["visitor", "mixed"],
+    axes: { recommend: 4.6 },
+    themes: [
+      { key: "sunset_views", sentiment: "positive", audience: "visitor" },
+      { key: "live_music", sentiment: "positive" },
+      { key: "beachfront", sentiment: "positive" },
+    ],
+  }),
+  editorial({
     venueSlug: "lax-cabarete",
     verdictKey: "strong_visitor_nightlife",
     crowdFit: ["visitor", "nightlife", "mixed"],

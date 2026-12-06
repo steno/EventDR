@@ -2,6 +2,7 @@
 import { getAppVersion } from "./app-version";
 
 const VENUE_IMAGE_FILES: Record<string, string> = {
+  "ultra-infinity-cabarete": "ultra-infinity-cabarete-terrace.jpg",
   // Filename bump after replacing the shared Sunset Sessions deck shot.
   "lax-cabarete": "lax-cabarete-bar.jpg",
   // Filename bump after replacing night concert stage with daytime promenade.

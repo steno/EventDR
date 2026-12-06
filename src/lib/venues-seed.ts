@@ -2726,6 +2726,19 @@ export const SEED_VENUES: Venue[] = [
     instagram: "plaza40rd",
     website: "https://www.casa40rd.com/",
   },
+  {
+    slug: "ultra-infinity-cabarete",
+    name: "Ultra Infinity Restaurant & Bar",
+    city: "Cabarete",
+    description:
+      "Beachfront restaurant and bar at Ultra Infinity Boutique Hotel on Calle Principal — open-air sea-view terrace daily 8 AM–11 PM, with sunset live music Wednesday to Friday.",
+    lat: 19.75154,
+    lng: -70.402987,
+    emoji: "🌅",
+    instagram: "ultrainfinitycabarete",
+    website: "https://ultrainfinityhotel.com",
+    phone: "+18094802698",
+  },
 ];
 
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */

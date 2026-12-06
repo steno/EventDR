@@ -5,6 +5,9 @@ import { isOptimizableImageSrc } from "./optimizable-image";
 import { getVenueImageUrl } from "./venue-images";
 
 const EVENT_IMAGE_FILES: Record<string, string> = {
+  "ultra-infinity-natalija-tumpej-thursdays-weekly": "ultra-infinity-natalija-tumpej-thursdays.jpg",
+  "ultra-infinity-nick-levesque-wednesdays-weekly": "ultra-infinity-nick-levesque-wednesdays.jpg",
+  "ultra-infinity-francesca-samu-fridays-weekly": "ultra-infinity-francesca-samu-fridays.jpg",
   "la-quinta-rosa-gingerbread-house-2026-12-17":
     "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
   "don-limon-3-anos-aniversario-2026-12-19":
@@ -1973,6 +1976,9 @@ export function getEventHeroObjectPosition(eventId: string): string {
  * New flyer art must land here (or stay off {@link HOME_HERO_SCENE_FILES}).
  */
 const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
+  "ultra-infinity-natalija-tumpej-thursdays.jpg",
+  "ultra-infinity-nick-levesque-wednesdays.jpg",
+  "ultra-infinity-francesca-samu-fridays.jpg",
   "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
   "don-limon-3-anos-aniversario-2026-12-19.jpg",
   "don-limon-3-anos-aniversario-2026-12-19-v2.jpg",

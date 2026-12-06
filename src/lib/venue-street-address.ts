@@ -1,5 +1,6 @@
 /** Street lines harvested from seed event addresses (slug → street, no city). */
 export const VENUE_STREET_ADDRESS: Readonly<Record<string, string>> = {
+  "ultra-infinity-cabarete": "Calle Principal No. 5, Cabarete",
   "ambar-lounge-pop": "Av. Luis Ginebra 45-a",
   "pregame-roof-puerto-plata": "Av. Luis Ginebra #45, 3rd level",
   "cedaky-mall": "Av. Manolo Tavárez Justo, Barrio Las Yaguitas",
