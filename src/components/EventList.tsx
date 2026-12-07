@@ -1,6 +1,14 @@
 "use client";
 
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import {
+  startTransition,
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import type { Event, EventCategory, Venue } from "@/lib/types";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
@@ -288,16 +296,18 @@ export function EventList({
           if (cancelled) return;
           const loaded = data.events ?? [];
           pastHydratedRef.current = true;
-          setEvents((prev) => {
-            const seen = new Set(prev.map((e) => e.id));
-            const extra = loaded.filter((e) => !seen.has(e.id));
-            if (extra.length === 0) {
-              onEventsLoadedRef.current?.(prev);
-              return prev;
-            }
-            const next = [...prev, ...extra];
-            onEventsLoadedRef.current?.(next);
-            return next;
+          startTransition(() => {
+            setEvents((prev) => {
+              const seen = new Set(prev.map((e) => e.id));
+              const extra = loaded.filter((e) => !seen.has(e.id));
+              if (extra.length === 0) {
+                onEventsLoadedRef.current?.(prev);
+                return prev;
+              }
+              const next = [...prev, ...extra];
+              onEventsLoadedRef.current?.(next);
+              return next;
+            });
           });
         })
         .catch(() => {

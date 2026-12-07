@@ -518,10 +518,21 @@ function HomeApp({
   );
 
   /** Live catalog for rails / city chips — past one-offs stay in allEvents for search. */
-  const liveEvents = useMemo(
-    () => allEvents.filter((event) => isLiveCatalogEvent(event, now)),
-    [allEvents, now],
-  );
+  // Search hydrates past rows into allEvents; keep the same array when the live
+  // set is unchanged so the heavy rail layout does not rebuild mid-typing.
+  const liveEventsRef = useRef<Event[]>([]);
+  const liveEvents = useMemo(() => {
+    const next = allEvents.filter((event) => isLiveCatalogEvent(event, now));
+    const prev = liveEventsRef.current;
+    if (
+      prev.length === next.length &&
+      prev.every((event, i) => event === next[i])
+    ) {
+      return prev;
+    }
+    liveEventsRef.current = next;
+    return next;
+  }, [allEvents, now]);
 
   /** Zone pick scopes home highlights; null = whole North Coast. */
   const scopedEvents = useMemo(() => {

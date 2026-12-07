@@ -13,6 +13,8 @@ interface SearchBarProps {
   className?: string;
 }
 
+const SEARCH_DEBOUNCE_MS = 300;
+
 const shellClassName =
   "group relative block rounded-full bg-gradient-to-r from-orange-400/80 via-rose-400/75 to-fuchsia-400/80 p-px shadow-[0_12px_32px_-20px_rgba(244,63,94,0.45)] transition-[box-shadow,filter] duration-300 focus-within:from-orange-400 focus-within:via-rose-400 focus-within:to-fuchsia-400 focus-within:shadow-[0_16px_40px_-18px_rgba(244,63,94,0.55)] dark:from-orange-300/70 dark:via-rose-300/65 dark:to-fuchsia-300/70 dark:shadow-[0_16px_36px_-18px_rgba(0,0,0,0.85)] dark:focus-within:from-orange-300 dark:focus-within:via-rose-300 dark:focus-within:to-fuchsia-300";
 
@@ -25,19 +27,36 @@ const fieldClassName =
 export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
   function SearchBar({ value, onChange, dict, autoFocus, className }, ref) {
     const inputRef = useRef<HTMLInputElement>(null);
-    // Local draft so keystrokes stay snappy while Home filters a large catalog
-    // (parent may update searchQuery inside startTransition and lag behind).
+    // Local draft keeps typing instant. The parent (which filters a large
+    // catalog) only hears about the query after a short pause, so mobile
+    // keyboards are not fighting a re-filter on every letter.
     const [draft, setDraft] = useState(value);
-    const draftRef = useRef(draft);
-    draftRef.current = draft;
+    const lastEmitted = useRef(value);
+    const timer = useRef<number | null>(null);
+
+    const clearTimer = () => {
+      if (timer.current !== null) {
+        window.clearTimeout(timer.current);
+        timer.current = null;
+      }
+    };
+
+    const emit = (next: string) => {
+      clearTimer();
+      if (lastEmitted.current === next) return;
+      lastEmitted.current = next;
+      onChange(next);
+    };
 
     useEffect(() => {
-      if (value === draftRef.current) return;
-      // Accept clears and external replacements; ignore stale parent prefixes.
-      if (value === "" || !draftRef.current.startsWith(value)) {
-        setDraft(value);
-      }
+      // External change (clear, other search bar, reset): adopt it.
+      if (value === lastEmitted.current) return;
+      clearTimer();
+      lastEmitted.current = value;
+      setDraft(value);
     }, [value]);
+
+    useEffect(() => clearTimer, []);
 
     useEffect(() => {
       const input = inputRef.current;
@@ -68,12 +87,23 @@ export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
             onChange={(e) => {
               const next = e.target.value;
               setDraft(next);
-              onChange(next);
+              clearTimer();
+              if (next === "") {
+                emit(next);
+                return;
+              }
+              timer.current = window.setTimeout(() => emit(next), SEARCH_DEBOUNCE_MS);
             }}
             onKeyDown={(e) => {
-              if (e.key === "Enter") resetInputZoom();
+              if (e.key === "Enter") {
+                emit(draft);
+                resetInputZoom();
+              }
             }}
-            onBlur={() => resetInputZoom({ blur: false })}
+            onBlur={() => {
+              emit(draft);
+              resetInputZoom({ blur: false });
+            }}
             placeholder={dict.search.placeholder}
             autoFocus={autoFocus}
             aria-label={dict.search.placeholder}
