@@ -57,6 +57,8 @@ export const CURATED_TICKET_URLS: Record<string, string> = {
   "atleticos-pp-vs-capitanes-2026-08-28":
     "https://todotickets.do/events/10-atleticos-vs-capitanes-de-salcedo-28-de-agosto",
 
+  "ambar-lounge-reggaeton-la-residencia-2026-12-10": "https://v3.tix.do/",
+
   // Workshops & festivals (Eventbrite)
   "sosua-10k-road-race-2026": "https://www.sdctickets.do/detail/479",
   "puerto-plata-poker-experience-2026": "https://www.clsop.com/",

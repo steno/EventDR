@@ -1903,6 +1903,12 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "hard-rock-sosua",
     sourceUrl: "https://www.instagram.com/hardrockcafepuertoplata/",
   },
+  "hard-rock-destino-montaner-2026-12-19": {
+    callForPricing: true,
+    phone: "+18495057778",
+    venueSlug: "hard-rock-sosua",
+    sourceUrl: "https://www.instagram.com/hardrockcafepuertoplata/",
+  },
   "voyvoy-trivia-thursday": {
     isFree: true,
     phone: "+18095710805",

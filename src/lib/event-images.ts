@@ -94,6 +94,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "twenty-disco-pijama-christmas-2026-12-04.jpg",
   "hard-rock-mj-tribute-dance-2026-12-11":
     "hard-rock-mj-tribute-dance-2026-12-11.jpg",
+  "hard-rock-destino-montaner-2026-12-19":
+    "hard-rock-destino-montaner-2026-12-19.jpg",
   "voyvoy-trivia-thursday": "voyvoy-trivia-thursday.jpg",
   "rancho-catalina-tarde-santa-2026-12-12":
     "rancho-catalina-tarde-santa-2026-12-12-v2.jpg",
@@ -1027,8 +1029,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "los-tres-cocos-dinner": "los-tres-cocos-garden-dining.jpg",
   "liquid-blue-watersports-daily": "liquid-blue-watersports-daily.jpg",
 
-  // Filename bump — POP editorial restyle of Karaoke Monday flyer.
-  "voyvoy-monday-live-music": "voyvoy-karaoke-monday-v2.jpg",
+  // Reverted to original Karaoke Monday flyer (pre–editorial restyle).
+  "voyvoy-monday-live-music": "voyvoy-karaoke-monday.jpg",
   // Filename bump — POP editorial restyle; giant type OPEN MIC only.
   "voyvoy-sunday-open-mic": "voyvoy-sunday-open-mic-v5.jpg",
   "ambar-lounge-bandoleras-2026-11-13":
@@ -1313,6 +1315,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "terraza-isla-caballitos-mao-2026-12-04": "object-top",
   "twenty-disco-pijama-christmas-2026-12-04": "object-center",
   "hard-rock-mj-tribute-dance-2026-12-11": "object-top",
+  "hard-rock-destino-montaner-2026-12-19": "object-top",
   "voyvoy-trivia-thursday": "object-top",
   "rancho-catalina-tarde-santa-2026-12-12": "object-top",
   "calentamiento-aguinaldo-veragua-2026-12-13": "object-top",
@@ -2046,6 +2049,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "terraza-isla-caballitos-mao-2026-12-04.jpg",
   "twenty-disco-pijama-christmas-2026-12-04.jpg",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg",
+  "hard-rock-destino-montaner-2026-12-19.jpg",
   "voyvoy-trivia-thursday.jpg",
   "rancho-catalina-tarde-santa-2026-12-12.jpg",
   "rancho-catalina-tarde-santa-2026-12-12-v2.jpg",

@@ -11562,7 +11562,7 @@
   {
     "id": "ambar-lounge-reggaeton-la-residencia-2026-12-10",
     "title": "Ambar Lounge Reggaeton — DJ Mike Dizla · 10 déc",
-    "description": "Reggaeton La Residencia, jeudi 10 décembre 2026 : DJ Mike Dizla à Ambar Lounge POP, Av. Luis Ginebra n° 45 (deuxième et troisième niveau), Puerto Plata. Billets sur TIX ; RSVP (809) 781-8677 · Instagram @ambarloungepop. Brugal. Soirée du centre, Luis Ginebra — pas Bandoleras Fridays ni Mecla'o Rooftop au n° 49.",
+    "description": "Reggaeton La Residencia, jeudi 10 décembre 2026 : DJ Mike Dizla (@djmikedizla) et le Dream Team à Ambar Lounge POP, Av. Luis Ginebra n° 45 (deuxième et troisième niveau), Puerto Plata. Billets sur v3.tix.do ; RSVP (809) 781-8677 · Instagram @ambarloungepop. Brugal. Soirée du centre, Luis Ginebra — pas Bandoleras Fridays ni Mecla'o Rooftop au n° 49.",
     "date": "2026-12-10",
     "location": "Puerto Plata",
     "venue": "Ambar Lounge POP",
@@ -11583,8 +11583,12 @@
       "music",
       "dance"
     ],
+    "photoTags": [
+      "djmikedizla"
+    ],
     "lineup": [
-      "DJ Mike Dizla"
+      "DJ Mike Dizla",
+      "Dream Team"
     ]
   },
   {
@@ -13724,7 +13728,7 @@
   {
     "id": "mi-campito-rebels-gran-party-navideno-2026-12-27",
     "title": "Mi Campito — REBELS Gran Party Navideño · 27 déc",
-    "description": "Gran Party Navideño avec DJ Flow, invitation La Promo REBELS, à Mi Campito Bar & Piscina à Vista Alegre, Navas, Puerto Plata — dimanche 27 décembre 2026. Cover RD$100. Soirée de Noël inland avec piscine à l’ouest de Puerto Plata ville — pas Afterglow Twenty Disco le même jour au Playa Dorada Mall, ni un pin Malecón. Confirmez au +1 849-485-4027 · Instagram @micampitobar.",
+    "description": "Gran Party Navideño avec DJ Flow, invitation La Promo REBELS, à Mi Campito Bar & Piscina à Vista Alegre, Navas, Puerto Plata — dimanche 27 décembre 2026. Cover RD$100. Soirée de Noël inland avec piscine à l’ouest de Puerto Plata ville — pas Afterglow Twenty Disco le même jour au Playa Dorada Mall, ni un pin Malecón. Promo @promo._rebels._2627__. Confirmez au +1 849-485-4027 · Instagram @micampitobar.",
     "date": "2026-12-27",
     "location": "Puerto Plata",
     "venue": "Mi Campito Bar & Piscina",
@@ -13744,6 +13748,9 @@
     "instagram": "micampitobar",
     "sourceType": "flyer",
     "sourceUrl": "https://www.instagram.com/micampitobar/",
+    "photoTags": [
+      "promo._rebels._2627__"
+    ],
     "lineup": [
       "DJ Flow",
       "La Promo REBELS",
@@ -14744,6 +14751,35 @@
       "JMJ Producciones"
     ],
     "imageEmoji": "🕺"
+  },
+  {
+    "id": "hard-rock-destino-montaner-2026-12-19",
+    "title": "Hard Rock Sosúa — Hommage Destino Montaner · 19 déc",
+    "description": "Destino Montaner par Adrián Santander — « le sosie de Ricardo Montaner », venu d’Argentine — au Hard Rock Cafe Puerto Plata, Calle Duarte 7 / Plaza Downtown Sosúa, samedi 19 décembre 2026 à 21 h. Hommage live au chanteur de pop latine. Billets +1 849-505-7778 · Instagram @hardrockcafepuertoplata. Hommage du samedi soir au Hard Rock Sosúa — pas la fête familiale Mágica Navidad dans le même lieu l’après-midi, ni l’Hommage Dance Michael Jackson le vendredi d’avant (11 déc).",
+    "date": "2026-12-19",
+    "time": "9:00 PM",
+    "location": "Sosúa",
+    "venue": "Hard Rock Cafe Puerto Plata",
+    "venueSlug": "hard-rock-sosua",
+    "address": "Calle Duarte 7, Sosúa",
+    "lat": 19.7634107,
+    "lng": -70.5162309,
+    "category": "performances",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18495057778",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/hardrockcafepuertoplata/",
+    "instagram": "hardrockcafepuertoplata",
+    "lineup": [
+      "Destino Montaner",
+      "Adrián Santander"
+    ],
+    "imageEmoji": "🎤"
   },
   {
     "id": "twenty-disco-pijama-christmas-2026-12-04",

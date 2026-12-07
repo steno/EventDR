@@ -190,6 +190,7 @@ const EVENT_PHONE_BY_ID: Record<string, string> = {
   "voyvoy-sunday-open-mic": "+18095710805",
   "voyvoy-trivia-thursday": "+18095710805",
   "hard-rock-mj-tribute-dance-2026-12-11": "+18495057778",
+  "hard-rock-destino-montaner-2026-12-19": "+18495057778",
   "rancho-catalina-tarde-santa-2026-12-12": "+18097813737",
   "pedro-santana-sus-dias-contados-2026-11-24": "+18095866240",
   "el-patio-de-frida-friday-karaoke": "+18494595052",

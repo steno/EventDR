@@ -1472,6 +1472,8 @@ const FILE_TO_VENUE_SLUG = {
     "twenty-disco-pijama-christmas-2026-12-04",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg":
     "hard-rock-mj-tribute-dance-2026-12-11",
+  "hard-rock-destino-montaner-2026-12-19.jpg":
+    "hard-rock-destino-montaner-2026-12-19",
   "voyvoy-trivia-thursday.jpg": "voyvoy-trivia-thursday",
   "rancho-catalina-tarde-santa-2026-12-12.jpg":
     "rancho-catalina-tarde-santa-2026-12-12",
