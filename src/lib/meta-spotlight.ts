@@ -626,12 +626,15 @@ function displayUrl(url: string): string {
 export function spotlightCaptionIntro(
   locale: Locale,
   dateISO = localDateISO(),
+  options: { tomorrow?: boolean } = {},
 ): string {
   const templates = INTRO_TEMPLATES[locale];
   const [year, month, day] = dateISO.split("-").map(Number);
-  const template =
-    templates[((year || 0) + (month || 0) * 17 + (day || 0) * 3) % templates.length] ??
-    templates[0];
+  let index =
+    ((year || 0) + (month || 0) * 17 + (day || 0) * 3) % templates.length;
+  // Index 0 is the "today" hook. Tomorrow's specials must not say today.
+  if (options.tomorrow && index === 0) index = 1;
+  const template = templates[index] ?? templates[0];
   const weekdayIndex = weekdayFromISO(dateISO);
   const weekday =
     WEEKDAY_NAMES[locale][Number.isFinite(weekdayIndex) ? weekdayIndex : 0] ?? "";
@@ -643,8 +646,9 @@ export function buildTodaySpotlightCaption(
   locale: Locale,
   todayUrl: string,
   dateISO = localDateISO(),
+  options: { tomorrow?: boolean } = {},
 ): string {
-  const lines = [spotlightCaptionIntro(locale, dateISO), ""];
+  const lines = [spotlightCaptionIntro(locale, dateISO, options), ""];
   for (const event of events) {
     const label = event.galleryLabel?.trim();
     const bits = label
@@ -999,7 +1003,9 @@ export async function buildTodayMetaPost(
   return {
     ok: true,
     post: {
-      caption: buildTodaySpotlightCaption(events, locale, listingUrl, dayISO),
+      caption: buildTodaySpotlightCaption(events, locale, listingUrl, dayISO, {
+        tomorrow: options.when === "tomorrow",
+      }),
       eventCaptions: events.map((event) =>
         buildSingleEventSpotlightCaption(event, locale, dayISO),
       ),

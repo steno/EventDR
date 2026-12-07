@@ -741,6 +741,16 @@ describe("buildTodaySpotlightCaption", () => {
     assert.match(caption, /#POPEvents/);
   });
 
+  it("never opens tomorrow's specials with 'Today'", () => {
+    // 2026-12-08 lands on the "today" hook (index 0) without the tomorrow flag.
+    assert.match(spotlightCaptionIntro("en", "2026-12-08"), /^Today on/);
+    const tomorrowIntro = spotlightCaptionIntro("en", "2026-12-08", {
+      tomorrow: true,
+    });
+    assert.doesNotMatch(tomorrowIntro, /Today/);
+    assert.match(tomorrowIntro, /Tuesday/);
+  });
+
   it("rotates the intro so consecutive days are not the same hook", () => {
     assert.notEqual(
       spotlightCaptionIntro("en", "2026-08-25"),
