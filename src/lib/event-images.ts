@@ -15,6 +15,19 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "francesca-samuele-natura-cabana-2026-12-12.jpg",
   "disco-club-hot-night-gogo-2026-12-10":
     "disco-club-hot-night-gogo-2026-12-10.jpg",
+  "aura-cavalier-son-2026-12-10": "aura-cavalier-son-2026-12-10.jpg",
+  "cabarete-boxing-sparring-fury-joshua-2026-12-11":
+    "cabarete-boxing-sparring-fury-joshua-2026-12-11.jpg",
+  "cedaky-mago-gody-navidad-2026-12-12":
+    "cedaky-mago-gody-navidad-2026-12-12.jpg",
+  "serie-121-dj-demente-2026-12-12": "serie-121-dj-demente-2026-12-12.jpg",
+  "toscana-rey-kruz-2026-12-13": "toscana-rey-kruz-2026-12-13.jpg",
+  "exploring-nights-el-grupaso-2026-12-16":
+    "exploring-nights-el-grupaso-2026-12-16.jpg",
+  "exploring-nights-edward-louder-2026-12-18":
+    "exploring-nights-edward-louder-2026-12-18.jpg",
+  "037-bar-narciso-2026-12-18": "037-bar-narciso-2026-12-18.jpg",
+  "nueve-game-night-wednesdays": "nueve-game-night-wednesdays.jpg",
   "la-quinta-rosa-gingerbread-house-2026-12-17":
     "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
   "don-limon-3-anos-aniversario-2026-12-19":
@@ -257,7 +270,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "isabela-food-fest-ronny-manuel-2026-12-20":
     "isabela-food-fest-ronny-manuel-2026-12-20.jpg",
   "voyvoy-dominican-night-flow-dance-weekly":
-    "voyvoy-dominican-night-flow-dance-weekly-v2.jpg",
+    "voyvoy-dominican-night-flow-dance-weekly.jpg",
   "parada-el-choco-big-d-aperitivo-2026-10-27":
     "parada-el-choco-big-d-aperitivo-2026-10-27.jpg",
   "hard-rock-deeway-live-mix-2026-10-23":
@@ -294,8 +307,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "todos-somos-luperon-montecristi-2026-11-14":
     "todos-somos-luperon-montecristi-2026-11-14.jpg",
   "petit-francois-sunday-brunch": "petit-francois-sunday-brunch.jpg",
-  // Filename bump — POP editorial restyle of Martes de Karaoke flyer.
-  "cremo-karaoke-tuesday": "cremo-karaoke-tuesday-v2.jpg",
+  // Filename bump — POP-supplied Martes Karaoke flyer refresh (mic + blue margarita).
+  "cremo-karaoke-tuesday": "cremo-karaoke-tuesday-v3.jpg",
   "docean-bar-halloween-poeta-callejero-2026-10-31":
     "docean-bar-halloween-poeta-callejero-2026-10-31.jpg",
   "isabela-food-fest-2026-12-18": "isabela-food-fest-2026-12-18.jpg",
@@ -1020,7 +1033,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "natura-cabana-yoga-daily": "natura-cabana-yoga-daily-v2.jpg",
   // Filename bump — POP editorial restyle of Latin Thursdays White & Tropical flyer.
   "ojo-latin-night-thursday": "ojo-latin-thursdays-ninafrika-v3.jpg",
-  "ojo-pal-mambo-tuesday": "ojo-pal-mambo-tuesday-v3.jpg",
+  "ojo-pal-mambo-tuesday": "ojo-pal-mambo-tuesday-v2.jpg",
   "twenty-disco-kreizy-k-2026-12-05":
     "twenty-disco-kreizy-k-2026-12-05.jpg",
   "ojo-weekend-dj-parties": "ojo-weekend-dj-parties.jpg",
@@ -1993,6 +2006,15 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "drifter-dj-kinue-2026-12-12.jpg",
   "francesca-samuele-natura-cabana-2026-12-12.jpg",
   "disco-club-hot-night-gogo-2026-12-10.jpg",
+  "aura-cavalier-son-2026-12-10.jpg",
+  "cabarete-boxing-sparring-fury-joshua-2026-12-11.jpg",
+  "cedaky-mago-gody-navidad-2026-12-12.jpg",
+  "serie-121-dj-demente-2026-12-12.jpg",
+  "toscana-rey-kruz-2026-12-13.jpg",
+  "exploring-nights-el-grupaso-2026-12-16.jpg",
+  "exploring-nights-edward-louder-2026-12-18.jpg",
+  "037-bar-narciso-2026-12-18.jpg",
+  "nueve-game-night-wednesdays.jpg",
   "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
   "don-limon-3-anos-aniversario-2026-12-19.jpg",
   "don-limon-3-anos-aniversario-2026-12-19-v2.jpg",
@@ -2314,6 +2336,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "petit-francois-sunday-brunch.jpg",
   "cremo-karaoke-tuesday.jpg",
   "cremo-karaoke-tuesday-v2.jpg",
+  "cremo-karaoke-tuesday-v3.jpg",
   "docean-bar-halloween-poeta-callejero-2026-10-31.jpg",
   "isabela-food-fest-2026-12-18.jpg",
   "isabela-food-fest-bulin-47-2026-12-20.jpg",

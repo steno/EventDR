@@ -1450,11 +1450,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "nueve-puerto-plata": {
-    body: "Restaurant-bar on Luis Ginebra #45 for Thursday Despecho karaoke, Friday musical bingo, and Saturday Bailables — same downtown strip as Ámbar / Pregame, not a Pedro Clisante Sosúa crawl; confirm doors on @nueve_rd.",
+    body: "Restaurant-bar on Luis Ginebra #45 for Wednesday Game Night from 6 PM, Thursday Despecho karaoke, Friday musical bingo, and Saturday Bailables — same downtown strip as Ámbar / Pregame, not a Pedro Clisante Sosúa crawl; confirm doors on @nueve_rd.",
     localized: {
-      en: "Restaurant-bar on Luis Ginebra #45 for Thursday Despecho karaoke, Friday musical bingo, and Saturday Bailables — same downtown strip as Ámbar / Pregame, not a Pedro Clisante Sosúa crawl; confirm doors on @nueve_rd.",
-      es: "Restaurante-bar en Luis Ginebra #45 para karaoke de Despecho los jueves, bingo musical los viernes y Bailables los sábados — misma franja del centro que Ámbar / Pregame, no un crawl de Pedro Clisante en Sosúa; confirma puertas en @nueve_rd.",
-      fr: "Restaurant-bar au 45 Luis Ginebra pour karaoké Despecho le jeudi, bingo musical le vendredi et Bailables le samedi — même bande downtown qu’Ámbar / Pregame, pas un crawl Pedro Clisante à Sosúa ; confirmez les portes sur @nueve_rd.",
+      en: "Restaurant-bar on Luis Ginebra #45 for Wednesday Game Night from 6 PM, Thursday Despecho karaoke, Friday musical bingo, and Saturday Bailables — same downtown strip as Ámbar / Pregame, not a Pedro Clisante Sosúa crawl; confirm doors on @nueve_rd.",
+      es: "Restaurante-bar en Luis Ginebra #45 para Game Night los miércoles desde las 6 PM, karaoke de Despecho los jueves, bingo musical los viernes y Bailables los sábados — misma franja del centro que Ámbar / Pregame, no un crawl de Pedro Clisante en Sosúa; confirma puertas en @nueve_rd.",
+      fr: "Restaurant-bar au 45 Luis Ginebra pour Game Night mercredi dès 18 h, karaoké Despecho le jeudi, bingo musical le vendredi et Bailables le samedi — même bande downtown qu’Ámbar / Pregame, pas un crawl Pedro Clisante à Sosúa ; confirmez les portes sur @nueve_rd.",
     },
   },
   "grand-prix-puerto-plata": {

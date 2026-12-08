@@ -15420,5 +15420,234 @@
       "ZEOX",
       "Popovichu"
     ]
+  },
+  {
+    "id": "aura-cavalier-son-2026-12-10",
+    "title": "Aura — The Cavalier Son · 10 dic",
+    "description": "Música en vivo con The Cavalier Son (Nick Levesque) en Aura Beach Club, Calle Principal, Cabarete — jueves 10 de diciembre 2026 a las 8:00 PM. Set acústico invitado frente a la bahía — no es el jueves semanal de Natalija Tumpej en Aura/Ultra Infinity, ni la residencia de miércoles de Nick en Ultra Infinity que empieza el 16 dic. Confirma mesa WhatsApp +1 829-787-0140 · Instagram @auracabarete.",
+    "date": "2026-12-10",
+    "time": "8:00 PM",
+    "location": "Cabarete",
+    "venue": "Aura Beach Club Cabarete",
+    "venueSlug": "aura-beach-club-cabarete",
+    "lat": 19.7500769,
+    "lng": -70.4070417,
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18297870140",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/auracabarete/",
+    "instagram": "auracabarete",
+    "lineup": [
+      "The Cavalier Son",
+      "Nick Levesque"
+    ],
+    "imageEmoji": "🎸"
+  },
+  {
+    "id": "cabarete-boxing-sparring-fury-joshua-2026-12-11",
+    "title": "CBC Open Sparring + Fury vs Joshua · 11 dic",
+    "description": "Open sparring desde las 6:00 PM en Cabarete Boxing Club y luego Tyson Fury vs Anthony Joshua en vivo en la pantalla grande — viernes 11 de diciembre 2026. Peleadores locales e internacionales, amateurs, pros y principiantes en el ring; ambiente de fight night con especiales de comida y bebida de Khong Kwan Thai (@khongkwan__cabarete). Instagram @cabareteboxingclub. Noche confirmada de Cardiff + sparring — no solo las movie nights anteriores del club.",
+    "date": "2026-12-11",
+    "time": "From 6:00 PM",
+    "location": "Cabarete",
+    "venue": "Cabarete Boxing Club",
+    "venueSlug": "cabarete-boxing-club",
+    "lat": 19.7494875,
+    "lng": -70.413956,
+    "category": "sports",
+    "categories": [
+      "parties",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/cabareteboxingclub/",
+    "instagram": "cabareteboxingclub",
+    "lineup": [
+      "Open sparring",
+      "Tyson Fury vs Anthony Joshua",
+      "Khong Kwan"
+    ],
+    "imageEmoji": "🥊"
+  },
+  {
+    "id": "cedaky-mago-gody-navidad-2026-12-12",
+    "title": "Cedaky Mall — Mago Gody Navidad · 12 dic",
+    "description": "Show de magia navideña con Mago Gody en Cedāky Mall primer nivel, Av. Manolo Tavárez Justo, Puerto Plata — sábado 12 de diciembre 2026 a las 6:00 PM. Espectáculo navideño familiar gratis con música, baile, personajes y sorpresas para grandes y pequeños. Instagram @cedakymall. Show de Navidad gratis en el mall — no es el Show Navideño del 14 nov en Cedaky, ni el Geek Fest cosplay del domingo siguiente.",
+    "date": "2026-12-12",
+    "time": "6:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Cedāky Mall",
+    "venueSlug": "cedaky-mall",
+    "address": "Av. Manolo Tavárez Justo, Puerto Plata",
+    "lat": 19.782269,
+    "lng": -70.673706,
+    "category": "christmas",
+    "categories": [
+      "family",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "family",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/cedakymall/",
+    "instagram": "cedakymall",
+    "lineup": [
+      "Mago Gody",
+      "Espectáculo navideño"
+    ],
+    "imageEmoji": "🎩"
+  },
+  {
+    "id": "serie-121-dj-demente-2026-12-12",
+    "title": "Serie 121 — DJ Demente Live · 12 dic",
+    "description": "DJ Demente en vivo en Serie 121 Liquor Store, Villa Isabela — sábado 12 de diciembre 2026. Especiales del flyer: cervezas pequeñas RD$100 y grande RD$150. Sábado de liquor store al oeste de la ciudad — no es el Exóticos DJ Demente del 5 dic en Serie 121, ni el show gratis de Mago Gody en Cedaky el mismo sábado en Puerto Plata. Confirma puertas por Instagram @serie121liquorstore.",
+    "date": "2026-12-12",
+    "location": "Villa Isabela",
+    "venue": "Serie 121 Liquor Store",
+    "venueSlug": "serie-121-villa-isabela",
+    "lat": 19.818,
+    "lng": -71.056,
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/serie121liquorstore/",
+    "instagram": "serie121liquorstore",
+    "lineup": [
+      "DJ Demente"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "toscana-rey-kruz-2026-12-13",
+    "title": "Toscana — Rey Kruz En Vivo · 13 dic",
+    "description": "Rey Kruz en vivo (música típica) en Toscana Nightclub, Av. Luis Ginebra, Plaza Siblings segundo nivel junto al Palacio de Justicia, Puerto Plata — domingo 13 de diciembre 2026 desde las 8:00 PM. Cócteles, cerveza y típico en el nuevo bar de mixología. Instagram @toscana_nightclub · @reykruz. Domingo típico en Luis Ginebra — no es el fin de semana de gran apertura de Toscana a principios de diciembre, ni el día cosplay de Geek Fest el mismo domingo en ED Salón.",
+    "date": "2026-12-13",
+    "time": "From 8:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Toscana Nightclub",
+    "venueSlug": "toscana-nightclub",
+    "address": "Av. Luis Ginebra, Plaza Siblings (segundo nivel), Puerto Plata",
+    "lat": 19.784313,
+    "lng": -70.673503,
+    "category": "music",
+    "categories": [
+      "parties",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/toscana_nightclub/",
+    "instagram": "toscana_nightclub",
+    "lineup": [
+      "Rey Kruz"
+    ],
+    "photoTags": [
+      "reykruz"
+    ],
+    "imageEmoji": "🪗"
+  },
+  {
+    "id": "exploring-nights-el-grupaso-2026-12-16",
+    "title": "Exploring Nights — El Grupaso · 16 dic",
+    "description": "Exploring Nights concierto al aire libre gratis con El Grupaso en Anfiteatro La Puntilla / Parque Juan Lockward, Puerto Plata — miércoles 16 de diciembre 2026 a las 7:00 PM. Entrada gratis frente al Atlántico — música, ritmo y sabor dominicano con Exploring Puerto Plata. Instagram @exploringpuertoplata. Noche gratis a mitad de semana en La Puntilla — no es Exploring Nights con DJ Edward Louder el 18 dic, ni festivales de pago en el anfiteatro.",
+    "date": "2026-12-16",
+    "time": "7:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Anfiteatro La Puntilla",
+    "venueSlug": "anfiteatro-la-puntilla",
+    "lat": 19.803611,
+    "lng": -70.694722,
+    "category": "music",
+    "categories": [
+      "festivals",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/exploringpuertoplata/",
+    "instagram": "exploringpuertoplata",
+    "lineup": [
+      "El Grupaso",
+      "Exploring Nights"
+    ],
+    "imageEmoji": "🌊"
+  },
+  {
+    "id": "exploring-nights-edward-louder-2026-12-18",
+    "title": "Exploring Nights — DJ Edward Louder · 18 dic",
+    "description": "Exploring Nights set gratis con DJ Edward Louder en Anfiteatro La Puntilla / Parque Juan Lockward, Puerto Plata — viernes 18 de diciembre 2026 a las 7:00 PM. Entrada gratis bajo las estrellas frente al Atlántico. Instagram @exploringpuertoplata. Viernes DJ gratis en La Puntilla — no es El Grupaso en Exploring Nights el 16 dic, ni Narciso gratis en 037 Bar el mismo viernes en el Malecón.",
+    "date": "2026-12-18",
+    "time": "7:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Anfiteatro La Puntilla",
+    "venueSlug": "anfiteatro-la-puntilla",
+    "lat": 19.803611,
+    "lng": -70.694722,
+    "category": "music",
+    "categories": [
+      "parties",
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/exploringpuertoplata/",
+    "instagram": "exploringpuertoplata",
+    "lineup": [
+      "DJ Edward Louder",
+      "Exploring Nights"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "037-bar-narciso-2026-12-18",
+    "title": "037 Bar — Narciso En Vivo · 18 dic",
+    "description": "Narciso en vivo a petición del público en 037 Bar Restaurante, Av. Gregorio Luperón #34, Malecón, Puerto Plata — viernes 18 de diciembre 2026 desde las 9:00 PM. Entrada totalmente gratis — canta, baila y disfruta la noche en vivo del bar de mariscos del Malecón. Instagram @037barrestaurant · WhatsApp +1 849-785-1822. Viernes gratis en el Malecón — no es Exploring Nights con DJ Edward Louder esa misma noche en La Puntilla, ni el bill anterior de Narciso en Luna Lounge.",
+    "date": "2026-12-18",
+    "time": "From 9:00 PM",
+    "location": "Puerto Plata",
+    "venue": "037 Bar Restaurante",
+    "venueSlug": "037-bar-restaurant",
+    "address": "Av. Gregorio Luperón #34, Malecón, Puerto Plata",
+    "lat": 19.7992,
+    "lng": -70.6904,
+    "category": "music",
+    "categories": [
+      "parties",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18497851822",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/037barrestaurant/",
+    "instagram": "037barrestaurant",
+    "lineup": [
+      "Narciso"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

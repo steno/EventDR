@@ -15417,5 +15417,234 @@
       "ZEOX",
       "Popovichu"
     ]
+  },
+  {
+    "id": "aura-cavalier-son-2026-12-10",
+    "title": "Aura — The Cavalier Son · 10 déc",
+    "description": "Live avec The Cavalier Son (Nick Levesque) à Aura Beach Club, Calle Principal, Cabarete — jeudi 10 décembre 2026 à 20 h. Set acoustique invité face à la baie — pas le jeudi hebdo Natalija Tumpej Aura/Ultra Infinity, ni la résidence mercredi de Nick à Ultra Infinity à partir du 16 déc. Confirmez table WhatsApp +1 829-787-0140 · Instagram @auracabarete.",
+    "date": "2026-12-10",
+    "time": "8:00 PM",
+    "location": "Cabarete",
+    "venue": "Aura Beach Club Cabarete",
+    "venueSlug": "aura-beach-club-cabarete",
+    "lat": 19.7500769,
+    "lng": -70.4070417,
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18297870140",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/auracabarete/",
+    "instagram": "auracabarete",
+    "lineup": [
+      "The Cavalier Son",
+      "Nick Levesque"
+    ],
+    "imageEmoji": "🎸"
+  },
+  {
+    "id": "cabarete-boxing-sparring-fury-joshua-2026-12-11",
+    "title": "CBC Open Sparring + Fury vs Joshua · 11 déc",
+    "description": "Open sparring dès 18 h au Cabarete Boxing Club puis Tyson Fury vs Anthony Joshua en direct sur grand écran — vendredi 11 décembre 2026. Combattants locaux et internationaux, amateurs, pros et débutants ; ambiance fight night avec specials food & drink de Khong Kwan Thai (@khongkwan__cabarete). Instagram @cabareteboxingclub. Soirée Cardiff confirmée + sparring — pas seulement les movie nights précédents du club.",
+    "date": "2026-12-11",
+    "time": "From 6:00 PM",
+    "location": "Cabarete",
+    "venue": "Cabarete Boxing Club",
+    "venueSlug": "cabarete-boxing-club",
+    "lat": 19.7494875,
+    "lng": -70.413956,
+    "category": "sports",
+    "categories": [
+      "parties",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/cabareteboxingclub/",
+    "instagram": "cabareteboxingclub",
+    "lineup": [
+      "Open sparring",
+      "Tyson Fury vs Anthony Joshua",
+      "Khong Kwan"
+    ],
+    "imageEmoji": "🥊"
+  },
+  {
+    "id": "cedaky-mago-gody-navidad-2026-12-12",
+    "title": "Cedaky Mall — Mago Gody Noël · 12 déc",
+    "description": "Spectacle de magie de Noël avec Mago Gody au Cedāky Mall premier niveau, Av. Manolo Tavárez Justo, Puerto Plata — samedi 12 décembre 2026 à 18 h. Spectacle familial gratuit avec musique, danse, personnages et surprises. Instagram @cedakymall. Show de Noël gratuit au mall — pas le Show Navideño du 14 nov. à Cedaky, ni le Geek Fest cosplay du dimanche suivant.",
+    "date": "2026-12-12",
+    "time": "6:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Cedāky Mall",
+    "venueSlug": "cedaky-mall",
+    "address": "Av. Manolo Tavárez Justo, Puerto Plata",
+    "lat": 19.782269,
+    "lng": -70.673706,
+    "category": "christmas",
+    "categories": [
+      "family",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "family",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/cedakymall/",
+    "instagram": "cedakymall",
+    "lineup": [
+      "Mago Gody",
+      "Espectáculo navideño"
+    ],
+    "imageEmoji": "🎩"
+  },
+  {
+    "id": "serie-121-dj-demente-2026-12-12",
+    "title": "Serie 121 — DJ Demente Live · 12 déc",
+    "description": "DJ Demente en live au Serie 121 Liquor Store, Villa Isabela — samedi 12 décembre 2026. Specials flyer : cervezas pequeñas RD$100 & grande RD$150. Samedi liquor store à l’ouest de la ville — pas l’Exóticos DJ Demente du 5 déc. chez Serie 121, ni le show gratuit Mago Gody à Cedaky le même samedi à Puerto Plata. Confirmez les portes via Instagram @serie121liquorstore.",
+    "date": "2026-12-12",
+    "location": "Villa Isabela",
+    "venue": "Serie 121 Liquor Store",
+    "venueSlug": "serie-121-villa-isabela",
+    "lat": 19.818,
+    "lng": -71.056,
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/serie121liquorstore/",
+    "instagram": "serie121liquorstore",
+    "lineup": [
+      "DJ Demente"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "toscana-rey-kruz-2026-12-13",
+    "title": "Toscana — Rey Kruz En Vivo · 13 déc",
+    "description": "Rey Kruz en live (música típica) au Toscana Nightclub, Av. Luis Ginebra, Plaza Siblings segundo nivel junto al Palacio de Justicia, Puerto Plata — dimanche 13 décembre 2026 dès 20 h. Cocktails, bière et típico au nouveau bar mixology. Instagram @toscana_nightclub · @reykruz. Dimanche típico sur Luis Ginebra — pas le week-end d’ouverture Toscana plus tôt en décembre, ni le jour cosplay Geek Fest le même dimanche à ED Salón.",
+    "date": "2026-12-13",
+    "time": "From 8:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Toscana Nightclub",
+    "venueSlug": "toscana-nightclub",
+    "address": "Av. Luis Ginebra, Plaza Siblings (segundo nivel), Puerto Plata",
+    "lat": 19.784313,
+    "lng": -70.673503,
+    "category": "music",
+    "categories": [
+      "parties",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/toscana_nightclub/",
+    "instagram": "toscana_nightclub",
+    "lineup": [
+      "Rey Kruz"
+    ],
+    "photoTags": [
+      "reykruz"
+    ],
+    "imageEmoji": "🪗"
+  },
+  {
+    "id": "exploring-nights-el-grupaso-2026-12-16",
+    "title": "Exploring Nights — El Grupaso · 16 déc",
+    "description": "Exploring Nights concert outdoor gratuit avec El Grupaso à Anfiteatro La Puntilla / Parque Juan Lockward, Puerto Plata — mercredi 16 décembre 2026 à 19 h. Entrée libre face à l’Atlantique — musique, rythme et sabor dominicain avec Exploring Puerto Plata. Instagram @exploringpuertoplata. Soirée gratuite midweek à La Puntilla — pas Exploring Nights avec DJ Edward Louder le 18 déc., ni les festivals payants de l’amphithéâtre.",
+    "date": "2026-12-16",
+    "time": "7:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Anfiteatro La Puntilla",
+    "venueSlug": "anfiteatro-la-puntilla",
+    "lat": 19.803611,
+    "lng": -70.694722,
+    "category": "music",
+    "categories": [
+      "festivals",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/exploringpuertoplata/",
+    "instagram": "exploringpuertoplata",
+    "lineup": [
+      "El Grupaso",
+      "Exploring Nights"
+    ],
+    "imageEmoji": "🌊"
+  },
+  {
+    "id": "exploring-nights-edward-louder-2026-12-18",
+    "title": "Exploring Nights — DJ Edward Louder · 18 déc",
+    "description": "Exploring Nights set gratuit avec DJ Edward Louder à Anfiteatro La Puntilla / Parque Juan Lockward, Puerto Plata — vendredi 18 décembre 2026 à 19 h. Entrée libre sous les étoiles face à l’Atlantique. Instagram @exploringpuertoplata. Vendredi DJ gratuit à La Puntilla — pas El Grupaso Exploring Nights le 16 déc., ni Narciso gratuit au 037 Bar le même vendredi sur le Malecón.",
+    "date": "2026-12-18",
+    "time": "7:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Anfiteatro La Puntilla",
+    "venueSlug": "anfiteatro-la-puntilla",
+    "lat": 19.803611,
+    "lng": -70.694722,
+    "category": "music",
+    "categories": [
+      "parties",
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/exploringpuertoplata/",
+    "instagram": "exploringpuertoplata",
+    "lineup": [
+      "DJ Edward Louder",
+      "Exploring Nights"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "037-bar-narciso-2026-12-18",
+    "title": "037 Bar — Narciso En Vivo · 18 déc",
+    "description": "Narciso en live à la demande du public au 037 Bar Restaurante, Av. Gregorio Luperón #34, Malecón, Puerto Plata — vendredi 18 décembre 2026 dès 21 h. Entrée totalement gratuite — chantez, dansez et profitez de la soirée live du bar fruits de mer du Malecón. Instagram @037barrestaurant · WhatsApp +1 849-785-1822. Vendredi gratuit sur le Malecón — pas Exploring Nights avec DJ Edward Louder la même soirée à La Puntilla, ni le bill Narciso plus tôt au Luna Lounge.",
+    "date": "2026-12-18",
+    "time": "From 9:00 PM",
+    "location": "Puerto Plata",
+    "venue": "037 Bar Restaurante",
+    "venueSlug": "037-bar-restaurant",
+    "address": "Av. Gregorio Luperón #34, Malecón, Puerto Plata",
+    "lat": 19.7992,
+    "lng": -70.6904,
+    "category": "music",
+    "categories": [
+      "parties",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18497851822",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/037barrestaurant/",
+    "instagram": "037barrestaurant",
+    "lineup": [
+      "Narciso"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

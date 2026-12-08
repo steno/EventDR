@@ -96,6 +96,15 @@ Curated images under `public/events/` and `public/venues/`.
 | `drifter-dj-kinue-2026-12-12.jpg` | POP-supplied — Drifter DJ Kinue flyer ([@driftercabarete](https://www.instagram.com/driftercabarete/) / [@djkinue](https://www.instagram.com/djkinue/)) | Sat 12 Dec 2026 from 8 PM (editor-provided; typography-heavy) |
 | `francesca-samuele-natura-cabana-2026-12-12.jpg` | POP-supplied — Natura Restaurant Saturday live Francesca & Samuele flyer ([@naturacabana](https://www.instagram.com/naturacabana/)) | Sat 12 Dec 2026 7–9:30 PM (editor-provided; typography-heavy) |
 | `disco-club-hot-night-gogo-2026-12-10.jpg` | POP-supplied — Latin Disco Club Hot Night GOGO Dancers flyer ([@latindiscoclubpp](https://www.instagram.com/latindiscoclubpp/)) | Thu 10 Dec 2026 (editor-provided; typography-heavy; 18+) |
+| `aura-cavalier-son-2026-12-10.jpg` | POP-supplied — Aura Beach Club The Cavalier Son flyer ([@auracabarete](https://www.instagram.com/auracabarete/)) | Thu 10 Dec 2026 8 PM (editor-provided; typography-heavy) |
+| `cabarete-boxing-sparring-fury-joshua-2026-12-11.jpg` | POP-supplied — Cabarete Boxing Club Open Sparring + Fury vs Joshua flyer ([@cabareteboxingclub](https://www.instagram.com/cabareteboxingclub/)) | Fri 11 Dec 2026 from 6 PM (editor-provided; typography-heavy) |
+| `cedaky-mago-gody-navidad-2026-12-12.jpg` | POP-supplied — Cedāky Mall Mago Gody Navidad flyer ([@cedakymall](https://www.instagram.com/cedakymall/)) | Sat 12 Dec 2026 6 PM free (editor-provided; typography-heavy; family) |
+| `serie-121-dj-demente-2026-12-12.jpg` | POP-supplied — Serie 121 DJ Demente Live flyer ([@serie121liquorstore](https://www.instagram.com/serie121liquorstore/)) | Sat 12 Dec 2026 Villa Isabela (editor-provided; typography-heavy) |
+| `toscana-rey-kruz-2026-12-13.jpg` | POP-supplied — Toscana Nightclub Rey Kruz flyer ([@toscana_nightclub](https://www.instagram.com/toscana_nightclub/)) | Sun 13 Dec 2026 from 8 PM (editor-provided; typography-heavy) |
+| `exploring-nights-el-grupaso-2026-12-16.jpg` | POP-supplied — Exploring Nights El Grupaso flyer ([@exploringpuertoplata](https://www.instagram.com/exploringpuertoplata/)) | Wed 16 Dec 2026 7 PM free La Puntilla (editor-provided; typography-heavy) |
+| `exploring-nights-edward-louder-2026-12-18.jpg` | POP-supplied — Exploring Nights DJ Edward Louder flyer ([@exploringpuertoplata](https://www.instagram.com/exploringpuertoplata/)) | Fri 18 Dec 2026 7 PM free La Puntilla (editor-provided; typography-heavy) |
+| `037-bar-narciso-2026-12-18.jpg` | POP-supplied — 037 Bar Narciso En Vivo flyer ([@037barrestaurant](https://www.instagram.com/037barrestaurant/)) | Fri 18 Dec 2026 from 9 PM free (editor-provided; typography-heavy) |
+| `nueve-game-night-wednesdays.jpg` | POP-supplied — Nueve Restaurante Game Night Wednesdays flyer ([@nueve_rd](https://www.instagram.com/nueve_rd/)) | Weekly Wed from 6 PM (editor-provided; typography-heavy) |
 | `voramar-bbq-night-jac-2026-11-06.jpg` | POP-supplied — Hotel Voramar BBQ Night / JAC flyer | Fri 6 Nov 2026 from 7 PM (editor-provided; typography-heavy) |
 | `aleva-color-vibe-la-lola-2026-12-20.jpg` | POP-supplied — ALEVA Color Vibe Experience flyer ([@alevaexperiences](https://www.instagram.com/alevaexperiences/)) | Sun 20 Dec 2026 from 5:30 AM at La Lola (editor-provided; typography-heavy) |
 | `masters-surf-reunion-opening-natura-2026-11-06.jpg` | POP-supplied — MSR 10 opening / athlete accreditation flyer ([@masterssurfreunionrd](https://www.instagram.com/masterssurfreunionrd/)) | Fri 6 Nov 2026 from 5 PM at Natura Cabana (editor-provided; typography-heavy) |
@@ -192,8 +201,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `ojo-latin-thursdays-ninafrika-v2.jpg` | _(superseded)_ Ninafrika *Latin Thursdays White & Tropical* flyer — replaced by editorial `-v3` | Kept on disk only |
 | `ojo-latin-thursdays-ninafrika-v3.jpg` | POP editorial restyle — Ninafrika *Latin Thursdays White & Tropical* amber poster, from the [@ninafrikadance](https://www.instagram.com/ninafrikadance/) flyer | Weekly Thursday 9 PM; LAX Ojo; filename bump; typography-heavy |
 | `ojo-pal-mambo-tuesday.jpg` | POP-supplied — Ninafrika Pal Mambo Tuesdays flyer (Ojo Club / LAX Cabarete) | Prior weekly Tuesday hero (superseded by `-v2`) |
-| `ojo-pal-mambo-tuesday-v2.jpg` | _(superseded)_ Ninafrika *Pal Mambo Black Tuesday* flyer — replaced by editorial `-v3` | Kept on disk only |
-| `ojo-pal-mambo-tuesday-v3.jpg` | POP editorial restyle — Ninafrika *Pal Mambo Black Tuesday* gold poster, from the [@ninafrikadance](https://www.instagram.com/ninafrikadance/) flyer | Weekly Tuesday 9 PM; LAX Ojo; filename bump; typography-heavy |
+| `ojo-pal-mambo-tuesday-v2.jpg` | POP-supplied — Ninafrika *Pal Mambo Black Tuesday* flyer ([@ninafrikadance](https://www.instagram.com/ninafrikadance/)) | Weekly Tuesday 9 PM; LAX Ojo; restored live hero (typography-heavy) |
+| `ojo-pal-mambo-tuesday-v3.jpg` | _(superseded)_ POP editorial restyle — Ninafrika *Pal Mambo Black Tuesday* gold poster | Kept on disk only |
 | `lax-reggae-friday-crowd.png` | POP on-site photo — DJ overlooking packed LAX Cabarete dance floor | Friday Reggae Night crowd energy (filename bump) |
 | `ojo-weekend-dj-parties.jpg` | [Unsplash](https://unsplash.com/photos/cxOitA8mP78) (`photo-1682289385881`) — Unsplash License | DJ booth / club party action (was shared LAX reggae deck) |
 | `voyvoy-monday-night-terrace.jpg` | [Google Maps — Voy Voy Bar Restaurant](https://www.google.com/maps/place/Voy+Voy+Bar+Restaurant/@19.7502161,-70.4066784,17z) visitor photo | Night terrace cocktails and string lights on Cabarete Bay — archived Monday live place shot |
@@ -204,8 +213,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `voyvoy-soft-reopening-saturday-2026-10-10.jpg` | POP-supplied — VOYVOY Soft Reopening Saturday Session flyer (Fabrizio Paolucci / Andrew Encarnación / Zeoxx) | Soft reopen Saturday 10 Oct 2026 hero (typography-heavy) |
 | `voyvoy-soft-reopening-sunday-2026-10-11.jpg` | POP-supplied — VOYVOY Soft Reopening Sunday Session flyer (Luis De La Cruz) | Soft reopen Sunday 11 Oct 2026 hero (typography-heavy) |
 | `voyvoy-dominican-night-flow-dance-2026-10-27.jpg` | POP-supplied — Dominican Night at Voy Voy / Flow Dance flyer | Tue 27 Oct 2026 dated night (typography-heavy) |
-| `voyvoy-dominican-night-flow-dance-weekly.jpg` | _(superseded)_ POP-supplied — Dominican Night at VoyVoy / Flow Dance weekly flyer | Kept on disk only |
-| `voyvoy-dominican-night-flow-dance-weekly-v2.jpg` | POP editorial restyle of the Dominican Night at VoyVoy / Flow Dance weekly flyer | Every Tuesday from 8:00 PM; filename bump; typography-heavy |
+| `voyvoy-dominican-night-flow-dance-weekly.jpg` | POP-supplied — Dominican Night at VoyVoy / Flow Dance weekly flyer | Every Tuesday from 8:00 PM; restored live hero (typography-heavy) |
+| `voyvoy-dominican-night-flow-dance-weekly-v2.jpg` | _(superseded)_ POP editorial restyle of the Dominican Night at VoyVoy / Flow Dance weekly flyer | Kept on disk only |
 | `rebeca-duque-aura-2026-10-29.jpg` | POP-supplied — Rebeca Duque Live Music flyer ([@auracabarete](https://www.instagram.com/auracabarete/)) | Thu 29 Oct 2026 8:00 PM (editor-provided; typography-heavy) |
 | `tiki-bar-catamaran-party-2026-12-05.jpg` | _(superseded)_ prior Catamaran Party crop | Kept on disk only |
 | `tiki-bar-catamaran-party-2026-12-05-v2.jpg` | _(superseded)_ POP-supplied — Tiki Bar Cabarete *Catamaran Party* flyer refresh ([@tikibarcabarete](https://www.instagram.com/tikibarcabarete/)) | Kept on disk only |
@@ -702,7 +711,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `todos-somos-luperon-montecristi-2026-11-14.jpg` | POP-supplied — Todos Somos Luperón Montecristi flyer ([@teatroivangarcia](https://www.instagram.com/teatroivangarcia/)) | Sat 14 Nov 2026 6:30 PM Parque Central Montecristi — no venue page (editor-provided; typography-heavy) |
 | `petit-francois-sunday-brunch.jpg` | POP-supplied — Domingos de Brunch flyer ([@lepetitfrancois.rd](https://www.instagram.com/lepetitfrancois.rd/)) | Weekly Sunday brunch (editor-provided; typography-heavy) |
 | `cremo-karaoke-tuesday.jpg` | _(superseded)_ POP-supplied — Martes de Karaoke flyer (Cremo Cigar Bar) | Kept on disk only |
-| `cremo-karaoke-tuesday-v2.jpg` | POP editorial restyle of the Cremo Cigar Bar *Martes de Karaoke* flyer | Weekly Tuesday 7 PM free entry; filename bump; typography-heavy |
+| `cremo-karaoke-tuesday-v2.jpg` | _(superseded)_ POP editorial restyle of the Cremo Cigar Bar *Martes de Karaoke* flyer | Kept on disk only |
+| `cremo-karaoke-tuesday-v3.jpg` | POP-supplied — Martes Karaoke flyer (mic + blue margarita; Cremo Cigar Factory & Lounge) | Weekly Tuesday from 7:00 PM; filename bump; typography-heavy |
 | `cremo-salsa-friday.jpg` | POP-supplied — Viernes de Salsa flyer (Cremo Cigar Bar) | Weekly Friday 8 PM free entry refresh (editor-provided; typography-heavy) |
 | `docean-bar-halloween-poeta-callejero-2026-10-31.jpg` | POP-supplied — D'Ocean Bar Halloween Party flyer (Poeta Callejero) | Sat 31 Oct 2026 10 PM Villa Isabela (editor-provided; typography-heavy) |
 | `isabela-food-fest-2026-12-18.jpg` | POP-supplied — Isabela Food Fest *El Festival del Pueblo* official poster ([@isabelafoodfest](https://www.instagram.com/isabelafoodfest/)) | 18–20 Dec 2026 Parque Municipal Villa Isabela (editor-provided; typography-heavy) |

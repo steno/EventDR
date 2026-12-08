@@ -3909,5 +3909,40 @@
       "Francesca & Samu"
     ],
     "imageEmoji": "🎤"
+  },
+  {
+    "id": "nueve-game-night-wednesdays",
+    "title": "Game Night los miércoles en Nueve",
+    "description": "Game Night todos los miércoles en Nueve Restaurante & Bar, Av. Luis Ginebra #45, Puerto Plata — afterwork desde las 6:00 PM con mahjong, dominó, cartas, UNO, ajedrez, Clue, parchís, Pictionary, Scrabble, Monopoly y más (trae tu juego favorito de casa). Comida, tragos y juegos de mesa a mitad de semana. Confirma puertas por Instagram @nueve_rd.",
+    "date": "2026-01-01",
+    "time": "From 6:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Nueve Restaurante & Bar",
+    "venueSlug": "nueve-puerto-plata",
+    "address": "Av. Luis Ginebra 45, Puerto Plata",
+    "lat": 19.7894175,
+    "lng": -70.6788284,
+    "category": "parties",
+    "categories": [
+      "food-drinks",
+      "culture"
+    ],
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 3,
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/nueve_rd/",
+    "instagram": "nueve_rd",
+    "lineup": [
+      "Game Night",
+      "Mahjong",
+      "Dominó",
+      "UNO",
+      "Scrabble",
+      "Monopoly"
+    ],
+    "imageEmoji": "🎲"
   }
 ]

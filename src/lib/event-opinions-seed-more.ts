@@ -12008,4 +12008,167 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — SATURDAY SESSION AT VOYVOY; OF REZZ, ZEOX; Popovichu + VoyVoy logos; no date/start/cover on art (Add-to-story UI removed). Next Saturday after 5 Dec session = 12 Dec 2026. Distinct title from voyvoy-saturday-session-2026-12-05. Same Sat as drifter-dj-kinue-2026-12-12.",
     updatedAt: "2026-12-07T16:00:00.000Z",
   },
+  {
+    eventId: "aura-cavalier-son-2026-12-10",
+    body: "Thursday 8 PM acoustic at Aura with The Cavalier Son — a one-off bay set before Nick’s Ultra Infinity Wednesday residency starts 16 Dec; WhatsApp +1 829-787-0140 for a table, and don’t confuse it with Natalija’s Aura Thursday template.",
+    localized: {
+      es: "Jueves 8 PM acústico en Aura con The Cavalier Son — set único frente a la bahía antes de que la residencia de miércoles de Nick en Ultra Infinity empiece el 16 dic; WhatsApp +1 829-787-0140 por mesa, y no lo confundas con el template de jueves de Natalija en Aura.",
+      fr: "Jeudi 20 h acoustique à Aura avec The Cavalier Son — set ponctuel face à la baie avant la résidence mercredi de Nick à Ultra Infinity le 16 déc. ; WhatsApp +1 829-787-0140 pour une table, et ne confondez pas avec le template jeudi Natalija à Aura.",
+    },
+    priceFeel: "varies",
+    priceNote: "Tables WhatsApp +1 829-787-0140 · @auracabarete",
+    priceNoteLocalized: {
+      es: "Mesas WhatsApp +1 829-787-0140 · @auracabarete",
+      fr: "Tables WhatsApp +1 829-787-0140 · @auracabarete",
+    },
+    attribution: "POP research · @auracabarete The Cavalier Son flyer",
+    researchNotes:
+      "Editor flyer — aura; The Cavalier Son LIVE MUSIC; Jueves 10 / 8:00 PM. Seeded 10 Dec 2026. Distinct from ultra-infinity-nick-levesque-wednesdays-weekly (starts 16 Dec).",
+    updatedAt: "2026-12-08T12:30:00.000Z",
+  },
+  {
+    eventId: "cabarete-boxing-sparring-fury-joshua-2026-12-11",
+    body: "Friday 6 PM open sparring at CBC then Fury vs Joshua on the big screen — confirmed Cardiff fight night with Khong Kwan food specials; ring time is for amateurs through pros, so treat the watch party as the late main event.",
+    localized: {
+      es: "Viernes 6 PM open sparring en CBC y luego Fury vs Joshua en pantalla grande — pelea confirmada de Cardiff con especiales de Khong Kwan; el ring es para amateurs hasta pros, así que trata el watch party como el main event tarde.",
+      fr: "Vendredi 18 h open sparring au CBC puis Fury vs Joshua sur grand écran — combat Cardiff confirmé avec specials Khong Kwan ; le ring va des amateurs aux pros, donc traitez le watch party comme le main event tardif.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @cabareteboxingclub · Khong Kwan food specials",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @cabareteboxingclub · especiales Khong Kwan",
+      fr: "Cover à confirmer — @cabareteboxingclub · specials Khong Kwan",
+    },
+    attribution: "POP research · @cabareteboxingclub Open Sparring / Fury vs Joshua flyer",
+    researchNotes:
+      "Editor flyer + caption — THIS FRIDAY 6 PM open sparring; Fury vs Joshua live on big screen; confirmed fight Fri 11 Dec 2026 Cardiff. Khong Kwan Thai. Distinct from earlier CBC movie nights.",
+    updatedAt: "2026-12-08T13:00:00.000Z",
+  },
+  {
+    eventId: "cedaky-mago-gody-navidad-2026-12-12",
+    body: "Free 6 PM Christmas magic with Mago Gody on Cedaky’s first level — family mall show with entrada gratuita; easier than a ticketed amphitheater night, and not the Nov 14 Show Navideño slot.",
+    localized: {
+      es: "Magia navideña gratis a las 6 PM con Mago Gody en el primer nivel de Cedaky — show familiar del mall con entrada gratuita; más fácil que una noche de anfiteatro con ticket, y no es el slot del Show Navideño del 14 nov.",
+      fr: "Magie de Noël gratuite à 18 h avec Mago Gody au premier niveau de Cedaky — show familial du mall en entrée libre ; plus simple qu’une soirée amphithéâtre billetée, et pas le créneau Show Navideño du 14 nov.",
+    },
+    priceFeel: "free",
+    priceNote: "Entrada gratuita — @cedakymall · primer nivel",
+    priceNoteLocalized: {
+      es: "Entrada gratuita — @cedakymall · primer nivel",
+      fr: "Entrée gratuite — @cedakymall · premier niveau",
+    },
+    attribution: "POP research · @cedakymall Mago Gody Navidad flyer + caption",
+    researchNotes:
+      "Editor flyer — Sábado 12 Dic 6 PM; ENTRADA GRATUITA; Mago Gody; primer nivel; christmas primary; ageHint family. Distinct from cedaky-show-navideno-2026-11-14.",
+    updatedAt: "2026-12-08T14:00:00.000Z",
+  },
+  {
+    eventId: "serie-121-dj-demente-2026-12-12",
+    body: "DJ Demente back at Serie 121 in Villa Isabela on Sat 12 Dec — same liquor-store floor as the 5 Dec Exóticos night, with printed beer specials; confirm doors before you treat the trip west as walk-in free.",
+    localized: {
+      es: "DJ Demente de vuelta en Serie 121 en Villa Isabela el sáb 12 dic — el mismo piso de liquor store que el Exóticos del 5 dic, con especiales de cerveza impresos; confirma puertas antes de tratar el viaje al oeste como walk-in gratis.",
+      fr: "DJ Demente de retour chez Serie 121 à Villa Isabela le sam. 12 déc. — même liquor store que l’Exóticos du 5 déc., avec specials bière imprimés ; confirmez les portes avant de traiter le trajet ouest comme walk-in gratuit.",
+    },
+    priceFeel: "budget",
+    priceNote: "Cerveza peq RD$100 / grande RD$150 on flyer — @serie121liquorstore",
+    priceNoteLocalized: {
+      es: "Cerveza peq RD$100 / grande RD$150 en flyer — @serie121liquorstore",
+      fr: "Bière peq RD$100 / grande RD$150 sur flyer — @serie121liquorstore",
+    },
+    attribution: "POP research · @serie121liquorstore DJ Demente Live flyer",
+    researchNotes:
+      "Editor flyer — SAB 12 DIC; DJ DEMENTE LIVE; cervezas peq $100 & grande $150; Villa Isabela. Distinct from serie-121-exoticos-dj-demente-2026-12-05.",
+    updatedAt: "2026-12-08T13:30:00.000Z",
+  },
+  {
+    eventId: "toscana-rey-kruz-2026-12-13",
+    body: "Sunday típico with Rey Kruz from 8 PM at Toscana on Plaza Siblings — accordion live upstairs by the Palacio de Justicia; still a new room after gran apertura, so confirm doors on @toscana_nightclub before you Uber.",
+    localized: {
+      es: "Domingo típico con Rey Kruz desde las 8 PM en Toscana en Plaza Siblings — acordeón en vivo en el segundo nivel junto al Palacio de Justicia; sigue siendo un local nuevo tras la gran apertura, confirma puertas en @toscana_nightclub antes del Uber.",
+      fr: "Dimanche típico avec Rey Kruz dès 20 h au Toscana à Plaza Siblings — accordéon live au segundo nivel près du Palacio de Justicia ; salle encore neuve après la gran apertura, confirmez les portes sur @toscana_nightclub avant l’Uber.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @toscana_nightclub · @reykruz",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @toscana_nightclub · @reykruz",
+      fr: "Cover à confirmer — @toscana_nightclub · @reykruz",
+    },
+    attribution: "POP research · @toscana_nightclub Rey Kruz flyer + caption",
+    researchNotes:
+      "Editor flyer + IG — Dom 13 Dic from 8 PM; REY KRUZ EN VIVO; típico; Plaza Siblings. photoTags reykruz. Distinct from toscana gran apertura / Joel nights.",
+    updatedAt: "2026-12-08T14:30:00.000Z",
+  },
+  {
+    eventId: "exploring-nights-el-grupaso-2026-12-16",
+    body: "Free Wednesday 7 PM El Grupaso at La Puntilla under Exploring Nights — outdoor Atlantic stage energy without a ticket line; pin Anfiteatro La Puntilla even when copy says Parque Juan Lockward.",
+    localized: {
+      es: "Miércoles 7 PM gratis con El Grupaso en La Puntilla bajo Exploring Nights — energía outdoor frente al Atlántico sin fila de tickets; clava Anfiteatro La Puntilla aunque el copy diga Parque Juan Lockward.",
+      fr: "Mercredi 19 h gratuit avec El Grupaso à La Puntilla sous Exploring Nights — énergie outdoor face à l’Atlantique sans file de tickets ; épinglez Anfiteatro La Puntilla même si le copy dit Parque Juan Lockward.",
+    },
+    priceFeel: "free",
+    priceNote: "Entrada gratuita — @exploringpuertoplata",
+    priceNoteLocalized: {
+      es: "Entrada gratuita — @exploringpuertoplata",
+      fr: "Entrée gratuite — @exploringpuertoplata",
+    },
+    attribution: "POP research · @exploringpuertoplata Exploring Nights El Grupaso flyer",
+    researchNotes:
+      "Editor flyer + caption — Mié 16 Dic 7 PM; El Grupaso; Parque Juan Lockward pinned to anfiteatro-la-puntilla; GRATIS. Distinct from exploring-nights-edward-louder-2026-12-18.",
+    updatedAt: "2026-12-08T15:00:00.000Z",
+  },
+  {
+    eventId: "exploring-nights-edward-louder-2026-12-18",
+    body: "Free Friday 7 PM DJ Edward Louder at La Puntilla Exploring Nights — same outdoor Atlantic pin as El Grupaso midweek; don’t double-book Narciso’s free 9 PM set at 037 Bar the same night.",
+    localized: {
+      es: "Viernes 7 PM gratis con DJ Edward Louder en Exploring Nights La Puntilla — el mismo pin outdoor frente al Atlántico que El Grupaso a mitad de semana; no dobles agenda con Narciso gratis a las 9 PM en 037 Bar la misma noche.",
+      fr: "Vendredi 19 h gratuit avec DJ Edward Louder à Exploring Nights La Puntilla — même pin outdoor face à l’Atlantique qu’El Grupaso en milieu de semaine ; ne doublez pas avec Narciso gratuit à 21 h au 037 Bar la même nuit.",
+    },
+    priceFeel: "free",
+    priceNote: "Entrada gratuita — @exploringpuertoplata",
+    priceNoteLocalized: {
+      es: "Entrada gratuita — @exploringpuertoplata",
+      fr: "Entrée gratuite — @exploringpuertoplata",
+    },
+    attribution: "POP research · @exploringpuertoplata Exploring Nights Edward Louder flyer",
+    researchNotes:
+      "Editor flyer + caption — Vie 18 Dic 7 PM; DJ Edward Louder / Edwardo Louder; Parque Juan Lockward → anfiteatro-la-puntilla; GRATIS. Same Fri as 037-bar-narciso-2026-12-18.",
+    updatedAt: "2026-12-08T16:00:00.000Z",
+  },
+  {
+    eventId: "037-bar-narciso-2026-12-18",
+    body: "Free Friday from 9 PM with Narciso on the Malecón at 037 — seafood-bar live by public demand; earlier Exploring Nights at La Puntilla is a different free outdoor pin the same night.",
+    localized: {
+      es: "Viernes gratis desde las 9 PM con Narciso en el Malecón en 037 — live del bar de mariscos a petición del público; Exploring Nights más temprano en La Puntilla es otro pin outdoor gratis la misma noche.",
+      fr: "Vendredi gratuit dès 21 h avec Narciso sur le Malecón au 037 — live du bar fruits de mer à la demande du public ; Exploring Nights plus tôt à La Puntilla est un autre pin outdoor gratuit la même nuit.",
+    },
+    priceFeel: "free",
+    priceNote: "Totalmente gratis — @037barrestaurant · +1 849-785-1822",
+    priceNoteLocalized: {
+      es: "Totalmente gratis — @037barrestaurant · +1 849-785-1822",
+      fr: "Totalement gratuit — @037barrestaurant · +1 849-785-1822",
+    },
+    attribution: "POP research · @037barrestaurant Narciso En Vivo flyer + caption",
+    researchNotes:
+      "Editor flyer + caption — Vie 18 Dic from 9 PM; Narciso; TOTALMENTE GRATIS; Av. Gregorio Luperón #34. Same Fri as exploring-nights-edward-louder-2026-12-18.",
+    updatedAt: "2026-12-08T15:30:00.000Z",
+  },
+  {
+    eventId: "nueve-game-night-wednesdays",
+    seriesKey: "nueve-puerto-plata:weekly:3",
+    body: "Wednesday afterwork board games at Nueve from 6 PM — mahjong through Monopoly on Luis Ginebra #45 before Despecho Thursday; bring a house game if you want a table that isn’t only UNO.",
+    localized: {
+      es: "Miércoles afterwork de juegos de mesa en Nueve desde las 6 PM — de mahjong a Monopoly en Luis Ginebra #45 antes del Despecho del jueves; trae un juego de casa si quieres una mesa que no sea solo UNO.",
+      fr: "Mercredi afterwork jeux de société au Nueve dès 18 h — du mahjong au Monopoly au 45 Luis Ginebra avant le Despecho du jeudi ; apportez un jeu de la maison si vous voulez une table qui n’est pas que UNO.",
+    },
+    priceFeel: "varies",
+    priceNote: "Afterwork from 6 PM — food/drinks; confirm @nueve_rd",
+    priceNoteLocalized: {
+      es: "Afterwork desde las 6 PM — comida/tragos; confirma @nueve_rd",
+      fr: "Afterwork dès 18 h — food/boissons ; confirmez @nueve_rd",
+    },
+    attribution: "POP research · @nueve_rd Game Night Wednesdays flyer",
+    researchNotes:
+      "Editor flyer — MIERCOLES de GAME NIGHT; AFTERWORK 6PM; game list in caption. Weekly Wed recurrenceDay 3 at nueve-puerto-plata.",
+    updatedAt: "2026-12-08T12:00:00.000Z",
+  },
 ];

@@ -169,6 +169,7 @@ const FILE_TO_EVENT_ID = {
   "petit-francois-sunday-brunch.jpg": "petit-francois-sunday-brunch",
   "cremo-karaoke-tuesday.jpg": "cremo-karaoke-tuesday",
   "cremo-karaoke-tuesday-v2.jpg": "cremo-karaoke-tuesday",
+  "cremo-karaoke-tuesday-v3.jpg": "cremo-karaoke-tuesday",
   "cremo-salsa-friday.jpg": "cremo-salsa-friday",
   "docean-bar-halloween-poeta-callejero-2026-10-31.jpg":
     "docean-bar-halloween-poeta-callejero-2026-10-31",
@@ -437,6 +438,19 @@ const FILE_TO_EVENT_ID = {
     "francesca-samuele-natura-cabana-2026-12-12",
   "disco-club-hot-night-gogo-2026-12-10.jpg":
     "disco-club-hot-night-gogo-2026-12-10",
+  "aura-cavalier-son-2026-12-10.jpg": "aura-cavalier-son-2026-12-10",
+  "cabarete-boxing-sparring-fury-joshua-2026-12-11.jpg":
+    "cabarete-boxing-sparring-fury-joshua-2026-12-11",
+  "cedaky-mago-gody-navidad-2026-12-12.jpg":
+    "cedaky-mago-gody-navidad-2026-12-12",
+  "serie-121-dj-demente-2026-12-12.jpg": "serie-121-dj-demente-2026-12-12",
+  "toscana-rey-kruz-2026-12-13.jpg": "toscana-rey-kruz-2026-12-13",
+  "exploring-nights-el-grupaso-2026-12-16.jpg":
+    "exploring-nights-el-grupaso-2026-12-16",
+  "exploring-nights-edward-louder-2026-12-18.jpg":
+    "exploring-nights-edward-louder-2026-12-18",
+  "037-bar-narciso-2026-12-18.jpg": "037-bar-narciso-2026-12-18",
+  "nueve-game-night-wednesdays.jpg": "nueve-game-night-wednesdays",
   "voramar-bbq-night-jac-2026-11-06.jpg": "voramar-bbq-night-jac-2026-11-06",
   "aleva-color-vibe-la-lola-2026-12-20.jpg": "aleva-color-vibe-la-lola-2026-12-20",
   "masters-surf-reunion-opening-natura-2026-11-06.jpg":
