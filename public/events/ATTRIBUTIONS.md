@@ -212,7 +212,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `tiki-bar-catamaran-party-2026-12-05-v3.jpg` | POP editorial restyle of the Tiki Bar Cabarete *Catamaran Party* flyer ([@tikibarcabarete](https://www.instagram.com/tikibarcabarete/)) | Sat 5 Dec 2026 4–10 PM; US$100; Sosúa; filename bump; typography-heavy |
 | `isabela-food-fest-dj-melcocha-2026-12-20.jpg` | POP-supplied — Isabela Food Fest *DJ Melcocha* flyer ([@isabelafoodfest](https://www.instagram.com/isabelafoodfest/)) | Sun 20 Dec 2026 confirmed DJ (editor-provided; typography-heavy) |
 | `voyvoy-halloween-session-2026-10-31.jpg` | POP-supplied — VOYVOY Halloween Session flyer | Sat 31 Oct 2026 hero (typography-heavy) |
-| `venues/voyvoy-cabarete-bar.jpg` | TripAdvisor — Voyvoy Cabarete bar/dining interior | Venue place shot of the actual bar |
+| `venues/voyvoy-cabarete-bar.jpg` | TripAdvisor — Voyvoy Cabarete bar/dining interior | Venue place shot of the actual bar (superseded on venue page) |
+| `venues/voyvoy-cabarete-beach.jpg` | POP-supplied — VOYVOY Cabarete beach patio / bay umbrellas place shot | Venue place shot (editor-provided; filename bump) |
 | `voyvoy-saturday-session-band.jpg` | [Unsplash](https://unsplash.com/photos/photo-1571330735066-03aaa9429d89) — Unsplash License | Live band / stage energy for Saturday dance session (filename bump — was cloned from Monday dining) |
 | `anfiteatro-la-puntilla-mitur-concert.jpg` | [Puerto Plata DR — La Puntilla](https://puertoplatadr.com/tours/la-puntilla/) — `concert-night-la-puntilla-1.jpg` | Night concert in this seating bowl (Mitur banners, circular stage) — filename bump after replacing a generic waterfront-stage stand-in |
 | `anfiteatro-la-puntilla-weekday-bowl.jpg` | [Go Dominican Republic](https://www.godominicanrepublic.com/things-to-do/anfiteatro-la-puntilla) tourism photo — seating bowl + Fortaleza San Felipe | Weekday culture at the amphitheater (replaces generic studio dance stock) |

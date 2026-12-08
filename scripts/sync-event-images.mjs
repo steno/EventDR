@@ -1178,6 +1178,8 @@ const FILE_TO_VENUE_SLUG = {
   "parque-las-flores-sosua-plaza.jpg": "parque-las-flores-sosua-plaza",
   // Authentic Voyvoy bar interior; Saturday uses dedicated event heroes (see FILE_TO_EVENT_ID).
   "voyvoy-cabarete-bar.jpg": "voyvoy-cabarete-bar",
+  // Filename bump — beach patio / umbrellas / bay place shot.
+  "voyvoy-cabarete-beach.jpg": "voyvoy-cabarete-beach",
   "drifter-cabarete-sunset.jpg": "drifter-cabarete-sunset",
   // Filename bump — daytime dining room (not the weekly live-music still).
   "cheers-bar-sosua-dining.jpg": "cheers-bar-sosua-dining",

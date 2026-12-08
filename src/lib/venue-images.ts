@@ -39,8 +39,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "natura-cabana": "natura-cabana-pool-v2.jpg",
   // Filename bump — daytime Clasico Club 59 facade (not the night bar).
   "d-classico-sosua": "d-classico-sosua-daytime.jpg",
-  // Filename bump — authentic Voyvoy bar interior (not shared dining URL with all nights).
-  "voyvoy-cabarete": "voyvoy-cabarete-bar.jpg",
+  // Filename bump — beach patio / bay place shot (bar interior stays as prior file).
+  "voyvoy-cabarete": "voyvoy-cabarete-beach.jpg",
   "gypsy-bowls-cabarete": "gypsy-bowls-cabarete-exterior.jpg",
   "drifter-cabarete": "drifter-cabarete-sunset.jpg",
   "novus-beach-restaurant-cabarete":
