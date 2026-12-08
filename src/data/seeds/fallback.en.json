@@ -13425,18 +13425,18 @@
     "trending": true,
     "sourceType": "flyer",
     "id": "aura-blanco-camilo-taveras-2026-12-19",
-    "title": "Aura BLANCO — Camilo Taveras × North Side · 19 Dec",
-    "description": "BLANCO white-party night at Aura Beach Club Cabarete, Calle Principal — Saturday 19 December 2026 with Camilo Taveras and North Side (Brugal / Red Bull). Table map with stage VIP, numbered tables 1–16, and A-tables; reservations +1 849-263-1109 · tickets on TIX · Instagram @auracabarete. Cabarete beach-club Saturday — not Hard Rock’s Mágica Navidad the same day in Sosúa, and not Green One’s XMAS Pajama Brunch earlier that morning in Playa Dorada.",
+    "title": "Aura BLANCO — Joaco Venegas × Camilo Taveras · 19 Dec",
+    "description": "BLANCO white-party night at Aura Beach Club Cabarete, Calle Principal — Saturday 19 December 2026 from 8:00 PM, organized by North Side with Joaco Venegas and Camilo Taveras (Brugal / Red Bull). Table map with stage VIP, numbered tables 1–16, and A-tables; reservations +1 849-263-1109 · tickets on TIX (Early Bird RD$800 and Second Chance RD$1,000 sold out; 3er Chance RD$1,200) · Instagram @northsiderd_ / @auracabarete. Cabarete beach-club Saturday — not Hard Rock’s Mágica Navidad the same day in Sosúa, and not Green One’s XMAS Pajama Brunch earlier that morning in Playa Dorada.",
     "date": "2026-12-19",
     "category": "parties",
     "categories": [
       "music",
       "dance"
     ],
-    "callForPricing": true,
-    "sourceUrl": "https://www.instagram.com/auracabarete/",
+    "sourceUrl": "https://v3.tix.do/events/blanco",
     "instagram": "auracabarete",
     "lineup": [
+      "Joaco Venegas",
       "Camilo Taveras",
       "North Side",
       "BLANCO"
@@ -13448,7 +13448,13 @@
     "address": "Calle Principal, Cabarete",
     "lat": 19.7500769,
     "lng": -70.4070417,
-    "location": "Cabarete"
+    "location": "Cabarete",
+    "time": "8:00 PM",
+    "ticketUrl": "https://v3.tix.do/events/blanco",
+    "admissionPrice": "RD$1,200",
+    "photoTags": [
+      "northsiderd_"
+    ]
   },
   {
     "format": "physical",

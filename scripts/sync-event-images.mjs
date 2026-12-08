@@ -553,6 +553,10 @@ const FILE_TO_EVENT_ID = {
     "kite-street-son-de-keka-navidad-2026-12-12",
   "aura-blanco-camilo-taveras-2026-12-19.jpg":
     "aura-blanco-camilo-taveras-2026-12-19",
+  "aura-blanco-camilo-taveras-2026-12-19-v2.jpg":
+    "aura-blanco-camilo-taveras-2026-12-19",
+  "aura-blanco-joaco-venegas-2026-12-19.jpg":
+    "aura-blanco-camilo-taveras-2026-12-19",
   "aura-blanco-camilo-taveras-2026-12-19-table-map.jpg":
     "aura-blanco-camilo-taveras-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":

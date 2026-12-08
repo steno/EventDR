@@ -10765,21 +10765,21 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "aura-blanco-camilo-taveras-2026-12-19",
-    body: "Saturday BLANCO white party at Aura with Camilo Taveras × North Side — tables via +1 849-263-1109 and TIX; not Hard Rock Mágica Navidad the same day or Green One’s pajama brunch that morning.",
+    body: "Saturday 8 PM BLANCO at Aura — North Side bills Joaco Venegas and Camilo Taveras; buy 3er Chance on TIX (cheaper tiers sold out) and table via +1 849-263-1109. Not Hard Rock Mágica Navidad the same day or Green One’s pajama brunch that morning.",
     localized: {
-      es: "Sábado BLANCO white party en Aura con Camilo Taveras × North Side — mesas vía +1 849-263-1109 y TIX; no es Mágica Navidad de Hard Rock el mismo día ni el pajama brunch de Green One esa mañana.",
-      fr: "Samedi BLANCO white party à Aura avec Camilo Taveras × North Side — tables via +1 849-263-1109 et TIX ; pas Mágica Navidad de Hard Rock le même jour ni le pajama brunch Green One ce matin-là.",
+      es: "Sábado 8 PM BLANCO en Aura — North Side pone a Joaco Venegas y Camilo Taveras; compra 3er Chance en TIX (tiers más baratos agotados) y mesa vía +1 849-263-1109. No es Mágica Navidad de Hard Rock el mismo día ni el pajama brunch de Green One esa mañana.",
+      fr: "Samedi 20 h BLANCO à Aura — North Side programme Joaco Venegas et Camilo Taveras ; achetez 3e Chance sur TIX (paliers moins chers épuisés) et table via +1 849-263-1109. Pas Mágica Navidad de Hard Rock le même jour ni le pajama brunch Green One ce matin-là.",
     },
-    priceFeel: "varies",
-    priceNote: "Tables +1 849-263-1109 · tickets on TIX · @auracabarete",
+    priceFeel: "moderate",
+    priceNote: "3er Chance RD$1,200 on TIX · tables +1 849-263-1109 · @northsiderd_",
     priceNoteLocalized: {
-      es: "Mesas +1 849-263-1109 · tickets en TIX · @auracabarete",
-      fr: "Tables +1 849-263-1109 · tickets sur TIX · @auracabarete",
+      es: "3er Chance RD$1,200 en TIX · mesas +1 849-263-1109 · @northsiderd_",
+      fr: "3e Chance RD$1,200 sur TIX · tables +1 849-263-1109 · @northsiderd_",
     },
-    attribution: "POP research · Aura BLANCO flyer + seating map",
+    attribution: "POP research · North Side BLANCO flyers + TIX",
     researchNotes:
-      "Editor flyer + table map — 19|12|26; Camilo Taveras; North Side; Aura; Brugal; Red Bull; TIX; RSVP 849-263-1109.",
-    updatedAt: "2026-11-25T19:15:00.000Z",
+      "Editor flyers + TIX v3.tix.do/events/blanco — 19|12|26 8PM; Joaco Venegas; Camilo Taveras; North Side (@northsiderd_); Aura; Brugal; Red Bull; Early Bird RD$800 / Second Chance RD$1,000 sold out; 3er Chance RD$1,200; RSVP 849-263-1109.",
+    updatedAt: "2026-12-08T21:00:00.000Z",
   },
   {
     eventId: "green-one-xmas-pajama-brunch-2026-12-19",

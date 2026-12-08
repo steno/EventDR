@@ -13424,18 +13424,18 @@
     "trending": true,
     "sourceType": "flyer",
     "id": "aura-blanco-camilo-taveras-2026-12-19",
-    "title": "Aura BLANCO — Camilo Taveras × North Side · 19 déc.",
-    "description": "BLANCO white party à Aura Beach Club Cabarete, Calle Principal — samedi 19 décembre 2026 avec Camilo Taveras et North Side (Brugal / Red Bull). Plan de tables avec VIP backstage, tables 1–16 et tables A ; réservations +1 849-263-1109 · tickets sur TIX · Instagram @auracabarete. Samedi beach club à Cabarete — pas Mágica Navidad de Hard Rock le même jour à Sosúa, ni le XMAS Pajama Brunch de Green One ce matin-là à Playa Dorada.",
+    "title": "Aura BLANCO — Joaco Venegas × Camilo Taveras · 19 déc.",
+    "description": "BLANCO white party à Aura Beach Club Cabarete, Calle Principal — samedi 19 décembre 2026 dès 20 h, organisé par North Side avec Joaco Venegas et Camilo Taveras (Brugal / Red Bull). Plan de tables avec VIP backstage, tables 1–16 et tables A ; réservations +1 849-263-1109 · tickets sur TIX (Early Bird RD$800 et Second Chance RD$1,000 épuisés ; 3e Chance RD$1,200) · Instagram @northsiderd_ / @auracabarete. Samedi beach club à Cabarete — pas Mágica Navidad de Hard Rock le même jour à Sosúa, ni le XMAS Pajama Brunch de Green One ce matin-là à Playa Dorada.",
     "date": "2026-12-19",
     "category": "parties",
     "categories": [
       "music",
       "dance"
     ],
-    "callForPricing": true,
-    "sourceUrl": "https://www.instagram.com/auracabarete/",
+    "sourceUrl": "https://v3.tix.do/events/blanco",
     "instagram": "auracabarete",
     "lineup": [
+      "Joaco Venegas",
       "Camilo Taveras",
       "North Side",
       "BLANCO"
@@ -13447,7 +13447,13 @@
     "address": "Calle Principal, Cabarete",
     "lat": 19.7500769,
     "lng": -70.4070417,
-    "location": "Cabarete"
+    "location": "Cabarete",
+    "time": "8:00 PM",
+    "ticketUrl": "https://v3.tix.do/events/blanco",
+    "admissionPrice": "RD$1,200",
+    "photoTags": [
+      "northsiderd_"
+    ]
   },
   {
     "format": "physical",

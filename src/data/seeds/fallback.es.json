@@ -13427,18 +13427,18 @@
     "trending": true,
     "sourceType": "flyer",
     "id": "aura-blanco-camilo-taveras-2026-12-19",
-    "title": "Aura BLANCO — Camilo Taveras × North Side · 19 dic",
-    "description": "BLANCO white party en Aura Beach Club Cabarete, Calle Principal — sábado 19 de diciembre 2026 con Camilo Taveras y North Side (Brugal / Red Bull). Mapa de mesas con VIP de backstage, mesas 1–16 y mesas A; reservaciones +1 849-263-1109 · tickets en TIX · Instagram @auracabarete. Sábado de beach club en Cabarete — no es Mágica Navidad de Hard Rock el mismo día en Sosúa, ni el XMAS Pajama Brunch de Green One esa mañana en Playa Dorada.",
+    "title": "Aura BLANCO — Joaco Venegas × Camilo Taveras · 19 dic",
+    "description": "BLANCO white party en Aura Beach Club Cabarete, Calle Principal — sábado 19 de diciembre 2026 desde las 8:00 PM, organizado por North Side con Joaco Venegas y Camilo Taveras (Brugal / Red Bull). Mapa de mesas con VIP de backstage, mesas 1–16 y mesas A; reservaciones +1 849-263-1109 · tickets en TIX (Early Bird RD$800 y Second Chance RD$1,000 agotados; 3er Chance RD$1,200) · Instagram @northsiderd_ / @auracabarete. Sábado de beach club en Cabarete — no es Mágica Navidad de Hard Rock el mismo día en Sosúa, ni el XMAS Pajama Brunch de Green One esa mañana en Playa Dorada.",
     "date": "2026-12-19",
     "category": "parties",
     "categories": [
       "music",
       "dance"
     ],
-    "callForPricing": true,
-    "sourceUrl": "https://www.instagram.com/auracabarete/",
+    "sourceUrl": "https://v3.tix.do/events/blanco",
     "instagram": "auracabarete",
     "lineup": [
+      "Joaco Venegas",
       "Camilo Taveras",
       "North Side",
       "BLANCO"
@@ -13450,7 +13450,13 @@
     "address": "Calle Principal, Cabarete",
     "lat": 19.7500769,
     "lng": -70.4070417,
-    "location": "Cabarete"
+    "location": "Cabarete",
+    "time": "8:00 PM",
+    "ticketUrl": "https://v3.tix.do/events/blanco",
+    "admissionPrice": "RD$1,200",
+    "photoTags": [
+      "northsiderd_"
+    ]
   },
   {
     "format": "physical",

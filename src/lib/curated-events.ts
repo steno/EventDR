@@ -1842,7 +1842,8 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "kite-street-pop",
   },
   "aura-blanco-camilo-taveras-2026-12-19": {
-    callForPricing: true,
+    isFree: false,
+    admissionPrice: "RD$1,200",
     phone: "+18492631109",
     venueSlug: "aura-beach-club-cabarete",
   },

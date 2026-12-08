@@ -229,7 +229,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "frusty-balusti-natura-cabana-2026-11-21.jpg",
   // Filename bump — POP editorial restyle (palms/sky fade into magenta).
   "novus-flow-dance-noche-latina-weekly":
-    "novus-flow-dance-noche-latina-weekly-v2.jpg",
+    "novus-flow-dance-noche-latina-weekly.jpg",
   "natura-sunbar-sunset-sounds-ivan-ramirez-2026-11-05":
     "natura-sunbar-sunset-sounds-ivan-ramirez-2026-11-05.jpg",
   "natura-sunbar-sunset-sounds-aldenkings-2026-11-19":
@@ -1956,7 +1956,12 @@ const EVENT_GALLERY_SLIDES: Record<
     {
       file: "aura-blanco-camilo-taveras-2026-12-19.jpg",
       venueSlug: "aura-beach-club-cabarete",
-      label: "BLANCO",
+      label: "Camilo Taveras",
+    },
+    {
+      file: "aura-blanco-joaco-venegas-2026-12-19.jpg",
+      venueSlug: "aura-beach-club-cabarete",
+      label: "Joaco Venegas",
     },
     {
       file: "aura-blanco-camilo-taveras-2026-12-19-table-map.jpg",
@@ -2181,6 +2186,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "bellas-artes-muestra-didactica-navidad-2026-12-10-v2.jpg",
   "kite-street-son-de-keka-navidad-2026-12-12.jpg",
   "aura-blanco-camilo-taveras-2026-12-19.jpg",
+  "aura-blanco-camilo-taveras-2026-12-19-v2.jpg",
+  "aura-blanco-joaco-venegas-2026-12-19.jpg",
   "aura-blanco-camilo-taveras-2026-12-19-table-map.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",

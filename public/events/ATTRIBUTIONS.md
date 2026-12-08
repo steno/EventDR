@@ -824,6 +824,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `bellas-artes-muestra-didactica-navidad-2026-12-10-v2.jpg` | POP editorial restyle — Bellas Artes *Muestra Didáctica Navideña* (crimson field / giant type from [@defaebellasartesrd](https://www.instagram.com/defaebellasartesrd/) flyer) | Wed 10 Dec 2026 5 PM; filename bump; typography-heavy |
 | `kite-street-son-de-keka-navidad-2026-12-12.jpg` | POP-supplied — Kite Street *Navidad con El Son de Keka* flyer ([@kitestreetpop](https://www.instagram.com/kitestreetpop/)) | Sat 12 Dec 2026 6 PM (editor-provided; typography-heavy) |
 | `aura-blanco-camilo-taveras-2026-12-19.jpg` | POP-supplied — Aura *BLANCO* Camilo Taveras × North Side flyer | Sat 19 Dec 2026 (editor-provided; typography-heavy) |
+| `aura-blanco-camilo-taveras-2026-12-19-v2.jpg` | POP-supplied — Aura *BLANCO* Camilo Taveras × North Side flyer refresh ([@northsiderd_](https://www.instagram.com/northsiderd_/)) | Sat 19 Dec 2026 (editor-provided; typography-heavy) |
+| `aura-blanco-joaco-venegas-2026-12-19.jpg` | POP-supplied — Aura *BLANCO* Joaco Venegas × North Side flyer ([@northsiderd_](https://www.instagram.com/northsiderd_/)) | Sat 19 Dec 2026 gallery slide (editor-provided; typography-heavy) |
 | `aura-blanco-camilo-taveras-2026-12-19-table-map.jpg` | POP-supplied — Aura *BLANCO* table / seating map | Sat 19 Dec 2026 gallery slide (editor-provided; typography-heavy) |
 | `green-one-xmas-pajama-brunch-2026-12-19.jpg` | _(superseded)_ Green One *XMAS Pajama Brunch* source flyer — replaced by editorial `-v2` | Kept on disk only |
 | `green-one-xmas-pajama-brunch-2026-12-19-v2.jpg` | POP editorial restyle — Green One *XMAS Pajama Brunch* (pool-blue field / giant type from editor flyer) | Sat 19 Dec 2026 11 AM; filename bump; typography-heavy |
@@ -857,8 +859,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `sea-horse-saturday-market-coconuts-2026-11-07.jpg` | POP-supplied — Sea Horse *Saturday Market* venue-change flyer (Coconuts / Masters Surf Reunion 10) | 7–9 Nov 2026 at Coconuts Hideaway Beach — not at Sea Horse Ranch (editor-provided; typography-heavy) |
 | `twenty-disco-sabado-pa-tarima-2026-11-07.jpg` | POP-supplied — Twenty Disco *Sábado Pa’ Tarima* DJ Soky × Chris Placencia flyer ([@twenty_disco_lounge](https://www.instagram.com/twenty_disco_lounge/)) | Sat 7 Nov 2026 (editor-provided; typography-heavy) |
 | `sea-horse-holiday-night-market-2026-12-12.jpg` | POP-supplied — Sea Horse Ranch *Holiday Night Market* flyer | Sat 12 Dec 2026 6–9 PM; Rt. 5 Km 2.5 (editor-provided; typography-heavy) |
-| `novus-flow-dance-noche-latina-weekly.jpg` | POP-supplied — Flow Dance *Noche Latina* at Novus Beach flyer | Kept on disk only |
-| `novus-flow-dance-noche-latina-weekly-v2.jpg` | POP editorial restyle of Flow Dance *Noche Latina* at Novus Beach (palms/sky fade into magenta field) | Weekly Wed 9 PM; filename bump; typography-heavy |
+| `novus-flow-dance-noche-latina-weekly.jpg` | POP-supplied — Flow Dance *Noche Latina* at Novus Beach flyer | Weekly Wed 9 PM; restored live hero (typography-heavy) |
+| `novus-flow-dance-noche-latina-weekly-v2.jpg` | _(superseded)_ POP editorial restyle of Flow Dance *Noche Latina* at Novus Beach (palms/sky fade into magenta field) | Kept on disk only |
 | `natura-sunbar-sunset-sounds-ivan-ramirez-2026-11-05.jpg` | POP-supplied — SunBar *Sunset & Sounds* Iván Ramírez flyer | Thu 5 Nov 2026 6:30–9:30 PM (editor-provided; typography-heavy) |
 | `natura-sunbar-sunset-sounds-aldenkings-2026-11-19.jpg` | POP-supplied — SunBar *Sunset & Sounds* ALDENKINGS flyer | Thu 19 Nov 2026 6:30–9:30 PM (editor-provided; typography-heavy; site calendar lists 6:15 start) |
 | `chill-grill-paul-naar-2026-11-18.jpg` | POP-supplied — Chill & Grill *Paul Naar Latin Version* flyer ([@chillandgrilldr](https://www.instagram.com/chillandgrilldr/)) | Wed 18 Nov 2026 6:30 PM (editor-provided; typography-heavy) |
