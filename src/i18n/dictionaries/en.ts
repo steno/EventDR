@@ -127,6 +127,8 @@ export type Dictionary = {
     christmas: string;
     /** Home Christmas see-all when more than the visible slides. */
     seeAllChristmas: string;
+    /** Home Isabela Food Fest rail (Dec 1–20 while the weekend bill is live). */
+    isabelaFoodFest: string;
     /** Home section: Fri–Sun highlights after Happening today. */
     thisWeekend: string;
     /** Home “This weekend” see-all when more than the visible slides. */
@@ -901,6 +903,7 @@ export const en: Dictionary = {
     seeAllHalloween: "See all Halloween",
     christmas: "Christmas",
     seeAllChristmas: "More Christmas",
+    isabelaFoodFest: "Isabela Food Fest",
     thisWeekend: "The weekend",
     seeAllWeekend: "More weekend",
     recentlyAdded: "Just added",

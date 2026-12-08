@@ -11936,4 +11936,76 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes: "Editor flyer — Francesca & Samu every Friday. Flyer crop cuts off the end time ('TO 9'); assumed 9 PM, confirm with the hotel.",
     updatedAt: "2026-12-06T14:00:00.000Z",
   },
+  {
+    eventId: "disco-club-hot-night-gogo-2026-12-10",
+    body: "Thursday Hot Night gogo bill at Latin Disco by the Brugal depots — Dec 10 flyer after Welcome Christmas; cover isn’t printed, so call 829-563-9469 before you treat doors as walk-in.",
+    localized: {
+      es: "Jueves Hot Night de gogo en Latin Disco frente a Brugal — flyer del 10 dic después de Welcome Christmas; el cover no está impreso, llama al 829-563-9469 antes de asumir walk-in.",
+      fr: "Jeudi Hot Night gogo au Latin Disco face à Brugal — affiche du 10 déc après Welcome Christmas ; le cover n’est pas imprimé, appelez le 829-563-9469 avant d’assumer walk-in.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — 829-563-9469 · @latindiscoclubpp · 18+",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — 829-563-9469 · @latindiscoclubpp · 18+",
+      fr: "Cover à confirmer — 829-563-9469 · @latindiscoclubpp · 18+",
+    },
+    attribution: "POP research · @latindiscoclubpp Hot Night GOGO Dancers flyer",
+    researchNotes:
+      "Editor flyer — Jue 10 Dic HOT NIGHT GOGO DANCERS NIGHT; Av. Manolo Tavarez Justo frente Brugal; 829-563-9469; ageHint 18-plus. Distinct from disco-club-gogo-dancers-2026-11-26 and latin-disco-welcome-christmas-2026-12-04.",
+    updatedAt: "2026-12-07T13:00:00.000Z",
+  },
+  {
+    eventId: "francesca-samuele-natura-cabana-2026-12-12",
+    body: "Saturday 7–9:30 PM rock/pop/funk duo at Natura Restaurant — Francesca & Samuele back on the Perla Marina deck after their Oct 24 set; book +1 849-214-7010 before you treat it like a free Calle Principal open mic.",
+    localized: {
+      es: "Dúo rock/pop/funk sábado 7–9:30 PM en Natura Restaurant — Francesca & Samuele de vuelta en la terraza de Perla Marina tras el set del 24 oct; reserva +1 849-214-7010 antes de tratarlo como open mic gratis en Calle Principal.",
+      fr: "Duo rock/pop/funk samedi 19 h–21 h 30 au Natura Restaurant — Francesca & Samuele de retour sur la terrasse Perla Marina après le 24 oct. ; réservez +1 849-214-7010 avant de le traiter comme open mic gratuit sur Calle Principal.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Book your table — +1 849-214-7010 / naturacabana.com",
+    priceNoteLocalized: {
+      es: "Reserva tu mesa — +1 849-214-7010 / naturacabana.com",
+      fr: "Réservez votre table — +1 849-214-7010 / naturacabana.com",
+    },
+    attribution: "POP research · Natura Saturday live Francesca & Samuele Dec 12 flyer",
+    researchNotes:
+      "Editor flyer — SATURDAY DEC 12; 7 PM–9:30 PM; Francesca & Samuele; Rock, pop, funk; Natura Restaurant. Distinct title from francesca-samuele-natura-cabana-2026-10-24. Same Sat as drifter-dj-kinue + voyvoy OF REZZ session.",
+    updatedAt: "2026-12-07T14:00:00.000Z",
+  },
+  {
+    eventId: "drifter-dj-kinue-2026-12-12",
+    body: "Dinner by the sea at Drifter then DJ Kinue from 8 PM — New York-to-Cabarete guest set on Plaza Carib Wind; WhatsApp +1 829-702-2312 for a table before the bay gets packed, and don’t confuse it with VOYVOY’s Saturday Session the same night.",
+    localized: {
+      es: "Cena frente al mar en Drifter y luego DJ Kinue desde las 8 PM — set invitado de Nueva York a Cabarete en Plaza Carib Wind; WhatsApp +1 829-702-2312 para mesa antes de que se llene la bahía, y no lo confundas con el Saturday Session de VOYVOY la misma noche.",
+      fr: "Dîner au bord de mer au Drifter puis DJ Kinue dès 20 h — set invité New York→Cabarete à Plaza Carib Wind ; WhatsApp +1 829-702-2312 pour une table avant que la baie se remplisse, et ne confondez pas avec le Saturday Session du VOYVOY la même nuit.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Reservations WhatsApp +1 829-702-2312 · @driftercabarete",
+    priceNoteLocalized: {
+      es: "Reservaciones WhatsApp +1 829-702-2312 · @driftercabarete",
+      fr: "Réservations WhatsApp +1 829-702-2312 · @driftercabarete",
+    },
+    attribution: "POP research · @driftercabarete DJ Kinue flyer + caption",
+    researchNotes:
+      "Editor flyer + IG — Sat 12 Dec; FROM NEW YORK TO CABARETE; dinner by the sea; live DJ from 8 PM; @djkinue; WhatsApp +1 829 702 2312; Plaza Carib Wind. photoTags djkinue. Same Sat as francesca-samuele-natura + voyvoy-saturday-session-2026-12-12.",
+    updatedAt: "2026-12-07T15:00:00.000Z",
+  },
+  {
+    eventId: "voyvoy-saturday-session-2026-12-12",
+    body: "Bayfront Saturday Session at VOYVOY with OF REZZ and ZEOX — next after the 5 Dec Justin Beatz night; start and cover aren’t on the art, so expect late dance until 3 AM and confirm the door before you call it free.",
+    localized: {
+      es: "Saturday Session frente a la bahía en VOYVOY con OF REZZ y ZEOX — el siguiente tras la noche del 5 dic con Justin Beatz; la hora y el cover no están en el arte, así que espera baile tarde hasta las 3 AM y confirma puerta antes de decir que es gratis.",
+      fr: "Saturday Session face à la baie au VOYVOY avec OF REZZ et ZEOX — après la nuit du 5 déc. Justin Beatz ; l’heure et le cover ne sont pas sur l’art, donc attendez-vous à danser tard jusqu’à 3 h et confirmez la porte avant de dire que c’est gratuit.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @voyvoybar · +1 809-571-0805",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @voyvoybar · +1 809-571-0805",
+      fr: "Cover à confirmer — @voyvoybar · +1 809-571-0805",
+    },
+    attribution: "POP research · @voyvoybar Saturday Session flyer (OF REZZ / ZEOX)",
+    researchNotes:
+      "Editor flyer — SATURDAY SESSION AT VOYVOY; OF REZZ, ZEOX; Popovichu + VoyVoy logos; no date/start/cover on art (Add-to-story UI removed). Next Saturday after 5 Dec session = 12 Dec 2026. Distinct title from voyvoy-saturday-session-2026-12-05. Same Sat as drifter-dj-kinue-2026-12-12.",
+    updatedAt: "2026-12-07T16:00:00.000Z",
+  },
 ];

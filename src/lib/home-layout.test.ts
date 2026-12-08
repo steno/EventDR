@@ -7,6 +7,7 @@ import {
   getChristmasHighlightEvents,
   getHalloweenHighlightEvents,
   getHomeDiscoverLayout,
+  getIsabelaFoodFestHighlightEvents,
   getNewHighlightEvents,
   getTodayHighlightEvents,
   getTodaySpecialEvents,
@@ -14,10 +15,13 @@ import {
   HOME_NEW_LIMIT,
   HOME_TODAY_LIMIT,
   HOME_WEEKEND_LIMIT,
+  ISABELA_FOOD_FEST_ANCHOR_ID,
   isChristmasListing,
   isChristmasRailActive,
   isHalloweenListing,
   isHalloweenRailActive,
+  isIsabelaFoodFestListing,
+  isIsabelaFoodFestRailActive,
   seededShuffle,
 } from "./home-layout";
 import type { Event, Venue } from "./types";
@@ -45,6 +49,12 @@ const CHRISTMAS_WEEK = new Date("2026-12-16T19:00:00.000Z");
 
 /** Monday Jan 5, 2027 15:00 AST — still inside Reyes window. */
 const REYES_SEASON = new Date("2027-01-05T19:00:00.000Z");
+
+/** Monday Dec 7, 2026 15:00 AST — Isabela Food Fest rail window. */
+const ISABELA_FOOD_FEST_SEASON = new Date("2026-12-07T19:00:00.000Z");
+
+/** Wednesday Dec 16, 2026 15:00 AST — weekend before the fest. */
+const ISABELA_FOOD_FEST_WEEK = new Date("2026-12-16T19:00:00.000Z");
 
 function event(
   partial: Partial<Event> & Pick<Event, "id" | "title" | "date" | "time">,
@@ -985,6 +995,139 @@ describe("Christmas seasonal rail", () => {
     assert.ok(
       layout.weekendEvents.some((e) => e.id === otherSat.id),
       "non-Christmas weekend one-offs still fill This weekend",
+    );
+  });
+});
+
+describe("Isabela Food Fest home rail", () => {
+  it("matches only isabela-food-fest- ids", () => {
+    assert.equal(
+      isIsabelaFoodFestListing(
+        event({
+          id: ISABELA_FOOD_FEST_ANCHOR_ID,
+          title: "Villa Isabela — Isabela Food Fest",
+          date: "2026-12-18",
+          time: "8:00 PM",
+        }),
+      ),
+      true,
+    );
+    assert.equal(
+      isIsabelaFoodFestListing(
+        event({
+          id: "isabela-food-fest-bulin-47-2026-12-20",
+          title: "Isabela Food Fest — Bulin 47 Gran Cierre",
+          date: "2026-12-20",
+          time: "10:00 PM",
+        }),
+      ),
+      true,
+    );
+    assert.equal(
+      isIsabelaFoodFestListing(
+        event({
+          id: "docean-halloween-villa-isabela-2026-10-31",
+          title: "Halloween Party — D'Ocean Bar",
+          date: "2026-10-31",
+          time: "10:00 PM",
+        }),
+      ),
+      false,
+    );
+  });
+
+  it("is active Dec 1–20 only", () => {
+    assert.equal(isIsabelaFoodFestRailActive(ISABELA_FOOD_FEST_SEASON), true);
+    assert.equal(
+      isIsabelaFoodFestRailActive(new Date("2026-11-30T19:00:00.000Z")),
+      false,
+    );
+    assert.equal(
+      isIsabelaFoodFestRailActive(new Date("2026-12-01T19:00:00.000Z")),
+      true,
+    );
+    assert.equal(
+      isIsabelaFoodFestRailActive(new Date("2026-12-20T19:00:00.000Z")),
+      true,
+    );
+    assert.equal(
+      isIsabelaFoodFestRailActive(new Date("2026-12-21T19:00:00.000Z")),
+      false,
+    );
+  });
+
+  it("returns every fest listing with the weekend anchor first", () => {
+    const bulin = event({
+      id: "isabela-food-fest-bulin-47-2026-12-20",
+      title: "Isabela Food Fest — Bulin 47 Gran Cierre",
+      date: "2026-12-20",
+      time: "10:00 PM",
+      venueSlug: "parque-municipal-villa-isabela",
+    });
+    const perversa = event({
+      id: "isabela-food-fest-la-perversa-2026-12-18",
+      title: "Isabela Food Fest — La Perversa · 18 dic",
+      date: "2026-12-18",
+      time: "9:00 PM",
+      venueSlug: "parque-municipal-villa-isabela",
+    });
+    const anchor = event({
+      id: ISABELA_FOOD_FEST_ANCHOR_ID,
+      title: "Villa Isabela — Isabela Food Fest",
+      date: "2026-12-18",
+      endDate: "2026-12-20",
+      time: "8:00 PM",
+      venueSlug: "parque-municipal-villa-isabela",
+    });
+    const ids = getIsabelaFoodFestHighlightEvents([bulin, perversa, anchor], {
+      now: ISABELA_FOOD_FEST_SEASON,
+    }).map((e) => e.id);
+    assert.deepEqual(ids, [
+      ISABELA_FOOD_FEST_ANCHOR_ID,
+      "isabela-food-fest-la-perversa-2026-12-18",
+      "isabela-food-fest-bulin-47-2026-12-20",
+    ]);
+    assert.deepEqual(
+      getIsabelaFoodFestHighlightEvents([bulin, perversa, anchor], {
+        now: FRIDAY,
+      }),
+      [],
+    );
+  });
+
+  it("keeps Isabela Food Fest out of Weekend while the rail is live", () => {
+    const festFri = event({
+      id: "isabela-food-fest-la-perversa-2026-12-18",
+      title: "Isabela Food Fest — La Perversa · 18 dic",
+      date: "2026-12-18",
+      time: "9:00 PM",
+      venueSlug: "parque-municipal-villa-isabela",
+    });
+    const otherSat = event({
+      id: "saturday-concert",
+      title: "Saturday Concert",
+      date: "2026-12-19",
+      time: "8:00 PM",
+      category: "concert",
+      venueSlug: "anfiteatro-la-puntilla",
+    });
+
+    const layout = getHomeDiscoverLayout([festFri, otherSat], {
+      now: ISABELA_FOOD_FEST_WEEK,
+      shuffleSeed: "layout-isabela-food-fest",
+    });
+
+    assert.ok(
+      layout.isabelaFoodFestEvents.some((e) => e.id === festFri.id),
+      "fest night should lead the Isabela Food Fest rail",
+    );
+    assert.ok(
+      !layout.weekendEvents.some((e) => e.id === festFri.id),
+      "Isabela Food Fest must not also sit in This weekend while the rail is live",
+    );
+    assert.ok(
+      layout.weekendEvents.some((e) => e.id === otherSat.id),
+      "non-fest weekend one-offs still fill This weekend",
     );
   });
 });

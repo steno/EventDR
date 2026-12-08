@@ -67,6 +67,15 @@ export const HOME_HALLOWEEN_LIMIT = 6;
 export const HOME_CHRISTMAS_LIMIT = 6;
 
 /**
+ * Isabela Food Fest home rail shows every matching listing (no 6-card cap).
+ * Used for bootstrap / picks exclusion only — the UI passes `limit={null}`.
+ */
+export const HOME_ISABELA_FOOD_FEST_LIMIT = 20;
+
+/** Anchor listing for the three-day Isabela Food Fest weekend. */
+export const ISABELA_FOOD_FEST_ANCHOR_ID = "isabela-food-fest-2026-12-18";
+
+/**
  * Local calendar window for the home Halloween rail (America/Santo_Domingo).
  * While live, matching listings leave the Weekend rail so they aren’t duplicated.
  */
@@ -79,6 +88,13 @@ export const HALLOWEEN_RAIL_END_ISO = "2026-11-01";
  */
 export const CHRISTMAS_RAIL_START_MD = "11-13";
 export const CHRISTMAS_RAIL_END_MD = "01-06";
+
+/**
+ * Isabela Food Fest home rail (America/Santo_Domingo) — Dec 1 through the
+ * festival Sunday so the weekend bill surfaces ahead of 18–20 Dec.
+ */
+export const ISABELA_FOOD_FEST_RAIL_START_ISO = "2026-12-01";
+export const ISABELA_FOOD_FEST_RAIL_END_ISO = "2026-12-20";
 
 /** Id / title markers for costume / haunted Halloween listings (not “Halloween weekend” boxing copy). */
 const HALLOWEEN_ID_RE =
@@ -108,6 +124,11 @@ export function isChristmasListing(event: Event): boolean {
   return CHRISTMAS_TITLE_RE.test(event.title);
 }
 
+/** True for Isabela Food Fest weekend listings (id prefix). */
+export function isIsabelaFoodFestListing(event: Event): boolean {
+  return event.id.startsWith("isabela-food-fest-");
+}
+
 /** Home Halloween section is visible inside the seasonal calendar window. */
 export function isHalloweenRailActive(now: Date = new Date()): boolean {
   const day = localDateISO(now);
@@ -118,6 +139,15 @@ export function isHalloweenRailActive(now: Date = new Date()): boolean {
 export function isChristmasRailActive(now: Date = new Date()): boolean {
   const md = localDateISO(now).slice(5);
   return md >= CHRISTMAS_RAIL_START_MD || md <= CHRISTMAS_RAIL_END_MD;
+}
+
+/** Home Isabela Food Fest section is visible Dec 1–20 while listings remain. */
+export function isIsabelaFoodFestRailActive(now: Date = new Date()): boolean {
+  const day = localDateISO(now);
+  return (
+    day >= ISABELA_FOOD_FEST_RAIL_START_ISO &&
+    day <= ISABELA_FOOD_FEST_RAIL_END_ISO
+  );
 }
 
 /** Max cards in the home "Recently added" section. */
@@ -722,6 +752,16 @@ export interface ChristmasHighlightOptions extends TodayHighlightOptions {
   limit?: number;
 }
 
+export interface IsabelaFoodFestHighlightOptions extends TodayHighlightOptions {
+  /** Skip events already featured in today’s carousels. */
+  excludeIds?: readonly string[];
+  /**
+   * Diversity head size only — full matching list is returned so home can
+   * scroll every fest night (`limit={null}` in the UI).
+   */
+  limit?: number;
+}
+
 function getSeasonalHighlightEvents(
   events: Event[],
   options: {
@@ -790,6 +830,28 @@ export function getChristmasHighlightEvents(
     limit: options.limit ?? HOME_CHRISTMAS_LIMIT,
     match: isChristmasListing,
   });
+}
+
+/**
+ * Isabela Food Fest weekend nights for the home rail. Empty outside Dec 1–20
+ * or when no future listings remain. Anchor weekend bill leads when present.
+ */
+export function getIsabelaFoodFestHighlightEvents(
+  events: Event[],
+  options: IsabelaFoodFestHighlightOptions = {},
+): Event[] {
+  const now = options.now ?? new Date();
+  if (!isIsabelaFoodFestRailActive(now)) return [];
+  const matched = getSeasonalHighlightEvents(events, {
+    now,
+    excludeIds: options.excludeIds,
+    limit: options.limit ?? HOME_ISABELA_FOOD_FEST_LIMIT,
+    match: isIsabelaFoodFestListing,
+  });
+  if (matched.length === 0) return matched;
+  const anchor = matched.find((e) => e.id === ISABELA_FOOD_FEST_ANCHOR_ID);
+  if (!anchor) return matched;
+  return [anchor, ...matched.filter((e) => e.id !== anchor.id)];
 }
 
 /**
@@ -1023,6 +1085,11 @@ export interface HomeDiscoverLayout {
    * Halloween; those ids are stripped from Weekend while live.
    */
   christmasEvents: Event[];
+  /**
+   * Isabela Food Fest rail (empty outside Dec 1–20). Full weekend bill —
+   * stripped from Weekend / Coming up while live.
+   */
+  isabelaFoodFestEvents: Event[];
   /** Weekend highlights (Fri–Sun), excluding today’s visible carousels. */
   weekendEvents: Event[];
   /** Recently added highlights (by `createdAt`, newest first). */
@@ -1037,7 +1104,7 @@ export interface HomeDiscoverLayout {
 
 /**
  * One filter+sort pass for home hero, today’s specials, today, Halloween,
- * Christmas, weekend, recently added, coming up, and picks.
+ * Christmas, Isabela Food Fest, weekend, recently added, coming up, and picks.
  */
 export function getHomeDiscoverLayout(
   events: Event[],
@@ -1050,6 +1117,7 @@ export function getHomeDiscoverLayout(
       todayEvents: [],
       halloweenEvents: [],
       christmasEvents: [],
+      isabelaFoodFestEvents: [],
       weekendEvents: [],
       newEvents: [],
       comingUpEvents: [],
@@ -1078,6 +1146,10 @@ export function getHomeDiscoverLayout(
     ...options,
     excludeIds: todayVisibleIds,
   });
+  const isabelaFoodFestEvents = getIsabelaFoodFestHighlightEvents(events, {
+    ...options,
+    excludeIds: todayVisibleIds,
+  });
   // While a seasonal rail is live, drop every matching listing from Weekend —
   // not only the visible carousel head — so leftovers don’t reappear.
   const halloweenExcludeIds = isHalloweenRailActive(options.now)
@@ -1086,7 +1158,14 @@ export function getHomeDiscoverLayout(
   const christmasExcludeIds = isChristmasRailActive(options.now)
     ? events.filter(isChristmasListing).map((e) => e.id)
     : [];
-  const seasonalExcludeIds = [...halloweenExcludeIds, ...christmasExcludeIds];
+  const isabelaFoodFestExcludeIds = isIsabelaFoodFestRailActive(options.now)
+    ? events.filter(isIsabelaFoodFestListing).map((e) => e.id)
+    : [];
+  const seasonalExcludeIds = [
+    ...halloweenExcludeIds,
+    ...christmasExcludeIds,
+    ...isabelaFoodFestExcludeIds,
+  ];
 
   const weekendEvents = getWeekendHighlightEvents(events, {
     ...options,
@@ -1098,6 +1177,7 @@ export function getHomeDiscoverLayout(
     ...todayEvents.slice(0, HOME_TODAY_LIMIT),
     ...halloweenEvents.slice(0, HOME_HALLOWEEN_LIMIT),
     ...christmasEvents.slice(0, HOME_CHRISTMAS_LIMIT),
+    ...isabelaFoodFestEvents.slice(0, HOME_ISABELA_FOOD_FEST_LIMIT),
     ...weekendEvents.slice(0, HOME_WEEKEND_LIMIT),
   ]
     .filter((e) => {
@@ -1138,6 +1218,7 @@ export function getHomeDiscoverLayout(
     todayEvents,
     halloweenEvents,
     christmasEvents,
+    isabelaFoodFestEvents,
     weekendEvents,
     newEvents,
     comingUpEvents,
@@ -1222,6 +1303,7 @@ export function collectHomeBootstrapEvents(
   add(layout.todayEvents.slice(0, HOME_TODAY_LIMIT));
   add(layout.halloweenEvents.slice(0, HOME_HALLOWEEN_LIMIT));
   add(layout.christmasEvents.slice(0, HOME_CHRISTMAS_LIMIT));
+  add(layout.isabelaFoodFestEvents.slice(0, HOME_ISABELA_FOOD_FEST_LIMIT));
   add(layout.weekendEvents.slice(0, HOME_WEEKEND_LIMIT));
   add(layout.comingUpEvents.slice(0, HOME_COMING_UP_LIMIT));
   add(layout.newEvents.slice(0, HOME_NEW_LIMIT));

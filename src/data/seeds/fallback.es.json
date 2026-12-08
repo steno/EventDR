@@ -15211,7 +15211,7 @@
     "title": "Meclao — Parranda Navideña · 5 dic",
     "description": "Parranda Navideña en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — sábado 5 de diciembre de 2026 con Sebastián Cross y DJ Choco. Dress code Navideño (brillo); welcome drink hasta las 10:00 PM. Reservas +1 829-374-7028 · Instagram @meclaorooftop. Fiesta navideña en el rooftop — no es El Finetazo After Party de Ambar Lounge ese mismo sábado a una puerta, ni el Sábado Latino anterior de Meclao con DJ Choco."
   },
-{
+  {
     "format": "physical",
     "trending": true,
     "sourceType": "flyer",
@@ -15297,5 +15297,128 @@
     "lat": 19.7976623,
     "lng": -70.6932862,
     "location": "Puerto Plata"
+  },
+  {
+    "id": "disco-club-hot-night-gogo-2026-12-10",
+    "date": "2026-12-10",
+    "location": "Puerto Plata",
+    "venue": "Latin Disco Club",
+    "venueSlug": "disco-club-brugal",
+    "address": "Av. Manolo Tavarez Justo, frente a los depósitos de Brugal, Puerto Plata",
+    "lat": 19.7792778,
+    "lng": -70.6690061,
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "ageHint": "18-plus",
+    "phone": "+18295639469",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/latindiscoclubpp/",
+    "instagram": "latindiscoclubpp",
+    "imageEmoji": "🔥",
+    "title": "Latin Disco Club Hot Night — Gogo · 10 dic",
+    "description": "Hot Night GOGO Dancers Night en Latin Disco Club, Av. Manolo Tavarez Justo frente a los depósitos de Brugal, Puerto Plata — jueves 10 de diciembre 2026. Energía de show gogo adulto junto a Brugal — no es Welcome Christmas del 4 dic, ni el jueves gogo del 26 nov. Cover y hora no impresos — reservaciones +1 829-563-9469 · Instagram @latindiscoclubpp.",
+    "lineup": [
+      "Hot Night",
+      "GOGO Dancers Night"
+    ]
+  },
+  {
+    "id": "francesca-samuele-natura-cabana-2026-12-12",
+    "date": "2026-12-12",
+    "time": "7:00 PM – 9:30 PM",
+    "location": "Cabarete",
+    "venue": "Natura Cabana",
+    "venueSlug": "natura-cabana",
+    "address": "Paseo del Sol 5, Cabarete",
+    "lat": 19.7833499,
+    "lng": -70.4621124,
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18492147010",
+    "sourceType": "flyer",
+    "sourceUrl": "https://naturacabana.com/events/",
+    "instagram": "naturacabana",
+    "imageEmoji": "🎤",
+    "title": "Francesca & Samuele en Natura — 12 dic",
+    "description": "Música en vivo del sábado con Francesca & Samuele (rock, pop, funk) en Natura Restaurant, Natura Cabana Boutique Hotel & Spa, Paseo del Sol 5, Cabarete — sábado 12 de diciembre 2026, 7:00–9:30 PM. Dúo a la hora de cena en la noche de live music de Natura. Reserva mesa +1 849-214-7010 · naturacabana.com · Instagram @naturacabana. No es su set del 24 de octubre en Natura, ni el semanal Friday Francesca & Samu de Ultra Infinity.",
+    "lineup": [
+      "Francesca",
+      "Samuele",
+      "Rock, pop, funk"
+    ]
+  },
+  {
+    "id": "drifter-dj-kinue-2026-12-12",
+    "date": "2026-12-12",
+    "time": "From 8:00 PM",
+    "location": "Cabarete",
+    "venue": "Drifter Cabarete",
+    "venueSlug": "drifter-cabarete",
+    "address": "Calle Principal, Plaza Carib Wind, Cabarete",
+    "lat": 19.7504244,
+    "lng": -70.4056606,
+    "category": "music",
+    "categories": [
+      "food-drinks",
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18297022312",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/driftercabarete/",
+    "instagram": "driftercabarete",
+    "photoTags": [
+      "djkinue"
+    ],
+    "imageEmoji": "🌅",
+    "title": "Drifter — DJ Kinue · 12 dic",
+    "description": "De Nueva York a Cabarete: DJ Kinue en Drifter, Calle Principal / Plaza Carib Wind, Cabarete Beach — sábado 12 de diciembre 2026. Llega temprano a cenar frente al mar; DJ en vivo desde las 8:00 PM. Reservaciones WhatsApp +1 829-702-2312 · Instagram @driftercabarete · @djkinue. Sábado dinner-to-DJ en la playa — no es el Saturday Session de OF REZZ / ZEOX en VOYVOY la misma noche más abajo en la bahía.",
+    "lineup": [
+      "DJ Kinue",
+      "Cena frente al mar"
+    ]
+  },
+  {
+    "id": "voyvoy-saturday-session-2026-12-12",
+    "date": "2026-12-12",
+    "time": "Until 3:00 AM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18095710805",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "imageEmoji": "🪩",
+    "title": "VOYVOY Saturday Session — OF REZZ y ZEOX · 12 dic",
+    "description": "Saturday Session en VOYVOY Cabarete el sábado 12 de diciembre 2026 — OF REZZ y ZEOX (Popovichu). Hora de inicio y cover no están en el flyer; energía dance frente a la bahía hasta tarde (abre hasta las 3:00 AM los sábados). Instagram @voyvoybar · +1 809-571-0805. No es la sesión del 5 de diciembre con Justin Beatz / Andrew Encarnación, ni el dinner-to-DJ de DJ Kinue en Drifter el mismo sábado en Plaza Carib Wind.",
+    "lineup": [
+      "OF REZZ",
+      "ZEOX",
+      "Popovichu"
+    ]
   }
 ]

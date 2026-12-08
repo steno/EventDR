@@ -8,6 +8,13 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "ultra-infinity-natalija-tumpej-thursdays-weekly": "ultra-infinity-natalija-tumpej-thursdays.jpg",
   "ultra-infinity-nick-levesque-wednesdays-weekly": "ultra-infinity-nick-levesque-wednesdays.jpg",
   "ultra-infinity-francesca-samu-fridays-weekly": "ultra-infinity-francesca-samu-fridays.jpg",
+  "voyvoy-saturday-session-2026-12-12":
+    "voyvoy-saturday-session-2026-12-12.jpg",
+  "drifter-dj-kinue-2026-12-12": "drifter-dj-kinue-2026-12-12.jpg",
+  "francesca-samuele-natura-cabana-2026-12-12":
+    "francesca-samuele-natura-cabana-2026-12-12.jpg",
+  "disco-club-hot-night-gogo-2026-12-10":
+    "disco-club-hot-night-gogo-2026-12-10.jpg",
   "la-quinta-rosa-gingerbread-house-2026-12-17":
     "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
   "don-limon-3-anos-aniversario-2026-12-19":
@@ -377,7 +384,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "aruma-flotando-party-2026-11-08": "aruma-flotando-party-2026-11-08.jpg",
   "aruma-jueves-karaoke": "aruma-jueves-karaoke-v2.jpg",
   "geek-fest-pasarela-cosplay-navidad-2026-12-13":
-    "geek-fest-pasarela-cosplay-navidad-2026-12-13.jpg",
+    "geek-fest-pasarela-cosplay-navidad-2026-12-13-v2.jpg",
   "voramar-bbq-night-jac-2026-11-06": "voramar-bbq-night-jac-2026-11-06.jpg",
   "aleva-color-vibe-la-lola-2026-12-20": "aleva-color-vibe-la-lola-2026-12-20.jpg",
   "masters-surf-reunion-opening-natura-2026-11-06":
@@ -1982,6 +1989,10 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "ultra-infinity-natalija-tumpej-thursdays.jpg",
   "ultra-infinity-nick-levesque-wednesdays.jpg",
   "ultra-infinity-francesca-samu-fridays.jpg",
+  "voyvoy-saturday-session-2026-12-12.jpg",
+  "drifter-dj-kinue-2026-12-12.jpg",
+  "francesca-samuele-natura-cabana-2026-12-12.jpg",
+  "disco-club-hot-night-gogo-2026-12-10.jpg",
   "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
   "don-limon-3-anos-aniversario-2026-12-19.jpg",
   "don-limon-3-anos-aniversario-2026-12-19-v2.jpg",
@@ -2217,6 +2228,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "aruma-jueves-karaoke.jpg",
   "aruma-jueves-karaoke-v2.jpg",
   "geek-fest-pasarela-cosplay-navidad-2026-12-13.jpg",
+  "geek-fest-pasarela-cosplay-navidad-2026-12-13-v2.jpg",
   "voramar-bbq-night-jac-2026-11-06.jpg",
   "aleva-color-vibe-la-lola-2026-12-20.jpg",
   "groundzero-viral-sosua-birthday-2026-11-01.jpg",

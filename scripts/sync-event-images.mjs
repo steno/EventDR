@@ -428,6 +428,15 @@ const FILE_TO_EVENT_ID = {
   "aruma-jueves-karaoke-v2.jpg": "aruma-jueves-karaoke",
   "geek-fest-pasarela-cosplay-navidad-2026-12-13.jpg":
     "geek-fest-pasarela-cosplay-navidad-2026-12-13",
+  "geek-fest-pasarela-cosplay-navidad-2026-12-13-v2.jpg":
+    "geek-fest-pasarela-cosplay-navidad-2026-12-13",
+  "voyvoy-saturday-session-2026-12-12.jpg":
+    "voyvoy-saturday-session-2026-12-12",
+  "drifter-dj-kinue-2026-12-12.jpg": "drifter-dj-kinue-2026-12-12",
+  "francesca-samuele-natura-cabana-2026-12-12.jpg":
+    "francesca-samuele-natura-cabana-2026-12-12",
+  "disco-club-hot-night-gogo-2026-12-10.jpg":
+    "disco-club-hot-night-gogo-2026-12-10",
   "voramar-bbq-night-jac-2026-11-06.jpg": "voramar-bbq-night-jac-2026-11-06",
   "aleva-color-vibe-la-lola-2026-12-20.jpg": "aleva-color-vibe-la-lola-2026-12-20",
   "masters-surf-reunion-opening-natura-2026-11-06.jpg":

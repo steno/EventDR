@@ -132,6 +132,7 @@ export const fr: Dictionary = {
     seeAllHalloween: "Tout voir Halloween",
     christmas: "Noël",
     seeAllChristmas: "Plus de Noël",
+    isabelaFoodFest: "Isabela Food Fest",
     thisWeekend: "Le week-end",
     seeAllWeekend: "Plus de week-end",
     recentlyAdded: "Ajouts récents",

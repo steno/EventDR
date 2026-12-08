@@ -956,6 +956,22 @@ function HomeApp({
                   />
 
                   <TodayHighlights
+                    events={discoverLayout.isabelaFoodFestEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    title={dict.events.isabelaFoodFest}
+                    limit={null}
+                    hideSeeAll
+                    listTimeRange="all"
+                    showDate
+                    mobilePairSlides
+                    denseDesktop
+                    scrollAll
+                    returnTo={homePath}
+                  />
+
+                  <TodayHighlights
                     events={discoverLayout.weekendEvents}
                     locale={locale}
                     dict={dict}

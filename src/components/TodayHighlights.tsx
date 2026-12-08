@@ -136,6 +136,12 @@ interface TodayHighlightsProps {
   hangingSpiders?: boolean;
   /** Hang decorative Santas + snow into the card rail (Christmas home section). */
   hangingChristmas?: boolean;
+  /**
+   * Keep every card on a horizontal snap rail at all breakpoints (no desktop
+   * grid truncation / More link). Pair rails still use 2-up slides on phones;
+   * from `sm` cards unwrap into a dense portrait peek scroll.
+   */
+  scrollAll?: boolean;
   /** Control left of the section title (e.g. home area picker). */
   headerStart?: ReactNode;
   /** Control on the right of the title row (e.g. cruise ship pill). */
@@ -376,6 +382,7 @@ const TodayHighlightsComponent = ({
   storyCards = false,
   hangingSpiders = false,
   hangingChristmas = false,
+  scrollAll = false,
   onAddEvent,
   headerStart,
   headerAction,
@@ -391,23 +398,29 @@ const TodayHighlightsComponent = ({
     return base.filter((event) => !excludeSet.has(event.id));
   }, [events, excludeSet, prefiltered]);
   const visibleEvents =
-    limit == null ? todayEvents : todayEvents.slice(0, limit);
+    limit == null || scrollAll ? todayEvents : todayEvents.slice(0, limit);
   const count = visibleEvents.length;
   const showFeaturePromo = count === 1 && featurePromo;
+  // scrollAll keeps one card per snap (Christmas-sized portrait) so every
+  // fest night stays on the home rail — no pair-chunk / desktop grid hide.
   const usePairSlides =
-    !storyCards && mobilePairSlides && !showFeaturePromo && count >= 2;
+    !scrollAll &&
+    !storyCards &&
+    mobilePairSlides &&
+    !showFeaturePromo &&
+    count >= 2;
   const pairSlides = useMemo(
     () => (usePairSlides ? chunkPairs(visibleEvents) : null),
     [usePairSlides, visibleEvents],
   );
   /** Odd leftover on a 2-up slide — pad with add-event on mobile only. */
   const padOddPair = Boolean(onAddEvent) && usePairSlides && count % 2 === 1;
-  const hasMore = limit != null && todayEvents.length > limit;
+  const hasMore = limit != null && !scrollAll && todayEvents.length > limit;
   const allTodayHref = seeAllHref ?? `/${locale}/when/today`;
   const sectionLabel = title ?? dict.events.happeningToday;
   const cardLayout: "pair" | "story" | "grid" = storyCards
     ? "story"
-    : usePairSlides || (!showFeaturePromo && count === 2)
+    : scrollAll || usePairSlides || (!showFeaturePromo && count === 2)
       ? "pair"
       : "grid";
   // Portrait rails (Weekend / Recently added): always use the dense track
@@ -454,9 +467,11 @@ const TodayHighlightsComponent = ({
             : "sm:grid-cols-2 xl:grid-cols-4";
   /**
    * Story specials with 4+: keep a single row (max 4 visible) and scroll —
-   * wrapping leaves an empty second row on desktop.
+   * wrapping leaves an empty second row on desktop. `scrollAll` keeps every
+   * fest / series card on the same horizontal rail (no grid truncation).
    */
-  const desktopScrollRail = storyCards && !showFeaturePromo && count > 3;
+  const desktopScrollRail =
+    scrollAll || (storyCards && !showFeaturePromo && count > 3);
   /** Event cards + optional feature-promo cell already on the story track. */
   const storyOccupied = count + (showFeaturePromo ? 1 : 0);
   /** Story specials on a 3-up desktop track — fill leftover cells with add-event. */
@@ -468,12 +483,18 @@ const TodayHighlightsComponent = ({
     storyOccupied < storyDesktopCols
       ? storyDesktopCols - storyOccupied
       : 0;
+  /** Dense portrait peeks — phone ~2-up Christmas size; sm 3 / xl 5. */
+  const pairScrollPeekClass = denseDesktop
+    ? "w-[calc((100%-26px)/2)] sm:w-[calc((100%-52px)/3)] xl:w-[calc((100%-104px)/5)]"
+    : "w-[calc((100%-26px)/2)] sm:w-[calc((100%-52px)/3)] xl:w-[calc((100%-78px)/4)]";
   /** Story specials: phone peek ~72%; mid = 2-up; xl = 4-up on the scroll rail. */
-  const peekClass = storyCards
-    ? desktopScrollRail
-      ? "w-[72%] sm:w-[calc((100%-26px)/2)] xl:w-[calc((100%-78px)/4)]"
-      : "w-[72%]"
-    : SNAP_RAIL_PEEK_CLASS;
+  const peekClass = scrollAll
+    ? pairScrollPeekClass
+    : storyCards
+      ? desktopScrollRail
+        ? "w-[72%] sm:w-[calc((100%-26px)/2)] xl:w-[calc((100%-78px)/4)]"
+        : "w-[72%]"
+      : SNAP_RAIL_PEEK_CLASS;
   // Never leave an incomplete desktop grid row — hide overflow, show More.
   // Scroll rails and the single+promo layout already fill without gaps.
   const smCap =
@@ -481,11 +502,10 @@ const TodayHighlightsComponent = ({
   const xlCap =
     desktopScrollRail || showFeaturePromo ? count : fullRowCap(count, xlCols);
   const truncatesDesktop = count > smCap || count > xlCap;
-  const showMoreLink = !hideSeeAll && (hasMore || truncatesDesktop);
+  const showMoreLink =
+    !hideSeeAll && !scrollAll && (hasMore || truncatesDesktop);
   // Promo is desktop-only — mobile rail is just the one event card.
-  const railItemCount = pairSlides
-    ? pairSlides.length
-    : count;
+  const railItemCount = pairSlides ? pairSlides.length : count;
   const {
     activeIndex,
     canScrollLeft,
@@ -675,7 +695,7 @@ const TodayHighlightsComponent = ({
                     key={event.id}
                     data-snap-slide
                     className={
-                      count === 1
+                      count === 1 && !scrollAll
                         ? "w-full shrink-0 snap-start sm:w-auto sm:min-w-0 sm:shrink"
                         : desktopScrollRail
                           ? `${peekClass} shrink-0 snap-start`
