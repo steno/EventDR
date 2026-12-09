@@ -263,6 +263,16 @@ const FILE_TO_EVENT_ID = {
     "caribbean-surf-junior-puntilla-2026-11-14",
   "caribbean-surf-junior-encuentro-2026-12-27.jpg":
     "caribbean-surf-junior-encuentro-2026-12-27",
+  "caribbean-surf-junior-encuentro-2026-12-27-v2.jpg":
+    "caribbean-surf-junior-encuentro-2026-12-27-v2",
+  "chill-grill-irka-santos-2026-12-09.jpg":
+    "chill-grill-irka-santos-2026-12-09",
+  "casa-arte-sosua-dos-corazones-2026-12-15.jpg":
+    "casa-arte-sosua-dos-corazones-2026-12-15",
+  "ayluin-castro-rancho-catalina-2026-12-13.jpg":
+    "ayluin-castro-rancho-catalina-2026-12-13",
+  "bazar-navideno-dream-project-cabarete-2026-12-20.jpg":
+    "bazar-navideno-dream-project-cabarete-2026-12-20",
   "voyvoy-saturday-session-2026-10-24.jpg": "voyvoy-saturday-session-2026-10-24",
   "voyvoy-saturday-session-2026-11-14.jpg": "voyvoy-saturday-session-2026-11-14",
   "francesca-samuele-natura-cabana-2026-10-24.jpg":
@@ -472,6 +482,7 @@ const FILE_TO_EVENT_ID = {
   "ivano-rancho-catalina-2026-12-06.jpg": "ivano-rancho-catalina-2026-12-06",
   "beach-club-allison-sade-2026-12-03.jpg":
     "beach-club-allison-sade-2026-12-03",
+  "beach-club-big-d-2026-12-10.jpg": "beach-club-big-d-2026-12-10",
   "sapphic-poetry-night-crea-2026-12-19.jpg":
     "sapphic-poetry-night-crea-2026-12-19",
   "leos-banana-fiesta-blanca-2026-11-27.jpg":

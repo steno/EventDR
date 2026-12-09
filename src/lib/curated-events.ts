@@ -1794,7 +1794,35 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "rancho-catalina-puerto-plata",
     sourceUrl: "https://www.instagram.com/rancholacatalina/",
   },
+  "ayluin-castro-rancho-catalina-2026-12-13": {
+    isFree: true,
+    phone: "+18097813737",
+    venueSlug: "rancho-catalina-puerto-plata",
+    sourceUrl: "https://www.instagram.com/rancholacatalina/",
+  },
+  "chill-grill-irka-santos-2026-12-09": {
+    callForPricing: true,
+    phone: "+18296798389",
+    venueSlug: "castaways-sosua",
+    sourceUrl: "https://www.instagram.com/chillandgrilldr/",
+  },
+  "casa-arte-sosua-dos-corazones-2026-12-15": {
+    isFree: true,
+    phone: "+18095712442",
+    venueSlug: "casa-de-arte-sosua",
+    sourceUrl: "https://www.instagram.com/casadeartedesosua/",
+  },
+  "bazar-navideno-dream-project-cabarete-2026-12-20": {
+    isFree: true,
+    phone: "+18494967073",
+  },
   "beach-club-allison-sade-2026-12-03": {
+    callForPricing: true,
+    phone: "+18494728330",
+    venueSlug: "the-beach-club-sea-horse",
+    sourceUrl: "https://www.instagram.com/thebeachclubshr/",
+  },
+  "beach-club-big-d-2026-12-10": {
     callForPricing: true,
     phone: "+18494728330",
     venueSlug: "the-beach-club-sea-horse",

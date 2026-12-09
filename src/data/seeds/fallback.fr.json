@@ -7291,7 +7291,7 @@
   {
     "id": "caribbean-surf-junior-encuentro-2026-12-27",
     "title": "Caribbean Surf Junior Comp — Playa Encuentro",
-    "description": "Compétition junior Caribbean Surf Connection à Playa Encuentro — La Izquierda, Cabarete — samedi–dimanche 27–28 décembre 2026. Inscription via Instagram @caribbeansurfconnection (link in bio). Pas Masters Surf Reunion (début novembre). La journée junior du 14 nov à La Puntilla a été annulée par CSC.",
+    "description": "Compétition junior Caribbean Surf Connection à Playa Encuentro — La Izquierda, Cabarete — samedi–dimanche 27–28 décembre 2026. Divisions sur l’affiche : White Water Push-In Boys/Girls, Open Parent Assist, 11–8 / 14–12 / 17–15 Girls & Boys, et Men’s Division. Inscription via Instagram @caribbeansurfconnection (link in bio). Pas Masters Surf Reunion (début novembre). La journée junior du 14 nov à La Puntilla a été annulée par CSC.",
     "date": "2026-12-27",
     "endDate": "2026-12-28",
     "location": "Cabarete",
@@ -7310,8 +7310,15 @@
     "sourceType": "flyer",
     "sourceUrl": "https://www.instagram.com/caribbeansurfconnection/",
     "lineup": [
-      "Caribbean Surf Connection",
-      "Junior Surf Competition"
+      "White Water Push-In Boys/Girls",
+      "Open Parent Assist",
+      "11-8 Girls",
+      "11-8 Boys",
+      "14-12 Girls",
+      "14-12 Boys",
+      "17-15 Girls",
+      "17-15 Boys",
+      "Men's Division"
     ],
     "imageEmoji": "🏄",
     "ageHint": "family"
@@ -15744,5 +15751,151 @@
     "lat": 19.795615,
     "lng": -70.695012,
     "location": "Puerto Plata"
+  },
+  {
+    "id": "chill-grill-irka-santos-2026-12-09",
+    "title": "Chill & Grill — Irka Santos · 9 Déc",
+    "description": "Musique live avec Irka Santos et Relativos Band au Chill & Grill Bar & Eatery, Casa Linda Villas Phase 7–9, Carretera El Choco, Sosúa–Cabarete — mardi 9 décembre 2026 à 18 h 30. Énergie dîner et playlist live sur la terrasse Casa Linda ; réservations +1 829-679-8389 · Instagram @chillandgrilldr. Live du mardi à Casa Linda — pas le karaoké du samedi ni le bingo du dimanche sur la même terrasse.",
+    "date": "2026-12-09",
+    "time": "6:30 PM",
+    "location": "Sosúa",
+    "venue": "Chill & Grill Bar & Eatery",
+    "venueSlug": "castaways-sosua",
+    "address": "Casa Linda Villas Phase 7-9, Carretera El Choco, Sosúa 57000",
+    "lat": 19.7643646,
+    "lng": -70.4890209,
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18296798389",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/chillandgrilldr/",
+    "instagram": "chillandgrilldr",
+    "lineup": [
+      "Irka Santos",
+      "Relativos Band"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "casa-arte-sosua-dos-corazones-2026-12-15",
+    "title": "Casa de Arte Sosúa — Dos Corazones Una Misma Voz",
+    "description": "Grand concert « Dos Corazones Una Misma Voz » à Casa de Arte de Sosúa, Calle Pedro Clisante #1, El Batey — lundi 15 décembre 2026 à 17 h. Chœur d’enfants de Casa de Arte de Sosúa avec le chœur de la Fundación El Caballo Cantante. Confirmez les portes via Instagram @casadeartedesosua ou +1 809-571-2442. L’entrée est souvent gratuite pour les soirées culturelles Casa de Arte — confirmez sur place. Concert choral à El Batey — pas La Fucking Vibra 2 de Latin Disco le même lundi à Puerto Plata.",
+    "date": "2026-12-15",
+    "time": "5:00 PM",
+    "location": "Sosúa",
+    "venue": "Casa de Arte de Sosúa",
+    "venueSlug": "casa-de-arte-sosua",
+    "address": "Calle Pedro Clisante #1, El Batey, Sosúa",
+    "lat": 19.762481,
+    "lng": -70.516697,
+    "phone": "+18095712442",
+    "category": "culture",
+    "categories": [
+      "music",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "family",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/casadeartedesosua/",
+    "instagram": "casadeartedesosua",
+    "lineup": [
+      "Coro Infantil de Casa de Arte de Sosúa",
+      "Coro de la Fundación El Caballo Cantante"
+    ],
+    "imageEmoji": "🎶"
+  },
+  {
+    "id": "ayluin-castro-rancho-catalina-2026-12-13",
+    "title": "Ayluin Castro au Rancho La Catalina · 13 Déc",
+    "description": "Musique live avec Ayluin Castro au Rancho La Catalina Restaurant, El Cupey, Puerto Plata — dimanche 13 décembre 2026 à 14 h 30. Pas de cover. Déjeuner ranch avec set d’après-midi — même créneau dimanche 14 h 30 que les récents bills Catalina (Ivano 6 déc., Nicole Espinal 29 nov.). Réservations +1 809-781-3737 · Instagram @rancholacatalina. Après-midi ranch — pas la passerelle cosplay Geek Fest ni Rey Kruz à Toscana plus tard le même dimanche, ni la Tarde con Santa du 12 déc.",
+    "date": "2026-12-13",
+    "time": "2:30 PM",
+    "location": "Puerto Plata",
+    "venue": "Rancho La Catalina",
+    "venueSlug": "rancho-catalina-puerto-plata",
+    "address": "El Cupey, Puerto Plata",
+    "lat": 19.7371866,
+    "lng": -70.7253286,
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18097813737",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/rancholacatalina/",
+    "instagram": "rancholacatalina",
+    "lineup": [
+      "Ayluin Castro"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "beach-club-big-d-2026-12-10",
+    "title": "The Beach Club — Big D · 10 déc.",
+    "description": "Jazz–soul–blues en live avec Big D au The Beach Club at Sea Horse Ranch, Carretera Principal Sosúa–Cabarete (Route 5) — jeudi 10 décembre 2026, 18 h 30–21 h 30. Réservations recommandées +1 849-472-8330 · Instagram @thebeachclubshr. Terrasse océanique derrière le portail de Sea Horse Ranch — dites à la sécurité que vous allez au The Beach Club. Live dîner sur falaise — pas le jeudi Allison Sade précédent au Beach Club (3 déc.), pas ses apéritivos à Parada El Choco, ni les jeudis Aura Beach Club à Cabarete.",
+    "date": "2026-12-10",
+    "time": "18 h 30–21 h 30",
+    "location": "Sosúa",
+    "venue": "The Beach Club at Sea Horse Ranch",
+    "venueSlug": "the-beach-club-sea-horse",
+    "address": "Sea Horse Ranch, Carretera Principal Sosúa–Cabarete (Route 5)",
+    "lat": 19.783353,
+    "lng": -70.493088,
+    "category": "concert",
+    "categories": [
+      "music",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18494728330",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/thebeachclubshr/",
+    "instagram": "thebeachclubshr",
+    "lineup": [
+      "Big D — Jazz · Soul · Blues"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "bazar-navideno-dream-project-cabarete-2026-12-20",
+    "title": "Bazar Navideño — Cabarete Dream Project · 20 Déc",
+    "description": "Bazar Navideño au Dream Project, Callejón de la Loma (face à la calle #9), Cabarete — dimanche 20 décembre 2026, 10 h–18 h. Cadeaux uniques, produits locaux et magie de Noël. Infos Amelia Vargas +1 849-496-7073. Bazar de jour dans le Callejón — pas Natura Market Holiday Edition le même après-midi à Natura Cabana, ni le Christmas Pop-Up Market sous Calle de las Sombrillas à Puerto Plata le même jour.",
+    "date": "2026-12-20",
+    "time": "10:00 AM – 6:00 PM",
+    "location": "Cabarete",
+    "venue": "Dream Project",
+    "address": "Callejón de la Loma, en el Dream Project frente a la calle #9, Cabarete",
+    "lat": 19.744397,
+    "lng": -70.417453,
+    "category": "christmas",
+    "categories": [
+      "festivals",
+      "culture"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "family",
+    "phone": "+18494967073",
+    "sourceType": "flyer",
+    "lineup": [
+      "Bazar Navideño",
+      "Cadeaux et produits locaux",
+      "Amelia Vargas"
+    ],
+    "imageEmoji": "🎄"
   }
 ]

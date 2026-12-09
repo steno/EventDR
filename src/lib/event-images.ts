@@ -238,6 +238,14 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "natura-sunbar-sunset-sounds-aldenkings-2026-11-19.jpg",
   "chill-grill-paul-naar-2026-11-18":
     "chill-grill-paul-naar-2026-11-18.jpg",
+  "chill-grill-irka-santos-2026-12-09":
+    "chill-grill-irka-santos-2026-12-09.jpg",
+  "casa-arte-sosua-dos-corazones-2026-12-15":
+    "casa-arte-sosua-dos-corazones-2026-12-15.jpg",
+  "ayluin-castro-rancho-catalina-2026-12-13":
+    "ayluin-castro-rancho-catalina-2026-12-13.jpg",
+  "bazar-navideno-dream-project-cabarete-2026-12-20":
+    "bazar-navideno-dream-project-cabarete-2026-12-20.jpg",
   "christmas-popup-market-calle-sombrillas-2026-12-20":
     "christmas-popup-market-calle-sombrillas-2026-12-20-v3.jpg",
   "parada-el-choco-los-frescos-aperitivo-2026-11-03":
@@ -418,6 +426,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "ivano-rancho-catalina-2026-12-06.jpg",
   "beach-club-allison-sade-2026-12-03":
     "beach-club-allison-sade-2026-12-03.jpg",
+  "beach-club-big-d-2026-12-10": "beach-club-big-d-2026-12-10.jpg",
   "sapphic-poetry-night-crea-2026-12-19":
     "sapphic-poetry-night-crea-2026-12-19.jpg",
   "la-lola-dancing-weekend-2026-11-13":
@@ -518,7 +527,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "caribbean-surf-junior-puntilla-2026-11-14":
     "caribbean-surf-junior-puntilla-2026-11-14.jpg",
   "caribbean-surf-junior-encuentro-2026-12-27":
-    "caribbean-surf-junior-encuentro-2026-12-27.jpg",
+    "caribbean-surf-junior-encuentro-2026-12-27-v2.jpg",
   "voyvoy-saturday-session-2026-10-24":
     "voyvoy-saturday-session-2026-10-24.jpg",
   "voyvoy-saturday-session-2026-11-14":
@@ -1606,6 +1615,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "ivano-rancho-catalina-2026-12-06": "object-center",
   // Portrait LIVE flyer — face + ALLISON SADE sit upper-third; center crop chops the head.
   "beach-club-allison-sade-2026-12-03": "object-top",
+  "beach-club-big-d-2026-12-10": "object-center",
   "sapphic-poetry-night-crea-2026-12-19": "object-center",
   "la-lola-dancing-weekend-2026-11-13": "object-center",
   "evolution-papy-crish-2026-11-14": "object-center",
@@ -2014,6 +2024,12 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "ultra-infinity-natalija-tumpej-thursdays.jpg",
   "ultra-infinity-nick-levesque-wednesdays.jpg",
   "ultra-infinity-francesca-samu-fridays.jpg",
+  "chill-grill-irka-santos-2026-12-09.jpg",
+  "casa-arte-sosua-dos-corazones-2026-12-15.jpg",
+  "ayluin-castro-rancho-catalina-2026-12-13.jpg",
+  "bazar-navideno-dream-project-cabarete-2026-12-20.jpg",
+  "beach-club-big-d-2026-12-10.jpg",
+  "caribbean-surf-junior-encuentro-2026-12-27-v2.jpg",
   "voyvoy-saturday-session-2026-12-12.jpg",
   "drifter-dj-kinue-2026-12-12.jpg",
   "francesca-samuele-natura-cabana-2026-12-12.jpg",
@@ -2276,6 +2292,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "nicole-espinal-rancho-catalina-2026-11-29.jpg",
   "ivano-rancho-catalina-2026-12-06.jpg",
   "beach-club-allison-sade-2026-12-03.jpg",
+  "beach-club-big-d-2026-12-10.jpg",
   "sapphic-poetry-night-crea-2026-12-19.jpg",
   "la-lola-dancing-weekend-2026-11-13.jpg",
   "evolution-papy-crish-2026-11-14-v2.jpg",
@@ -2418,6 +2435,11 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "jump-fit-rosa-beard-over-club-2026-10-31-v2.jpg",
   "caribbean-surf-junior-puntilla-2026-11-14.jpg",
   "caribbean-surf-junior-encuentro-2026-12-27.jpg",
+  "caribbean-surf-junior-encuentro-2026-12-27-v2.jpg",
+  "chill-grill-irka-santos-2026-12-09.jpg",
+  "casa-arte-sosua-dos-corazones-2026-12-15.jpg",
+  "ayluin-castro-rancho-catalina-2026-12-13.jpg",
+  "bazar-navideno-dream-project-cabarete-2026-12-20.jpg",
   "voyvoy-saturday-session-2026-10-24.jpg",
   "voyvoy-saturday-session-2026-11-14.jpg",
   "francesca-samuele-natura-cabana-2026-10-24.jpg",

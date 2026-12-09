@@ -6670,8 +6670,8 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · Caribbean Surf Connection junior comps flyer",
     researchNotes:
-      "Editor flyer SAVE THESE DATES — Dec 27–28 Cabarete Playa Encuentro La Izquierda; @caribbeansurfconnection. Nov 14 Puntilla cancelled 2026-11-12.",
-    updatedAt: "2026-11-12T22:30:00.000Z",
+      "Editor flyer divisions refresh 2026-12-09 — Dec 27–28 Cabarete Playa Encuentro La Izquierda; White Water Push-In, Open Parent Assist, 11-8/14-12/17-15 Girls & Boys, Men’s Division; @caribbeansurfconnection. Nov 14 Puntilla cancelled 2026-11-12. Hero bumped to -v2.",
+    updatedAt: "2026-12-09T14:30:00.000Z",
   },
   {
     eventId: "proyecto-x-el-calabozo-2026-10-31",
@@ -11461,6 +11461,25 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     updatedAt: "2026-12-01T15:00:00.000Z",
   },
   {
+    eventId: "beach-club-big-d-2026-12-10",
+    body: "Thursday 6:30–9:30 PM jazz–soul–blues with Big D on the Sea Horse Ranch cliff terrace — reserve +1 849-472-8330 and tell the gate you’re going to The Beach Club; dinner live, not Allison Sade’s prior Beach Club Thursday or his Parada El Choco aperitivo sets.",
+    localized: {
+      es: "Jueves 6:30–9:30 PM jazz–soul–blues con Big D en la terraza del acantilado de Sea Horse Ranch — reserva +1 849-472-8330 y dile al portón que vas a The Beach Club; live de cena, no el jueves previo de Allison Sade en The Beach Club ni sus aperitivos en Parada El Choco.",
+      fr: "Jeudi 18 h 30–21 h 30 jazz–soul–blues avec Big D sur la terrasse falaise de Sea Horse Ranch — réservez +1 849-472-8330 et dites au portail que vous allez au The Beach Club ; live dîner, pas le jeudi Allison Sade précédent au Beach Club ni ses apéritivos à Parada El Choco.",
+    },
+    priceFeel: "varies",
+    priceNote: "Reservations +1 849-472-8330 · @thebeachclubshr",
+    priceNoteLocalized: {
+      es: "Reservas +1 849-472-8330 · @thebeachclubshr",
+      fr: "Réservations +1 849-472-8330 · @thebeachclubshr",
+    },
+    attribution:
+      "POP research · The Beach Club Big D flyer · editorial one-poster",
+    researchNotes:
+      "Editor flyer — Thurs Dec 10 6:30–9:30pm; Jazz-Soul-Blues Live W/ Big D; The Beach Club Sea Horse Ranch; reservations 849-472-8330; IG on art @thebeachclubdr / @seahorseranchcabarete (venue seed uses @thebeachclubshr). Hero is POP editorial restyle. No cover/age on art.",
+    updatedAt: "2026-12-09T17:00:00.000Z",
+  },
+  {
     eventId: "sapphic-poetry-night-crea-2026-12-19",
     body: "Saturday 5:30 PM upstairs at Estudio CREA — poetry, open mic, kombucha cocktails, and Nattmusic closing; RD$200 RSVP / RD$300 door via @estudiocrea.online, not Aura Blanco or Don Limón the same night.",
     localized: {
@@ -12224,5 +12243,80 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — MIERCOLES de GAME NIGHT; AFTERWORK 6PM; game list in caption. Weekly Wed recurrenceDay 3 at nueve-puerto-plata.",
     updatedAt: "2026-12-08T12:00:00.000Z",
+  },
+  {
+    eventId: "chill-grill-irka-santos-2026-12-09",
+    body: "Tuesday 6:30 PM Irka Santos with Relativos Band at Chill & Grill — Casa Linda dinner-and-live on Carretera El Choco; reserve +1 829-679-8389, and don’t mix it with Saturday karaoke or Sunday bingo on the same terrace.",
+    localized: {
+      es: "Martes 6:30 PM Irka Santos con Relativos Band en Chill & Grill — cena y live en Casa Linda sobre Carretera El Choco; reserva +1 829-679-8389, y no lo mezcles con el karaoke del sábado ni el bingo del domingo en la misma terraza.",
+      fr: "Mardi 18 h 30 Irka Santos avec Relativos Band au Chill & Grill — dîner et live à Casa Linda sur Carretera El Choco ; réservez +1 829-679-8389, et ne le confondez pas avec le karaoké du samedi ni le bingo du dimanche sur la même terrasse.",
+    },
+    priceFeel: "moderate",
+    priceNote:
+      "Cover not on flyer — reservations +1 829-679-8389 · @chillandgrilldr",
+    priceNoteLocalized: {
+      es: "Cover no está en el flyer — reservaciones +1 829-679-8389 · @chillandgrilldr",
+      fr: "Cover absent de l’affiche — réservations +1 829-679-8389 · @chillandgrilldr",
+    },
+    attribution:
+      "POP research · @chillandgrilldr Irka Santos / Relativos Band flyer",
+    researchNotes:
+      "Editor flyer — 09 DEC / TOMORROW 6:30 PM (= Tue 9 Dec 2026 from editor capture); Irka Santos + Relativos Band; Casa Linda Phase 7-9; 829-679-8389.",
+    updatedAt: "2026-12-09T16:00:00.000Z",
+  },
+  {
+    eventId: "casa-arte-sosua-dos-corazones-2026-12-15",
+    body: "Monday 5 PM twin-choir concert at Casa de Arte on Pedro Clisante — kids’ choir plus Fundación El Caballo Cantante; usually free gallery energy, confirm @casadeartedesosua, and don’t treat it like Latin Disco’s club night the same Monday in Puerto Plata.",
+    localized: {
+      es: "Lunes 5 PM concierto de dos coros en Casa de Arte en Pedro Clisante — coro infantil más Fundación El Caballo Cantante; suele ser energía de galería gratis, confirma @casadeartedesosua, y no lo trates como la noche de club de Latin Disco el mismo lunes en Puerto Plata.",
+      fr: "Lundi 17 h concert à deux chœurs à Casa de Arte sur Pedro Clisante — chœur d’enfants plus Fundación El Caballo Cantante ; souvent énergie galerie gratuite, confirmez @casadeartedesosua, et ne le confondez pas avec la soirée club Latin Disco le même lundi à Puerto Plata.",
+    },
+    priceFeel: "budget",
+    priceNote: "Usually free — confirm @casadeartedesosua / +1 809-571-2442",
+    priceNoteLocalized: {
+      es: "Suele ser gratis — confirma @casadeartedesosua / +1 809-571-2442",
+      fr: "Souvent gratuit — confirmez @casadeartedesosua / +1 809-571-2442",
+    },
+    attribution:
+      "POP research · Casa de Arte Dos Corazones Una Misma Voz flyer",
+    researchNotes:
+      "Editor flyer — 15 de diciembre / 5:00 p.m.; Coro Infantil Casa de Arte + Fundación El Caballo Cantante; ageHint family.",
+    updatedAt: "2026-12-09T15:00:00.000Z",
+  },
+  {
+    eventId: "ayluin-castro-rancho-catalina-2026-12-13",
+    body: "Sunday 2:30 PM ranch live with Ayluin Castro — no-cover El Cupey lunch slot like Ivano the week before; book a table for the set with the meal, not Geek Fest’s cosplay runway or Toscana’s Rey Kruz típico later that night.",
+    localized: {
+      es: "Domingo 2:30 PM de live en el rancho con Ayluin Castro — el mismo slot sin cover de almuerzo en El Cupey que Ivano la semana anterior; reserva mesa si quieres el set con la comida, no la pasarela cosplay de Geek Fest ni Rey Kruz en Toscana más tarde esa noche.",
+      fr: "Dimanche 14 h 30 live au ranch avec Ayluin Castro — même créneau déjeuner sans cover à El Cupey qu’Ivano la semaine d’avant ; réservez une table pour le set avec le repas, pas la passerelle cosplay Geek Fest ni Rey Kruz à Toscana plus tard le même soir.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover — pay for ranch dining; +1 809-781-3737 / @rancholacatalina",
+    priceNoteLocalized: {
+      es: "Sin cover — pagas la comida del rancho; +1 809-781-3737 / @rancholacatalina",
+      fr: "Pas de cover — vous payez le repas ranch ; +1 809-781-3737 / @rancholacatalina",
+    },
+    attribution: "POP research · @rancholacatalina · Ayluin Castro flyer",
+    researchNotes:
+      "Editor flyer — Diciembre 13 2:30 PM; Ayluin Castro; NO COVER; Rancho La Catalina Restaurant. Same Sunday as Geek Fest cosplay + Toscana Rey Kruz.",
+    updatedAt: "2026-12-09T14:00:00.000Z",
+  },
+  {
+    eventId: "bazar-navideno-dream-project-cabarete-2026-12-20",
+    body: "Sunday 10 AM–6 PM Christmas bazaar at Dream Project on Callejón de la Loma (calle #9) — Cabarete day-market gifts before Natura’s 4 PM Holiday Market the same Sunday; call Amelia Vargas +1 849-496-7073, and don’t confuse it with Calle de las Sombrillas’ Puerto Plata pop-up the same date.",
+    localized: {
+      es: "Domingo 10 AM–6 PM de bazar navideño en Dream Project en el Callejón de la Loma (calle #9) — mercado de día en Cabarete antes del Holiday Market de Natura a las 4 PM el mismo domingo; llama a Amelia Vargas +1 849-496-7073, y no lo confundas con el pop-up de Calle de las Sombrillas en Puerto Plata la misma fecha.",
+      fr: "Dimanche 10 h–18 h bazar de Noël au Dream Project sur le Callejón de la Loma (calle #9) — marché de jour à Cabarete avant le Holiday Market Natura à 16 h le même dimanche ; appelez Amelia Vargas +1 849-496-7073, et ne le confondez pas avec le pop-up Calle de las Sombrillas à Puerto Plata le même jour.",
+    },
+    priceFeel: "free",
+    priceNote: "Free to browse — info Amelia Vargas +1 849-496-7073",
+    priceNoteLocalized: {
+      es: "Gratis para recorrer — info Amelia Vargas +1 849-496-7073",
+      fr: "Gratuit pour flâner — infos Amelia Vargas +1 849-496-7073",
+    },
+    attribution: "POP research · Bazar Navideño Dream Project Cabarete flyer",
+    researchNotes:
+      "Editor flyer — DOM 20 de DICIEMBRE 10 AM–6 PM; Cabarete Callejón de la Loma Dream Project frente calle #9; Amelia Vargas 849-496-7073. No venueSlug (Dream Project pin only, same alley as bachata-colmado). Primary christmas. Same Sun as natura-market-holiday + calle-sombrillas popup.",
+    updatedAt: "2026-12-09T17:00:00.000Z",
   },
 ];
