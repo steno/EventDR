@@ -1527,6 +1527,10 @@ const FILE_TO_VENUE_SLUG = {
     "terraza-isla-caballitos-mao-2026-12-04",
   "twenty-disco-pijama-christmas-2026-12-04.jpg":
     "twenty-disco-pijama-christmas-2026-12-04",
+  "twenty-disco-pijama-dj-yosma-2026-12-11.jpg":
+    "twenty-disco-pijama-dj-yosma-2026-12-11",
+  "estudio-crea-open-house-hecho-aqui-2026-12-12.jpg":
+    "estudio-crea-open-house-hecho-aqui-2026-12-12",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg":
     "hard-rock-mj-tribute-dance-2026-12-11",
   "hard-rock-destino-montaner-2026-12-19.jpg":

@@ -12391,4 +12391,42 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — Exhibición de Arte; exposición colectiva; 21 Nov–21 Dic 2026; Inauguración Sábado 12 1:00 p.m.; Cabarete Sostenible Callejón de la Loma. Sat 12 Dec 2026 (not Nov 12). No venueSlug (same alley pattern as Dream Project / Hill van Gogh). Distinct from hecho-aqui-cabarete-2026-11-21 hub.",
     updatedAt: "2026-12-09T20:30:00.000Z",
   },
+  {
+    eventId: "twenty-disco-pijama-dj-yosma-2026-12-11",
+    body: "No-cover pajama Friday at Twenty in Playa Dorada Mall with DJ Yosma and Baileys on arrival — theme optional, mall disco energy; not the Dec 4 Christmas pajama edition, and not Hard Rock’s MJ tribute the same Friday in Sosúa.",
+    localized: {
+      es: "Viernes de pijama sin cover en Twenty en Playa Dorada Mall con DJ Yosma y Baileys al llegar — la temática es opcional, energía de disco del mall; no es la edición navideña del 4 dic, ni el tributo MJ de Hard Rock el mismo viernes en Sosúa.",
+      fr: "Vendredi pyjama sans cover au Twenty dans Playa Dorada Mall avec DJ Yosma et Baileys à l’arrivée — thème optionnel, énergie disco du mall ; pas l’édition Noël du 4 déc., ni le tribut MJ de Hard Rock le même vendredi à Sosúa.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover · Baileys de bienvenida — @twenty_disco_lounge",
+    priceNoteLocalized: {
+      es: "Sin cover · Baileys de bienvenida — @twenty_disco_lounge",
+      fr: "Pas de cover · Baileys de bienvenida — @twenty_disco_lounge",
+    },
+    attribution:
+      "POP research · @twenty_disco_lounge Viernes de Pijama flyer + IG caption",
+    researchNotes:
+      "Editor flyer + IG — Vie 11 Dic 2026; VIERNES DE PIJAMA; LIVE PERFOMANCE DJ YOSMA; NO COVER; BAILEYS DE BIENVENIDA; Playa Dorada Mall. photoTags djyosma. Distinct from twenty-disco-pijama-christmas-2026-12-04. Same Fri as hard-rock-mj-tribute-dance-2026-12-11 / grand-prix-manny-manuel-el-tuny-2026-12-11. No age on flyer — omit ageHint.",
+    updatedAt: "2026-12-09T22:00:00.000Z",
+  },
+  {
+    eventId: "estudio-crea-open-house-hecho-aqui-2026-12-12",
+    body: "Saturday noon–8 PM free open house upstairs at Estudio CREA — Hecho Aquí art still up, drinks and live music, come-and-go; Plaza Popular above Banco Popular, not the 1 PM Cabarete Sostenible inauguration on Callejón de la Loma the same day.",
+    localized: {
+      es: "Sábado mediodía–8 PM open house gratis arriba en Estudio CREA — arte de Hecho Aquí todavía montado, bebidas y música en vivo, entra y sal; Plaza Popular arriba del Banco Popular, no la inauguración a la 1 PM en Cabarete Sostenible el mismo día en el Callejón de la Loma.",
+      fr: "Samedi midi–20 h open house gratuit à l’étage d’Estudio CREA — expo Hecho Aquí encore montée, boissons et musique live, come-and-go ; Plaza Popular au-dessus de Banco Popular, pas l’inauguration 13 h à Cabarete Sostenible le même jour sur le Callejón de la Loma.",
+    },
+    priceFeel: "free",
+    priceNote: "Free admission · 12–8 PM — @estudiocrea.online",
+    priceNoteLocalized: {
+      es: "Admisión gratis · 12–8 PM — @estudiocrea.online",
+      fr: "Entrée gratuite · 12 h–20 h — @estudiocrea.online",
+    },
+    attribution:
+      "POP research · @estudiocrea.online Open House Art + Music flyer + IG caption",
+    researchNotes:
+      "Editor flyer + IG — Sat Dec 12 12–8PM; Open House Art + Music; Above Banco Popular Cabarete; Hecho Aquí exhibit; Free admisión; drinks/music. Same Sat as hecho-aqui-cabarete-sostenible-2026-12-12 (1 PM Callejón) — distinct venue. Free all-ages art hang.",
+    updatedAt: "2026-12-09T21:30:00.000Z",
+  },
 ];

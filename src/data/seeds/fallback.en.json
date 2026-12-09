@@ -16019,5 +16019,68 @@
       "Inauguración Cabarete Sostenible · 12 Dic 1:00 PM"
     ],
     "imageEmoji": "🎨"
+  },
+  {
+    "id": "twenty-disco-pijama-dj-yosma-2026-12-11",
+    "title": "Twenty Disco — Viernes de Pijama · 11 Dic",
+    "description": "Viernes de Pijama with live DJ Yosma at Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — Friday 11 December 2026. No cover; Baileys de bienvenida. Pajamas are thematic, not required. Weekly mall disco Friday — not Twenty’s Pijama Christmas Edition on 4 Dec, and not Hard Rock’s MJ tribute the same Friday in Sosúa. Instagram @twenty_disco_lounge.",
+    "date": "2026-12-11",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "DJ Yosma",
+      "Viernes de Pijama",
+      "Baileys de bienvenida",
+      "No cover"
+    ],
+    "photoTags": [
+      "djyosma"
+    ],
+    "imageEmoji": "🛏️"
+  },
+  {
+    "id": "estudio-crea-open-house-hecho-aqui-2026-12-12",
+    "title": "Estudio CREA — Open House Art + Music · 12 Dic",
+    "description": "Open House Art + Music at Estudio CREA, Plaza Popular (above Banco Popular), Cabarete — Saturday 12 December 2026, 12–8 PM. Drinks, art, and live music with the Hecho Aquí exhibit still up; free admission, come-and-go vibes. Plaza Popular upstairs hang — not the HECHO AQUÍ Cabarete Sostenible inauguration at 1 PM the same Saturday on Callejón de la Loma, and not Sea Horse’s Cavalier Son that evening. Instagram @estudiocrea.online.",
+    "date": "2026-12-12",
+    "time": "12:00 PM – 8:00 PM",
+    "location": "Cabarete",
+    "venue": "Estudio CREA",
+    "venueSlug": "estudio-crea-cabarete",
+    "address": "Plaza Popular, Carretera Principal, Cabarete",
+    "lat": 19.74897,
+    "lng": -70.41143,
+    "category": "culture",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "all-ages",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/estudiocrea.online/",
+    "instagram": "estudiocrea.online",
+    "lineup": [
+      "Open House Art + Music",
+      "Hecho Aquí exhibit",
+      "Drinks · live music",
+      "Free admission · 12–8 PM"
+    ],
+    "imageEmoji": "🎨"
   }
 ]

@@ -115,6 +115,10 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "terraza-isla-caballitos-mao-2026-12-04.jpg",
   "twenty-disco-pijama-christmas-2026-12-04":
     "twenty-disco-pijama-christmas-2026-12-04.jpg",
+  "twenty-disco-pijama-dj-yosma-2026-12-11":
+    "twenty-disco-pijama-dj-yosma-2026-12-11.jpg",
+  "estudio-crea-open-house-hecho-aqui-2026-12-12":
+    "estudio-crea-open-house-hecho-aqui-2026-12-12.jpg",
   "hard-rock-mj-tribute-dance-2026-12-11":
     "hard-rock-mj-tribute-dance-2026-12-11.jpg",
   "hard-rock-destino-montaner-2026-12-19":
@@ -1356,6 +1360,8 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "lokuras-pop-caballitos-padre-jr-2026-12-06": "object-center",
   "terraza-isla-caballitos-mao-2026-12-04": "object-top",
   "twenty-disco-pijama-christmas-2026-12-04": "object-center",
+  "twenty-disco-pijama-dj-yosma-2026-12-11": "object-center",
+  "estudio-crea-open-house-hecho-aqui-2026-12-12": "object-center",
   "hard-rock-mj-tribute-dance-2026-12-11": "object-top",
   "hard-rock-destino-montaner-2026-12-19": "object-top",
   "voyvoy-trivia-thursday": "object-top",
@@ -2127,6 +2133,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg",
   "terraza-isla-caballitos-mao-2026-12-04.jpg",
   "twenty-disco-pijama-christmas-2026-12-04.jpg",
+  "twenty-disco-pijama-dj-yosma-2026-12-11.jpg",
+  "estudio-crea-open-house-hecho-aqui-2026-12-12.jpg",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg",
   "hard-rock-destino-montaner-2026-12-19.jpg",
   "voyvoy-trivia-thursday.jpg",

@@ -46,6 +46,7 @@ const STATIONS: Record<StationId, Station> = {
 
 const STATION_ORDER: StationId[] = ["popi", "wawawa"];
 const STATION_STORAGE_KEY = "pop-soundcloud-station";
+const WARM_STATION_ID: StationId = "popi";
 
 const WIDGET_API_SRC = "https://w.soundcloud.com/player/api.js";
 const IFRAME_ID = "pop-global-soundcloud";
@@ -56,6 +57,10 @@ type SoundCloudWidget = {
   pause: () => void;
   isPaused: (cb: (paused: boolean) => void) => void;
   getDuration: (cb: (ms: number) => void) => void;
+  load: (
+    url: string,
+    options?: { auto_play?: boolean; callback?: () => void },
+  ) => void;
 };
 
 type SoundCloudWidgetFactory = {
@@ -83,6 +88,7 @@ type GlobalSoundCloudValue = {
   closePicker: () => void;
   pickStation: (id: StationId) => void;
   toggle: () => void;
+  warmEmbed: () => void;
   trackUrl: string | null;
 };
 
@@ -190,25 +196,42 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const widgetRef = useRef<SoundCloudWidget | null>(null);
   const playingRef = useRef(false);
-  /** True only after the header button asks to play. Never set on load. */
+  const readyRef = useRef(false);
+  /** True only after the header control asks to play. Never set on load. */
   const userRequestedRef = useRef(false);
+  /** Station currently loaded in the widget (src or last load()). */
+  const loadedStationRef = useRef<StationId | null>(null);
+  /** Pending play if the user picks before Widget READY. */
+  const pendingStationRef = useRef<StationId | null>(null);
   const [playing, setPlaying] = useState(false);
   const [ready, setReady] = useState(false);
   const [stationId, setStationId] = useState<StationId | null>(null);
+  /**
+   * Stable iframe seed — set once when warming. Do not change after mount;
+   * station switches go through widget.load() so play stays in the tap gesture.
+   */
+  const [embedSeedId, setEmbedSeedId] = useState<StationId | null>(null);
   const [pickerOpen, setPickerOpen] = useState(false);
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
-    setStationId(readStoredStation());
+    const stored = readStoredStation();
+    setStationId(stored);
+    if (stored) {
+      setEmbedSeedId(stored);
+      loadedStationRef.current = stored;
+    }
     setHydrated(true);
   }, []);
 
   const station = stationId ? STATIONS[stationId] : null;
+  const embedSeed = embedSeedId ? STATIONS[embedSeedId] : null;
 
   useEffect(() => {
     const iframe = iframeRef.current;
-    if (!iframe || !station) {
+    if (!iframe || !embedSeed) {
       widgetRef.current = null;
+      readyRef.current = false;
       setReady(false);
       return;
     }
@@ -226,19 +249,38 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
       setPlayingState(false);
     }
 
-    function markReady(widget: SoundCloudWidget) {
-      if (cancelled) return;
-      setReady(true);
-      if (userRequestedRef.current) {
+    function playPendingOrSeed(widget: SoundCloudWidget) {
+      const pending = pendingStationRef.current;
+      if (!pending || !userRequestedRef.current) {
+        stopUnlessRequested(widget);
+        return;
+      }
+
+      pendingStationRef.current = null;
+      const target = STATIONS[pending];
+      if (loadedStationRef.current === pending) {
         widget.play();
         return;
       }
-      // Widget can start on READY even with auto_play=false. Only the header button starts it.
+      loadedStationRef.current = pending;
+      widget.load(target.apiUrl, { auto_play: true });
+    }
+
+    function markReady(widget: SoundCloudWidget) {
+      if (cancelled) return;
+      readyRef.current = true;
+      setReady(true);
+      if (userRequestedRef.current) {
+        playPendingOrSeed(widget);
+        return;
+      }
+      // Widget can start on READY even with auto_play=false.
       stopUnlessRequested(widget);
       window.setTimeout(() => stopUnlessRequested(widget), 500);
       window.setTimeout(() => stopUnlessRequested(widget), 1500);
     }
 
+    readyRef.current = false;
     setReady(false);
     widgetRef.current = null;
 
@@ -247,9 +289,9 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
         const Widget = await loadWidgetApi();
         if (cancelled || !iframeRef.current) return;
 
-        // Bind against the element — more reliable than id lookup while React mounts.
         const widget = Widget(iframeRef.current);
         widgetRef.current = widget;
+        loadedStationRef.current = embedSeed.id;
 
         let readyFired = false;
         widget.bind(Widget.Events.READY, () => {
@@ -271,10 +313,10 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
         widget.bind(Widget.Events.FINISH, () => {
           if (cancelled) return;
           userRequestedRef.current = false;
+          pendingStationRef.current = null;
           setPlayingState(false);
         });
 
-        // READY can fire before bind if the iframe was already warm — probe.
         const probe = () => {
           if (cancelled || readyFired) return;
           widget.getDuration((ms) => {
@@ -297,45 +339,78 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
       cancelled = true;
       widgetRef.current = null;
     };
-  }, [station]);
+  }, [embedSeed]);
 
-  const openPicker = useCallback(() => setPickerOpen(true), []);
+  const ensureEmbed = useCallback((seed: StationId = WARM_STATION_ID) => {
+    setEmbedSeedId((current) => current ?? seed);
+  }, []);
+
+  /** Start the SoundCloud iframe early (play button press / picker open). */
+  const warmEmbed = useCallback(() => {
+    ensureEmbed(stationId ?? WARM_STATION_ID);
+  }, [ensureEmbed, stationId]);
+
+  const openPicker = useCallback(() => {
+    setPickerOpen(true);
+    // Warm the embed while the menu is open so the first station tap can
+    // call play()/load(auto_play) inside the user gesture.
+    warmEmbed();
+  }, [warmEmbed]);
+
   const closePicker = useCallback(() => setPickerOpen(false), []);
 
-  const pickStation = useCallback((id: StationId) => {
-    writeStoredStation(id);
-    setStationId(id);
-    setPickerOpen(false);
-    userRequestedRef.current = true;
-    playingRef.current = true;
-    setPlaying(true);
+  const pickStation = useCallback(
+    (id: StationId) => {
+      const next = STATIONS[id];
+      writeStoredStation(id);
+      setStationId(id);
+      setPickerOpen(false);
+      userRequestedRef.current = true;
+      pendingStationRef.current = id;
 
-    // Same station already loaded — play immediately.
-    if (stationId === id && widgetRef.current) {
-      widgetRef.current.play();
-    }
-  }, [stationId]);
+      const widget = widgetRef.current;
+      // Use readyRef — React `ready` state can lag the Widget READY callback.
+      if (widget && readyRef.current) {
+        pendingStationRef.current = null;
+        if (loadedStationRef.current === id) {
+          widget.play();
+          return;
+        }
+        loadedStationRef.current = id;
+        widget.load(next.apiUrl, { auto_play: true });
+        return;
+      }
+
+      // Not READY yet — keep pending; markReady will play/load when the widget binds.
+      ensureEmbed(id);
+    },
+    [ensureEmbed],
+  );
 
   const toggle = useCallback(() => {
     if (!hydrated) return;
 
-    // Playing → pause. Not playing → always reopen the vibe picker (fun every time).
     if (pickerOpen) {
       setPickerOpen(false);
       return;
     }
 
-    if (playingRef.current || userRequestedRef.current) {
+    // Only pause when audio is actually running. A failed first play must not
+    // turn the next tap into a no-op "pause".
+    if (playingRef.current) {
       const widget = widgetRef.current;
       userRequestedRef.current = false;
+      pendingStationRef.current = null;
       playingRef.current = false;
       setPlaying(false);
       widget?.pause();
       return;
     }
 
-    setPickerOpen(true);
-  }, [hydrated, pickerOpen]);
+    userRequestedRef.current = false;
+    pendingStationRef.current = null;
+    openPicker();
+  }, [hydrated, pickerOpen, openPicker]);
 
   const value = useMemo(
     () => ({
@@ -347,6 +422,7 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
       closePicker,
       pickStation,
       toggle,
+      warmEmbed,
       trackUrl: station?.pageUrl ?? null,
     }),
     [
@@ -358,6 +434,7 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
       closePicker,
       pickStation,
       toggle,
+      warmEmbed,
       station?.pageUrl,
     ],
   );
@@ -367,16 +444,13 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
       {/*
         Real size + tiny opacity (not display:none / 1×1 / hard clip). SoundCloud
         needs measurable layout for Widget READY; off-screen left:-9999 can break play().
-        allow=autoplay only lets the header button start this cross-origin frame.
-        The URL keeps auto_play=false, and we pause unless that button was pressed.
-        Iframe mounts only after a station pick — first click is the vibe chooser.
+        Seed src is stable after first warm; later stations use widget.load().
       */}
-      {station ? (
+      {embedSeed ? (
         <iframe
-          key={station.id}
           ref={iframeRef}
           id={IFRAME_ID}
-          title={station.label}
+          title={embedSeed.label}
           width={300}
           height={166}
           scrolling="no"
@@ -385,7 +459,7 @@ export function GlobalSoundCloudProvider({ children }: { children: ReactNode }) 
           tabIndex={-1}
           aria-hidden
           className="pointer-events-none fixed bottom-0 left-0 z-[-1] h-[166px] w-[300px] opacity-[0.01]"
-          src={buildPlayerSrc(station.apiUrl)}
+          src={buildPlayerSrc(embedSeed.apiUrl)}
         />
       ) : null}
       {children}
@@ -434,6 +508,7 @@ export function SoundCloudHeaderToggle() {
     <div ref={rootRef} className="relative shrink-0">
       <button
         type="button"
+        onPointerDown={() => player.warmEmbed()}
         onClick={player.toggle}
         aria-label={ariaLabel}
         title={ariaLabel}
@@ -486,7 +561,17 @@ export function SoundCloudHeaderToggle() {
                 <button
                   key={id}
                   type="button"
-                  onClick={() => player.pickStation(id)}
+                  onPointerDown={(event) => {
+                    // Start in the pointer gesture (more reliable than click on iOS).
+                    if (event.button !== 0) return;
+                    event.preventDefault(); // suppress duplicate click after this pick
+                    player.pickStation(id);
+                  }}
+                  onKeyDown={(event) => {
+                    if (event.key !== "Enter" && event.key !== " ") return;
+                    event.preventDefault();
+                    player.pickStation(id);
+                  }}
                   className={`
                     sc-vibe-option group flex flex-col items-start rounded-xl px-3 py-2.5 text-left
                     transition-[transform,background-color,box-shadow] active:scale-[0.98]

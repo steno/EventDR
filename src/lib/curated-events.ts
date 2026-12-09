@@ -1957,6 +1957,16 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "twenty-disco-lounge",
     sourceUrl: "https://www.instagram.com/twenty_disco_lounge/",
   },
+  "twenty-disco-pijama-dj-yosma-2026-12-11": {
+    isFree: true,
+    venueSlug: "twenty-disco-lounge",
+    sourceUrl: "https://www.instagram.com/twenty_disco_lounge/",
+  },
+  "estudio-crea-open-house-hecho-aqui-2026-12-12": {
+    isFree: true,
+    venueSlug: "estudio-crea-cabarete",
+    sourceUrl: "https://www.instagram.com/estudiocrea.online/",
+  },
   "hard-rock-mj-tribute-dance-2026-12-11": {
     callForPricing: true,
     phone: "+18495057778",

@@ -272,6 +272,8 @@ export const CURATED_FREE_EVENTS = new Set<string>([
   "lokuras-pop-caballitos-padre-jr-2026-12-06",
   "terraza-isla-caballitos-mao-2026-12-04",
   "twenty-disco-pijama-christmas-2026-12-04",
+  "twenty-disco-pijama-dj-yosma-2026-12-11",
+  "estudio-crea-open-house-hecho-aqui-2026-12-12",
   "voyvoy-trivia-thursday",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25",
   "chiche-almonte-vinoteca-2026-11-28",
