@@ -14,7 +14,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "francesca-samuele-natura-cabana-2026-12-12":
     "francesca-samuele-natura-cabana-2026-12-12.jpg",
   "disco-club-hot-night-gogo-2026-12-10":
-    "disco-club-hot-night-gogo-2026-12-10.jpg",
+    "disco-club-hot-night-gogo-2026-12-10-v2.jpg",
   "aura-cavalier-son-2026-12-10": "aura-cavalier-son-2026-12-10.jpg",
   "sea-horse-cavalier-son-2026-12-12": "sea-horse-cavalier-son-2026-12-12.jpg",
   "cabarete-boxing-sparring-fury-joshua-2026-12-11":
@@ -2044,6 +2044,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "drifter-dj-kinue-2026-12-12.jpg",
   "francesca-samuele-natura-cabana-2026-12-12.jpg",
   "disco-club-hot-night-gogo-2026-12-10.jpg",
+  "disco-club-hot-night-gogo-2026-12-10-v2.jpg",
+  "disco-club-hot-night-gogo-2026-12-10-hot-red.jpg",
   "aura-cavalier-son-2026-12-10.jpg",
   "sea-horse-cavalier-son-2026-12-12.jpg",
   "cabarete-boxing-sparring-fury-joshua-2026-12-11.jpg",

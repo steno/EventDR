@@ -448,6 +448,10 @@ const FILE_TO_EVENT_ID = {
     "francesca-samuele-natura-cabana-2026-12-12",
   "disco-club-hot-night-gogo-2026-12-10.jpg":
     "disco-club-hot-night-gogo-2026-12-10",
+  "disco-club-hot-night-gogo-2026-12-10-v2.jpg":
+    "disco-club-hot-night-gogo-2026-12-10",
+  "disco-club-hot-night-gogo-2026-12-10-hot-red.jpg":
+    "disco-club-hot-night-gogo-2026-12-10",
   "aura-cavalier-son-2026-12-10.jpg": "aura-cavalier-son-2026-12-10",
   "sea-horse-cavalier-son-2026-12-12.jpg": "sea-horse-cavalier-son-2026-12-12",
   "cabarete-boxing-sparring-fury-joshua-2026-12-11.jpg":
