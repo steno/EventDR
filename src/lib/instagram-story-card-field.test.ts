@@ -164,4 +164,13 @@ describe("getStoryFieldOverride", () => {
     assert.equal(field.from, IVORY_STORY_FIELD.from);
     assert.equal(field.to, IVORY_STORY_FIELD.to);
   });
+
+  it("forces hot-red share mat for Latin Disco Hot Night GOGO", () => {
+    const field = getStoryFieldOverride(
+      "disco-club-hot-night-gogo-2026-12-10",
+    );
+    assert.ok(field);
+    assert.equal(field.from, "#ff1f35");
+    assert.equal(field.to, "#b00818");
+  });
 });

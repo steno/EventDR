@@ -96,7 +96,7 @@ Curated images under `public/events/` and `public/venues/`.
 | `drifter-dj-kinue-2026-12-12.jpg` | POP-supplied — Drifter DJ Kinue flyer ([@driftercabarete](https://www.instagram.com/driftercabarete/) / [@djkinue](https://www.instagram.com/djkinue/)) | Sat 12 Dec 2026 from 8 PM (editor-provided; typography-heavy) |
 | `francesca-samuele-natura-cabana-2026-12-12.jpg` | POP-supplied — Natura Restaurant Saturday live Francesca & Samuele flyer ([@naturacabana](https://www.instagram.com/naturacabana/)) | Sat 12 Dec 2026 7–9:30 PM (editor-provided; typography-heavy) |
 | `disco-club-hot-night-gogo-2026-12-10.jpg` | _(superseded)_ original Latin Disco Hot Night GOGO flyer path — live hero is `-v2` | Kept on disk only |
-| `disco-club-hot-night-gogo-2026-12-10-hot-red.jpg` | _(superseded)_ POP editorial hot-red restyle — replaced by original flyer `-v2` | Kept on disk only |
+| `disco-club-hot-night-gogo-2026-12-10-hot-red.jpg` | _(superseded)_ POP editorial hot-red restyle — not the live hero | Kept on disk only |
 | `disco-club-hot-night-gogo-2026-12-10-v2.jpg` | POP-supplied — Latin Disco Club Hot Night GOGO Dancers flyer ([@latindiscoclubpp](https://www.instagram.com/latindiscoclubpp/)) | Thu 10 Dec 2026; card hero; filename bump back to original flyer; typography-heavy; 18+ |
 | `aura-cavalier-son-2026-12-10.jpg` | POP-supplied — Aura Beach Club The Cavalier Son flyer ([@auracabarete](https://www.instagram.com/auracabarete/)) | Thu 10 Dec 2026 8 PM (editor-provided; typography-heavy) |
 | `sea-horse-cavalier-son-2026-12-12.jpg` | POP-supplied — Sea Horse Ranch The Cavalier Son flyer ([@seahorseranchcabarete](https://www.instagram.com/seahorseranchcabarete/)) | Sat 12 Dec 2026 6:30–9:30 PM (editor-provided; typography-heavy) |

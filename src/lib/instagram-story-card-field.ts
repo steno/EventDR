@@ -146,6 +146,12 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#2fd6ff",
     to: "#0f8fe8",
   },
+  // Latin Disco Hot Night GOGO — fiery nightclub hot-red share mat (not the
+  // Christmas cardinal on Twenty Pijama; flyer stays the original plate).
+  "disco-club-hot-night-gogo-2026-12-10": {
+    from: "#ff1f35",
+    to: "#b00818",
+  },
 };
 
 export function getStoryFieldOverride(
