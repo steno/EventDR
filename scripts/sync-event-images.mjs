@@ -449,6 +449,7 @@ const FILE_TO_EVENT_ID = {
   "disco-club-hot-night-gogo-2026-12-10.jpg":
     "disco-club-hot-night-gogo-2026-12-10",
   "aura-cavalier-son-2026-12-10.jpg": "aura-cavalier-son-2026-12-10",
+  "sea-horse-cavalier-son-2026-12-12.jpg": "sea-horse-cavalier-son-2026-12-12",
   "cabarete-boxing-sparring-fury-joshua-2026-12-11.jpg":
     "cabarete-boxing-sparring-fury-joshua-2026-12-11",
   "cedaky-mago-gody-navidad-2026-12-12.jpg":

@@ -10146,7 +10146,7 @@
   {
     "id": "sea-horse-holiday-night-market-2026-12-12",
     "title": "Sea Horse Ranch Holiday Night Market — 12 Dec",
-    "description": "Holiday Night Market at Sea Horse Ranch, Rt. 5 Km 2.5 Carretera Principal, Cabarete–Sosúa — Saturday 12 December 2026, 6:00–9:00 PM. Gifts, food, and live music on the ranch. Market WhatsApp (809) 467-8766 · sea-horse-ranch.com. Evening holiday market at the ranch — not the weekly Saturday morning market (10 AM–1 PM), not the Masters Surf Coconuts weekend move (7–9 Nov), and not Christmas Pop-Up Market on Calle de las Sombrillas (20 Dec).",
+    "description": "Holiday Night Market at Sea Horse Ranch, Rt. 5 Km 2.5 Carretera Principal, Cabarete–Sosúa — Saturday 12 December 2026, 6:00–9:00 PM. Gifts, food, and live music with The Cavalier Son (6:30–9:30 PM) on the ranch. Market WhatsApp (809) 467-8766 · sea-horse-ranch.com. Evening holiday market at the ranch — not the weekly Saturday morning market (10 AM–1 PM), not the Masters Surf Coconuts weekend move (7–9 Nov), and not Christmas Pop-Up Market on Calle de las Sombrillas (20 Dec).",
     "date": "2026-12-12",
     "time": "6:00 PM – 9:00 PM",
     "location": "Cabarete-Sosúa",
@@ -10166,7 +10166,8 @@
     "sourceType": "flyer",
     "sourceUrl": "https://www.sea-horse-ranch.com/",
     "lineup": [
-      "Gifts · food · live music"
+      "Gifts · food · live music",
+      "The Cavalier Son (6:30–9:30 PM)"
     ],
     "imageEmoji": "🎄"
   },
@@ -15898,5 +15899,35 @@
       "Amelia Vargas"
     ],
     "imageEmoji": "🎄"
+  },
+  {
+    "id": "sea-horse-cavalier-son-2026-12-12",
+    "title": "Sea Horse Ranch — The Cavalier Son · 12 Dec",
+    "description": "Live music with The Cavalier Son (Nick Levesque) at Sea Horse Ranch, Rt. 5 Km 2.5 Carretera Principal, Cabarete–Sosúa — Saturday 12 December 2026, 6:30–9:30 PM. Acoustic rock, country, blues, and folk hits on the ranch the same evening as the Holiday Night Market (6–9 PM). Confirm access via market WhatsApp (809) 467-8766 · Instagram @seahorseranchcabarete. Ranch live set — not Nick’s Aura Beach Club Thursday (10 Dec), not his Ultra Infinity Wednesday residency from 16 Dec, and not The Beach Club Big D dinner live (10 Dec).",
+    "date": "2026-12-12",
+    "time": "6:30 PM – 9:30 PM",
+    "location": "Cabarete-Sosúa",
+    "venue": "Sea Horse Ranch",
+    "venueSlug": "sea-horse-ranch",
+    "address": "Rt. 5, Km 2.5 Carretera Principal, Cabarete–Sosúa",
+    "lat": 19.7799532,
+    "lng": -70.4893065,
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18094678766",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/seahorseranchcabarete/",
+    "instagram": "seahorseranchcabarete",
+    "lineup": [
+      "The Cavalier Son",
+      "Nick Levesque",
+      "Rock · Country · Blues · Folk"
+    ],
+    "imageEmoji": "🎸"
   }
 ]

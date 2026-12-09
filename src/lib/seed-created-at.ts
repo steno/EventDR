@@ -656,6 +656,7 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "beach-club-big-d-2026-12-10": "2026-12-09T17:00:00.000Z",
   "bazar-navideno-dream-project-cabarete-2026-12-20":
     "2026-12-09T18:00:00.000Z",
+  "sea-horse-cavalier-son-2026-12-12": "2026-12-09T19:00:00.000Z",
 };
 
 /** Fill missing `createdAt` from {@link SEED_CREATED_AT} (does not overwrite). */

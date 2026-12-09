@@ -2044,6 +2044,13 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "sea-horse-ranch",
     sourceUrl: "https://www.sea-horse-ranch.com/",
   },
+  "sea-horse-cavalier-son-2026-12-12": {
+    callForPricing: true,
+    // Same market supervisor WhatsApp — same evening as Holiday Night Market.
+    phone: "+18094678766",
+    venueSlug: "sea-horse-ranch",
+    sourceUrl: "https://www.instagram.com/seahorseranchcabarete/",
+  },
   "novus-flow-dance-noche-latina-weekly": {
     callForPricing: true,
     phone: "+18095710646",

@@ -8569,8 +8569,8 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · Sea Horse Ranch Holiday Night Market flyer",
     researchNotes:
-      "Editor flyer — Sat 12 Dec 2026 6–9 PM; Sea Horse Ranch Rt 5 Km 2.5; gifts food live music; market WhatsApp 809-467-8766 (not ranch Int 571-3880).",
-    updatedAt: "2026-11-21T17:00:00.000Z",
+      "Editor flyer — Sat 12 Dec 2026 6–9 PM; Sea Horse Ranch Rt 5 Km 2.5; gifts food live music; The Cavalier Son billed 6:30–9:30 PM same evening (sea-horse-cavalier-son-2026-12-12); market WhatsApp 809-467-8766 (not ranch Int 571-3880).",
+    updatedAt: "2026-12-09T19:00:00.000Z",
   },
   {
     eventId: "voyvoy-social-friday-flow-dance-weekly",
@@ -12098,6 +12098,24 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — aura; The Cavalier Son LIVE MUSIC; Jueves 10 / 8:00 PM. Seeded 10 Dec 2026. Distinct from ultra-infinity-nick-levesque-wednesdays-weekly (starts 16 Dec).",
     updatedAt: "2026-12-08T12:30:00.000Z",
+  },
+  {
+    eventId: "sea-horse-cavalier-son-2026-12-12",
+    body: "Saturday 6:30–9:30 PM The Cavalier Son at Sea Horse Ranch — acoustic rock-to-folk hits the same evening as the Holiday Night Market; WhatsApp (809) 467-8766 for gate questions, and don’t treat it as Nick’s Aura Thursday or his Ultra Infinity Wednesday residency.",
+    localized: {
+      es: "Sábado 6:30–9:30 p. m. The Cavalier Son en Sea Horse Ranch — hits acústicos de rock a folk la misma noche del Holiday Night Market; WhatsApp (809) 467-8766 para el portón, y no lo trates como el jueves de Nick en Aura ni su residencia de miércoles en Ultra Infinity.",
+      fr: "Samedi 18 h 30–21 h 30 The Cavalier Son à Sea Horse Ranch — hits acoustiques rock-to-folk le même soir que le Holiday Night Market ; WhatsApp (809) 467-8766 pour le portail, et ne le traitez pas comme le jeudi de Nick à Aura ni sa résidence mercredi à Ultra Infinity.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — market WhatsApp (809) 467-8766 · @seahorseranchcabarete",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — WhatsApp mercado (809) 467-8766 · @seahorseranchcabarete",
+      fr: "Cover à confirmer — WhatsApp marché (809) 467-8766 · @seahorseranchcabarete",
+    },
+    attribution: "POP research · @seahorseranchcabarete The Cavalier Son flyer",
+    researchNotes:
+      "Editor flyer — SEA HORSE RANCH Fine Caribbean Living; The Cavalier Son; SATURDAY DECEMBER 12; FROM 6:30 - 9:30; rock country blues folk. Same evening as sea-horse-holiday-night-market-2026-12-12. Distinct from aura-cavalier-son-2026-12-10 and ultra-infinity-nick-levesque-wednesdays-weekly.",
+    updatedAt: "2026-12-09T19:00:00.000Z",
   },
   {
     eventId: "cabarete-boxing-sparring-fury-joshua-2026-12-11",
