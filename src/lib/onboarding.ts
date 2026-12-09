@@ -6,7 +6,7 @@ export type OnboardingFlag =
   | "first-save-celebrated"
   | "calendar-prompt-seen"
   | "push-prompt-seen"
-  /** Header map “MAP” tip — cleared after the first /map visit. */
+  /** Map “MAP” tip (header desktop / bottom-nav mobile) — cleared after first /map visit. */
   | "map-feature-seen"
   /** Map coach chip — tap a pin / photos load; cleared on dismiss or first pin. */
   | "map-pins-coached";

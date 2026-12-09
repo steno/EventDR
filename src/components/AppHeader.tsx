@@ -5,8 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { Map as MapIcon, Search, X } from "lucide-react";
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { HeaderPrefsMenu } from "@/components/HeaderPrefsMenu";
 import { SoundCloudHeaderToggle } from "@/components/GlobalSoundCloudPlayer";
 import { getBrandAssets } from "@/lib/brand-assets";
 import { clearHomeArea } from "@/lib/cities";
@@ -104,17 +103,18 @@ export function AppHeader({
             {desktopActions}
           </div>
         ) : null}
+        {/* Desktop only — mobile Map lives in BottomNav. */}
         <Link
           href={mapHref}
           prefetch={false}
           aria-label={
             showMapNew
-              ? `${dict.footer.map} — ${dict.map.newBadge}`
-              : dict.footer.map
+              ? `${dict.nav.map} — ${dict.map.newBadge}`
+              : dict.nav.map
           }
-          title={dict.footer.map}
+          title={dict.nav.map}
           aria-current={onMap ? "page" : undefined}
-          className={`relative ${headerIconClass} ${
+          className={`relative hidden lg:flex ${headerIconClass} ${
             onMap
               ? "text-orange-600 ring-orange-400/70 hover:text-orange-700 dark:text-orange-300 dark:ring-orange-300/50 dark:hover:text-orange-200"
               : "text-neutral-500 ring-neutral-200/70 hover:text-neutral-900 dark:text-neutral-300 dark:ring-neutral-700/70 dark:hover:text-neutral-100"
@@ -132,8 +132,7 @@ export function AppHeader({
           ) : null}
         </Link>
         <SoundCloudHeaderToggle />
-        <ThemeToggle dict={dict} />
-        <LanguageSwitcher locale={locale} dict={dict} />
+        <HeaderPrefsMenu locale={locale} dict={dict} />
         {searchToggle ? (
           <button
             type="button"

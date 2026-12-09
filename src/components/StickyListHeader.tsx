@@ -6,8 +6,7 @@ import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, House } from "lucide-react";
 import { AppHeader } from "@/components/AppHeader";
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { HeaderPrefsMenu } from "@/components/HeaderPrefsMenu";
 import { SoundCloudHeaderToggle } from "@/components/GlobalSoundCloudPlayer";
 import { warmRoute, warmRoutesIdle } from "@/components/IntentLink";
 import { useScrollChromeVisible } from "@/hooks/useScrollChrome";
@@ -172,8 +171,7 @@ function CompactChromeRow({
       <div className="ml-auto flex shrink-0 items-center gap-1.5 sm:gap-2">
         {showWeather ? <WeatherWidget locale={locale} dict={dict} /> : null}
         <SoundCloudHeaderToggle />
-        <ThemeToggle dict={dict} />
-        <LanguageSwitcher locale={locale} dict={dict} />
+        <HeaderPrefsMenu locale={locale} dict={dict} />
       </div>
     </div>
   );

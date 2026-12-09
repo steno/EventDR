@@ -1122,6 +1122,7 @@ function HomeApp({
         onChange={handleTabChange}
         dict={dict}
         savedCount={savedEvents.length}
+        locale={locale}
       />
 
       <SubmitEventSheet

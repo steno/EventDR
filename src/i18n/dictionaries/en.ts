@@ -232,6 +232,10 @@ export type Dictionary = {
     submit: string;
     /** Accessible name for the inner-page home control. */
     home: string;
+    /** Bottom-nav / header link to the pitched events map. */
+    map: string;
+    /** Header overflow for language and theme. */
+    prefs: string;
   };
   detail: {
     directions: string;
@@ -608,6 +612,8 @@ export type Dictionary = {
     switchTo: string;
   };
   theme: {
+    /** Prefs-panel row label (mode toggle keeps light/dark aria). */
+    label: string;
     light: string;
     dark: string;
   };
@@ -993,6 +999,8 @@ export const en: Dictionary = {
     saved: "Saved",
     submit: "Add event",
     home: "Home",
+    map: "Map",
+    prefs: "Display & language",
   },
   detail: {
     directions: "Directions",
@@ -1379,6 +1387,7 @@ export const en: Dictionary = {
     switchTo: "Switch language",
   },
   theme: {
+    label: "Theme",
     light: "Light mode",
     dark: "Dark mode",
   },

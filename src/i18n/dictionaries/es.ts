@@ -222,6 +222,8 @@ export const es: Dictionary = {
     saved: "Guardados",
     submit: "Publicar",
     home: "Inicio",
+    map: "Mapa",
+    prefs: "Pantalla e idioma",
   },
   detail: {
     directions: "Cómo llegar",
@@ -608,6 +610,7 @@ export const es: Dictionary = {
     switchTo: "Cambiar idioma",
   },
   theme: {
+    label: "Tema",
     light: "Modo claro",
     dark: "Modo oscuro",
   },

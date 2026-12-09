@@ -1,9 +1,16 @@
 "use client";
 
-import { Heart, Plus } from "lucide-react";
-import { useLayoutEffect } from "react";
+import Link from "next/link";
+import { Heart, Map as MapIcon, Plus } from "lucide-react";
+import { useEffect, useLayoutEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { useScrollChromeVisible } from "@/hooks/useScrollChrome";
+import type { Locale } from "@/i18n/config";
 import type { AppTab, Dictionary } from "@/i18n/dictionaries";
+import {
+  hasSeenOnboarding,
+  markOnboardingSeen,
+} from "@/lib/onboarding";
 import { PAGE_WIDTH_CLASS } from "@/lib/page-shell";
 import {
   SCROLL_CHROME_TRANSITION_CLASS,
@@ -15,6 +22,7 @@ interface BottomNavProps {
   onChange: (tab: AppTab) => void;
   dict: Dictionary;
   savedCount: number;
+  locale: Locale;
 }
 
 export function BottomNav({
@@ -22,11 +30,27 @@ export function BottomNav({
   onChange,
   dict,
   savedCount,
+  locale,
 }: BottomNavProps) {
+  const pathname = usePathname();
+  const mapHref = `/${locale}/map`;
+  const onMap = pathname === mapHref;
   const chromeVisible = useScrollChromeVisible();
+  const [showMapNew, setShowMapNew] = useState(false);
+
   useLayoutEffect(() => {
     syncScrollChromeDom();
   }, []);
+
+  useEffect(() => {
+    if (onMap) {
+      markOnboardingSeen("map-feature-seen");
+      setShowMapNew(false);
+      return;
+    }
+    setShowMapNew(!hasSeenOnboarding("map-feature-seen"));
+  }, [onMap]);
+
   const items: {
     id: Extract<AppTab, "saved" | "submit">;
     label: string;
@@ -54,8 +78,44 @@ export function BottomNav({
       aria-hidden={chromeVisible ? undefined : true}
     >
       <div
-        className={`${PAGE_WIDTH_CLASS} grid grid-cols-2 items-center px-6 py-1.5`}
+        className={`${PAGE_WIDTH_CLASS} grid grid-cols-3 items-center px-4 py-1.5`}
       >
+        <Link
+          href={mapHref}
+          prefetch={false}
+          aria-label={
+            showMapNew
+              ? `${dict.nav.map} — ${dict.map.newBadge}`
+              : dict.nav.map
+          }
+          title={dict.nav.map}
+          className="
+            group relative flex items-center justify-center py-1
+            touch-manipulation transition-colors
+            focus-visible:outline focus-visible:outline-2
+            focus-visible:outline-offset-2 focus-visible:outline-orange-500
+          "
+        >
+          <span className="relative flex h-10 w-10 items-center justify-center">
+            <MapIcon
+              className="
+                h-6 w-6 stroke-[2] text-neutral-400 transition-colors duration-200
+                group-active:scale-95 group-hover:text-neutral-700
+                dark:stroke-neutral-500 dark:group-hover:text-neutral-200
+              "
+              aria-hidden
+            />
+            {showMapNew ? (
+              <span
+                className="absolute -right-0.5 -top-0.5 z-[1] rounded bg-neutral-950 px-1 py-px text-[8px] font-black uppercase leading-none tracking-wide text-white shadow-sm ring-1 ring-white/80 dark:bg-white dark:text-neutral-950 dark:ring-neutral-900"
+                aria-hidden
+              >
+                MAP
+              </span>
+            ) : null}
+          </span>
+        </Link>
+
         {items.map(({ id, label, badge }) => {
           const isActive = active === id;
           const isSubmit = id === "submit";

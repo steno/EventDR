@@ -222,6 +222,8 @@ export const fr: Dictionary = {
     saved: "Enregistrés",
     submit: "Publier",
     home: "Accueil",
+    map: "Carte",
+    prefs: "Affichage et langue",
   },
   detail: {
     directions: "Itinéraire",
@@ -608,6 +610,7 @@ export const fr: Dictionary = {
     switchTo: "Changer de langue",
   },
   theme: {
+    label: "Thème",
     light: "Mode clair",
     dark: "Mode sombre",
   },
