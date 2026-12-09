@@ -1,9 +1,9 @@
 "use client";
 
-import { Ellipsis } from "lucide-react";
+import { Ellipsis, Lightbulb, LightbulbOff } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { useTheme } from "@/hooks/useTheme";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 
@@ -28,6 +28,7 @@ export function HeaderPrefsMenu({ locale, dict }: HeaderPrefsMenuProps) {
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const panelId = useId();
+  const { isDark, toggleTheme } = useTheme();
 
   useEffect(() => {
     if (!open) return;
@@ -93,12 +94,39 @@ export function HeaderPrefsMenu({ locale, dict }: HeaderPrefsMenuProps) {
               />
             </div>
 
-            <div className="flex items-center justify-between gap-2 rounded-xl bg-neutral-100/80 px-2 py-1.5 dark:bg-neutral-800/80">
+            <button
+              type="button"
+              onClick={toggleTheme}
+              aria-label={isDark ? dict.theme.light : dict.theme.dark}
+              title={isDark ? dict.theme.light : dict.theme.dark}
+              className="
+                flex w-full items-center justify-between gap-2 rounded-xl
+                bg-neutral-100/80 px-2 py-1.5 text-left
+                touch-manipulation transition-colors active:scale-[0.98]
+                hover:bg-neutral-200/80 dark:bg-neutral-800/80 dark:hover:bg-neutral-700/80
+                focus-visible:outline focus-visible:outline-2
+                focus-visible:outline-offset-2 focus-visible:outline-orange-500
+              "
+            >
               <span className="text-xs font-semibold text-neutral-700 dark:text-neutral-200">
                 {dict.theme.label}
               </span>
-              <ThemeToggle dict={dict} />
-            </div>
+              <span
+                className="
+                  flex h-9 w-9 shrink-0 items-center justify-center rounded-full
+                  bg-white/85 shadow-sm ring-1 ring-neutral-200/70
+                  text-neutral-600 dark:bg-neutral-800/85 dark:ring-neutral-700/70
+                  dark:text-neutral-300
+                "
+                aria-hidden
+              >
+                {isDark ? (
+                  <Lightbulb className="h-4 w-4" />
+                ) : (
+                  <LightbulbOff className="h-4 w-4" />
+                )}
+              </span>
+            </button>
           </div>
         </div>
       ) : null}
