@@ -59,6 +59,8 @@ export const CURATED_TICKET_URLS: Record<string, string> = {
 
   "ambar-lounge-reggaeton-la-residencia-2026-12-10": "https://v3.tix.do/",
   "aura-blanco-camilo-taveras-2026-12-19": "https://v3.tix.do/events/blanco",
+  "efata-music-show-2026-12-18":
+    "https://uepatickets.com/tickets/es/listaEventos",
 
   // Workshops & festivals (Eventbrite)
   "sosua-10k-road-race-2026": "https://www.sdctickets.do/detail/479",

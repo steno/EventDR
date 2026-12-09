@@ -15655,5 +15655,97 @@
       "Narciso"
     ],
     "imageEmoji": "🎤"
+  },
+  {
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "id": "efata-music-show-2026-12-18",
+    "title": "EFATA Music Show — Jazz · Gospel · Cine · 18 dic",
+    "description": "EFATA Music Show 2026 en Hotel Emotions (salón de eventos), Calle Principal, Playa Dorada, Puerto Plata — viernes 18 de diciembre 2026 a las 8:00 PM. Jazz, gospel y bandas sonoras en vivo con proyecciones en pantallas gigantes e iluminación sincronizada — concierto familiar con boleto, no una noche de club. Compra en Uepa Tickets / CCN en Nacional y Jumbo · Hotel Emotions +1 809-320-6226. Show en salón de resort en Playa Dorada — no es Narciso en 037 Bar el mismo viernes en el Malecón.",
+    "date": "2026-12-18",
+    "time": "8:00 PM",
+    "category": "music",
+    "categories": [
+      "culture"
+    ],
+    "callForPricing": true,
+    "sourceUrl": "https://uepatickets.com/tickets/es/listaEventos",
+    "ticketUrl": "https://uepatickets.com/tickets/es/listaEventos",
+    "ageHint": "family",
+    "lineup": [
+      "EFATA Music Show",
+      "Jazz",
+      "Gospel",
+      "Música de cine"
+    ],
+    "imageEmoji": "🎷",
+    "venue": "Hotel Emotions Playa Dorada",
+    "venueSlug": "hotel-emotions-playa-dorada",
+    "address": "Calle Principal, Playa Dorada, Puerto Plata",
+    "lat": 19.770216,
+    "lng": -70.645005,
+    "location": "Puerto Plata",
+    "phone": "+18093206226"
+  },
+  {
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "id": "leos-banana-nye-saul-tower-2026-12-31",
+    "title": "Leo's Banana — Año Nuevo · DJ Saúl Tower · 31 dic",
+    "description": "Año Nuevo 2026 en Leo’s Banana Bar & Restaurant, Calle Coral, Antiguo Hotel Sosúa Bay, El Batey, Sosúa — jueves 31 de diciembre desde las 8:00 PM con DJ Saúl Tower (80s y 90s), fuegos artificiales y menú high-end. Reserva +1 829-993-4971 · leosbananarest@gmail.com · Instagram @leosbananabarandrestaurant. Terraza NYE en El Batey — no es Gatsby by the Sea de Aura la misma noche en Cabarete, ni New Year Hits de Hard Rock Sosúa en Duarte.",
+    "date": "2026-12-31",
+    "time": "Desde las 8:00 PM",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "callForPricing": true,
+    "sourceUrl": "https://www.instagram.com/leosbananabarandrestaurant/",
+    "instagram": "leosbananabarandrestaurant",
+    "lineup": [
+      "DJ Saúl Tower",
+      "80s y 90s",
+      "Fuegos artificiales",
+      "Año Nuevo"
+    ],
+    "imageEmoji": "🎆",
+    "venue": "Leo's Banana Bar & Restaurant",
+    "venueSlug": "leos-banana-bar-sosua",
+    "address": "Calle Coral, Antiguo Hotel Sosúa Bay, El Batey, Sosúa",
+    "lat": 19.762218,
+    "lng": -70.517299,
+    "location": "Sosúa",
+    "phone": "+18299934971"
+  },
+  {
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "id": "the-last-drink-alta-gama-junier-lockward-2026-12-12",
+    "title": "The Last Drink — Party Alta Gama · DJ Junier Lockward · 12 dic",
+    "description": "Party Alta Gama en The Last Drink, próximo al Puente de la Guinea al lado de Repuesto Amin Cid (antiguo Maggy Bar), Calle José del Carmen Ariza, Barrio La Rigola, Puerto Plata — sábado 12 de diciembre 2026 con DJ Junier Lockward. Cover RD$200; especiales de tragos 9:00–10:30 PM (Presidente Light peq RD$25, One peq RD$25, hookah RD$400 toda la noche). Sábado de street-bar junto al puente — no es el Sábado Negro con Yosma del 29 nov, ni el viernes de Junier Lockward en Twenty Disco. Confirma por Instagram @the_last_drink_pop.",
+    "date": "2026-12-12",
+    "time": "Desde las 9:00 PM",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "isFree": false,
+    "admissionPrice": "RD$200",
+    "sourceUrl": "https://www.instagram.com/the_last_drink_pop/",
+    "instagram": "the_last_drink_pop",
+    "lineup": [
+      "DJ Junier Lockward",
+      "Party Alta Gama"
+    ],
+    "imageEmoji": "🍸",
+    "venue": "The Last Drink",
+    "venueSlug": "the-last-drink",
+    "address": "Próximo al Puente de la Guinea, al lado de Repuesto Amin Cid (antiguo Maggy Bar), Calle José del Carmen Ariza, Barrio La Rigola, Puerto Plata",
+    "lat": 19.795615,
+    "lng": -70.695012,
+    "location": "Puerto Plata"
   }
 ]

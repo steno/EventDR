@@ -199,6 +199,12 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Centre de congrès du resort à Playa Dorada — concerts de merengue et hommages avec billetterie locale à Puerto Plata.",
     },
   },
+  "hotel-emotions-playa-dorada": {
+    description: {
+      es: "Emotions by Hodelpa en Calle Principal, Playa Dorada — salón de eventos del resort para conciertos con boleto y shows privados dentro del complejo.",
+      fr: "Emotions by Hodelpa sur Calle Principal, Playa Dorada — salon d’événements du resort pour concerts billetés et shows privés dans le complexe.",
+    },
+  },
   "d-classico-sosua": {
     description: {
       es: "Bar de merengue y bachata en el corazón de El Batey — ritmos locales, multitudes bailando y un clásico de la vida nocturna de Sosúa en Pedro Clisante.",

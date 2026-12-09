@@ -10764,6 +10764,60 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     updatedAt: "2026-11-25T19:30:00.000Z",
   },
   {
+    eventId: "the-last-drink-alta-gama-junier-lockward-2026-12-12",
+    body: "Saturday Alta Gama at The Last Drink by Puente de la Guinea with Junier Lockward — RD$200 cover and beer specials only until 10:30 PM; street-bar energy next to Amin Cid, not Twenty Disco’s Junier Friday.",
+    localized: {
+      es: "Sábado Alta Gama en The Last Drink junto al Puente de la Guinea con Junier Lockward — cover RD$200 y especiales de cerveza solo hasta 10:30 PM; energía street-bar al lado de Amin Cid, no el viernes de Junier en Twenty Disco.",
+      fr: "Samedi Alta Gama au The Last Drink près du Puente de la Guinea avec Junier Lockward — cover RD$200 et spéciales bière seulement jusqu’à 22 h 30 ; énergie street-bar à côté d’Amin Cid, pas le vendredi Junier à Twenty Disco.",
+    },
+    priceFeel: "budget",
+    priceNote: "Cover RD$200 · beer peq RD$25 until 10:30 PM · hookah RD$400",
+    priceNoteLocalized: {
+      es: "Cover RD$200 · cerveza peq RD$25 hasta 10:30 PM · hookah RD$400",
+      fr: "Cover RD$200 · bière peq RD$25 jusqu’à 22 h 30 · hookah RD$400",
+    },
+    attribution: "POP research · The Last Drink Party Alta Gama flyer",
+    researchNotes:
+      "Editor flyer — Sáb 12 Dic; The Last Drink / Puente de la Guinea; DJ Junier Lockward; cover $200; Presidente Light / One peq $25 9–10:30 PM; hookah $400 toda la noche; @the_last_drink_pop.",
+    updatedAt: "2026-12-09T02:30:00.000Z",
+  },
+  {
+    eventId: "leos-banana-nye-saul-tower-2026-12-31",
+    body: "New Year’s Eve from 8 PM on Leo’s Banana bay terrace with DJ Saúl Tower (80s/90s) plus fireworks — reserve +1 829-993-4971; El Batey dinner-party energy, not Aura Gatsby or Hard Rock Hits the same night.",
+    localized: {
+      es: "Año Nuevo desde las 8 PM en la terraza de Leo’s Banana con DJ Saúl Tower (80s/90s) y fuegos — reserva +1 829-993-4971; energía de cena-fiesta en El Batey, no Aura Gatsby ni Hard Rock Hits esa misma noche.",
+      fr: "Nouvel An dès 20 h sur la terrasse de Leo’s Banana avec DJ Saúl Tower (années 80/90) et feux — réservez +1 829-993-4971 ; énergie dîner-fête à El Batey, pas Aura Gatsby ni Hard Rock Hits la même nuit.",
+    },
+    priceFeel: "varies",
+    priceNote: "Reservations +1 829-993-4971 · leosbananarest@gmail.com",
+    priceNoteLocalized: {
+      es: "Reservas +1 829-993-4971 · leosbananarest@gmail.com",
+      fr: "Réservations +1 829-993-4971 · leosbananarest@gmail.com",
+    },
+    attribution: "POP research · Leo's Banana NYE flyer + IG caption",
+    researchNotes:
+      "Editor flyer + IG @leosbananabarandrestaurant — Thu 31 Dec 2026 from 8 PM; DJ Saúl Tower; 80s & 90s; fireworks; high-end menu; Calle Coral Antiguo Hotel Sosúa Bay; reserve 829-993-4971 / leosbananarest@gmail.com. Note flyer phone 4971 vs older Leo's seeds 4071.",
+    updatedAt: "2026-12-09T02:00:00.000Z",
+  },
+  {
+    eventId: "efata-music-show-2026-12-18",
+    body: "Friday 8 PM jazz–gospel–cinema show in the Hotel Emotions salon at Playa Dorada — buy on Uepa/CCN before you Uber; family-friendly concert energy, not Malecón club night the same Friday at 037 Narciso.",
+    localized: {
+      es: "Viernes 8 PM show de jazz–gospel–cine en el salón de Hotel Emotions en Playa Dorada — compra en Uepa/CCN antes del Uber; energía de concierto familiar, no noche de club en el Malecón el mismo viernes con Narciso en 037.",
+      fr: "Vendredi 20 h show jazz–gospel–cinéma au salon Hotel Emotions à Playa Dorada — achetez sur Uepa/CCN avant l’Uber ; énergie concert familiale, pas une nuit club sur le Malecón le même vendredi avec Narciso au 037.",
+    },
+    priceFeel: "varies",
+    priceNote: "Uepa Tickets / CCN Nacional & Jumbo · Hotel Emotions +1 809-320-6226",
+    priceNoteLocalized: {
+      es: "Uepa Tickets / CCN Nacional y Jumbo · Hotel Emotions +1 809-320-6226",
+      fr: "Uepa Tickets / CCN Nacional et Jumbo · Hotel Emotions +1 809-320-6226",
+    },
+    attribution: "POP research · EFATA Music Show flyer + Uepa listing",
+    researchNotes:
+      "Editor flyer + Uepa listaEventos + press — Vie 18 Dic 2026 8 PM; Hotel Emotions salón de eventos, Playa Dorada; Jazz | Gospel | Música de cine; boletas Uepa/CCN/Nacional/Jumbo/Merca; +1 809-320-6226; family-friendly.",
+    updatedAt: "2026-12-09T01:00:00.000Z",
+  },
+  {
     eventId: "aura-blanco-camilo-taveras-2026-12-19",
     body: "Saturday 8 PM BLANCO at Aura — North Side bills Joaco Venegas and Camilo Taveras; buy 3er Chance on TIX (cheaper tiers sold out) and table via +1 849-263-1109. Not Hard Rock Mágica Navidad the same day or Green One’s pajama brunch that morning.",
     localized: {

@@ -189,6 +189,7 @@ export const WALKABLE_POCKETS: readonly WalkablePocket[] = [
     },
     venueSlugs: [
       "blue-jacktar-playa-dorada",
+      "hotel-emotions-playa-dorada",
       "senor-rock-playa-dorada",
       "playa-dorada-golf",
       "coconut-cove",

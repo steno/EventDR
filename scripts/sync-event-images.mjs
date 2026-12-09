@@ -445,11 +445,13 @@ const FILE_TO_EVENT_ID = {
     "cedaky-mago-gody-navidad-2026-12-12",
   "serie-121-dj-demente-2026-12-12.jpg": "serie-121-dj-demente-2026-12-12",
   "toscana-rey-kruz-2026-12-13.jpg": "toscana-rey-kruz-2026-12-13",
+  "toscana-rey-kruz-2026-12-13-v2.jpg": "toscana-rey-kruz-2026-12-13",
   "exploring-nights-el-grupaso-2026-12-16.jpg":
     "exploring-nights-el-grupaso-2026-12-16",
   "exploring-nights-edward-louder-2026-12-18.jpg":
     "exploring-nights-edward-louder-2026-12-18",
   "037-bar-narciso-2026-12-18.jpg": "037-bar-narciso-2026-12-18",
+  "efata-music-show-2026-12-18.jpg": "efata-music-show-2026-12-18",
   "nueve-game-night-wednesdays.jpg": "nueve-game-night-wednesdays",
   "voramar-bbq-night-jac-2026-11-06.jpg": "voramar-bbq-night-jac-2026-11-06",
   "aleva-color-vibe-la-lola-2026-12-20.jpg": "aleva-color-vibe-la-lola-2026-12-20",
@@ -476,6 +478,8 @@ const FILE_TO_EVENT_ID = {
     "leos-banana-fiesta-blanca-2026-11-27",
   "leos-banana-enrico-music-live-2026-11-26.jpg":
     "leos-banana-enrico-music-live-2026-11-26",
+  "leos-banana-nye-saul-tower-2026-12-31.jpg":
+    "leos-banana-nye-saul-tower-2026-12-31",
   "terraza-isla-banda-sin-limite-2026-11-20.jpg":
     "terraza-isla-banda-sin-limite-2026-11-20",
   "aguaji-tiempo-de-las-mariposas-2026-11-21.jpg":
@@ -606,6 +610,8 @@ const FILE_TO_EVENT_ID = {
     "end-blackouts-protest-plaza-independencia-2026-11-05",
   "the-last-drink-sabado-negro-yosma-2026-11-29.jpg":
     "the-last-drink-sabado-negro-yosma-2026-11-29",
+  "the-last-drink-alta-gama-junier-lockward-2026-12-12.jpg":
+    "the-last-drink-alta-gama-junier-lockward-2026-12-12",
   "the-last-drink-white-party-2026-11-07.jpg":
     "the-last-drink-white-party-2026-11-07",
   "petit-francois-18-anos-2026-11-06.jpg":

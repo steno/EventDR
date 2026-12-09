@@ -1542,6 +1542,12 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     callForPricing: true,
     venueSlug: "the-last-drink",
   },
+  "the-last-drink-alta-gama-junier-lockward-2026-12-12": {
+    isFree: false,
+    admissionPrice: "RD$200",
+    venueSlug: "the-last-drink",
+    sourceUrl: "https://www.instagram.com/the_last_drink_pop/",
+  },
   "the-last-drink-sabado-negro-yosma-2026-11-29": {
     isFree: false,
     admissionPrice: "RD$100",
@@ -1841,6 +1847,11 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     phone: "+18097698732",
     venueSlug: "kite-street-pop",
   },
+  "efata-music-show-2026-12-18": {
+    callForPricing: true,
+    phone: "+18093206226",
+    venueSlug: "hotel-emotions-playa-dorada",
+  },
   "aura-blanco-camilo-taveras-2026-12-19": {
     isFree: false,
     admissionPrice: "RD$1,200",
@@ -1869,6 +1880,12 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     isFree: true,
     phone: "+18492147010",
     venueSlug: "natura-cabana",
+  },
+  "leos-banana-nye-saul-tower-2026-12-31": {
+    callForPricing: true,
+    phone: "+18299934971",
+    venueSlug: "leos-banana-bar-sosua",
+    sourceUrl: "https://www.instagram.com/leosbananabarandrestaurant/",
   },
   "leos-banana-fiesta-blanca-2026-11-27": {
     isFree: false,

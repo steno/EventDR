@@ -636,6 +636,10 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "drifter-dj-kinue-2026-12-12": "2026-12-07T15:00:00.000Z",
   "francesca-samuele-natura-cabana-2026-12-12": "2026-12-07T14:00:00.000Z",
   "disco-club-hot-night-gogo-2026-12-10": "2026-12-07T13:00:00.000Z",
+  "the-last-drink-alta-gama-junier-lockward-2026-12-12":
+    "2026-12-09T02:30:00.000Z",
+  "leos-banana-nye-saul-tower-2026-12-31": "2026-12-09T02:00:00.000Z",
+  "efata-music-show-2026-12-18": "2026-12-09T01:00:00.000Z",
   "exploring-nights-edward-louder-2026-12-18": "2026-12-08T16:00:00.000Z",
   "037-bar-narciso-2026-12-18": "2026-12-08T15:30:00.000Z",
   "exploring-nights-el-grupaso-2026-12-16": "2026-12-08T15:00:00.000Z",

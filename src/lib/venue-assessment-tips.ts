@@ -225,6 +225,14 @@ export const VENUE_TIP_COPY: Record<
       fr: "Shows dans le complexe Playa Dorada — facile pour les hôtes, billet quand annoncé, pas un crawl du centre de Sosúa.",
     },
   },
+  "hotel-emotions-playa-dorada": {
+    body: "Hodelpa Emotions event salon inside Playa Dorada — ticketed concerts land here for resort guests and drive-ins; confirm Uepa/CCN tickets before Uber, not a Malecón club walk-up.",
+    localized: {
+      en: "Hodelpa Emotions event salon inside Playa Dorada — ticketed concerts land here for resort guests and drive-ins; confirm Uepa/CCN tickets before Uber, not a Malecón club walk-up.",
+      es: "Salón de Emotions by Hodelpa dentro de Playa Dorada — conciertos con boleto para huéspedes y quien llega en carro; confirma Uepa/CCN antes del Uber, no es walk-up de club en el Malecón.",
+      fr: "Salon Emotions by Hodelpa dans Playa Dorada — concerts billetés pour hôtes et arrivées en voiture ; confirmez Uepa/CCN avant l’Uber, pas un walk-up club sur le Malecón.",
+    },
+  },
   "taino-bay": {
     body: "Stay inside the gates if you want zero taxi risk — pool and lazy river are the day; drinks are ship-port priced and Centro is only worth the walk if you still want the city.",
     localized: {

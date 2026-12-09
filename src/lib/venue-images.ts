@@ -140,6 +140,7 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "over-beach-club": "over-beach-club-aerial-v2.jpg",
   "parada-tipica-el-choco": "parada-tipica-el-choco.jpg",
   "blue-jacktar-playa-dorada": "blue-jacktar-playa-dorada.jpg",
+  "hotel-emotions-playa-dorada": "hotel-emotions-playa-dorada.jpg",
   // Filename bump — Calle Dr. Rosen storefront with blue ice PIANO BAR sign.
   "blue-ice-pianobar-sosua": "blue-ice-pianobar-sosua-facade.jpg",
   "playa-dorada-golf": "playa-dorada-golf.jpg",

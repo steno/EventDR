@@ -341,6 +341,18 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "hotel-emotions-playa-dorada",
+    verdictKey: "reliable_visitor_pick",
+    crowdFit: ["visitor", "family", "mixed"],
+    axes: { recommend: 4.0, atmosphere: 4.1, reliability: 4.0, practical: 4.1 },
+    themes: [
+      { key: "resort_shows", sentiment: "positive", audience: "visitor" },
+      { key: "live_music", sentiment: "positive" },
+      { key: "family_friendly", sentiment: "positive", audience: "family" },
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+    ],
+  }),
+  editorial({
     venueSlug: "taino-bay",
     verdictKey: "solid_visitor_activity",
     crowdFit: ["visitor", "family"],

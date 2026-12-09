@@ -21,12 +21,14 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "cedaky-mago-gody-navidad-2026-12-12":
     "cedaky-mago-gody-navidad-2026-12-12.jpg",
   "serie-121-dj-demente-2026-12-12": "serie-121-dj-demente-2026-12-12.jpg",
-  "toscana-rey-kruz-2026-12-13": "toscana-rey-kruz-2026-12-13.jpg",
+  // Filename bump — prior hero file was wrongly saved as the Narciso flyer.
+  "toscana-rey-kruz-2026-12-13": "toscana-rey-kruz-2026-12-13-v2.jpg",
   "exploring-nights-el-grupaso-2026-12-16":
     "exploring-nights-el-grupaso-2026-12-16.jpg",
   "exploring-nights-edward-louder-2026-12-18":
     "exploring-nights-edward-louder-2026-12-18.jpg",
   "037-bar-narciso-2026-12-18": "037-bar-narciso-2026-12-18.jpg",
+  "efata-music-show-2026-12-18": "efata-music-show-2026-12-18.jpg",
   "nueve-game-night-wednesdays": "nueve-game-night-wednesdays.jpg",
   "la-quinta-rosa-gingerbread-house-2026-12-17":
     "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
@@ -453,6 +455,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "leos-banana-fiesta-blanca-2026-11-27.jpg",
   "leos-banana-enrico-music-live-2026-11-26":
     "leos-banana-enrico-music-live-2026-11-26.jpg",
+  "leos-banana-nye-saul-tower-2026-12-31":
+    "leos-banana-nye-saul-tower-2026-12-31.jpg",
   "terraza-isla-banda-sin-limite-2026-11-20":
     "terraza-isla-banda-sin-limite-2026-11-20.jpg",
   "aguaji-tiempo-de-las-mariposas-2026-11-21":
@@ -485,6 +489,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "the-last-drink-white-party-2026-11-07.jpg",
   "the-last-drink-sabado-negro-yosma-2026-11-29":
     "the-last-drink-sabado-negro-yosma-2026-11-29.jpg",
+  "the-last-drink-alta-gama-junier-lockward-2026-12-12":
+    "the-last-drink-alta-gama-junier-lockward-2026-12-12.jpg",
   "petit-francois-18-anos-2026-11-06":
     "petit-francois-18-anos-2026-11-06.jpg",
   "mercadillo-fest-la-quinta-rosa-2026-12-19":
@@ -1620,6 +1626,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "salsa-sobre-las-olas-anfiteatro-2026-12-05": "object-center",
   "leos-banana-fiesta-blanca-2026-11-27": "object-center",
   "leos-banana-enrico-music-live-2026-11-26": "object-center",
+  "leos-banana-nye-saul-tower-2026-12-31": "object-center",
   "terraza-isla-banda-sin-limite-2026-11-20": "object-center",
   "aguaji-tiempo-de-las-mariposas-2026-11-21": "object-center",
   "renovacion-hispanidad-felix-jimenez-2026-11-20": "object-top",
@@ -2016,9 +2023,11 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "cedaky-mago-gody-navidad-2026-12-12.jpg",
   "serie-121-dj-demente-2026-12-12.jpg",
   "toscana-rey-kruz-2026-12-13.jpg",
+  "toscana-rey-kruz-2026-12-13-v2.jpg",
   "exploring-nights-el-grupaso-2026-12-16.jpg",
   "exploring-nights-edward-louder-2026-12-18.jpg",
   "037-bar-narciso-2026-12-18.jpg",
+  "efata-music-show-2026-12-18.jpg",
   "nueve-game-night-wednesdays.jpg",
   "la-quinta-rosa-gingerbread-house-2026-12-17.jpg",
   "don-limon-3-anos-aniversario-2026-12-19.jpg",
@@ -2290,6 +2299,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "salsa-sobre-las-olas-anfiteatro-2026-12-05-v2.jpg",
   "leos-banana-fiesta-blanca-2026-11-27.jpg",
   "leos-banana-enrico-music-live-2026-11-26.jpg",
+  "leos-banana-nye-saul-tower-2026-12-31.jpg",
   "terraza-isla-banda-sin-limite-2026-11-20.jpg",
   "aguaji-tiempo-de-las-mariposas-2026-11-21.jpg",
   "renovacion-hispanidad-felix-jimenez-2026-11-20.jpg",
@@ -2310,6 +2320,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "end-blackouts-protest-plaza-independencia-2026-11-05-v2.jpg",
   "the-last-drink-white-party-2026-11-07.jpg",
   "the-last-drink-sabado-negro-yosma-2026-11-29.jpg",
+  "the-last-drink-alta-gama-junier-lockward-2026-12-12.jpg",
   "petit-francois-18-anos-2026-11-06.jpg",
   "mercadillo-fest-christmas-2026-12-19.jpg",
   "proyecto-x-el-calabozo-2026-10-31.jpg",

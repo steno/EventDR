@@ -310,6 +310,19 @@ export const SEED_VENUES: Venue[] = [
     phone: "+18093203800",
   },
   {
+    slug: "hotel-emotions-playa-dorada",
+    name: "Hotel Emotions Playa Dorada",
+    city: "Puerto Plata",
+    description:
+      "Emotions by Hodelpa on Calle Principal in Playa Dorada — resort event salon for ticketed concerts and private shows inside the compound.",
+    // Google Places — Emotions by Hodelpa Puerto Plata / Calle Principal Playa Dorada.
+    lat: 19.770216,
+    lng: -70.645005,
+    emoji: "🏨",
+    phone: "+18093206226",
+    website: "https://www.hodelpa.com/",
+  },
+  {
     slug: "d-classico-sosua",
     name: "D-Classico Merengue Bar",
     city: "Sosúa",
@@ -3222,6 +3235,11 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
     pattern:
       /green\s*jack|blue\s*jack\s*tar|blue\s*jacktar/i,
     slug: "blue-jacktar-playa-dorada",
+  },
+  {
+    pattern:
+      /hotel\s*emotions|emotions\s*(by\s*)?hodelpa|emotions\s*playa\s*dorada/i,
+    slug: "hotel-emotions-playa-dorada",
   },
   { pattern: /^aguaj[ií]$|aguaji\s*(alta\s*cocina)?/i, slug: "aguaji-sosua" },
   { pattern: /^baia$|baia\s*lounge/i, slug: "baia-lounge-sosua" },
