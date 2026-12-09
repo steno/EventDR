@@ -1904,6 +1904,20 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     isFree: true,
     venueSlug: "plaza-independencia",
   },
+  "propeep-luces-navidad-mark-b-2026-12-10": {
+    isFree: true,
+    venueSlug: "plaza-independencia",
+    sourceUrl: "https://www.instagram.com/propeep.gob/",
+  },
+  "grand-prix-manny-manuel-el-tuny-2026-12-11": {
+    callForPricing: true,
+    venueSlug: "grand-prix-puerto-plata",
+    sourceUrl: "https://www.instagram.com/grandprixrd/",
+  },
+  "hecho-aqui-cabarete-sostenible-2026-12-12": {
+    isFree: true,
+    sourceUrl: "https://www.instagram.com/estudiocrea.online/",
+  },
   "natura-market-holiday-2026-12-20": {
     isFree: true,
     phone: "+18492147010",

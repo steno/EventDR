@@ -175,6 +175,12 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg",
   "alcaldia-presentacion-musical-parque-central-2026-12-10":
     "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg",
+  "propeep-luces-navidad-mark-b-2026-12-10":
+    "propeep-luces-navidad-mark-b-2026-12-10.jpg",
+  "grand-prix-manny-manuel-el-tuny-2026-12-11":
+    "grand-prix-manny-manuel-el-tuny-2026-12-11.jpg",
+  "hecho-aqui-cabarete-sostenible-2026-12-12":
+    "hecho-aqui-cabarete-sostenible-2026-12-12.jpg",
   "natura-market-holiday-2026-12-20":
     "natura-market-holiday-2026-12-20-v2.jpg",
   "chameleon-la-mas-doll-2026-12-19":
@@ -1428,6 +1434,9 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "el-parq-latin-friday": "object-center",
   "alcaldia-encendido-arbol-parque-central-2026-12-06": "object-center",
   "alcaldia-presentacion-musical-parque-central-2026-12-10": "object-center",
+  "propeep-luces-navidad-mark-b-2026-12-10": "object-center",
+  "grand-prix-manny-manuel-el-tuny-2026-12-11": "object-left",
+  "hecho-aqui-cabarete-sostenible-2026-12-12": "object-center",
   "natura-market-holiday-2026-12-20": "object-center",
   "chameleon-vibras-party-monarka-2026-11-22": "object-center",
   "el-liquito-deeway-2026-11-15": "object-center",
@@ -2070,6 +2079,9 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "green-one-mitch-lopez-2026-12-26.jpg",
   "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg",
   "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg",
+  "propeep-luces-navidad-mark-b-2026-12-10.jpg",
+  "grand-prix-manny-manuel-el-tuny-2026-12-11.jpg",
+  "hecho-aqui-cabarete-sostenible-2026-12-12.jpg",
   "el-parq-latin-friday-v2.jpg",
   "el-parq-latin-friday-v3.jpg",
   "el-parq-latin-friday-poster.png",
@@ -2221,6 +2233,9 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "green-one-mitch-lopez-2026-12-26.jpg",
   "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg",
   "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg",
+  "propeep-luces-navidad-mark-b-2026-12-10.jpg",
+  "grand-prix-manny-manuel-el-tuny-2026-12-11.jpg",
+  "hecho-aqui-cabarete-sostenible-2026-12-12.jpg",
   "el-parq-latin-friday-v2.jpg",
   "el-parq-latin-friday-v3.jpg",
   "natura-market-holiday-2026-12-20.jpg",

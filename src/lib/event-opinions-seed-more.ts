@@ -11936,10 +11936,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "alcaldia-presentacion-musical-parque-central-2026-12-10",
-    body: "Free Thursday park concert under the same Alcaldía “Llegó la Navidad” banner — Plaza Independencia pin; start time isn’t on the flyer, so go early after the Sunday 6 Dec tree lighting at the same plaza.",
+    body: "Free Thursday park concert under the Alcaldía “Llegó la Navidad” banner — Plaza Independencia pin; start time isn’t on the flyer, and don’t mix it with PROPEEP’s 7 PM Luces de Navidad Mark B bill the same park night.",
     localized: {
-      es: "Concierto gratis el jueves en el parque bajo el mismo lema “Llegó la Navidad” de la Alcaldía — pin Plaza Independencia; la hora no está en el flyer, así que llega temprano después del encendido del domingo 6 dic en la misma plaza.",
-      fr: "Concert gratuit le jeudi dans le parc sous la même bannière « Llegó la Navidad » de l’Alcaldía — épingle Plaza Independencia ; l’heure n’est pas sur l’affiche, donc arrivez tôt après l’allumage du dimanche 6 déc. sur la même place.",
+      es: "Concierto gratis el jueves en el parque bajo el lema “Llegó la Navidad” de la Alcaldía — pin Plaza Independencia; la hora no está en el flyer, y no lo mezcles con Luces de Navidad Mark B de PROPEEP a las 7 PM la misma noche en el parque.",
+      fr: "Concert gratuit le jeudi dans le parc sous la bannière « Llegó la Navidad » de l’Alcaldía — épingle Plaza Independencia ; l’heure n’est pas sur l’affiche, et ne le confondez pas avec Luces de Navidad Mark B de PROPEEP à 19 h la même soirée au parc.",
     },
     priceFeel: "free",
     priceNote: "Free civic park concert — start time TBA on flyer",
@@ -11949,8 +11949,26 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · Alcaldía Presentación Musical flyer",
     researchNotes:
-      "Editor flyer — Jue 10 Dic; Presentación Musical; Parque Central; Llegó la Navidad / Alcaldía. No start time printed. Christmas primary + music + culture. ageHint family. Distinct from alcaldia-encendido-arbol-parque-central-2026-12-06.",
-    updatedAt: "2026-12-05T14:00:00.000Z",
+      "Editor flyer — Jue 10 Dic; Presentación Musical; Parque Central; Llegó la Navidad / Alcaldía. No start time printed. Christmas primary + music + culture. ageHint family. Distinct from propeep-luces-navidad-mark-b-2026-12-10 and alcaldia-encendido-arbol-parque-central-2026-12-06.",
+    updatedAt: "2026-12-09T20:30:00.000Z",
+  },
+  {
+    eventId: "propeep-luces-navidad-mark-b-2026-12-10",
+    body: "Free Thursday 7 PM Luces de Navidad at Parque Central with Mark B and Pablo Martínez — Plaza Independencia pin under the PROPEEP / Alcaldía banner; family lights night, not the Alcaldía Presentación Musical listing and not Grand Prix’s Friday típico in La Javilla.",
+    localized: {
+      es: "Gratis el jueves a las 7 PM Luces de Navidad en el Parque Central con Mark B y Pablo Martínez — pin Plaza Independencia bajo el lema PROPEEP / Alcaldía; noche familiar de luces, no la Presentación Musical de la Alcaldía ni el típico del viernes en Grand Prix La Javilla.",
+      fr: "Gratuit jeudi 19 h Luces de Navidad au Parque Central avec Mark B et Pablo Martínez — épingle Plaza Independencia sous la bannière PROPEEP / Alcaldía ; soirée familiale sous les lumières, pas la Présentation musicale de l’Alcaldía ni le típico du vendredi au Grand Prix La Javilla.",
+    },
+    priceFeel: "free",
+    priceNote: "Free civic park concert — 7:00 PM",
+    priceNoteLocalized: {
+      es: "Concierto cívico gratis — 7:00 PM",
+      fr: "Concert civique gratuit — 19 h",
+    },
+    attribution: "POP research · PROPEEP Luces de Navidad / Mark B flyer",
+    researchNotes:
+      "Editor PROPEEP flyer + IG @propeep.gob — Jue 10 Dic 2026 7:00 PM; Mark B + Pablo Martínez; Parque Central; La Brisita Viene a Ti con Luces de Navidad; PROPEEP + Alcaldía. Christmas primary + music + culture. ageHint family. Separate id from alcaldia-presentacion-musical-parque-central-2026-12-10. Distinct from alcaldia-encendido-arbol-parque-central-2026-12-06.",
+    updatedAt: "2026-12-09T20:00:00.000Z",
   },
   {
     eventId: "ultra-infinity-natalija-tumpej-thursdays-weekly",
@@ -12336,5 +12354,41 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — DOM 20 de DICIEMBRE 10 AM–6 PM; Cabarete Callejón de la Loma Dream Project frente calle #9; Amelia Vargas 849-496-7073. No venueSlug (Dream Project pin only, same alley as bachata-colmado). Primary christmas. Same Sun as natura-market-holiday + calle-sombrillas popup.",
     updatedAt: "2026-12-09T17:00:00.000Z",
+  },
+  {
+    eventId: "grand-prix-manny-manuel-el-tuny-2026-12-11",
+    body: "Friday bachata típico with Manny Manuel and El Tuny at Grand Prix in La Javilla — same Manolo Tavarez / Bomba Next pin as Banda Sin Límite last week; cover isn’t printed, so check @grandprixrd before you roll up.",
+    localized: {
+      es: "Viernes de bachata típico con Manny Manuel y El Tuny en Grand Prix en La Javilla — el mismo pin Manolo Tavarez / Bomba Next que Banda Sin Límite la semana pasada; el cover no está en el flyer, así que chequea @grandprixrd antes de llegar.",
+      fr: "Vendredi bachata típico avec Manny Manuel et El Tuny au Grand Prix à La Javilla — même pin Manolo Tavarez / Bomba Next que Banda Sin Límite la semaine dernière ; le cover n’est pas sur l’affiche, donc vérifiez @grandprixrd avant d’y aller.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — confirm @grandprixrd",
+    priceNoteLocalized: {
+      es: "Cover no impreso — confirma @grandprixrd",
+      fr: "Cover non imprimé — confirmez @grandprixrd",
+    },
+    attribution: "POP research · Grand Prix Manny Manuel / El Tuny flyer",
+    researchNotes:
+      "Editor flyer — Vie 11 Dic 2026; Manny Manuel El Tuny Bachata Típico; Grand Prix Smart Shop Bomba Next La Javilla. No start time or cover on art. Distinct from grand-prix-banda-sin-limite-2026-12-04 and alcaldia Luces Mark B Thu 10.",
+    updatedAt: "2026-12-09T21:00:00.000Z",
+  },
+  {
+    eventId: "hecho-aqui-cabarete-sostenible-2026-12-12",
+    body: "Saturday 1 PM HECHO AQUÍ inauguration at Cabarete Sostenible on Callejón de la Loma — satellite site through 21 Dec, not CREA’s Nov 21 Plaza Popular open and not Sea Horse’s Cavalier Son the same evening.",
+    localized: {
+      es: "Sábado 1 PM de inauguración HECHO AQUÍ en Cabarete Sostenible en el Callejón de la Loma — sede satélite hasta el 21 dic, no la apertura de CREA el 21 nov en Plaza Popular ni Cavalier Son en Sea Horse esa misma noche.",
+      fr: "Samedi 13 h inauguration HECHO AQUÍ à Cabarete Sostenible sur le Callejón de la Loma — site satellite jusqu’au 21 déc., pas l’ouverture CREA du 21 nov. à Plaza Popular ni Cavalier Son à Sea Horse le même soir.",
+    },
+    priceFeel: "free",
+    priceNote: "Free inauguration / exhibition stroll — Callejón de la Loma",
+    priceNoteLocalized: {
+      es: "Inauguración / recorrido gratis — Callejón de la Loma",
+      fr: "Inauguration / parcours gratuit — Callejón de la Loma",
+    },
+    attribution: "POP research · HECHO AQUÍ Cabarete Sostenible flyer",
+    researchNotes:
+      "Editor flyer — Exhibición de Arte; exposición colectiva; 21 Nov–21 Dic 2026; Inauguración Sábado 12 1:00 p.m.; Cabarete Sostenible Callejón de la Loma. Sat 12 Dec 2026 (not Nov 12). No venueSlug (same alley pattern as Dream Project / Hill van Gogh). Distinct from hecho-aqui-cabarete-2026-11-21 hub.",
+    updatedAt: "2026-12-09T20:30:00.000Z",
   },
 ];

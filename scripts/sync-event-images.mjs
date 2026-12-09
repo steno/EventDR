@@ -584,6 +584,12 @@ const FILE_TO_EVENT_ID = {
     "alcaldia-encendido-arbol-parque-central-2026-12-06",
   "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg":
     "alcaldia-presentacion-musical-parque-central-2026-12-10",
+  "propeep-luces-navidad-mark-b-2026-12-10.jpg":
+    "propeep-luces-navidad-mark-b-2026-12-10",
+  "grand-prix-manny-manuel-el-tuny-2026-12-11.jpg":
+    "grand-prix-manny-manuel-el-tuny-2026-12-11",
+  "hecho-aqui-cabarete-sostenible-2026-12-12.jpg":
+    "hecho-aqui-cabarete-sostenible-2026-12-12",
   "natura-market-holiday-2026-12-20.jpg": "natura-market-holiday-2026-12-20",
   "natura-market-holiday-2026-12-20-v2.jpg":
     "natura-market-holiday-2026-12-20",

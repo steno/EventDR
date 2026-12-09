@@ -15290,7 +15290,7 @@
     "sourceType": "flyer",
     "id": "alcaldia-presentacion-musical-parque-central-2026-12-10",
     "title": "Parque Central — Presentación Musical · 10 dic",
-    "description": "Presentación musical en el Parque Central / Plaza Independencia, Puerto Plata — jueves 10 de diciembre 2026 (noche; la hora de inicio no está en el flyer). Parte del programa “Llegó la Navidad” de la Alcaldía de Puerto Plata con PROPEEP. Concierto cívico gratis en el parque — no es el encendido del árbol en el mismo parque el domingo 6 dic a las 6:30 PM.",
+    "description": "Presentación musical en el Parque Central / Plaza Independencia, Puerto Plata — jueves 10 de diciembre 2026 (noche; la hora de inicio no está en el flyer). Parte del programa “Llegó la Navidad” de la Alcaldía de Puerto Plata con PROPEEP. Concierto cívico gratis en el parque — no es Luces de Navidad de PROPEEP con Mark B y Pablo Martínez el mismo jueves a las 7:00 PM, ni el encendido del árbol en el mismo parque el domingo 6 dic a las 6:30 PM.",
     "date": "2026-12-10",
     "category": "christmas",
     "categories": [
@@ -15305,6 +15305,38 @@
       "Llegó la Navidad"
     ],
     "imageEmoji": "🎶",
+    "venue": "Plaza Independencia (Parque Central)",
+    "venueSlug": "plaza-independencia",
+    "address": "Parque Central / Plaza Independencia, Puerto Plata",
+    "lat": 19.7976623,
+    "lng": -70.6932862,
+    "location": "Puerto Plata"
+  },
+  {
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "id": "propeep-luces-navidad-mark-b-2026-12-10",
+    "title": "Parque Central — Luces de Navidad · Mark B · 10 dic",
+    "description": "La Brisita Viene a Ti con Luces de Navidad — encendido de luces y concierto gratis en el parque con Mark B y Pablo Martínez en el Parque Central / Plaza Independencia, Puerto Plata — jueves 10 de diciembre 2026 a las 7:00 PM. Iniciativa de PROPEEP con la Alcaldía de Puerto Plata (Presidente Luis Abinader). Noche cívica familiar bajo las luces — no es la Presentación Musical de la Alcaldía el mismo jueves en el parque, no es el encendido del árbol el domingo 6 dic en la misma plaza, y no es el típico del viernes en Grand Prix La Javilla.",
+    "date": "2026-12-10",
+    "time": "7:00 PM",
+    "category": "christmas",
+    "categories": [
+      "music",
+      "culture"
+    ],
+    "isFree": true,
+    "ageHint": "family",
+    "sourceUrl": "https://www.instagram.com/propeep.gob/",
+    "instagram": "propeep.gob",
+    "lineup": [
+      "Mark B",
+      "Pablo Martínez",
+      "La Brisita Viene a Ti · Luces de Navidad",
+      "PROPEEP · Alcaldía de Puerto Plata"
+    ],
+    "imageEmoji": "🎄",
     "venue": "Plaza Independencia (Parque Central)",
     "venueSlug": "plaza-independencia",
     "address": "Parque Central / Plaza Independencia, Puerto Plata",
@@ -15931,5 +15963,63 @@
       "Rock · Country · Blues · Folk"
     ],
     "imageEmoji": "🎸"
+  },
+  {
+    "id": "grand-prix-manny-manuel-el-tuny-2026-12-11",
+    "title": "Grand Prix — Manny Manuel & El Tuny · 11 dic",
+    "description": "Manny Manuel y El Tuny — bachata típico en vivo en Grand Prix Smart Shop, La Javilla, Puerto Plata — viernes 11 de diciembre 2026. Av. Manolo Tavares Justo esq. Presidente Caamaño #1, Edificio Grand Prix (junto a Bomba Next). Cover y hora de inicio no están en el flyer — confirma en Instagram @grandprixrd. Típico del viernes en La Javilla — no es Luces de Navidad con Mark B el jueves en Parque Central, ni Latin Disco Club en el centro.",
+    "date": "2026-12-11",
+    "location": "Puerto Plata",
+    "venue": "Grand Prix Smart Shop",
+    "venueSlug": "grand-prix-puerto-plata",
+    "address": "Av. Manolo Tavares Justo esq. Presidente Caamaño #1, Edificio Grand Prix (Bomba Next), La Javilla, Puerto Plata",
+    "lat": 19.79096,
+    "lng": -70.70149,
+    "category": "music",
+    "categories": [
+      "parties",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/grandprixrd/",
+    "instagram": "grandprixrd",
+    "lineup": [
+      "Manny Manuel",
+      "El Tuny",
+      "Bachata típico"
+    ],
+    "imageEmoji": "🪗"
+  },
+  {
+    "id": "hecho-aqui-cabarete-sostenible-2026-12-12",
+    "title": "HECHO AQUÍ — Cabarete Sostenible · 12 dic",
+    "description": "IV Edición HECHO AQUÍ Cabarete — inauguración de la exposición colectiva de artistas visuales en Cabarete Sostenible, Callejón de la Loma — sábado 12 de diciembre 2026 a la 1:00 p. m. Ventana de exposición del 21 de noviembre al 21 de diciembre 2026. Apertura gratis en sede satélite del Callejón — no es la inauguración en Estudio CREA Plaza Popular (21 nov), ni Casa Museo Hill van Gogh (29 nov), ni el set de Cavalier Son en Sea Horse Ranch esa misma noche del sábado.",
+    "date": "2026-12-12",
+    "endDate": "2026-12-21",
+    "time": "1:00 p. m.",
+    "location": "Cabarete",
+    "venue": "Cabarete Sostenible",
+    "address": "Callejón de la Loma, Cabarete Sostenible, Cabarete",
+    "lat": 19.744397,
+    "lng": -70.417453,
+    "category": "culture",
+    "categories": [
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "all-ages",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/estudiocrea.online/",
+    "lineup": [
+      "Exposición colectiva de artistas visuales",
+      "IV Edición HECHO AQUÍ",
+      "Inauguración Cabarete Sostenible · 12 dic 1:00 p. m."
+    ],
+    "imageEmoji": "🎨"
   }
 ]
