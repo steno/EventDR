@@ -102,11 +102,11 @@ const HALLOWEEN_ID_RE =
 const HALLOWEEN_TITLE_RE =
   /halloween|catrina|haunted|trick\s*or\s*treat|paradise in hell|c[oó]digo clown|noche de terror/i;
 
-/** Id / title markers for Christmas / Navidad / Reyes listings (not bare “holiday”). */
+/** Id / title markers for Christmas / Navidad / Reyes / New Year listings (not bare “holiday”). */
 const CHRISTMAS_ID_RE =
-  /christmas|navidad|navide[nñ]a|xmas|no[eë]l|reyes-magos|luces-navid|three-kings/i;
+  /christmas|navidad|navide[nñ]a|xmas|no[eë]l|reyes-magos|luces-navid|three-kings|nye|new-year|ano-nuevo|a[nñ]o-nuevo|nouvel-an|reveillon|r[eé]veillon/i;
 const CHRISTMAS_TITLE_RE =
-  /christmas|navidad|navide[nñ]a|xmas|no[eë]l|reyes\s*magos|three\s*kings|luces\s*navide[nñ]as|arbre\s*de\s*no[eë]l/i;
+  /christmas|navidad|navide[nñ]a|xmas|no[eë]l|reyes\s*magos|three\s*kings|luces\s*navide[nñ]as|arbre\s*de\s*no[eë]l|new\s*year'?s?\s*(eve)?|\bnye\b|a[nñ]o\s*nuevo|nouvel\s*an|r[eé]veillon/i;
 
 /** True for curated Halloween / Día de Muertos costume nights on the seasonal rail. */
 export function isHalloweenListing(event: Event): boolean {
@@ -116,7 +116,7 @@ export function isHalloweenListing(event: Event): boolean {
   return HALLOWEEN_TITLE_RE.test(event.title);
 }
 
-/** True for curated Christmas / Navidad / Reyes Magos listings on the seasonal rail. */
+/** True for curated Christmas / Navidad / Reyes / New Year listings on the seasonal rail. */
 export function isChristmasListing(event: Event): boolean {
   if (event.category === "christmas") return true;
   if (event.categories?.includes("christmas")) return true;

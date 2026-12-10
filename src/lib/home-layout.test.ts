@@ -905,6 +905,28 @@ describe("Christmas seasonal rail", () => {
     assert.equal(
       isChristmasListing(
         event({
+          id: "hard-rock-nye-hits-2026-12-31",
+          title: "Hard Rock Sosúa — New Year 2027 Hits · 31 Dec",
+          date: "2026-12-31",
+          time: "8:00 PM",
+        }),
+      ),
+      true,
+    );
+    assert.equal(
+      isChristmasListing(
+        event({
+          id: "aura-gatsby-by-the-sea-nye-2026-12-31",
+          title: "Aura — Gatsby by the Sea · New Year’s Eve 2027",
+          date: "2026-12-31",
+          time: "9:00 PM",
+        }),
+      ),
+      true,
+    );
+    assert.equal(
+      isChristmasListing(
+        event({
           id: "parada-el-choco-thanksgiving-2026-11-26",
           title: "Thanksgiving Celebration — Parada El Choco",
           date: "2026-11-26",

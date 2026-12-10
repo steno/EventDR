@@ -181,6 +181,16 @@ const KEYWORDS: KeywordMap = {
     { term: "papá noel", weight: 2 },
     { term: "papa noel", weight: 2 },
     { term: "père noël", weight: 2 },
+    // New Year / NYE sits on the same seasonal Christmas hub (through Reyes).
+    { term: "new year's eve", weight: 2 },
+    { term: "new years eve", weight: 2 },
+    { term: "new year", weight: 2 },
+    { term: "nye", weight: 2 },
+    { term: "año nuevo", weight: 2 },
+    { term: "ano nuevo", weight: 2 },
+    { term: "nouvel an", weight: 2 },
+    { term: "réveillon", weight: 2 },
+    { term: "reveillon", weight: 2 },
   ],
   "food-drinks": [
     { term: "cocktail", weight: 2 },

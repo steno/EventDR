@@ -893,6 +893,7 @@ const FILE_TO_EVENT_ID = {
   "el-parq-latin-friday-poster.png": "el-parq-latin-friday",
   "el-parq-latin-friday-v2.jpg": "el-parq-latin-friday",
   "el-parq-latin-friday-v3.jpg": "el-parq-latin-friday",
+  "el-parq-latin-friday-v4.jpg": "el-parq-latin-friday",
   "ElChocoTuesdayLive.jpg": "parada-tipica-el-choco-tuesday-live",
   "puerto-plata-golf-classic-2026.jpg": "puerto-plata-golf-classic-2026",
   "cac-games-surf-playa-encuentro-2026.jpg": "cac-games-surf-playa-encuentro-2026",
@@ -1154,6 +1155,14 @@ const FILE_TO_EVENT_ID = {
   "flip-flop-nfl-thursday.jpg": "flip-flop-nfl-thursday",
   "trolley-party-saturday.jpg": "trolley-party-saturday",
   "castillo-mundo-king-daily.jpg": "castillo-mundo-king-daily",
+  "castillo-mundo-king-daily-towers.jpg": "castillo-mundo-king-daily",
+  "castillo-mundo-king-daily-facade.jpg": "castillo-mundo-king-daily",
+  "castillo-mundo-king-daily-entrance.jpg": "castillo-mundo-king-daily",
+  "castillo-mundo-king-daily-gallery-hall.jpg": "castillo-mundo-king-daily",
+  "castillo-mundo-king-daily-gods-of-art.jpg": "castillo-mundo-king-daily",
+  "castillo-mundo-king-daily-sculptures.jpg": "castillo-mundo-king-daily",
+  "castillo-mundo-king-daily-stone-head.jpg": "castillo-mundo-king-daily",
+  "castillo-mundo-king-daily-carved-bed.jpg": "castillo-mundo-king-daily",
   "meclao-parranda-navidena-2026-12-05.jpg":
     "meclao-parranda-navidena-2026-12-05",
 };

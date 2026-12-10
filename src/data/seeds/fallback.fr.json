@@ -12011,8 +12011,9 @@
     "lat": 19.7803548,
     "lng": -70.505895,
     "phone": "+18293451097",
-    "category": "parties",
+    "category": "christmas",
     "categories": [
+      "parties",
       "festivals"
     ],
     "format": "physical",
@@ -12504,8 +12505,9 @@
     "lat": 19.7500769,
     "lng": -70.4070417,
     "phone": "+18297870140",
-    "category": "parties",
+    "category": "christmas",
     "categories": [
+      "parties",
       "music"
     ],
     "format": "physical",
@@ -14513,8 +14515,9 @@
     "lat": 19.7634107,
     "lng": -70.5162309,
     "phone": "+18495057778",
-    "category": "parties",
+    "category": "christmas",
     "categories": [
+      "parties",
       "music"
     ],
     "format": "physical",
@@ -15085,10 +15088,10 @@
     "lat": 19.7371866,
     "lng": -70.7253286,
     "phone": "+18097813737",
-    "category": "parties",
+    "category": "christmas",
     "categories": [
-      "music",
-      "concert"
+      "parties",
+      "music"
     ],
     "format": "physical",
     "trending": true,
@@ -15740,8 +15743,9 @@
     "description": "Nouvel An 2026 chez Leo’s Banana Bar & Restaurant, Calle Coral, Antiguo Hotel Sosúa Bay, El Batey, Sosúa — jeudi 31 décembre dès 20 h avec DJ Saúl Tower (années 80 & 90), feux d’artifice et menu haut de gamme. Réservez +1 829-993-4971 · leosbananarest@gmail.com · Instagram @leosbananabarandrestaurant. Terrasse NYE à El Batey — pas Gatsby by the Sea d’Aura la même nuit à Cabarete, ni New Year Hits de Hard Rock Sosúa sur Duarte.",
     "date": "2026-12-31",
     "time": "Dès 20 h",
-    "category": "parties",
+    "category": "christmas",
     "categories": [
+      "parties",
       "music"
     ],
     "callForPricing": true,
@@ -16224,8 +16228,9 @@
     "lat": 19.7500769,
     "lng": -70.4070417,
     "phone": "+18297870140",
-    "category": "parties",
+    "category": "christmas",
     "categories": [
+      "parties",
       "music"
     ],
     "format": "physical",

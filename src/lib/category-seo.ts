@@ -309,25 +309,25 @@ const CATEGORY_SEO: Record<EventCategory, Record<Locale, CategorySeoCopy>> = {
   },
   christmas: {
     en: {
-      title: "Christmas events near me in Puerto Plata | POP Events",
+      title: "Christmas & New Year events near me in Puerto Plata | POP Events",
       description:
-        "Christmas and Navidad on the North Coast — markets, lights, parties, and Reyes Magos across Puerto Plata, Sosúa, and Cabarete.",
+        "Christmas, New Year’s Eve, and Navidad on the North Coast — markets, lights, NYE parties, and Reyes Magos across Puerto Plata, Sosúa, and Cabarete.",
       intro:
-        "Holiday markets, tree lightings, and festive nights from Sosúa to Cabarete through Día de Reyes.",
+        "Holiday markets, tree lightings, New Year’s Eve nights, and festive bills from Sosúa to Cabarete through Día de Reyes.",
     },
     es: {
-      title: "Eventos de Navidad cerca de Puerto Plata | POP Eventos",
+      title: "Eventos de Navidad y Año Nuevo cerca de Puerto Plata | POP Eventos",
       description:
-        "Navidad en la Costa Norte — mercados, luces, fiestas y Reyes Magos en Puerto Plata, Sosúa y Cabarete.",
+        "Navidad y Año Nuevo en la Costa Norte — mercados, luces, fiestas de fin de año y Reyes Magos en Puerto Plata, Sosúa y Cabarete.",
       intro:
-        "Mercados navideños, encendido de luces y noches festivas de Sosúa a Cabarete hasta Reyes.",
+        "Mercados navideños, encendido de luces, noches de Año Nuevo y fiestas de Sosúa a Cabarete hasta Reyes.",
     },
     fr: {
-      title: "Événements de Noël près de Puerto Plata | POP Events",
+      title: "Événements de Noël & Nouvel An près de Puerto Plata | POP Events",
       description:
-        "Noël et Navidad sur la Côte Nord — marchés, illuminations, fêtes et Rois mages à Puerto Plata, Sosúa et Cabarete.",
+        "Noël, Nouvel An et Navidad sur la Côte Nord — marchés, illuminations, réveillons et Rois mages à Puerto Plata, Sosúa et Cabarete.",
       intro:
-        "Marchés de Noël, illuminations et soirées festives de Sosúa à Cabarete jusqu’aux Rois.",
+        "Marchés de Noël, illuminations, réveillons du Nouvel An et soirées festives de Sosúa à Cabarete jusqu’aux Rois.",
     },
   },
 };

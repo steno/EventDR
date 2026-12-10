@@ -343,9 +343,9 @@ const CATEGORY_TOPIC: Record<EventCategory, Record<Locale, string>> = {
     fr: "fêtes d'Halloween",
   },
   christmas: {
-    en: "Christmas events",
-    es: "eventos de Navidad",
-    fr: "événements de Noël",
+    en: "Christmas and New Year events",
+    es: "eventos de Navidad y Año Nuevo",
+    fr: "événements de Noël et du Nouvel An",
   },
   "food-drinks": {
     en: "food and drink events",

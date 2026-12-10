@@ -1201,8 +1201,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   // Filename bump — daytime foodpark stalls (not the night patio still).
   "el-parq-live-bands-saturday": "el-parq-saturday-foodpark-day.jpg",
   "el-parq-karaoke-thursday": "el-parq-karaoke-thursday-shaka.jpg",
-  // Filename bump — POP editorial Friday Latino restyle (not prior Noche Latina flyer).
-  "el-parq-latin-friday": "el-parq-latin-friday-v3.jpg",
+  // Filename bump — editor Friday Latino / Ninafrika team flyer (not crimson -v3 restyle).
+  "el-parq-latin-friday": "el-parq-latin-friday-v4.jpg",
   "parada-tipica-el-choco-tuesday-live": "parada-tipica-el-choco-tuesday-live.jpg",
   "atleticos-pp-vs-capitanes-2026-07-11": "atleticos-pp-vs-capitanes-2026-07-11.jpg",
   "atleticos-pp-vs-mangueros-2026-07-17": "atleticos-pp-vs-mangueros-2026-07-17.jpg",
@@ -2019,6 +2019,53 @@ const EVENT_GALLERY_SLIDES: Record<
       label: "Table map",
     },
   ],
+  "castillo-mundo-king-daily": [
+    {
+      file: "castillo-mundo-king-daily.jpg",
+      venueSlug: "castillo-mundo-king",
+      label: "Hilltop",
+    },
+    {
+      file: "castillo-mundo-king-daily-towers.jpg",
+      venueSlug: "castillo-mundo-king",
+      label: "Towers",
+    },
+    {
+      file: "castillo-mundo-king-daily-facade.jpg",
+      venueSlug: "castillo-mundo-king",
+      label: "Facade",
+    },
+    {
+      file: "castillo-mundo-king-daily-entrance.jpg",
+      venueSlug: "castillo-mundo-king",
+      label: "Entrance",
+    },
+    {
+      file: "castillo-mundo-king-daily-gallery-hall.jpg",
+      venueSlug: "castillo-mundo-king",
+      label: "Gallery hall",
+    },
+    {
+      file: "castillo-mundo-king-daily-gods-of-art.jpg",
+      venueSlug: "castillo-mundo-king",
+      label: "Gods of Art",
+    },
+    {
+      file: "castillo-mundo-king-daily-sculptures.jpg",
+      venueSlug: "castillo-mundo-king",
+      label: "Sculptures",
+    },
+    {
+      file: "castillo-mundo-king-daily-stone-head.jpg",
+      venueSlug: "castillo-mundo-king",
+      label: "Stone head",
+    },
+    {
+      file: "castillo-mundo-king-daily-carved-bed.jpg",
+      venueSlug: "castillo-mundo-king",
+      label: "Carved bed",
+    },
+  ],
 };
 
 export function getEventGallerySlides(
@@ -2109,6 +2156,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "hecho-aqui-cabarete-sostenible-2026-12-12.jpg",
   "el-parq-latin-friday-v2.jpg",
   "el-parq-latin-friday-v3.jpg",
+  "el-parq-latin-friday-v4.jpg",
   "el-parq-latin-friday-poster.png",
   "manny-ultimo-del-ano-2026-12-07.jpg",
   "hecho-aqui-hill-van-gogh-2026-11-29.jpg",
@@ -2272,6 +2320,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "hecho-aqui-cabarete-sostenible-2026-12-12.jpg",
   "el-parq-latin-friday-v2.jpg",
   "el-parq-latin-friday-v3.jpg",
+  "el-parq-latin-friday-v4.jpg",
   "natura-market-holiday-2026-12-20.jpg",
   "natura-market-holiday-2026-12-20-v2.jpg",
   "chameleon-la-mas-doll-2026-12-19.jpg",
@@ -2559,6 +2608,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "el-parq-latin-friday-poster.png",
   "el-parq-latin-friday-v2.jpg",
   "el-parq-latin-friday-v3.jpg",
+  "el-parq-latin-friday-v4.jpg",
   "el-cuarteto-del-swing-zona-acapella-2026-09-13.jpg",
   "los-caballitos-zona-acapella-2026-09-20.jpg",
   "chiche-almonte-zona-acapella-2026-10-04.jpg",
@@ -2993,6 +3043,14 @@ const HOME_HERO_SCENE_FILES = new Set([
   "sosua-food-market-daily-patio.jpg",
   "sosua-jewish-museum-hours-facade.jpg",
   "castillo-mundo-king-daily.jpg",
+  "castillo-mundo-king-daily-towers.jpg",
+  "castillo-mundo-king-daily-facade.jpg",
+  "castillo-mundo-king-daily-entrance.jpg",
+  "castillo-mundo-king-daily-gallery-hall.jpg",
+  "castillo-mundo-king-daily-gods-of-art.jpg",
+  "castillo-mundo-king-daily-sculptures.jpg",
+  "castillo-mundo-king-daily-stone-head.jpg",
+  "castillo-mundo-king-daily-carved-bed.jpg",
   "sosua-pedro-clisante-food-nights.jpg",
   "sunset-grill-velero-beachfront-dining.jpg",
   "sunset-grill-velero-sushi-nights-patio.jpg",

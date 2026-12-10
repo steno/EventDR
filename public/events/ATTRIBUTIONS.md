@@ -298,7 +298,8 @@ Curated images under `public/events/` and `public/venues/`.
 | `el-parq-karaoke-thursday-shaka.jpg` | POP-supplied — Shaka Bar Karaoke Night flyer (hosted by Francesca, every Thursday 7:30–9:30 PM at El Parq) | Weekly karaoke at El Parq / Encuentro (editor-provided; filename bump after replacing Unsplash stock) |
 | `el-parq-latin-friday-poster.png` | _(superseded)_ POP-supplied — Ninafrika Dance School *Noche Latina* flyer (Encuentro Food Park, Fridays 7 PM) | Kept on disk only |
 | `el-parq-latin-friday-v2.jpg` | _(superseded)_ editor-provided *Friday Latino* source flyer — replaced by editorial `-v3` | Kept on disk only |
-| `el-parq-latin-friday-v3.jpg` | POP editorial restyle — Ninafrika *Friday Latino / Viernes Latino* crimson poster, from the editor flyer | Recurring Fridays from Dec 8–11 PM Encuentro Food Park; card hero; filename bump; typography-heavy |
+| `el-parq-latin-friday-v3.jpg` | _(superseded)_ POP editorial restyle — Ninafrika *Friday Latino / Viernes Latino* crimson poster | Kept on disk only |
+| `el-parq-latin-friday-v4.jpg` | POP-supplied — Ninafrika *Friday Latino / Viernes Latino* team flyer (Dance with the Ninafrika Team; salsa · bachata · merengue · kizomba) | Recurring Fridays Encuentro Food Park; card hero; filename bump; typography-heavy |
 | `venues/ninafrika-dance-school-cabarete-beach.jpg` | POP-supplied — Ninafrika Dance School / Cabarete beach class location (daytime palapa + terrace) | Venue place shot filename bump (replaces Ojo/LAX night fallback) |
 | `parada-tipica-el-choco-tuesday-live.jpg` | [Sosúa News](https://www.sosuanews.com/news_pictures/2012/02/02-27_elchoco_9.jpg) — party night at Parada Típica El Choco / Chalet Suizo | Tuesday live nights at the actual Sosúa–Cabarete road venue (replaces Puerto Plata Malecón band shot) |
 | `venues/parada-tipica-el-choco.jpg` | [Sosúa News](https://www.sosuanews.com/news_pictures/2012/02/02-27_elchoco_13.jpg) — night patio / thatched entrance | Venue place photo (replaces unrelated Unsplash lakeside patio) |
@@ -1095,6 +1096,14 @@ Curated images under `public/events/` and `public/venues/`.
 | `sapphic-poetry-night-crea-2026-12-19.jpg` | POP-supplied — *Sapphic Poetry Night* flyer ([@estudiocrea.online](https://www.instagram.com/estudiocrea.online/)) | Sat 19 Dec 2026 5:30 PM Cabarete; RD$200/300; editor-provided; typography-heavy |
 | `venues/plaza-40-interior.jpg` | POP-supplied — Plaza 40 / Casa 40 interior, Calle Duarte 40 ([@plaza40rd](https://www.instagram.com/plaza40rd/)) | Venue place shot (editor-provided; compressed) |
 | `castillo-mundo-king-daily.jpg` | POP-supplied — Castillo Mundo King aerial / hilltop place shot (Camino del Llibre, Sosúa) | Daily museum visit; scene hero (editor-provided; compressed) |
+| `castillo-mundo-king-daily-towers.jpg` | POP-supplied — Castillo Mundo King towers / METEORO facade (Camino del Llibre, Sosúa) | Detail gallery; 3:4 left crop; place shot |
+| `castillo-mundo-king-daily-facade.jpg` | POP-supplied — Castillo Mundo King Mundo King pillar + Castillo sign facade | Detail gallery; 3:4 left crop; place shot |
+| `castillo-mundo-king-daily-entrance.jpg` | POP-supplied — Castillo Mundo King entrance arch (editor still) | Detail gallery; 3:4 crop centered on sign (left-align would drop branding); place shot |
+| `castillo-mundo-king-daily-gallery-hall.jpg` | POP-supplied — Castillo Mundo King gallery hall (*Corrida de Oro*) | Detail gallery; 3:4 left crop; place shot |
+| `castillo-mundo-king-daily-gods-of-art.jpg` | POP-supplied — Castillo Mundo King gallery painting + interior | Detail gallery; 3:4 left crop; place shot |
+| `castillo-mundo-king-daily-sculptures.jpg` | POP-supplied — Castillo Mundo King mother-and-child sculpture + mural | Detail gallery; 3:4 left crop; place shot |
+| `castillo-mundo-king-daily-stone-head.jpg` | POP-supplied — Castillo Mundo King stone head sculpture | Detail gallery; 3:4 left crop; place shot |
+| `castillo-mundo-king-daily-carved-bed.jpg` | POP-supplied — Castillo Mundo King carved wooden bed room | Detail gallery; 3:4 left crop; place shot |
 | `venues/castillo-mundo-king-facade.jpg` | POP-supplied — Castillo Mundo King facade / Mundo King sign | Venue place shot (editor-provided; compressed) |
 | `green-one-mitch-lopez-2026-12-26.jpg` | POP-supplied — Green One Sports Bar *Mitch López* live flyer | Sat 26 Dec 2026 8 PM; editor-provided; typography-heavy |
 | `alcaldia-encendido-arbol-parque-central-2026-12-06.jpg` | POP-supplied — Alcaldía de Puerto Plata *Encendido del Árbol Navideño* flyer | Sun 6 Dec 2026 6:30 PM Parque Central; editor-provided; typography-heavy |
