@@ -16368,5 +16368,35 @@
       "Drink specials"
     ],
     "imageEmoji": "🎤"
+  },
+  {
+    "id": "altos-afterwork-roger-santana-2026-12-11",
+    "title": "Alto's Afterwork — Roger Santana · 11 déc",
+    "description": "Roger Santana le vendredi chez Alto's Afterwork, derrière Siblings Food Park sur l’Av. Luis Ginebra, Puerto Plata — vendredi 11 décembre 2026. 2x1 Brugal Doble Reserva sur le patio. La salle ouvre du mercredi au dimanche 17 h–0 h ; le flyer n’indique ni heure de début ni cover. RSVP par DM Instagram @altosafterwork · @rogersantanaa. Soirée patio derrière le food park — pas Toscana à l’étage dans la même plaza, ni Lust Afterwork sur Manolo Tavárez Justo.",
+    "date": "2026-12-11",
+    "time": "Dès 17 h",
+    "location": "Puerto Plata",
+    "venue": "Alto's Afterwork",
+    "venueSlug": "altos-afterwork-puerto-plata",
+    "address": "Detrás de Siblings Food Park, Av. Luis Ginebra, Puerto Plata",
+    "lat": 19.784398,
+    "lng": -70.673168,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/p/DgpyZFtRN5k/",
+    "instagram": "altosafterwork",
+    "lineup": [
+      "Roger Santana"
+    ],
+    "photoTags": [
+      "rogersantanaa"
+    ],
+    "imageEmoji": "🎧"
   }
 ]

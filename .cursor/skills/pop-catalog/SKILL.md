@@ -24,7 +24,9 @@ Do not scout the coast, Natura, or social feeds unless they ask (or pick option 
 
 ## When adding or fixing
 
-Follow `.cursor/rules/seed-recently-added.mdc` for every new seed: `SEED_CREATED_AT`, opinion, venue tip if the venue is new, image, categories, `ageHint` when the source states it. **Christmas / Navidad / Navideño / Aguinaldo / Christmas market / New Year’s Eve / NYE / Año Nuevo bills → primary `christmas`** (not bare `festivals` / `parties`). Contingent sports / playoff watch nights: §7 — confirmed games only, `Contingent series — remove when clinched` in researchNotes.
+Follow `.cursor/rules/seed-recently-added.mdc` for every new seed: `SEED_CREATED_AT`, opinion, venue tip if the venue is new, verified map pin (§3b), image, categories, `ageHint` when the source states it. **Christmas / Navidad / Navideño / Aguinaldo / Christmas market / New Year’s Eve / NYE / Año Nuevo bills → primary `christmas`** (not bare `festivals` / `parties`). Contingent sports / playoff watch nights: §7 — confirmed games only, `Contingent series — remove when clinched` in researchNotes.
+
+**Map pin (required):** check the coordinates the map section will use. Existing venue: confirm the saved pin is this place, and set event `lat`/`lng` when the night is hosted somewhere else. New venue: look up Google Maps / Places and store that place’s pin. If Maps has no listing, place the pin on the stated spot and check it against the map. Do not borrow a similarly named place, a nearby landmark, or a city-center fallback.
 
 Also:
 

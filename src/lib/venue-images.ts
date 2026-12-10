@@ -284,6 +284,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "the-grounds-cafe": "the-grounds-cafe.jpg",
   // POP-supplied interior — recycled-art room / pallet lounge (Duarte 40).
   "plaza-40": "plaza-40-interior.jpg",
+  // POP-supplied night patio with corrugated canopy behind Siblings Food Park.
+  "altos-afterwork-puerto-plata": "altos-afterwork-puerto-plata-patio.jpg",
   // POP-supplied — Castillo Mundo King facade / Mundo King sign (Camino del Llibre).
   "castillo-mundo-king": "castillo-mundo-king-facade.jpg",
 };

@@ -38,7 +38,7 @@ Instagram ingest:
 - [ ] 5. Verify dates, venue, admission, and source
 - [ ] 6. Dedupe against seeds and live/moderation data
 - [ ] 7. Add EN/ES/FR seeds and authentic images (not from Instagram)
-- [ ] 8. SEED_CREATED_AT + POP opinion; ageHint when stated or adult-entertainment bill; new venues get tip + assessment
+- [ ] 8. SEED_CREATED_AT + POP opinion; ageHint when stated or adult-entertainment bill; new venues get tip + assessment; map pin checked for every new seed
 - [ ] 9. Confirm or trigger API ingest
 - [ ] 10. Report candidates, additions, skips, and blockers
 ```
@@ -119,7 +119,7 @@ For each new event:
 4. Preserve the canonical post/Reel URL as `sourceUrl`; add `ticketUrl`, `admissionPrice`, `isFree`, `callForPricing`, and `phone` when verified.
 5. Follow existing date, time, category, venue, and localization conventions.
 6. Source authentic event and venue images from Google Maps/Places, the official website, or the ticket page — **not** from Instagram CDN scrapes of posts, Stories, or Reels. **Exception:** when the user attaches flyer/event images in the chat, treat those as POP-supplied and wire them as heroes immediately (copy + `event-images` + attributions). Update image maps and `public/events/ATTRIBUTIONS.md`; never substitute generic stock for a named event or venue. See the policy in `public/events/ATTRIBUTIONS.md`.
-7. Add a new venue and venue image only when required and supported by reliable location information.
+7. Add a new venue and venue image only when required and supported by reliable location information. Verify the map pin per `.cursor/rules/seed-recently-added.mdc` §3b: reuse an existing venue pin only when it is this place; for a new venue, store the Google Maps / Places coordinates, or the stated spot when Maps has no listing.
 8. Add the new event `id` to `SEED_CREATED_AT` in `src/lib/seed-created-at.ts` (commit-day noon UTC) so it appears on home **Recently added**.
 9. **POP event opinion (required):** add a unique opinion for the new event `id` in `event-opinions-seed.ts` or `event-opinions-seed-more.ts` (EN body + ES/FR). Specific contrast/tradeoff — no generic blurbs. Ingest drafts are not a substitute for in-repo seed opinions.
 10. **Age hint (when known):** if the post/flyer explicitly states age policy (`18+`, `21+`, adults-only, kids pricing, family fest, “not for kids”, etc.), **or** the night is clearly adult-restricted (gogo / stripper / exotic dance, casino gambling), set the same `ageHint` on EN/ES/FR seeds. Omit when unknown — do not infer from generic nightlife or category alone. See `.cursor/rules/seed-recently-added.mdc` §5.

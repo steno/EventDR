@@ -2422,6 +2422,17 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "altos-afterwork-puerto-plata",
+    verdictKey: "strong_local_nightlife",
+    crowdFit: ["local", "nightlife", "mixed"],
+    axes: { recommend: 3.8, atmosphere: 4.1, value: 4.0, practical: 3.5 },
+    themes: [
+      { key: "easy_to_find", sentiment: "mixed", audience: "visitor" },
+      { key: "busy_weekends", sentiment: "mixed", audience: "nightlife" },
+      { key: "good_for_guests", sentiment: "positive", audience: "local" },
+    ],
+  }),
+  editorial({
     venueSlug: "plaza-40",
     verdictKey: "reliable_visitor_pick",
     crowdFit: ["visitor", "local", "mixed"],

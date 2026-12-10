@@ -94,8 +94,9 @@ For each **new** event:
 8. **Age hint (when known):** if the source explicitly states age policy (`18+`, `21+`, adults-only, kids pricing, family fest, “not for kids”, etc.), **or** the night is clearly adult-restricted (gogo / stripper / exotic dance, casino gambling), set the same `ageHint` on EN/ES/FR seeds. Omit when unknown — do not infer from generic nightlife or category alone. See `.cursor/rules/seed-recently-added.mdc` §5.
 9. **New venue tip + assessment (required when the venue is new):** add unique tip copy in `venue-assessment-tips.ts` (`VENUE_TIP_COPY`) and matching `editorial()` in `venue-assessments-seed.ts`. Refresh an existing tip only when new nights change the guest send.
 10. **Home Recently added (required):** add the new event `id` to `SEED_CREATED_AT` in `src/lib/seed-created-at.ts` (commit-day noon UTC). Without it, the event will not show on the home “Recently added” rail.
+11. **Map pin (required):** check the coordinates the map section will use. Existing venue: confirm the saved pin is this place, and set event `lat`/`lng` when the night is hosted somewhere else. New venue: store the Google Maps / Places pin, or the stated spot when Maps has no listing. See `.cursor/rules/seed-recently-added.mdc` §3b.
 
-Do not mark seeding complete until opinion + `SEED_CREATED_AT` (and tip/assessment for new venues) are done. Full checklist: `.cursor/rules/seed-recently-added.mdc`.
+Do not mark seeding complete until opinion + `SEED_CREATED_AT` + map pin (and tip/assessment for new venues) are done. Full checklist: `.cursor/rules/seed-recently-added.mdc`.
 
 Do **not** commit unless the user asks.
 

@@ -1529,6 +1529,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Bar en plein air avec piscine à Vista Alegre, Navas (à l’ouest inland de Puerto Plata vers Los Hidalgos / Guananico) — soirées sous le pavillon, guirlandes et cafeteria Sabores del Alma by Mi Campito. Tél. / WhatsApp +1 849-485-4027 · Instagram @micampitobar.",
     },
   },
+  "altos-afterwork-puerto-plata": {
+    name: {
+      es: "Alto's Afterwork",
+      fr: "Alto's Afterwork",
+    },
+    description: {
+      es: "Afterwork casual detrás de Siblings Food Park en Av. Luis Ginebra, Puerto Plata — tragos, música y mesas de tarde miércoles a domingo 5:00 PM–12:00 AM. Los viernes hay especiales como 2x1 en Brugal Doble Reserva. RSVP por DM en Instagram @altosafterwork. Entra por detrás del food park, no a Toscana arriba ni a Lust Afterwork en Manolo Tavárez Justo.",
+      fr: "Afterwork décontracté derrière Siblings Food Park sur l’Av. Luis Ginebra, Puerto Plata — verres, musique et tables du soir du mercredi au dimanche 17 h–0 h. Le vendredi, spéciaux comme le 2x1 Brugal Doble Reserva. RSVP par DM Instagram @altosafterwork. Passez derrière le food park, pas chez Toscana à l’étage ni chez Lust Afterwork sur Manolo Tavárez Justo.",
+    },
+  },
   "plaza-40": {
     name: {
       es: "Plaza 40 (Casa 40)",

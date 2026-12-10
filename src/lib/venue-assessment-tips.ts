@@ -1689,6 +1689,14 @@ export const VENUE_TIP_COPY: Record<
       fr: "Patio face à la mer au Dr. Rosen 1 avec vue sur Playa Alicia — assiettes indiennes/italiennes/dominicaines et soirées live Rituales ; épinglez Steven Café, pas Blue Ice ni Bollywood Bliss plus loin sur Dr. Rosen, et appelez +1 849-526-1849 pour une table.",
     },
   },
+  "altos-afterwork-puerto-plata": {
+    body: "Walk behind Siblings Food Park on Luis Ginebra for Alto’s patio tables, open Wednesday–Sunday 5 PM–midnight — not Toscana upstairs in the same plaza, and not the closed Lust Afterwork on Manolo Tavárez Justo. Friday 2x1 Brugal Doble Reserva is the billed special; RSVP by Instagram DM @altosafterwork.",
+    localized: {
+      en: "Walk behind Siblings Food Park on Luis Ginebra for Alto’s patio tables, open Wednesday–Sunday 5 PM–midnight — not Toscana upstairs in the same plaza, and not the closed Lust Afterwork on Manolo Tavárez Justo. Friday 2x1 Brugal Doble Reserva is the billed special; RSVP by Instagram DM @altosafterwork.",
+      es: "Entra por detrás de Siblings Food Park en Luis Ginebra a las mesas del patio de Alto’s, abierto miércoles a domingo de 5 PM a medianoche — no es Toscana arriba en la misma plaza, ni el Lust Afterwork cerrado en Manolo Tavárez Justo. El especial anunciado del viernes es 2x1 Brugal Doble Reserva; RSVP por DM de Instagram @altosafterwork.",
+      fr: "Passez derrière Siblings Food Park sur Luis Ginebra pour les tables du patio d’Alto’s, ouvert du mercredi au dimanche de 17 h à minuit — pas Toscana à l’étage dans la même plaza, ni Lust Afterwork fermé sur Manolo Tavárez Justo. Le spécial annoncé du vendredi est le 2x1 Brugal Doble Reserva ; RSVP par DM Instagram @altosafterwork.",
+    },
+  },
   "plaza-40": {
     body: "Historic-center house at Calle Duarte 40, two corners off Calle de las Sombrillas — recycled-art patio and eco shop (Plaza 40 / Casa 40), not the umbrella street itself; TripAdvisor’s managed hours run 11:30 AM–11 PM, breakfast from 9 AM Sat–Sun, so confirm @plaza40rd / +1 849-291-1300 before you walk over.",
     localized: {

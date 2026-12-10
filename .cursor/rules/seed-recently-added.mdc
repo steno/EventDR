@@ -1,5 +1,5 @@
 ---
-description: New seeds require SEED_CREATED_AT, venue tip/assessment, event opinion, and ageHint when stated
+description: New seeds require SEED_CREATED_AT, venue tip/assessment, event opinion, verified map pin, and ageHint when stated
 globs: src/data/seeds/**/*.json,src/lib/seed-created-at.ts,src/lib/venues-seed.ts,src/lib/venues-i18n.ts,src/lib/fallback-events.ts,src/lib/recurring-events.ts,src/lib/venue-assessment-tips.ts,src/lib/venue-assessments-seed.ts,src/lib/event-opinions-seed.ts,src/lib/event-opinions-seed-more.ts
 alwaysApply: false
 ---
@@ -37,6 +37,17 @@ When introducing a **new** `venueSlug` (or first time that slug gets a seeded li
 3. Wire venue seed / i18n / image / attributions as usual
 
 When only adding events at an **existing** venue, refresh the tip if the new nights meaningfully change the guest send; otherwise leave the existing tip.
+
+## 3b. Map pin (required for every new seed)
+
+The event map uses event `lat`/`lng` when both are set; otherwise it uses the seed venue pin (`resolveEventCoords`). A missing or borrowed pin drops the listing on the wrong corner.
+
+1. **Existing venue:** reuse that venue’s saved pin only after confirming it is this place. If the night happens somewhere else (hosted-away, meetup point, different floor or entrance), set event `lat`/`lng` to the actual location.
+2. **New venue:** look the place up on Google Maps / Places. Store that place’s coordinates on the venue seed (`lat`/`lng` in `venues-seed.ts`). Also set the same coordinates on the EN/ES/FR event rows when the listing carries its own pin.
+3. Match the named place. Do not reuse a similarly named venue, a nearby landmark pin, a same-street neighbor, or a city-center fallback.
+4. When Maps has no listing, place the pin on the stated spot (street number, upstairs, behind, next to) and check it on the map or satellite against that description. Record the source in a venue comment or the opinion `researchNotes`.
+5. Same `lat`/`lng` on EN/ES/FR rows for that event `id`.
+6. A new venue is incomplete until its pin has been checked this way.
 
 ## 4. Images (required with new seeds)
 

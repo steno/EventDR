@@ -12593,4 +12593,22 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG @ya.habibirestaurant — YA HABIBI MEDITERRANEAN CUISINE; GRAND OPENING; Diciembre 15; 6:00 PM; CABARETE ENCUENTRO (CONNECTION). Site: Connection Residency Cabarete Encuentro, Puerto Plata; breakfast until noon. Pin CONNECTIONS at Encuentro 19.77674,-70.452993. Venue photo editor-supplied screens/doorway.",
     updatedAt: "2026-12-10T13:00:00.000Z",
   },
+  {
+    eventId: "altos-afterwork-roger-santana-2026-12-11",
+    body: "Friday Roger Santana night at Alto’s Afterwork behind Siblings Food Park — 2x1 Brugal Doble Reserva on the patio, doors follow the Wednesday–Sunday 5 PM–midnight hours. Walk the rear of the food park, not Toscana upstairs, and RSVP by Instagram DM @altosafterwork if you want a table.",
+    localized: {
+      es: "Viernes con Roger Santana en Alto’s Afterwork detrás de Siblings Food Park — 2x1 Brugal Doble Reserva en el patio, con horario de miércoles a domingo 5 PM–medianoche. Entra por detrás del food park, no a Toscana arriba, y reserva mesa por DM de Instagram @altosafterwork.",
+      fr: "Vendredi Roger Santana chez Alto’s Afterwork derrière Siblings Food Park — 2x1 Brugal Doble Reserva sur le patio, horaires mercredi–dimanche 17 h–minuit. Passez par l’arrière du food park, pas chez Toscana à l’étage, et réservez une table par DM Instagram @altosafterwork.",
+    },
+    priceFeel: "budget",
+    priceNote: "Cover TBA — 2x1 Brugal Doble Reserva on the flyer",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — 2x1 Brugal Doble Reserva en el flyer",
+      fr: "Cover à confirmer — 2x1 Brugal Doble Reserva sur le flyer",
+    },
+    attribution: "POP research · @altosafterwork Roger Santana flyer",
+    researchNotes:
+      "Editor flyer + IG https://www.instagram.com/p/DgpyZFtRN5k/ — VIERNES 11.12.2026; ROGER SANTANA; 2X1 BRUGAL DOBLE RESERVA; LOC. DETRÁS DE SIBLINGS FOOD PARK, PUERTO PLATA. No start time or cover on art. Venue hours MIER-DOM 5PM-12AM. Pin rear yard 19.784398,-70.673168, not Siblings entrance, Toscana upstairs, or Lust Afterwork on Manolo Tavárez Justo. photoTags rogersantanaa.",
+    updatedAt: "2026-12-10T14:00:00.000Z",
+  },
 ];

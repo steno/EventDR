@@ -12,6 +12,8 @@ export const VENUE_STREET_ADDRESS: Readonly<Record<string, string>> = {
   "brugal-rum-center": "Carretera Maimón",
   "calle-sombrillas": "Calle San Felipe, between Calle Beller & Calle Duarte",
   "plaza-40": "Calle Duarte #40, esquina Calle Imbert",
+  "altos-afterwork-puerto-plata":
+    "Detrás de Siblings Food Park, Av. Luis Ginebra",
   "puente-la-guinea":
     "Camino Real between Aserradero & Regalado (Separación / José del Carmen Ariza)",
   "camara-comercio-puerto-plata": "Calle Beller No. 17, Salón de Eventos Fernando Cueto",

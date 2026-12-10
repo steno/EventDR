@@ -2765,6 +2765,21 @@ export const SEED_VENUES: Venue[] = [
     instagram: "micampitobar",
   },
   {
+    slug: "altos-afterwork-puerto-plata",
+    name: "Alto's Afterwork",
+    city: "Puerto Plata",
+    description:
+      "Casual after-work hangout behind Siblings Food Park on Av. Luis Ginebra, Puerto Plata — drinks, music, and evening tables Wednesday–Sunday 5:00 PM–12:00 AM. Friday specials include 2x1 Brugal Doble Reserva. RSVP via Instagram DM @altosafterwork. Walk behind the food park, not into Toscana upstairs and not Lust Afterwork on Manolo Tavárez Justo.",
+    // Rear yard behind Siblings Food Park (east of the Luis Ginebra stalls).
+    // Not the Siblings entrance pin 19.784331,-70.673463, not Toscana upstairs,
+    // and not permanently closed Lust Afterwork at 19.78423,-70.679976.
+    lat: 19.784398,
+    lng: -70.673168,
+    emoji: "🍸",
+    instagram: "altosafterwork",
+    website: "https://www.instagram.com/altosafterwork/",
+  },
+  {
     slug: "plaza-40",
     name: "Plaza 40 (Casa 40)",
     city: "Puerto Plata",
@@ -3506,6 +3521,11 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   {
     pattern: /plaza\s*40|casa\s*40\b|plaza40rd|casa40rd/i,
     slug: "plaza-40",
+  },
+  {
+    pattern:
+      /alto['’]?s?\s*after\s*work|altos\s*after\s*work|altosafterwork/i,
+    slug: "altos-afterwork-puerto-plata",
   },
 ];
 

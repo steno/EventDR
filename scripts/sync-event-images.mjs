@@ -1558,6 +1558,8 @@ const FILE_TO_VENUE_SLUG = {
     "aura-younjosh-marley-nye-2026-12-31",
   "steven-cafe-tj-johnson-2026-12-24.jpg":
     "steven-cafe-tj-johnson-2026-12-24",
+  "altos-afterwork-roger-santana-2026-12-11.jpg":
+    "altos-afterwork-roger-santana-2026-12-11",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg":
     "hard-rock-mj-tribute-dance-2026-12-11",
   "hard-rock-destino-montaner-2026-12-19.jpg":
@@ -1626,6 +1628,7 @@ const FILE_TO_VENUE_SLUG = {
   "parque-de-la-libertad-v2.jpg": "parque-de-la-libertad",
   "the-grounds-cafe.jpg": "the-grounds-cafe",
   "plaza-40-interior.jpg": "plaza-40",
+  "altos-afterwork-puerto-plata-patio.jpg": "altos-afterwork-puerto-plata",
   "castillo-mundo-king-facade.jpg": "castillo-mundo-king-facade",
   "037-bar-restaurant-entrance.jpg": "037-bar-restaurant",
   "goddess-la-diosa-cabarete-v2.jpg": "goddess-la-diosa-cabarete",

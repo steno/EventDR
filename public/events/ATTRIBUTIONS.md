@@ -1126,3 +1126,5 @@ Curated images under `public/events/` and `public/venues/`.
 | `ultra-infinity-natalija-tumpej-thursdays.jpg` | POP-supplied — Ultra Infinity *Live Music Nights* Natalija Tumpej flyer | Thu 7–9 PM weekly; editor-provided; typography-heavy |
 | `ultra-infinity-nick-levesque-wednesdays.jpg` | POP-supplied — Ultra Infinity *Live Music* Nick Levesque flyer | Wed 7–9 PM from 16 Dec 2026; editor-provided; typography-heavy |
 | `ultra-infinity-francesca-samu-fridays.jpg` | POP-supplied — Ultra Infinity *Live Music* Francesca & Samu flyer | Fri 7–9 PM weekly; editor-provided; typography-heavy |
+| `altos-afterwork-roger-santana-2026-12-11.jpg` | POP-supplied — Alto's Afterwork *Roger Santana* flyer ([@altosafterwork](https://www.instagram.com/altosafterwork/)) | Fri 11 Dec 2026; 2x1 Brugal Doble Reserva; behind Siblings Food Park; editor-provided; typography-heavy |
+| `venues/altos-afterwork-puerto-plata-patio.jpg` | POP-supplied — Alto's Afterwork night patio with corrugated canopy behind Siblings Food Park | Venue place shot (editor-provided; compressed) |
