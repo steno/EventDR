@@ -1665,6 +1665,14 @@ export const VENUE_TIP_COPY: Record<
       fr: "Coworking + studio créatif au 2e étage au-dessus de Banco Popular dans Plaza Popular — bureaux lun–ven ~9 h–18 h, plus soirées art, podcasts, sets DJ et tatouages CREA Ink ; pas VOYVOY face à la baie ni Coconuts à Playa Encuentro.",
     },
   },
+  "ya-habibi-cabarete": {
+    body: "New Mediterranean room inside Connection Residency at Cabarete Encuentro — breakfast until noon, then hummus and grill plates; reserve on yahabibi-dr.com and wait for the WhatsApp confirm. Pin the residency, not Coconuts down on Playa Encuentro beach.",
+    localized: {
+      en: "New Mediterranean room inside Connection Residency at Cabarete Encuentro — breakfast until noon, then hummus and grill plates; reserve on yahabibi-dr.com and wait for the WhatsApp confirm. Pin the residency, not Coconuts down on Playa Encuentro beach.",
+      es: "Nuevo salón mediterráneo dentro de Connection Residency en Cabarete Encuentro — desayuno hasta el mediodía, luego hummus y platos a la parrilla; reserva en yahabibi-dr.com y espera la confirmación por WhatsApp. Clava la residencia, no Coconuts abajo en la playa de Encuentro.",
+      fr: "Nouvelle salle méditerranéenne dans Connection Residency à Cabarete Encuentro — petit-déjeuner jusqu’à midi, puis houmous et plats au grill ; réservez sur yahabibi-dr.com et attendez la confirmation WhatsApp. Épinglez la résidence, pas Coconuts en bas sur la plage d’Encuentro.",
+    },
+  },
   "ibiza-lounge-cabarete": {
     body: "Kite Beach lounge billed as Ibiza Lounge Bar Restaurant Beach — electronic nights via Ataby/Afrodita; pin the kite corridor and confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
     localized: {

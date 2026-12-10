@@ -12,6 +12,9 @@ export type EventLiveFields = Pick<
   categories?: Event["categories"];
   /** Family / all-ages untimed listings use the daytime 6 PM cutoff. */
   ageHint?: AgeHint;
+  /** Used to keep multi-night sports watch blocks off Today’s specials. */
+  title?: string;
+  description?: string;
 };
 
 /**
@@ -656,6 +659,27 @@ export function isSportsViewingEvent(
 }
 
 /**
+ * Multi-night bar / café screen blocks (Hard Rock Game Day weeks), not a
+ * participatory sports festival. Viewing tags already cover sports +
+ * food-drinks; this catches watch series that omit that secondary.
+ */
+const SPORTS_WATCH_BLOCK =
+  /\b(game day|watch nights?|watch part(?:y|ies))\b|on the screens|en pantallas|à l['’]écran/i;
+
+export function isMultiNightSportsWatchBlock(
+  event: Pick<EventLiveFields, "category" | "categories" | "date" | "endDate"> & {
+    title?: string;
+    description?: string;
+  },
+): boolean {
+  if (event.category !== "sports") return false;
+  const end = event.endDate?.trim();
+  if (!end || end === event.date?.trim()) return false;
+  if (isSportsViewingEvent(event)) return true;
+  return SPORTS_WATCH_BLOCK.test(`${event.title ?? ""} ${event.description ?? ""}`);
+}
+
+/**
  * Last night's club / late stage one-off still running past midnight
  * (timed overnight window or untimed late-night category through 3 AM).
  */
@@ -699,11 +723,9 @@ export function isListedTodaySpecial(
   if (event.temporarilyClosed) return false;
   // Sports viewing / multi-night screen blocks stay off Today’s specials
   // (Flip Flop / Victrola / Hard Rock watch nights → Happening today).
+  // Multi-day participatory sports festivals still count on their start day.
   if (isSportsViewingEvent(event)) return false;
-  const end = event.endDate?.trim();
-  if (event.category === "sports" && end && end !== event.date?.trim()) {
-    return false;
-  }
+  if (isMultiNightSportsWatchBlock(event)) return false;
 
   const today = localDateISO(now);
   const onStartDay = event.date?.trim() === today;

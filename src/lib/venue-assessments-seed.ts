@@ -2358,6 +2358,16 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "ya-habibi-cabarete",
+    verdictKey: "solid_visitor_activity",
+    crowdFit: ["visitor", "mixed", "local"],
+    axes: { recommend: 4.0, atmosphere: 4.2, practical: 3.6 },
+    themes: [
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+      { key: "easy_to_find", sentiment: "mixed", audience: "visitor" },
+    ],
+  }),
+  editorial({
     venueSlug: "ibiza-lounge-cabarete",
     verdictKey: "solid_visitor_activity",
     crowdFit: ["visitor", "mixed", "local"],

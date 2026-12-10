@@ -13749,6 +13749,99 @@
     ]
   },
   {
+    "id": "motion-by-the-ocean-encuentro-2026-12-13",
+    "title": "Motion by the Ocean — Encuentro · 13 Dec",
+    "description": "Motion by the Ocean aerial arts and gymnastics show by Cabarete Motion Arts Academy at Playa Encuentro, Cabarete — Sunday 13 December 2026 at 10:00 AM. Official sponsor showcase during the Dominican Surf Festival, celebrating another year of student aerial and gymnastics work by the ocean. Confirm via Instagram @cabaretemotionarts · @dominicansurffestival. Sunday morning Encuentro performance during festival week — not Parallel Surf’s Surfskate Fest on Friday 11 Dec, not CAB Skateboarding’s Mini Ramp Jam on Saturday 12 Dec, and not the main ocean heats alone.",
+    "date": "2026-12-13",
+    "time": "10:00 AM",
+    "location": "Cabarete",
+    "venue": "Playa Encuentro",
+    "venueSlug": "playa-encuentro",
+    "address": "Playa Encuentro, Cabarete",
+    "lat": 19.7834465,
+    "lng": -70.4516521,
+    "category": "performances",
+    "categories": [
+      "sports",
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/cabaretemotionarts/",
+    "instagram": "cabaretemotionarts",
+    "lineup": [
+      "Motion by the Ocean",
+      "Aerial arts & gymnastics show",
+      "Cabarete Motion Arts Academy",
+      "Dominican Surf Festival"
+    ],
+    "imageEmoji": "🤸",
+    "photoTags": [
+      "cabaretemotionarts",
+      "dominicansurffestival"
+    ]
+  },
+  {
+    "id": "lokuras-pop-melvin-swing-2026-12-13",
+    "title": "Lokura's Pop — Melvin Swing · 13 Dec",
+    "description": "Live concert with Melvin Swing at Lokura's Pop Bar Café, Calle Profesor Juan Bosch #11 next to Nuevo Color, near the Junta Central Electoral, Puerto Plata — Sunday 13 December 2026. Totally free entry. Start time isn’t printed. Reservations 809-586-8052 · 809-753-7221 · Instagram @lokuraspop. Centro Sunday concert — not Lokura’s Caballitos típico on 6 Dec, not Friday karaoke here, and not Melvin Swing’s November Graduation Bash at Ocean World Terrace in Cofresí.",
+    "date": "2026-12-13",
+    "location": "Puerto Plata",
+    "venue": "Lokura's Pop Bar Café",
+    "venueSlug": "lokuras-pop",
+    "address": "Calle Profesor Juan Bosch #11, next to Nuevo Color, Puerto Plata",
+    "lat": 19.79875,
+    "lng": -70.69395,
+    "phone": "+18095868052",
+    "category": "music",
+    "categories": [
+      "performances",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "instagram": "lokuraspop",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/lokuraspop/",
+    "lineup": [
+      "Melvin Swing",
+      "Concierto en vivo totalmente gratis"
+    ],
+    "imageEmoji": "🎤",
+    "photoTags": [
+      "lokuraspop"
+    ]
+  },
+  {
+    "id": "ya-habibi-grand-opening-2026-12-15",
+    "title": "Ya Habibi — Grand Opening · 15 Dec",
+    "description": "Grand opening of Ya Habibi Mediterranean cuisine at Connection Residency, Cabarete Encuentro — Tuesday 15 December 2026 at 6:00 PM. Moroccan home cooking, breakfast until noon, then hummus, starters, and grill dishes. Reservations via yahabibi-dr.com, confirmed on WhatsApp · Instagram @ya.habibirestaurant. Encuentro restaurant opening — not Coconuts on Playa Encuentro beach, and not a Cabarete bayfront café on Calle Principal.",
+    "date": "2026-12-15",
+    "time": "6:00 PM",
+    "location": "Cabarete",
+    "venue": "Ya Habibi",
+    "venueSlug": "ya-habibi-cabarete",
+    "address": "Connection Residency, Cabarete Encuentro",
+    "lat": 19.77674,
+    "lng": -70.452993,
+    "category": "food-drinks",
+    "format": "physical",
+    "trending": true,
+    "instagram": "ya.habibirestaurant",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ya.habibirestaurant/",
+    "lineup": [
+      "Grand opening",
+      "Mediterranean cuisine"
+    ],
+    "imageEmoji": "🍽️",
+    "photoTags": [
+      "ya.habibirestaurant"
+    ]
+  },
+  {
     "id": "mi-campito-rebels-gran-party-navideno-2026-12-27",
     "title": "Mi Campito — REBELS Gran Party Navideño · 27 Dec",
     "description": "Gran Party Navideño with DJ Flow, invited by La Promo REBELS, at Mi Campito Bar & Piscina in Vista Alegre, Navas, Puerto Plata — Sunday 27 December 2026. Cover RD$100. Inland pool-pavilion Christmas party west of Puerto Plata city — not Twenty Disco Afterglow the same date in Playa Dorada Mall, and not a Malecón pin. Promo @promo._rebels._2627__. Confirm via +1 849-485-4027 · Instagram @micampitobar.",

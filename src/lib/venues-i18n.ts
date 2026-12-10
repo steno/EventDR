@@ -1429,6 +1429,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Coworking hybride et studio créatif au 2e étage de Plaza Popular (au-dessus de Banco Popular) à Cabarete — événements d’art communautaire, podcasts, soirées musique/DJ et sessions tatouage via CREA Ink Studio. Horaires coworking typiques lun–ven 9 h–18 h. Épinglez le corridor plaza Banco Popular, pas Coconuts à Playa Encuentro ni VOYVOY face à la baie.",
     },
   },
+  "ya-habibi-cabarete": {
+    name: {
+      es: "Ya Habibi",
+      fr: "Ya Habibi",
+    },
+    description: {
+      es: "Restaurante mediterráneo en Connection Residency, Cabarete Encuentro — cocina casera marroquí, desayuno hasta el mediodía, luego hummus, entradas y platos a la parrilla. Reservas en yahabibi-dr.com, confirmadas por WhatsApp. Instagram @ya.habibirestaurant. No es Coconuts en la playa de Encuentro.",
+      fr: "Restaurant méditerranéen à Connection Residency, Cabarete Encuentro — cuisine familiale marocaine, petit-déjeuner jusqu’à midi, puis houmous, entrées et plats au grill. Réservations sur yahabibi-dr.com, confirmées par WhatsApp. Instagram @ya.habibirestaurant. Ce n’est pas Coconuts sur la plage d’Encuentro.",
+    },
+  },
   "ibiza-lounge-cabarete": {
     name: {
       es: "Ibiza Lounge Cabarete",

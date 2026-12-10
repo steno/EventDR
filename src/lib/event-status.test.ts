@@ -253,6 +253,41 @@ describe("sports viewing vs Today’s specials", () => {
       true,
     );
   });
+
+  it("lists a multi-day sports festival on its start day", () => {
+    const fest = {
+      date: "2026-12-10",
+      endDate: "2026-12-13",
+      category: "sports" as const,
+      categories: ["adventure", "culture"] as ("adventure" | "culture")[],
+      ageHint: "family" as const,
+      title: "Dominican Surf Festival — Playa Encuentro",
+    };
+    /** Thu 10 Dec 2026, 10:00 AM America/Santo_Domingo. */
+    const startMorning = new Date("2026-12-10T14:00:00.000Z");
+    /** Fri 11 Dec 2026, 10:00 AM America/Santo_Domingo. */
+    const nextMorning = new Date("2026-12-11T14:00:00.000Z");
+    assert.equal(isListedTodaySpecial(fest, startMorning), true);
+    assert.equal(isListedTodaySpecial(fest, nextMorning), false);
+  });
+
+  it("keeps multi-night sports watch blocks off Today’s specials", () => {
+    assert.equal(
+      isListedTodaySpecial(
+        {
+          date: "2026-10-11",
+          endDate: "2026-10-16",
+          time: "8:00 PM / 9:00 PM",
+          category: "sports",
+          title: "Hard Rock Baseball Game Day — Oct 11–16",
+          description:
+            "Baseball Game Day watch nights at Hard Rock Cafe Puerto Plata.",
+        },
+        new Date("2026-10-11T20:00:00.000Z"),
+      ),
+      false,
+    );
+  });
 });
 
 describe("until / hasta close times", () => {

@@ -12538,4 +12538,59 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — Thu Dec 24 2026 7 PM; Ted T.J. Johnson The Entertainer; Dr. Rosen 1 Sosúa; Steven by the Rituales; Savvy One Entertainment; drink specials. Venue Places pin Steven Café 19.764775,-70.518313; phone +18495261849; FB 108401080721280. Not christmas primary (no Navidad brand on art). Distinct from blue-ice / bollywood on same street.",
     updatedAt: "2026-12-10T03:30:00.000Z",
   },
+  {
+    eventId: "motion-by-the-ocean-encuentro-2026-12-13",
+    body: "Sunday 10 AM aerial arts and gymnastics showcase by Cabarete Motion Arts Academy on Encuentro sand during Dominican Surf Festival week — a morning student performance, not Parallel’s Friday Surfskate Fest, not CAB’s Saturday mini-ramp jam, and not the ocean heats alone; admission isn’t printed, so check @cabaretemotionarts.",
+    localized: {
+      es: "Domingo 10 AM, showcase de artes aéreas y gimnasia de Cabarete Motion Arts Academy en la arena de Encuentro durante la semana Dominican Surf Festival — función matutina de estudiantes, no el Surfskate Fest de Parallel del viernes, ni el mini-ramp de CAB del sábado, ni solo los heats de ola; la entrada no está impresa, checa @cabaretemotionarts.",
+      fr: "Dimanche 10 h, showcase d’arts aériens et de gymnastique de Cabarete Motion Arts Academy sur le sable d’Encuentro pendant la semaine Dominican Surf Festival — représentation matinale des élèves, pas le Surfskate Fest Parallel du vendredi, ni le mini-ramp CAB du samedi, ni seulement les heats océan ; l’entrée n’est pas imprimée, vérifiez @cabaretemotionarts.",
+    },
+    priceFeel: "varies",
+    priceNote: "Admission TBA — @cabaretemotionarts · @dominicansurffestival",
+    priceNoteLocalized: {
+      es: "Entrada por confirmar — @cabaretemotionarts · @dominicansurffestival",
+      fr: "Entrée à confirmer — @cabaretemotionarts · @dominicansurffestival",
+    },
+    attribution:
+      "POP research · @cabaretemotionarts Motion by the Ocean flyer + caption",
+    researchNotes:
+      "Editor flyer + IG @cabaretemotionarts — MOTION BY THE OCEAN; AERIAL ARTS & GYMNASTICS SHOW; SUNDAY DECEMBER 13; 10:00 AM; PLAYA ENCUENTRO; official sponsor Cabarete Motion Arts Academy; Hard Rock Dominican Surf Festival logo. During DSF 10–13 Dec week; distinct from surfskate-fest-encuentro-2026-12-11 and cab-skateboarding-mini-ramp-jam-2026-12-12.",
+    updatedAt: "2026-12-10T12:00:00.000Z",
+  },
+  {
+    eventId: "lokuras-pop-melvin-swing-2026-12-13",
+    body: "Free Sunday live concert with Melvin Swing at Lokura’s on Juan Bosch #11 next to Nuevo Color — centro café-bar, not the 6 Dec Caballitos típico here and not his November Ocean World Terrace graduation set; start time isn’t printed, so RSVP 809-586-8052 before you walk over.",
+    localized: {
+      es: "Concierto en vivo gratis el domingo con Melvin Swing en Lokura’s en Juan Bosch #11 al lado de Nuevo Color — café-bar del centro, no el típico Caballitos del 6 dic aquí ni su set de graduación de noviembre en Ocean World Terrace; la hora no está impresa, así que reserva al 809-586-8052 antes de ir.",
+      fr: "Concert live gratuit le dimanche avec Melvin Swing chez Lokura’s au 11 Juan Bosch, à côté de Nuevo Color — café-bar du centre, pas le típico Caballitos du 6 déc. ici ni son set de graduation de novembre à Ocean World Terrace ; l’heure n’est pas imprimée, donc réservez au 809-586-8052 avant d’y aller.",
+    },
+    priceFeel: "budget",
+    priceNote: "Free entry · drinks/picadera on you — RSVP 809-586-8052",
+    priceNoteLocalized: {
+      es: "Entrada gratis · tragos/picadera por tu cuenta — reservas 809-586-8052",
+      fr: "Entrée gratuite · verres/picadera à votre charge — réservations 809-586-8052",
+    },
+    attribution: "POP research · @lokuraspop Melvin Swing flyer + caption",
+    researchNotes:
+      "Editor flyer + IG @lokuraspop — MELVIN SWING; DOMINGO 13 DE DICIEMBRE; concierto en vivo totalmente gratis; RSVP 809-586-8052 / 809-753-7221; Calle Prof. Juan Bosch #11 al lado de nuevo color. No start time on art. Distinct from lokuras-pop-caballitos-padre-jr-2026-12-06 and Ocean World Terrace Melving Swing 20 Nov.",
+    updatedAt: "2026-12-10T12:30:00.000Z",
+  },
+  {
+    eventId: "ya-habibi-grand-opening-2026-12-15",
+    body: "Tuesday 6 PM grand opening of Ya Habibi inside Connection Residency at Cabarete Encuentro — first-days Mediterranean menu, breakfast later until noon; reserve on yahabibi-dr.com and wait for WhatsApp, and don’t pin Coconuts on the beach.",
+    localized: {
+      es: "Martes 6 PM, gran apertura de Ya Habibi dentro de Connection Residency en Cabarete Encuentro — menú mediterráneo de los primeros días, desayuno luego hasta el mediodía; reserva en yahabibi-dr.com y espera WhatsApp, y no claves Coconuts en la playa.",
+      fr: "Mardi 18 h, grande ouverture de Ya Habibi dans Connection Residency à Cabarete Encuentro — menu méditerranéen des premiers jours, petit-déjeuner ensuite jusqu’à midi ; réservez sur yahabibi-dr.com et attendez WhatsApp, et n’épinglez pas Coconuts sur la plage.",
+    },
+    priceFeel: "varies",
+    priceNote: "Menu prices TBA — reserve on yahabibi-dr.com",
+    priceNoteLocalized: {
+      es: "Precios del menú por confirmar — reserva en yahabibi-dr.com",
+      fr: "Prix du menu à confirmer — réservez sur yahabibi-dr.com",
+    },
+    attribution: "POP research · @ya.habibirestaurant grand opening flyer + yahabibi-dr.com",
+    researchNotes:
+      "Editor flyer + IG @ya.habibirestaurant — YA HABIBI MEDITERRANEAN CUISINE; GRAND OPENING; Diciembre 15; 6:00 PM; CABARETE ENCUENTRO (CONNECTION). Site: Connection Residency Cabarete Encuentro, Puerto Plata; breakfast until noon. Pin CONNECTIONS at Encuentro 19.77674,-70.452993. Venue photo editor-supplied screens/doorway.",
+    updatedAt: "2026-12-10T13:00:00.000Z",
+  },
 ];

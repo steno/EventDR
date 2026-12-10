@@ -120,6 +120,7 @@ export const VENUE_STREET_ADDRESS: Readonly<Record<string, string>> = {
   "parque-municipal-villa-isabela": "Parque Municipal, Villa Isabela",
   "docean-bar-villa-isabela": "Villa Isabela, Puerto Plata",
   "playa-encuentro": "Playa Encuentro",
+  "ya-habibi-cabarete": "Connection Residency, Cabarete Encuentro",
   "playa-los-charamicos": "Playa Los Charamicos",
   "plaza-independencia": "Calle San Felipe",
   "plaza-juan-brugal": "Calle Carretera Luperón, frente a Depósitos Ferreteros",

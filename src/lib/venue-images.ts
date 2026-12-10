@@ -270,6 +270,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "estudio-crea-cabarete": "estudio-crea-cabarete-lounge-v3.jpg",
   // POP-supplied oceanfront patio / reserved table (Kite Beach lounge).
   "ibiza-lounge-cabarete": "ibiza-lounge-cabarete-patio.jpg",
+  // POP-supplied terracotta screens / arched doorway (Connection Residency, Encuentro).
+  "ya-habibi-cabarete": "ya-habibi-cabarete-screens.jpg",
   // POP-supplied sunset canopy patio overlooking Playa Alicia (El Batey).
   "steven-cafe-sosua": "steven-cafe-sosua-sunset.jpg",
   // POP-supplied red-lounge / step-and-repeat interior (Villa Progreso Veragua).

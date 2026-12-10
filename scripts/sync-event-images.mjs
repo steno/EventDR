@@ -1529,6 +1529,12 @@ const FILE_TO_VENUE_SLUG = {
     "surfskate-fest-encuentro-2026-12-11",
   "cab-skateboarding-mini-ramp-jam-2026-12-12.jpg":
     "cab-skateboarding-mini-ramp-jam-2026-12-12",
+  "motion-by-the-ocean-encuentro-2026-12-13.jpg":
+    "motion-by-the-ocean-encuentro-2026-12-13",
+  "lokuras-pop-melvin-swing-2026-12-13.jpg":
+    "lokuras-pop-melvin-swing-2026-12-13",
+  "ya-habibi-grand-opening-2026-12-15.jpg":
+    "ya-habibi-grand-opening-2026-12-15",
   "lokuras-pop-caballitos-padre-jr-2026-12-06.jpg":
     "lokuras-pop-caballitos-padre-jr-2026-12-06",
   "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg":
@@ -1594,6 +1600,7 @@ const FILE_TO_VENUE_SLUG = {
   "estudio-crea-cabarete-lounge-v2.jpg": "estudio-crea-cabarete",
   "estudio-crea-cabarete-lounge-v3.jpg": "estudio-crea-cabarete",
   "ibiza-lounge-cabarete-patio.jpg": "ibiza-lounge-cabarete",
+  "ya-habibi-cabarete-screens.jpg": "ya-habibi-cabarete",
   "steven-cafe-sosua-sunset.jpg": "steven-cafe-sosua",
   "steven-cafe-sosua-patio.jpg": "steven-cafe-sosua",
   "voyvoy-sunday-open-mic-v3.jpg": "voyvoy-sunday-open-mic",

@@ -2633,6 +2633,19 @@ export const SEED_VENUES: Venue[] = [
     website: "https://www.instagram.com/estudiocrea.online/",
   },
   {
+    slug: "ya-habibi-cabarete",
+    name: "Ya Habibi",
+    city: "Cabarete",
+    description:
+      "Mediterranean restaurant at Connection Residency, Cabarete Encuentro — Moroccan home cooking, breakfast until noon, then hummus, starters, and grill dishes. Reservations on yahabibi-dr.com, confirmed by WhatsApp. Instagram @ya.habibirestaurant. Not Coconuts on Playa Encuentro beach.",
+    // CONNECTIONS at Encuentro pin (Connection Residency), Cabo Macorís / Cabarete Encuentro.
+    lat: 19.77674,
+    lng: -70.452993,
+    emoji: "🍽️",
+    instagram: "ya.habibirestaurant",
+    website: "https://yahabibi-dr.com/",
+  },
+  {
     slug: "ibiza-lounge-cabarete",
     name: "Ibiza Lounge Cabarete",
     city: "Cabarete",
@@ -3465,6 +3478,10 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
     pattern:
       /ibiza\s*lounge(\s*(bar|restaurant|beach))?(\s*cabarete)?|ibiza\s*lounge\s*and\s*bar/i,
     slug: "ibiza-lounge-cabarete",
+  },
+  {
+    pattern: /ya\s*habibi|yahabibi|ya\.habibirestaurant/i,
+    slug: "ya-habibi-cabarete",
   },
   {
     pattern:
