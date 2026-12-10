@@ -398,6 +398,7 @@ export const CURATED_FREE_EVENTS = new Set<string>([
   "casa-arte-sosua-dos-corazones-2026-12-15",
   "bazar-navideno-dream-project-cabarete-2026-12-20",
   "isabela-food-fest-la-perversa-2026-12-18",
+  "isabela-food-fest-dj-coca-2026-12-18",
   "pedro-santana-sus-dias-contados-2026-11-24",
   "el-parq-live-bands-saturday",
   "waterfront-playa-alicia-sunset-dining",

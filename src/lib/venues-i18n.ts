@@ -353,6 +353,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Restaurant et bar en bord de mer à Riviera Azul / Playa Dorada — fruits de mer et assiettes caribéennes sous la palapa, tables au coucher du soleil face à l’Atlantique, et soirées avec musique et shows. Instagram @playarivierabeach · +1 829-748-8999.",
     },
   },
+  "steven-cafe-sosua": {
+    name: {
+      es: "Steven Café",
+      fr: "Steven Café",
+    },
+    description: {
+      es: "Steven Café (Steven by Rituales / Steven Restaurant & Bar) en Dr. Rosen 1, El Batey — patio frente al mar con vista a Playa Alicia; platos indios, italianos, asiáticos y dominicanos; típico mar–dom ~8:00 AM–11:00 PM (lun a menudo cerrado). Noches de entretenimiento en vivo bajo Rituales / Savvy One. No es Blue Ice ni Bollywood Bliss más adelante en Dr. Rosen. Tel. +1 849-526-1849 · Facebook Steven Restaurant & Bar.",
+      fr: "Steven Café (Steven by Rituales / Steven Restaurant & Bar) au Dr. Rosen 1, El Batey — patio face à la mer avec vue sur Playa Alicia ; assiettes indiennes, italiennes, asiatiques et dominicaines ; typiquement mar–dim ~8 h–23 h (lun souvent fermé). Soirées divertissement live sous Rituales / Savvy One. Ce n’est pas Blue Ice ni Bollywood Bliss plus loin sur Dr. Rosen. Tél. +1 849-526-1849 · Facebook Steven Restaurant & Bar.",
+    },
+  },
   "bollywood-bliss-sosua": {
     description: {
       es: "Restaurante indio / sri lankés y lounge nocturno en Calle Dr. Rosen, El Batey — comedor con neón, VIP lounge, hookah y fiestas con cartel. No es Blue Ice Piano Bar más adelante en la misma calle. Instagram @bollywoodbliss.rd · +1 809-484-9257.",
@@ -1417,6 +1427,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
     description: {
       es: "Coworking híbrido y estudio creativo en el segundo piso de Plaza Popular (arriba del Banco Popular) en Cabarete — eventos de arte comunitario, grabaciones de podcast, noches de música/DJ y sesiones de tatuaje vía CREA Ink Studio. Horario de coworking típico lun–vie 9:00 AM–6:00 PM. Clava el corredor de la plaza Banco Popular, no Coconuts en Playa Encuentro ni VOYVOY frente a la bahía.",
       fr: "Coworking hybride et studio créatif au 2e étage de Plaza Popular (au-dessus de Banco Popular) à Cabarete — événements d’art communautaire, podcasts, soirées musique/DJ et sessions tatouage via CREA Ink Studio. Horaires coworking typiques lun–ven 9 h–18 h. Épinglez le corridor plaza Banco Popular, pas Coconuts à Playa Encuentro ni VOYVOY face à la baie.",
+    },
+  },
+  "ibiza-lounge-cabarete": {
+    name: {
+      es: "Ibiza Lounge Cabarete",
+      fr: "Ibiza Lounge Cabarete",
+    },
+    description: {
+      es: "Lounge / bar-restaurante frente al mar en Kite Beach, Cabarete (Ibiza Lounge Bar Restaurant Beach) — patio con vista a la línea de kite, más noches electrónicas y deep house con promotores como Ataby / Afrodita Collective. El pin es el corredor de Kite Beach; confirma la entrada exacta por el Instagram del evento antes del Uber. No es Aura ni LAX en Calle Principal frente a la bahía.",
+      fr: "Lounge / bar-restaurant face à la mer sur Kite Beach, Cabarete (Ibiza Lounge Bar Restaurant Beach) — patio avec vue sur la ligne de kite, plus soirées électro et deep house avec des promoteurs comme Ataby / Afrodita Collective. Le pin est le corridor Kite Beach ; confirmez l’entrée exacte via l’Instagram de l’événement avant l’Uber. Ce n’est pas Aura ni LAX sur Calle Principal face à la baie.",
     },
   },
   "punto-frio-life-bar": {

@@ -12429,4 +12429,113 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG — Sat Dec 12 12–8PM; Open House Art + Music; Above Banco Popular Cabarete; Hecho Aquí exhibit; Free admisión; drinks/music. Same Sat as hecho-aqui-cabarete-sostenible-2026-12-12 (1 PM Callejón) — distinct venue. Free all-ages art hang.",
     updatedAt: "2026-12-09T21:30:00.000Z",
   },
+  {
+    eventId: "isabela-food-fest-dj-coca-2026-12-18",
+    body: "Free Friday plaza set with DJ Coca at Isabela Food Fest in Villa Isabela — same Ministerio de Turismo free night as La Perversa / Carlos El Gusto; not Ground Zero’s Omega the same Friday on the airport road.",
+    localized: {
+      es: "Set gratis del viernes con DJ Coca en Isabela Food Fest en Villa Isabela — la misma noche gratis del Ministerio de Turismo que La Perversa / Carlos El Gusto; no es Omega en Ground Zero el mismo viernes en la vía del aeropuerto.",
+      fr: "Set gratuit du vendredi avec DJ Coca à Isabela Food Fest à Villa Isabela — même soirée gratuite Ministerio de Turismo que La Perversa / Carlos El Gusto ; pas Omega au Ground Zero le même vendredi sur la route aéroport.",
+    },
+    priceFeel: "free",
+    priceNote: "Totally free — info +1 829-336-6802 · @isabelafoodfest",
+    priceNoteLocalized: {
+      es: "Totalmente gratis — info +1 829-336-6802 · @isabelafoodfest",
+      fr: "Totalement gratuit — info +1 829-336-6802 · @isabelafoodfest",
+    },
+    attribution: "POP research · @isabelafoodfest DJ Coca flyer",
+    researchNotes:
+      "Editor flyer — VIE 18 DIC; DJ COCA; TOTALMENTE GRATIS; Parque Villa Isabela; 829-336-6802. Same free Friday as la-perversa / carlos-el-gusto. Distinct from isabela-food-fest-dj-dobstim-2026-12-19.",
+    updatedAt: "2026-12-10T03:00:00.000Z",
+  },
+  {
+    eventId: "isabela-food-fest-dj-dobstim-2026-12-19",
+    body: "Saturday electrónica comercial / pilita with DJ Dobstim on the Parque Municipal Villa Isabela stage — same Dec 19 park night as Simpáticos and Kiry; festival tickets via todotickets.do / Plaza Lama, not Friday’s free Coca set.",
+    localized: {
+      es: "Sábado de electrónica comercial / pilita con DJ Dobstim en el escenario del Parque Municipal Villa Isabela — misma noche del 19 dic que Simpáticos y Kiry; boletas del festival vía todotickets.do / Plaza Lama, no el set gratis de Coca del viernes.",
+      fr: "Samedi electrónica comercial / pilita avec DJ Dobstim sur la scène du Parque Municipal Villa Isabela — même soirée du 19 déc. que Simpáticos et Kiry ; billets festival via todotickets.do / Plaza Lama, pas le set gratuit Coca du vendredi.",
+    },
+    priceFeel: "varies",
+    priceNote: "Tickets todotickets.do / Plaza Lama — info +1 829-336-6802 · @isabelafoodfest",
+    priceNoteLocalized: {
+      es: "Boletas todotickets.do / Plaza Lama — info +1 829-336-6802 · @isabelafoodfest",
+      fr: "Billets todotickets.do / Plaza Lama — info +1 829-336-6802 · @isabelafoodfest",
+    },
+    attribution: "POP research · @isabelafoodfest DJ Dobstim flyer + IG caption",
+    researchNotes:
+      "Editor flyer + IG — SÁB 19 DIC; DJ DOBSTIM; Electronica Comercial y Pilita; Parque Municipal Villa Isabela; boletas todotickets.do / Blumbox / Plaza Lama; 829-336-6802; photoTags dobstim. Same Sat as simpaticos/kiry/amenazzy.",
+    updatedAt: "2026-12-10T02:45:00.000Z",
+  },
+  {
+    eventId: "beyond-the-moon-ibiza-lounge-2026-12-18",
+    body: "Friday 8 PM–2 AM deep/electronic night at Ibiza Lounge on Kite Beach with Henry Jiménez, Nattmusic, and Fabrizio Paolucci — RD$500 door / RD$300 early bird 8–9 PM via @ataby_dr; not Isabela Food Fest’s free Friday plaza in Villa Isabela.",
+    localized: {
+      es: "Viernes 8 PM–2 AM de deep/electrónica en Ibiza Lounge en Kite Beach con Henry Jiménez, Nattmusic y Fabrizio Paolucci — RD$500 puerta / RD$300 early bird 8–9 PM vía @ataby_dr; no es la plaza gratis de Isabela Food Fest el mismo viernes en Villa Isabela.",
+      fr: "Vendredi 20 h–2 h deep/électro à Ibiza Lounge sur Kite Beach avec Henry Jiménez, Nattmusic et Fabrizio Paolucci — RD$500 porte / RD$300 early bird 20 h–21 h via @ataby_dr ; pas la place gratuite d’Isabela Food Fest le même vendredi à Villa Isabela.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$500 · Early bird RD$300 (8–9 PM) — @ataby_dr",
+    priceNoteLocalized: {
+      es: "RD$500 · Early bird RD$300 (8–9 PM) — @ataby_dr",
+      fr: "RD$500 · Early bird RD$300 (20 h–21 h) — @ataby_dr",
+    },
+    attribution: "POP research · @ataby_dr Beyond the Moon flyer + IG caption",
+    researchNotes:
+      "Editor flyer + IG — Fri 18 Dec 8pm–2am; Ibiza Lounge Kite Beach Cabarete; Henry Jimenez, Nattmusic, Fabrizio Paolucci; Entrance 500 RD / 8–9pm 300 RD; Ataby × Afrodita Collective. New venueSlug ibiza-lounge-cabarete (Kite Beach corridor pin). photoTags djhenryjimenez _nattmusic. Same Fri as isabela free night + groundzero-omega.",
+    updatedAt: "2026-12-10T02:30:00.000Z",
+  },
+  {
+    eventId: "aura-cigar-night-2026-12-12",
+    body: "Saturday cigar lovers’ invite at Aura on Calle Principal with live rolling — beach-club smoke evening; cover/start aren’t printed, so WhatsApp +1 829-787-0140 before you treat it as walk-in, and don’t mix it with Sea Horse’s Cavalier Son the same night.",
+    localized: {
+      es: "Sábado de invitación para amantes del cigarro en Aura en Calle Principal con live rolling — noche de humo en beach club; cover/hora no están impresos, así que WhatsApp +1 829-787-0140 antes de asumir walk-in, y no lo mezcles con Cavalier Son en Sea Horse la misma noche.",
+      fr: "Samedi invitation cigares à Aura sur Calle Principal avec live rolling — soirée fumée beach club ; cover/heure non imprimés, donc WhatsApp +1 829-787-0140 avant d’assumer le walk-in, et ne confondez pas avec Cavalier Son à Sea Horse la même nuit.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — +1 829-787-0140 · @auracabarete",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — +1 829-787-0140 · @auracabarete",
+      fr: "Cover à confirmer — +1 829-787-0140 · @auracabarete",
+    },
+    attribution: "POP research · @auracabarete Cigar Night flyer",
+    researchNotes:
+      "Editor flyer — SATURDAY DECEMBER 12; CIGAR night; LIVE CIGAR ROLLING; Aura Beach Club. No time/price on art. Same Sat as sea-horse-cavalier-son / estudio-crea-open-house / hecho-aqui-sostenible.",
+    updatedAt: "2026-12-10T02:15:00.000Z",
+  },
+  {
+    eventId: "aura-younjosh-marley-nye-2026-12-31",
+    body: "NYE with YounJosh Marley at Aura Cabarete — same Dec 31 calendar night as Gatsby by the Sea; confirm which package via @auracabarete / +1 829-787-0140 before you assume one door list, and don’t confuse it with Santa Fe’s Sosúa Ocean Village NYE.",
+    localized: {
+      es: "NYE con YounJosh Marley en Aura Cabarete — misma noche del 31 dic que Gatsby by the Sea; confirma qué paquete vía @auracabarete / +1 829-787-0140 antes de asumir una sola lista de puertas, y no lo confundas con el NYE de Santa Fe en Sosúa Ocean Village.",
+      fr: "NYE avec YounJosh Marley à Aura Cabarete — même soirée du 31 déc. que Gatsby by the Sea ; confirmez quel forfait via @auracabarete / +1 829-787-0140 avant d’assumer une seule liste de portes, et ne confondez pas avec le NYE Santa Fe à Sosúa Ocean Village.",
+    },
+    priceFeel: "varies",
+    priceNote: "Reservation / package TBA — +1 829-787-0140 · @auracabarete",
+    priceNoteLocalized: {
+      es: "Reserva / paquete por confirmar — +1 829-787-0140 · @auracabarete",
+      fr: "Réservation / forfait à confirmer — +1 829-787-0140 · @auracabarete",
+    },
+    attribution: "POP research · @auracabarete YounJosh Marley NYE flyer",
+    researchNotes:
+      "Editor flyer — NEW YEAR'S EVE THURSDAY DECEMBER 31; YOUNJOSH MARLEY; AURA BEACH CLUB CABARETE. Same date as aura-gatsby-by-the-sea-nye-2026-12-31 — cross-disambiguate; may be headliner vs theme package. Distinct title required.",
+    updatedAt: "2026-12-10T02:00:00.000Z",
+  },
+  {
+    eventId: "steven-cafe-tj-johnson-2026-12-24",
+    body: "Christmas Eve 7 PM dinner show with Ted T.J. Johnson at Steven Café on Dr. Rosen overlooking Playa Alicia — Rituales × Savvy One; call +1 849-526-1849 for a table, and don’t pin Blue Ice or Bollywood Bliss further down the same street.",
+    localized: {
+      es: "Show-cena de Nochebuena a las 7 PM con Ted T.J. Johnson en Steven Café en Dr. Rosen con vista a Playa Alicia — Rituales × Savvy One; llama +1 849-526-1849 para mesa, y no claves Blue Ice ni Bollywood Bliss más adelante en la misma calle.",
+      fr: "Dîner-spectacle du réveillon à 19 h avec Ted T.J. Johnson au Steven Café sur Dr. Rosen avec vue sur Playa Alicia — Rituales × Savvy One ; appelez +1 849-526-1849 pour une table, et n’épinglez pas Blue Ice ni Bollywood Bliss plus loin sur la même rue.",
+    },
+    priceFeel: "varies",
+    priceNote: "Reservations / drink specials — +1 849-526-1849",
+    priceNoteLocalized: {
+      es: "Reservas / especiales de tragos — +1 849-526-1849",
+      fr: "Réservations / spéciaux boissons — +1 849-526-1849",
+    },
+    attribution:
+      "POP research · Steven by Rituales × Savvy One T.J. Johnson flyer + Places Steven Café",
+    researchNotes:
+      "Editor flyer — Thu Dec 24 2026 7 PM; Ted T.J. Johnson The Entertainer; Dr. Rosen 1 Sosúa; Steven by the Rituales; Savvy One Entertainment; drink specials. Venue Places pin Steven Café 19.764775,-70.518313; phone +18495261849; FB 108401080721280. Not christmas primary (no Navidad brand on art). Distinct from blue-ice / bollywood on same street.",
+    updatedAt: "2026-12-10T03:30:00.000Z",
+  },
 ];

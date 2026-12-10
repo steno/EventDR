@@ -2358,6 +2358,28 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "ibiza-lounge-cabarete",
+    verdictKey: "solid_visitor_activity",
+    crowdFit: ["visitor", "mixed", "local"],
+    axes: { recommend: 3.8, atmosphere: 4.1, value: 3.6, practical: 3.2 },
+    themes: [
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+      { key: "live_music", sentiment: "positive" },
+      { key: "easy_to_find", sentiment: "mixed", audience: "visitor" },
+    ],
+  }),
+  editorial({
+    venueSlug: "steven-cafe-sosua",
+    verdictKey: "reliable_visitor_pick",
+    crowdFit: ["visitor", "mixed", "family"],
+    axes: { recommend: 4.2, atmosphere: 4.5, value: 3.8, practical: 3.6 },
+    themes: [
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+      { key: "live_music", sentiment: "positive" },
+      { key: "easy_to_find", sentiment: "mixed", audience: "visitor" },
+    ],
+  }),
+  editorial({
     venueSlug: "escuela-bellas-artes-puerto-plata",
     verdictKey: "solid_local_culture",
     crowdFit: ["local", "family", "mixed"],

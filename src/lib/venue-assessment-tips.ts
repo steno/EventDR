@@ -1665,6 +1665,22 @@ export const VENUE_TIP_COPY: Record<
       fr: "Coworking + studio créatif au 2e étage au-dessus de Banco Popular dans Plaza Popular — bureaux lun–ven ~9 h–18 h, plus soirées art, podcasts, sets DJ et tatouages CREA Ink ; pas VOYVOY face à la baie ni Coconuts à Playa Encuentro.",
     },
   },
+  "ibiza-lounge-cabarete": {
+    body: "Kite Beach lounge billed as Ibiza Lounge Bar Restaurant Beach — electronic nights via Ataby/Afrodita; pin the kite corridor and confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
+    localized: {
+      en: "Kite Beach lounge billed as Ibiza Lounge Bar Restaurant Beach — electronic nights via Ataby/Afrodita; pin the kite corridor and confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
+      es: "Lounge en Kite Beach anunciado como Ibiza Lounge Bar Restaurant Beach — noches electrónicas vía Ataby/Afrodita; clava el corredor del kite y confirma la entrada en el IG del evento antes de tratarlo como Aura en Calle Principal.",
+      fr: "Lounge Kite Beach annoncé comme Ibiza Lounge Bar Restaurant Beach — soirées électro via Ataby/Afrodita ; épinglez le corridor kite et confirmez l’entrée sur l’IG de l’événement avant de le prendre pour Aura sur Calle Principal.",
+    },
+  },
+  "steven-cafe-sosua": {
+    body: "Oceanfront patio at Dr. Rosen 1 overlooking Playa Alicia — Indian/Italian/Dominican plates and Rituales live nights; pin Steven Café, not Blue Ice or Bollywood Bliss further along Dr. Rosen, and call +1 849-526-1849 for a table.",
+    localized: {
+      en: "Oceanfront patio at Dr. Rosen 1 overlooking Playa Alicia — Indian/Italian/Dominican plates and Rituales live nights; pin Steven Café, not Blue Ice or Bollywood Bliss further along Dr. Rosen, and call +1 849-526-1849 for a table.",
+      es: "Patio frente al mar en Dr. Rosen 1 con vista a Playa Alicia — platos indios/italianos/dominicanos y noches en vivo Rituales; clava Steven Café, no Blue Ice ni Bollywood Bliss más adelante en Dr. Rosen, y llama +1 849-526-1849 para mesa.",
+      fr: "Patio face à la mer au Dr. Rosen 1 avec vue sur Playa Alicia — assiettes indiennes/italiennes/dominicaines et soirées live Rituales ; épinglez Steven Café, pas Blue Ice ni Bollywood Bliss plus loin sur Dr. Rosen, et appelez +1 849-526-1849 pour une table.",
+    },
+  },
   "plaza-40": {
     body: "Historic-center house at Calle Duarte 40, two corners off Calle de las Sombrillas — recycled-art patio and eco shop (Plaza 40 / Casa 40), not the umbrella street itself; TripAdvisor’s managed hours run 11:30 AM–11 PM, breakfast from 9 AM Sat–Sun, so confirm @plaza40rd / +1 849-291-1300 before you walk over.",
     localized: {

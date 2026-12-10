@@ -24,8 +24,8 @@
   },
   {
     "id": "groundzero-domingos-pal-pueblo",
-    "title": "Domingos de Hookah au Ground Zero",
-    "description": "Dimanches Domingos de Hookah au Ground Zero Discoteca — offres whisky, chicha et mixes live de DJ Melo et DJ Panda pour la plus grande fiesta del pueblo de la côte nord. Sur la route Puerto Plata–Sosúa face à l'aéroport. Réservez une table : 849-465-1313.",
+    "title": "Domingos en Tarima au Ground Zero",
+    "description": "Tous les dimanches — Domingos en Tarima au Ground Zero Discoteca avec DJ Melo et DJ Panda sur la route Puerto Plata–Sosúa face à l’aéroport Gregorio Luperón. Musique, énergie et la nuit disco pueblo de la côte nord ; réservez WhatsApp +1 849-465-1313 · Instagram @groundzero_disco. Dimanche route aéroport — pas les affiches du parc Isabela Food Fest à Villa Isabela, ni les vendredis/galas datés de Ground Zero.",
     "date": "2026-07-19",
     "time": "9:00 PM – 4:00 AM",
     "location": "Sosúa",
@@ -45,8 +45,14 @@
     "phone": "+18494651313",
     "callForPricing": true,
     "trending": true,
-    "sourceType": "instagram",
-    "sourceUrl": "https://www.instagram.com/p/Dcwq3hSsvqF/",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/groundzero_disco/",
+    "instagram": "groundzero_disco",
+    "lineup": [
+      "DJ Melo",
+      "DJ Panda",
+      "Domingos en Tarima"
+    ],
     "imageEmoji": "🪩"
   },
   {
@@ -16081,5 +16087,188 @@
       "Entrée gratuite · 12 h–20 h"
     ],
     "imageEmoji": "🎨"
+  },
+  {
+    "id": "isabela-food-fest-dj-coca-2026-12-18",
+    "title": "Isabela Food Fest — DJ Coca · 18 déc",
+    "description": "DJ Coca (DJ’s confirmado) à Isabela Food Fest, Parque Municipal Villa Isabela — vendredi 18 décembre 2026. Entrée totalement gratuite courtesy República Dominicana Lo Tiene Todo / Trivi Promoción. Même soirée gratuite du vendredi sur la place que La Perversa et Carlos El Gusto. Infos & réservations +1 829-336-6802 · Instagram @isabelafoodfest. Vendredi du festival de trois jours (18–20 déc.) — pas Omega au Ground Zero le même vendredi sur la route aéroport, ni le set billeté de Dobstim le samedi.",
+    "date": "2026-12-18",
+    "location": "Villa Isabela",
+    "venue": "Parque Municipal Villa Isabela",
+    "venueSlug": "parque-municipal-villa-isabela",
+    "address": "Parque Municipal, Villa Isabela, Puerto Plata",
+    "lat": 19.813027,
+    "lng": -71.055725,
+    "phone": "+18293366802",
+    "category": "festivals",
+    "categories": [
+      "music",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/isabelafoodfest/",
+    "instagram": "isabelafoodfest",
+    "lineup": [
+      "DJ Coca",
+      "Totalement gratuit"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "isabela-food-fest-dj-dobstim-2026-12-19",
+    "title": "Isabela Food Fest — DJ Dobstim · 19 déc",
+    "description": "DJ Dobstim (DJ’s confirmado) — electrónica comercial y pilita — à Isabela Food Fest, Parque Municipal Villa Isabela — samedi 19 décembre 2026. Même soirée au parc que Los Simpáticos Típicos, Kiry Curu et Amenazzy ; billets week-end via todotickets.do, Blumbox et Plaza Lama. Infos & réservations +1 829-336-6802 · Instagram @isabelafoodfest / @dobstim. Samedi du festival de trois jours — pas le set gratuit DJ Coca du vendredi, ni le gran cierre Bulin 47 du dimanche.",
+    "date": "2026-12-19",
+    "location": "Villa Isabela",
+    "venue": "Parque Municipal Villa Isabela",
+    "venueSlug": "parque-municipal-villa-isabela",
+    "address": "Parque Municipal, Villa Isabela, Puerto Plata",
+    "lat": 19.813027,
+    "lng": -71.055725,
+    "phone": "+18293366802",
+    "category": "concert",
+    "categories": [
+      "festivals",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "ticketUrl": "https://todotickets.do",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/isabelafoodfest/",
+    "instagram": "isabelafoodfest",
+    "lineup": [
+      "DJ Dobstim",
+      "Electrónica comercial y pilita"
+    ],
+    "photoTags": [
+      "dobstim"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "beyond-the-moon-ibiza-lounge-2026-12-18",
+    "title": "Beyond the Moon — Ibiza Lounge · 18 déc",
+    "description": "Beyond the Moon Experience à Ibiza Lounge Bar Restaurant Beach sur Kite Beach, Cabarete — vendredi 18 décembre 2026, 20 h–2 h. Soirée deep / électronique avec Henry Jiménez, Nattmusic et Fabrizio Paolucci ; Afrodita Collective × Ataby. Entrée RD$500 · early bird RD$300 de 20 h–21 h. Promoteur Instagram @ataby_dr. Soirée lounge Kite Beach — pas la place gratuite d’Isabela Food Fest le même vendredi à Villa Isabela, ni Omega au Ground Zero sur la route aéroport.",
+    "date": "2026-12-18",
+    "time": "20 h – 2 h",
+    "location": "Cabarete",
+    "venue": "Ibiza Lounge Cabarete",
+    "venueSlug": "ibiza-lounge-cabarete",
+    "address": "Kite Beach, Cabarete",
+    "lat": 19.7637836,
+    "lng": -70.4226424,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$500 · Early bird RD$300 (20 h–21 h)",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ataby_dr/",
+    "instagram": "ataby_dr",
+    "lineup": [
+      "Henry Jiménez",
+      "Nattmusic",
+      "Fabrizio Paolucci",
+      "Beyond the Moon Experience"
+    ],
+    "photoTags": [
+      "djhenryjimenez",
+      "_nattmusic"
+    ],
+    "imageEmoji": "🌕"
+  },
+  {
+    "id": "aura-cigar-night-2026-12-12",
+    "title": "Aura — Cigar Night · 12 déc",
+    "description": "Cigar Night à Aura Beach Club, Calle Principal, Cabarete — samedi 12 décembre 2026. Invitation spéciale pour les amateurs de cigares avec live cigar rolling au club face à la baie. Cover et heure absents de l’affiche — confirmez via Instagram @auracabarete · WhatsApp +1 829-787-0140. Soirée cigares beach club Cabarete — pas Cavalier Son à Sea Horse Ranch le même samedi, ni l’open house Estudio CREA à l’intérieur des terres le même jour.",
+    "date": "2026-12-12",
+    "location": "Cabarete",
+    "venue": "Aura Beach Club Cabarete",
+    "venueSlug": "aura-beach-club-cabarete",
+    "address": "Calle Principal, Cabarete 57000",
+    "lat": 19.7500769,
+    "lng": -70.4070417,
+    "phone": "+18297870140",
+    "category": "food-drinks",
+    "categories": [
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/auracabarete/",
+    "instagram": "auracabarete",
+    "lineup": [
+      "Live cigar rolling",
+      "Cigar Night"
+    ],
+    "imageEmoji": "🚬"
+  },
+  {
+    "id": "aura-younjosh-marley-nye-2026-12-31",
+    "title": "Aura — YounJosh Marley · NYE 31 déc",
+    "description": "Nouvel An avec YounJosh Marley à Aura Beach Club, Calle Principal, Cabarete — jeudi 31 décembre 2026. Même soirée NYE que l’expérience Gatsby by the Sea d’Aura — confirmez forfait/portes via Instagram @auracabarete · WhatsApp +1 829-787-0140. NYE beach club Cabarete — pas Happy New Year 2027 de Santa Fe Club à Sosúa Ocean Village la même soirée.",
+    "date": "2026-12-31",
+    "location": "Cabarete",
+    "venue": "Aura Beach Club Cabarete",
+    "venueSlug": "aura-beach-club-cabarete",
+    "address": "Calle Principal, Cabarete 57000",
+    "lat": 19.7500769,
+    "lng": -70.4070417,
+    "phone": "+18297870140",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/auracabarete/",
+    "instagram": "auracabarete",
+    "lineup": [
+      "YounJosh Marley",
+      "Nouvel An"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "steven-cafe-tj-johnson-2026-12-24",
+    "title": "Steven Café — Ted T.J. Johnson · 24 déc",
+    "description": "Ted “T.J.” Johnson — The Entertainer — en live au Steven Café (Steven by Rituales), Dr. Rosen 1, El Batey Sosúa — jeudi 24 décembre 2026 à 19 h. Présenté par Rituales × Savvy One Entertainment ; demandez les spéciaux boissons. Dîner-spectacle sur le patio face à Playa Alicia — pas Blue Ice ni Bollywood Bliss plus loin sur Dr. Rosen, ni les soirées club de Noël ailleurs en ville. Réservations +1 849-526-1849.",
+    "date": "2026-12-24",
+    "time": "19 h",
+    "location": "Sosúa",
+    "venue": "Steven Café",
+    "venueSlug": "steven-cafe-sosua",
+    "address": "Dr. Rosen 1, El Batey, Sosúa 57000",
+    "lat": 19.764775,
+    "lng": -70.518313,
+    "phone": "+18495261849",
+    "category": "performances",
+    "categories": [
+      "music",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.facebook.com/108401080721280",
+    "lineup": [
+      "Ted T.J. Johnson — The Entertainer",
+      "Steven by Rituales",
+      "Savvy One Entertainment",
+      "Drink specials"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

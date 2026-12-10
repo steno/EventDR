@@ -26,6 +26,7 @@ import {
   needsIosHomeScreenForPush,
 } from "@/hooks/useEventReminders";
 import type { ReminderOffset } from "@/lib/event-reminders";
+import { STICKY_BOTTOM_CHROME_SURFACE_CLASS } from "@/lib/page-shell";
 
 type ActionMenu = "share" | "calendar" | "remind";
 
@@ -118,16 +119,15 @@ export function EventDetailActions({
     actionMsg && actionMsgSource === "remind",
   );
 
+  // Stick to the scrollport bottom once this bar scrolls there — stays usable
+  // while reading Venue other nights / Nearby. Detail pages have no BottomNav.
+  const stickyChromeClass = standalone
+    ? `sticky bottom-0 z-30 isolate -mx-4 mt-4 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:-mx-5 sm:px-5 print:static ${STICKY_BOTTOM_CHROME_SURFACE_CLASS}`
+    : `sticky bottom-0 z-30 isolate -mx-5 mt-5 px-5 pt-4 pb-3 print:static ${STICKY_BOTTOM_CHROME_SURFACE_CLASS}`;
+
   return (
     <>
-      <div
-        ref={actionsRef}
-        className={
-          standalone
-            ? "relative isolate mt-4 border-t border-neutral-100 pt-3 dark:border-neutral-800"
-            : "relative isolate mt-5 border-t border-neutral-100 pt-4 dark:border-neutral-800"
-        }
-      >
+      <div ref={actionsRef} className={stickyChromeClass}>
         {actionMsg && (
           <p
             className="relative z-0 mb-2 text-center text-xs font-semibold text-orange-600 dark:text-orange-400"

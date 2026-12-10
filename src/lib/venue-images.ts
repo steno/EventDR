@@ -268,6 +268,10 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
     "sociedad-cultural-renovacion-library.jpg",
   // POP-supplied Estudio CREA lounge / coworking interior (Plaza Popular 2F).
   "estudio-crea-cabarete": "estudio-crea-cabarete-lounge-v3.jpg",
+  // POP-supplied oceanfront patio / reserved table (Kite Beach lounge).
+  "ibiza-lounge-cabarete": "ibiza-lounge-cabarete-patio.jpg",
+  // POP-supplied sunset canopy patio overlooking Playa Alicia (El Batey).
+  "steven-cafe-sosua": "steven-cafe-sosua-sunset.jpg",
   // POP-supplied red-lounge / step-and-repeat interior (Villa Progreso Veragua).
   "punto-frio-life-bar": "punto-frio-life-bar.jpg",
   // POP-supplied night facade / bar counter (Villa Isabela).

@@ -1237,8 +1237,19 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "masters-surf-reunion-10-2026": "masters-surf-reunion-10-2026-badge.jpg",
   // Filename bump — pizza + live band night (not the branded FB pizza cover).
   "la-chabola-wednesday-open-mic": "la-chabola-wednesday-open-mic-pizza-live.jpg",
-  // Filename bump — Domingos de Hookah flyer (rebrand of Pal Pueblo Sunday).
-  "groundzero-domingos-pal-pueblo": "groundzero-domingos-de-hookah.jpg",
+  // Filename bump — Domingos en Tarima flyer (rebrand of Domingos de Hookah / Pal Pueblo Sunday).
+  "groundzero-domingos-pal-pueblo": "groundzero-domingos-en-tarima.jpg",
+  "isabela-food-fest-dj-coca-2026-12-18":
+    "isabela-food-fest-dj-coca-2026-12-18.jpg",
+  "isabela-food-fest-dj-dobstim-2026-12-19":
+    "isabela-food-fest-dj-dobstim-2026-12-19.jpg",
+  "beyond-the-moon-ibiza-lounge-2026-12-18":
+    "beyond-the-moon-ibiza-lounge-2026-12-18.jpg",
+  "aura-cigar-night-2026-12-12": "aura-cigar-night-2026-12-12.jpg",
+  "aura-younjosh-marley-nye-2026-12-31":
+    "aura-younjosh-marley-nye-2026-12-31.jpg",
+  "steven-cafe-tj-johnson-2026-12-24":
+    "steven-cafe-tj-johnson-2026-12-24.jpg",
   "groundzero-viernes-locos": "groundzero-viernes-locos.jpg",
   "groundzero-sabados-latinos": "groundzero-sabados-latinos.jpg",
   "groundzero-jueves-de-frias": "groundzero-jueves-de-frias.jpg",
@@ -1362,6 +1373,12 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "twenty-disco-pijama-christmas-2026-12-04": "object-center",
   "twenty-disco-pijama-dj-yosma-2026-12-11": "object-center",
   "estudio-crea-open-house-hecho-aqui-2026-12-12": "object-center",
+  "isabela-food-fest-dj-coca-2026-12-18": "object-center",
+  "isabela-food-fest-dj-dobstim-2026-12-19": "object-center",
+  "beyond-the-moon-ibiza-lounge-2026-12-18": "object-center",
+  "aura-cigar-night-2026-12-12": "object-center",
+  "aura-younjosh-marley-nye-2026-12-31": "object-center",
+  "steven-cafe-tj-johnson-2026-12-24": "object-center",
   "hard-rock-mj-tribute-dance-2026-12-11": "object-top",
   "hard-rock-destino-montaner-2026-12-19": "object-top",
   "voyvoy-trivia-thursday": "object-top",
@@ -2135,6 +2152,13 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "twenty-disco-pijama-christmas-2026-12-04.jpg",
   "twenty-disco-pijama-dj-yosma-2026-12-11.jpg",
   "estudio-crea-open-house-hecho-aqui-2026-12-12.jpg",
+  "isabela-food-fest-dj-coca-2026-12-18.jpg",
+  "isabela-food-fest-dj-dobstim-2026-12-19.jpg",
+  "beyond-the-moon-ibiza-lounge-2026-12-18.jpg",
+  "aura-cigar-night-2026-12-12.jpg",
+  "aura-younjosh-marley-nye-2026-12-31.jpg",
+  "steven-cafe-tj-johnson-2026-12-24.jpg",
+  "groundzero-domingos-en-tarima.jpg",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg",
   "hard-rock-destino-montaner-2026-12-19.jpg",
   "voyvoy-trivia-thursday.jpg",

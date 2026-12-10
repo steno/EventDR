@@ -936,6 +936,10 @@ Curated images under `public/events/` and `public/venues/`.
 | `venues/estudio-crea-cabarete-lounge.jpg` | POP-supplied — Estudio CREA coworking lounge interior (Plaza Popular 2F / above Banco Popular) | Superseded by lounge-v2 |
 | `venues/estudio-crea-cabarete-lounge-v2.jpg` | POP-supplied — Estudio CREA coworking lounge (yellow chairs / wood counter, Plaza Popular 2F) | Superseded by lounge-v3 |
 | `venues/estudio-crea-cabarete-lounge-v3.jpg` | POP-supplied — Estudio CREA DJ set / studio interior with wall art (Plaza Popular 2F) | Venue place shot filename bump (editor-provided) |
+| `venues/ibiza-lounge-cabarete-patio.jpg` | POP-supplied — Ibiza Lounge Cabarete oceanfront patio / reserved table (Kite Beach) | Venue place shot (editor-provided; compressed) |
+| `venues/steven-cafe-sosua-sunset.jpg` | POP-supplied — Steven Café / Steven by Rituales sunset canopy patio overlooking Playa Alicia | Venue place shot (editor-provided; compressed) |
+| `venues/steven-cafe-sosua-patio.jpg` | POP-supplied — Steven Café daytime ocean patio (kept as alternate; primary is sunset) | Alternate venue place shot (editor-provided; compressed) |
+| `steven-cafe-tj-johnson-2026-12-24.jpg` | POP-supplied — Steven Café *Ted T.J. Johnson The Entertainer* flyer (Savvy One × Rituales) | Thu 24 Dec 2026 7 PM; editor-provided; typography-heavy |
 | `voyvoy-sunday-open-mic-v2.jpg` | POP-supplied — VOYVOY Sunday Open Mic Lester Grant flyer | Every Sun 5–8 PM; filename bump; typography-heavy |
 | `natura-cabana-yoga-daily-v2.jpg` | POP-supplied — Natura Cabana yoga temple class photo | Filename bump for daily yoga hero; scene-safe |
 | `venues/natura-cabana-pool-v2.jpg` | POP-supplied — Natura Cabana pool / thatched pavilion | Venue hero filename bump; scene-safe |
@@ -1100,6 +1104,12 @@ Curated images under `public/events/` and `public/venues/`.
 | `hecho-aqui-cabarete-sostenible-2026-12-12.jpg` | POP-supplied — HECHO AQUÍ IV *Cabarete Sostenible* exposición colectiva flyer | Sat 12 Dec 2026 1 PM inauguration; Callejón de la Loma; editor-provided; typography-heavy |
 | `twenty-disco-pijama-dj-yosma-2026-12-11.jpg` | POP-supplied — Twenty Disco *Viernes de Pijama* / DJ Yosma flyer ([@twenty_disco_lounge](https://www.instagram.com/twenty_disco_lounge/)) | Fri 11 Dec 2026; no cover; Baileys de bienvenida; editor-provided; typography-heavy |
 | `estudio-crea-open-house-hecho-aqui-2026-12-12.jpg` | POP-supplied — Estudio CREA *Open House Art + Music* / Hecho Aquí flyer ([@estudiocrea.online](https://www.instagram.com/estudiocrea.online/)) | Sat 12 Dec 2026 12–8 PM Cabarete; free admission; editor-provided; typography-heavy |
+| `isabela-food-fest-dj-coca-2026-12-18.jpg` | POP-supplied — Isabela Food Fest *DJ Coca* flyer ([@isabelafoodfest](https://www.instagram.com/isabelafoodfest/)) | Fri 18 Dec 2026; totalmente gratis; editor-provided; typography-heavy |
+| `isabela-food-fest-dj-dobstim-2026-12-19.jpg` | POP-supplied — Isabela Food Fest *DJ Dobstim* flyer ([@isabelafoodfest](https://www.instagram.com/isabelafoodfest/)) | Sat 19 Dic 2026; tickets todotickets.do / Plaza Lama; editor-provided; typography-heavy |
+| `beyond-the-moon-ibiza-lounge-2026-12-18.jpg` | POP-supplied — *Beyond the Moon Experience* flyer ([@ataby_dr](https://www.instagram.com/ataby_dr/)) | Fri 18 Dec 2026 8 PM–2 AM Ibiza Lounge Kite Beach; RD$500 / early RD$300; editor-provided; typography-heavy |
+| `aura-cigar-night-2026-12-12.jpg` | POP-supplied — Aura Beach Club *Cigar Night* flyer ([@auracabarete](https://www.instagram.com/auracabarete/)) | Sat 12 Dec 2026; live cigar rolling; editor-provided; typography-heavy |
+| `aura-younjosh-marley-nye-2026-12-31.jpg` | POP-supplied — Aura Beach Club *YounJosh Marley* NYE flyer ([@auracabarete](https://www.instagram.com/auracabarete/)) | Thu 31 Dec 2026; editor-provided; typography-heavy |
+| `groundzero-domingos-en-tarima.jpg` | POP-supplied — Ground Zero *Domingos en Tarima* / DJ Melo · DJ Panda flyer ([@groundzero_disco](https://www.instagram.com/groundzero_disco/)) | Weekly Sundays; filename bump from Domingos de Hookah; editor-provided; typography-heavy |
 | `ultra-infinity-natalija-tumpej-thursdays.jpg` | POP-supplied — Ultra Infinity *Live Music Nights* Natalija Tumpej flyer | Thu 7–9 PM weekly; editor-provided; typography-heavy |
 | `ultra-infinity-nick-levesque-wednesdays.jpg` | POP-supplied — Ultra Infinity *Live Music* Nick Levesque flyer | Wed 7–9 PM from 16 Dec 2026; editor-provided; typography-heavy |
 | `ultra-infinity-francesca-samu-fridays.jpg` | POP-supplied — Ultra Infinity *Live Music* Francesca & Samu flyer | Fri 7–9 PM weekly; editor-provided; typography-heavy |

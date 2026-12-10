@@ -1261,6 +1261,42 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     phone: "+18293366802",
     venueSlug: "parque-municipal-villa-isabela",
   },
+  "isabela-food-fest-dj-coca-2026-12-18": {
+    isFree: true,
+    phone: "+18293366802",
+    venueSlug: "parque-municipal-villa-isabela",
+    sourceUrl: "https://www.instagram.com/isabelafoodfest/",
+  },
+  "isabela-food-fest-dj-dobstim-2026-12-19": {
+    callForPricing: true,
+    phone: "+18293366802",
+    venueSlug: "parque-municipal-villa-isabela",
+    ticketUrl: "https://todotickets.do",
+    sourceUrl: "https://www.instagram.com/isabelafoodfest/",
+  },
+  "beyond-the-moon-ibiza-lounge-2026-12-18": {
+    admissionPrice: "RD$500 · Early bird RD$300 (8–9 PM)",
+    venueSlug: "ibiza-lounge-cabarete",
+    sourceUrl: "https://www.instagram.com/ataby_dr/",
+  },
+  "aura-cigar-night-2026-12-12": {
+    callForPricing: true,
+    phone: "+18297870140",
+    venueSlug: "aura-beach-club-cabarete",
+    sourceUrl: "https://www.instagram.com/auracabarete/",
+  },
+  "aura-younjosh-marley-nye-2026-12-31": {
+    callForPricing: true,
+    phone: "+18297870140",
+    venueSlug: "aura-beach-club-cabarete",
+    sourceUrl: "https://www.instagram.com/auracabarete/",
+  },
+  "steven-cafe-tj-johnson-2026-12-24": {
+    callForPricing: true,
+    phone: "+18495261849",
+    venueSlug: "steven-cafe-sosua",
+    sourceUrl: "https://www.facebook.com/108401080721280",
+  },
   "isabela-food-fest-carlos-el-gusto-2026-12-18": {
     isFree: true,
     phone: "+18293366802",

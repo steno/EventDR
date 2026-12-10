@@ -629,6 +629,20 @@ export const SEED_VENUES: Venue[] = [
     phone: "+18094849257",
   },
   {
+    slug: "steven-cafe-sosua",
+    name: "Steven Café",
+    city: "Sosúa",
+    description:
+      "Steven Café (Steven by Rituales / Steven Restaurant & Bar) at Dr. Rosen 1 in El Batey — oceanfront patio overlooking Playa Alicia with Indian, Italian, Asian, and Dominican plates; typically Tue–Sun ~8:00 AM–11:00 PM (Mon often closed). Live entertainment nights billed under Rituales / Savvy One. Not Blue Ice or Bollywood Bliss further along Dr. Rosen. Phone +1 849-526-1849 · Facebook Steven Restaurant & Bar.",
+    // Exa/Places — Steven Café, Dr. Rosen 1, El Batey / Playa Alicia overlook.
+    lat: 19.764775,
+    lng: -70.518313,
+    emoji: "🍽️",
+    phone: "+18495261849",
+    facebookPlaceId: "108401080721280",
+    website: "https://www.facebook.com/108401080721280",
+  },
+  {
     slug: "aruma-lounge-sosua",
     name: "Aruma Lounge",
     city: "Sosúa",
@@ -2619,6 +2633,18 @@ export const SEED_VENUES: Venue[] = [
     website: "https://www.instagram.com/estudiocrea.online/",
   },
   {
+    slug: "ibiza-lounge-cabarete",
+    name: "Ibiza Lounge Cabarete",
+    city: "Cabarete",
+    description:
+      "Oceanfront lounge / bar-restaurant on Kite Beach, Cabarete (Ibiza Lounge Bar Restaurant Beach) — patio dining facing the kite line, plus electronic and deep-house nights with promoters like Ataby / Afrodita Collective. Pin is the Kite Beach corridor; confirm the exact gate via the event Instagram before you Uber. Not Aura or LAX on Calle Principal bayfront.",
+    // Approximate Kite Beach corridor pin (same beach centroid as kite-beach seed) — no verified Places listing yet.
+    lat: 19.7637836,
+    lng: -70.4226424,
+    emoji: "🍸",
+    website: "https://www.instagram.com/ataby_dr/",
+  },
+  {
     slug: "punto-frio-life-bar",
     name: "Punto Frío Life Bar",
     city: "Veragua",
@@ -3072,6 +3098,11 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
     slug: "docean-bar-villa-isabela",
   },
   {
+    pattern:
+      /steven\s*(caf[eé]|restaurant(\s*&\s*bar)?|by\s*(the\s*)?rituales)|steven\s*by\s*rituales|rituales\s*steven/i,
+    slug: "steven-cafe-sosua",
+  },
+  {
     pattern: /twenty\s*disco(\s*(&|and)?\s*lounge)?|twenty_disco_lounge/i,
     slug: "twenty-disco-lounge",
   },
@@ -3429,6 +3460,11 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
     pattern:
       /estudio\s*crea|plaza\s*(del\s*)?popular(\s*(de\s*)?cabarete)?/i,
     slug: "estudio-crea-cabarete",
+  },
+  {
+    pattern:
+      /ibiza\s*lounge(\s*(bar|restaurant|beach))?(\s*cabarete)?|ibiza\s*lounge\s*and\s*bar/i,
+    slug: "ibiza-lounge-cabarete",
   },
   {
     pattern:

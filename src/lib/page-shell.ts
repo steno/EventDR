@@ -27,6 +27,13 @@ export const PAGE_GUTTER_BLEED_CLASS =
 export const STICKY_CHROME_SURFACE_CLASS =
   "border-b border-neutral-200/90 bg-background/95 shadow-[0_1px_0_rgba(15,23,42,0.04),0_1px_3px_rgba(15,23,42,0.06)] backdrop-blur-sm dark:border-neutral-800 dark:bg-neutral-950/95 dark:shadow-[0_1px_0_rgba(255,255,255,0.06),0_1px_3px_rgba(0,0,0,0.35)]";
 
+/**
+ * Sticky bottom action chrome (event detail Reminder/Calendar/Share/Save).
+ * Upward shadow + top hairline; card-matching fill so it reads on the detail panel.
+ */
+export const STICKY_BOTTOM_CHROME_SURFACE_CLASS =
+  "border-t border-neutral-200/90 bg-white/95 shadow-[0_-1px_0_rgba(15,23,42,0.04),0_-6px_16px_rgba(15,23,42,0.08)] backdrop-blur-sm dark:border-neutral-800 dark:bg-neutral-900/95 dark:shadow-[0_-1px_0_rgba(255,255,255,0.06),0_-6px_16px_rgba(0,0,0,0.35)]";
+
 /** Listing / discovery — fluid inside the soft ceiling. */
 export const PAGE_SHELL_CLASS = `relative mx-auto w-full min-w-0 ${PAGE_MAX_WIDTH_CLASS} ${PAGE_GUTTER_CLASS}`;
 

@@ -210,22 +210,22 @@ export const SEED_EVENT_OPINIONS_BASE: EventOpinion[] = [
   {
     eventId: "groundzero-domingos-pal-pueblo",
     seriesKey: "ground-zero-disco:weekly:0",
-    body: "Plan a ride — this is a real Dominican club night, not a tourist beach crawl. Watch for whisky promos and hookah tables.",
+    body: "Plan a ride — Domingos en Tarima with DJ Melo and DJ Panda is a real airport-road disco Sunday, not a tourist beach crawl; reserve +1 849-465-1313 before you assume walk-in tables.",
     localized: {
-      es: "Planea transporte — es una noche de disco dominicana de verdad, no un crawl de playa turista. Ojo a las promos de whisky y mesas de hookah.",
-      fr: "Prévoyez un trajet — vraie nuit club dominicaine, pas un crawl plage touriste. Repérez les promos whisky et les tables chicha.",
+      es: "Planea transporte — Domingos en Tarima con DJ Melo y DJ Panda es un domingo de disco de verdad en la vía del aeropuerto, no un crawl de playa turista; reserva +1 849-465-1313 antes de asumir mesa walk-in.",
+      fr: "Prévoyez un trajet — Domingos en Tarima avec DJ Melo et DJ Panda est un vrai dimanche disco route aéroport, pas un crawl plage touriste ; réservez +1 849-465-1313 avant d’assumer une table walk-in.",
     },
     priceFeel: "moderate",
     priceNote:
-      "Local club night — entry/promos vary (whisky + hookah deals common); call ahead; cheaper than beach VIP tables",
+      "Local club night — entry/promos vary; reserve +1 849-465-1313 · @groundzero_disco",
     priceNoteLocalized: {
-      es: "Noche de disco local — entrada/promos varían (whisky + hookah frecuentes); llama antes; más barato que mesas VIP de playa",
-      fr: "Nuit club locale — entrée/promos variables (whisky + chicha fréquents) ; appelez ; moins cher que tables VIP plage",
+      es: "Noche de disco local — entrada/promos varían; reserva +1 849-465-1313 · @groundzero_disco",
+      fr: "Nuit club locale — entrée/promos variables ; réservez +1 849-465-1313 · @groundzero_disco",
     },
-    attribution: "POP research · venue + Instagram listing",
+    attribution: "POP research · @groundzero_disco Domingos en Tarima flyer + caption",
     researchNotes:
-      "Refreshed Sep 2026 Domingos de Hookah flyer (DJ Melo/Panda, whisky offers); same weekly Sunday series id.",
-    updatedAt: "2026-09-11T21:00:00.000Z",
+      "Editor flyer refresh Dec 2026 — DOMINGOS EN TARIMA; DJ MELO · DJ PANDA; WA 849-465-1313; frente aeropuerto. Same weekly Sunday id as prior Domingos de Hookah / Pal Pueblo.",
+    updatedAt: "2026-12-10T02:00:00.000Z",
   },
   {
     eventId: "el-colibri-karaoke-battle-2026",

@@ -909,6 +909,7 @@ const FILE_TO_EVENT_ID = {
   "la-chabola-wednesday-open-mic-pizza-live.jpg": "la-chabola-wednesday-open-mic",
   "groundzero-domingos-pal-pueblo.jpg": "groundzero-domingos-pal-pueblo",
   "groundzero-domingos-de-hookah.jpg": "groundzero-domingos-pal-pueblo",
+  "groundzero-domingos-en-tarima.jpg": "groundzero-domingos-pal-pueblo",
   "groundzero-sabados-latinos.jpg": "groundzero-sabados-latinos",
   "groundzero-jueves-de-frias.jpg": "groundzero-jueves-de-frias",
   "groundzero-golden-night-2026-09-25.jpg": "groundzero-golden-night-2026-09-25",
@@ -1531,6 +1532,17 @@ const FILE_TO_VENUE_SLUG = {
     "twenty-disco-pijama-dj-yosma-2026-12-11",
   "estudio-crea-open-house-hecho-aqui-2026-12-12.jpg":
     "estudio-crea-open-house-hecho-aqui-2026-12-12",
+  "isabela-food-fest-dj-coca-2026-12-18.jpg":
+    "isabela-food-fest-dj-coca-2026-12-18",
+  "isabela-food-fest-dj-dobstim-2026-12-19.jpg":
+    "isabela-food-fest-dj-dobstim-2026-12-19",
+  "beyond-the-moon-ibiza-lounge-2026-12-18.jpg":
+    "beyond-the-moon-ibiza-lounge-2026-12-18",
+  "aura-cigar-night-2026-12-12.jpg": "aura-cigar-night-2026-12-12",
+  "aura-younjosh-marley-nye-2026-12-31.jpg":
+    "aura-younjosh-marley-nye-2026-12-31",
+  "steven-cafe-tj-johnson-2026-12-24.jpg":
+    "steven-cafe-tj-johnson-2026-12-24",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg":
     "hard-rock-mj-tribute-dance-2026-12-11",
   "hard-rock-destino-montaner-2026-12-19.jpg":
@@ -1572,6 +1584,9 @@ const FILE_TO_VENUE_SLUG = {
   "estudio-crea-cabarete-lounge.jpg": "estudio-crea-cabarete",
   "estudio-crea-cabarete-lounge-v2.jpg": "estudio-crea-cabarete",
   "estudio-crea-cabarete-lounge-v3.jpg": "estudio-crea-cabarete",
+  "ibiza-lounge-cabarete-patio.jpg": "ibiza-lounge-cabarete",
+  "steven-cafe-sosua-sunset.jpg": "steven-cafe-sosua",
+  "steven-cafe-sosua-patio.jpg": "steven-cafe-sosua",
   "voyvoy-sunday-open-mic-v3.jpg": "voyvoy-sunday-open-mic",
   "voyvoy-sunday-open-mic-v4.jpg": "voyvoy-sunday-open-mic",
   "voyvoy-sunday-open-mic-v5.jpg": "voyvoy-sunday-open-mic",
