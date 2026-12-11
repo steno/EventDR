@@ -12755,4 +12755,25 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + caption @vacasagradard — MÚSICA EN VIVO; CAFÉ MECLAO ft. LISBETH NAAR; SÁBADO 19 DE DICIEMBRE; A PARTIR DE LAS 9:00 PM; Reserva de mesa 809-757-2116. Puerto Plata place listing Calle El Morro 44, pin 19.792658,-70.687974, reverse-geocodes to Calle El Morro. Not Santiago Vaca Sagrada at 19.4563,-70.664171. Venue hero is the editor-supplied patio shot under the Vaca Sagrada Asadero Callejero sign. photoTags lisbethnaar cafemeclaoband.",
     updatedAt: "2026-12-10T16:45:00.000Z",
   },
+  {
+    eventId: "kiandy-ranch-luis-vargas-navidad-2026-12-27",
+    body: "Sunday 9 PM merengue at Kiandy Ranch in El Carril, Villa Isabela — Luis Vargas, with Los Hermanos López opening early. Presale is RD$1,000 on WhatsApp +1 849-657-0126. Google’s daytime hours close around 5 PM, so this is a billed night, not a drop-in swim, and it is west of the pueblo park, not D’Ocean or the Food Fest stage.",
+    localized: {
+      es: "Merengue el domingo a las 9 PM en Kiandy Ranch, El Carril, Villa Isabela — Luis Vargas, con Los Hermanos López de apertura temprano. La preventa es RD$1,000 por WhatsApp +1 849-657-0126. El horario diurno de Google cierra alrededor de las 5 PM, así que es una noche con cartel, no un chapuzón de paso, y queda al oeste del parque del pueblo, no en D’Ocean ni en el escenario del Food Fest.",
+      fr: "Merengue dimanche à 21 h au Kiandy Ranch, El Carril, Villa Isabela — Luis Vargas, avec Los Hermanos López en première partie. La prévente est à RD$1,000 sur WhatsApp +1 849-657-0126. Les horaires de jour sur Google ferment vers 17 h : c’est une soirée à l’affiche, pas une baignade au passage, et c’est à l’ouest du parc du pueblo, pas à D’Ocean ni sur la scène du Food Fest.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Presale RD$1,000 · WhatsApp +1 849-657-0126",
+    priceNoteLocalized: {
+      es: "Preventa RD$1,000 · WhatsApp +1 849-657-0126",
+      fr: "Prévente RD$1,000 · WhatsApp +1 849-657-0126",
+    },
+    attribution: "POP research · editor flyer + Google Maps Kiandy Ranch",
+    ratingCite: "Google 4.2 · 185 reviews",
+    googleRating: 4.2,
+    googleReviewCount: 185,
+    researchNotes:
+      "Editor flyers — Dom 27 diciembre; Luis Vargas El Rey Supremo; Fiesta de Navidad; opening temprano en tarima Los Hermanos López; preventa RD$1000; WhatsApp 849-657-0126. BoletosExpress https://www.boletosexpress.com/luis-vargas-el-rey-supremo-rdvi/91531/ lists Sun 27 Dec 2026 9:00pm, Kiandy Ranch Villa Isabela, opening Los Hermanos Lopez; no tickets on sale when seeded (so no ticketUrl — door presale stays on the flyer). New venue kiandy-ranch-villa-isabela. Google Maps pin 19.8323319,-71.0686992 Plus Code RWJJ+WG; phone (809) 915-1874; 4.2/185; daytime close ~5pm. Gallery second slide is the Los Hermanos López flyer. Both flyers are typography-heavy.",
+    updatedAt: "2026-12-11T12:00:00.000Z",
+  },
 ];

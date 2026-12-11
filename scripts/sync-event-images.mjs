@@ -1165,6 +1165,10 @@ const FILE_TO_EVENT_ID = {
   "castillo-mundo-king-daily-carved-bed.jpg": "castillo-mundo-king-daily",
   "meclao-parranda-navidena-2026-12-05.jpg":
     "meclao-parranda-navidena-2026-12-05",
+  "kiandy-ranch-luis-vargas-navidad-2026-12-27.jpg":
+    "kiandy-ranch-luis-vargas-navidad-2026-12-27",
+  "kiandy-ranch-luis-vargas-navidad-2026-12-27-hermanos-lopez.jpg":
+    "kiandy-ranch-luis-vargas-navidad-2026-12-27-hermanos-lopez",
 };
 
 /** Same venue, same photo — copy after primary sync. */
@@ -1647,6 +1651,7 @@ const FILE_TO_VENUE_SLUG = {
   "altos-afterwork-puerto-plata-patio.jpg": "altos-afterwork-puerto-plata",
   "el-kaoba-cabarete-facade.jpg": "el-kaoba-cabarete",
   "vaca-sagrada-puerto-plata-patio.jpg": "vaca-sagrada-puerto-plata",
+  "kiandy-ranch-villa-isabela.jpg": "kiandy-ranch-villa-isabela",
   "castillo-mundo-king-facade.jpg": "castillo-mundo-king-facade",
   "037-bar-restaurant-entrance.jpg": "037-bar-restaurant",
   "goddess-la-diosa-cabarete-v2.jpg": "goddess-la-diosa-cabarete",

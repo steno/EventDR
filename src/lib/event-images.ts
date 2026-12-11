@@ -1274,6 +1274,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "twenty-disco-bellakeo-roger-santana-2026-12-19.jpg",
   "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19":
     "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19.jpg",
+  "kiandy-ranch-luis-vargas-navidad-2026-12-27":
+    "kiandy-ranch-luis-vargas-navidad-2026-12-27.jpg",
   "groundzero-viernes-locos": "groundzero-viernes-locos.jpg",
   "groundzero-sabados-latinos": "groundzero-sabados-latinos.jpg",
   "groundzero-jueves-de-frias": "groundzero-jueves-de-frias.jpg",
@@ -1709,6 +1711,8 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "ambar-lounge-bandoleras-fridays-weekly": "object-bottom",
   "ambar-lounge-bandoleras-2026-11-06": "object-top",
   "isabela-food-fest-ronny-manuel-2026-12-20": "object-top",
+  // Face sits under the script title — keep Luis Vargas in the card crop.
+  "kiandy-ranch-luis-vargas-navidad-2026-12-27": "object-[50%_46%]",
 };
 
 /**
@@ -2093,6 +2097,18 @@ const EVENT_GALLERY_SLIDES: Record<
       label: "Carved bed",
     },
   ],
+  "kiandy-ranch-luis-vargas-navidad-2026-12-27": [
+    {
+      file: "kiandy-ranch-luis-vargas-navidad-2026-12-27.jpg",
+      venueSlug: "kiandy-ranch-villa-isabela",
+      label: "Luis Vargas",
+    },
+    {
+      file: "kiandy-ranch-luis-vargas-navidad-2026-12-27-hermanos-lopez.jpg",
+      venueSlug: "kiandy-ranch-villa-isabela",
+      label: "Los Hermanos López",
+    },
+  ],
 };
 
 export function getEventGallerySlides(
@@ -2245,6 +2261,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16.jpg",
   "twenty-disco-bellakeo-roger-santana-2026-12-19.jpg",
   "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19.jpg",
+  "kiandy-ranch-luis-vargas-navidad-2026-12-27.jpg",
+  "kiandy-ranch-luis-vargas-navidad-2026-12-27-hermanos-lopez.jpg",
   "groundzero-domingos-en-tarima.jpg",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg",
   "hard-rock-destino-montaner-2026-12-19.jpg",

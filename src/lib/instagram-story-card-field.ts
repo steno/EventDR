@@ -152,6 +152,12 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#ff1f35",
     to: "#b00818",
   },
+  // Sea Horse Holiday Night Market — holly green from the flyer border.
+  // Auto sampling remaps the warm golds to the shared coral field.
+  "sea-horse-holiday-night-market-2026-12-12": {
+    from: "#1eb859",
+    to: "#0f6a32",
+  },
 };
 
 export function getStoryFieldOverride(

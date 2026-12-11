@@ -2836,6 +2836,23 @@ export const SEED_VENUES: Venue[] = [
     website: "https://ultrainfinityhotel.com",
     phone: "+18094802698",
   },
+  {
+    slug: "kiandy-ranch-villa-isabela",
+    name: "Kiandy Ranch",
+    city: "Villa Isabela",
+    description:
+      "Pool ranch and recreation center in El Carril, Villa Isabela — west of Puerto Plata city, on the road toward Playa La Ensenada. Palapa pool, stone fountain, and a stage for billed nights. Google Maps pins Plus Code RWJJ+WG, lists daytime hours closing around 5 PM, and phone +1 809-915-1874. Concert nights use the flyer WhatsApp. Not the municipal park glorieta and not D’Ocean Bar.",
+    // Google Maps place Kiandy Ranch — 19.8323319, -71.0686992 (Plus Code RWJJ+WG).
+    lat: 19.8323319,
+    lng: -71.0686992,
+    emoji: "🏊",
+    phone: "+18099151874",
+    website:
+      "https://www.google.com/maps/place/Kiandy+Ranch/@19.8323319,-71.0686992,17z",
+    googleRating: 4.2,
+    googleReviewCount: 185,
+    googleRatingFetchedAt: "2026-12-11T17:10:00.000Z",
+  },
 ];
 
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */
@@ -3564,6 +3581,10 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   {
     pattern: /el\s*kaoba|hotel\s*kaoba|kaoba\s*hotel/i,
     slug: "el-kaoba-cabarete",
+  },
+  {
+    pattern: /kiandy\s*ranch|centro\s*recreativo\s*kiandy/i,
+    slug: "kiandy-ranch-villa-isabela",
   },
 ];
 

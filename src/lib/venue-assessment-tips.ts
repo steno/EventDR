@@ -1713,6 +1713,14 @@ export const VENUE_TIP_COPY: Record<
       fr: "Hôtel sur Calle Principal en face de W, à quelques pas de la plage de Cabarete — entrez par El Kaoba pour les expositions et événements de l’hôtel, et appelez la réception au +1 849-472-8725 si vous cherchez la salle.",
     },
   },
+  "kiandy-ranch-villa-isabela": {
+    body: "Pool ranch in El Carril, Villa Isabela — palapas and a stone fountain west of the pueblo, not the municipal park and not D’Ocean. Google’s daytime listing closes around 5 PM (+1 809-915-1874); a 9 PM concert is a separate billed night, so confirm the flyer WhatsApp before you taxi out.",
+    localized: {
+      en: "Pool ranch in El Carril, Villa Isabela — palapas and a stone fountain west of the pueblo, not the municipal park and not D’Ocean. Google’s daytime listing closes around 5 PM (+1 809-915-1874); a 9 PM concert is a separate billed night, so confirm the flyer WhatsApp before you taxi out.",
+      es: "Rancho con piscina en El Carril, Villa Isabela — palapas y fuente de piedra al oeste del pueblo, no el parque municipal ni D’Ocean. El horario diurno de Google cierra alrededor de las 5 PM (+1 809-915-1874); un concierto a las 9 PM es una noche con cartel aparte, así que confirma el WhatsApp del flyer antes del taxi.",
+      fr: "Ranch avec piscine à El Carril, Villa Isabela — palapas et fontaine en pierre à l’ouest du pueblo, pas le parc municipal ni D’Ocean. L’horaire de jour sur Google ferme vers 17 h (+1 809-915-1874) ; un concert à 21 h est une soirée à l’affiche à part, donc confirmez le WhatsApp du flyer avant le taxi.",
+    },
+  },
   "plaza-40": {
     body: "Historic-center house at Calle Duarte 40, two corners off Calle de las Sombrillas — recycled-art patio and eco shop (Plaza 40 / Casa 40), not the umbrella street itself; TripAdvisor’s managed hours run 11:30 AM–11 PM, breakfast from 9 AM Sat–Sun, so confirm @plaza40rd / +1 849-291-1300 before you walk over.",
     localized: {

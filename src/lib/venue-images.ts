@@ -292,6 +292,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "el-kaoba-cabarete": "el-kaoba-cabarete-facade.jpg",
   // POP-supplied patio tables under the Vaca Sagrada Asadero Callejero sign.
   "vaca-sagrada-puerto-plata": "vaca-sagrada-puerto-plata-patio.jpg",
+  // Google Maps pool / palapa place shot (El Carril, Villa Isabela).
+  "kiandy-ranch-villa-isabela": "kiandy-ranch-villa-isabela.jpg",
 };
 
 /** Cache-busted URL for general venue thumbnails / JSON-LD. */

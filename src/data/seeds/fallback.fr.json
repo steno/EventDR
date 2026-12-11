@@ -16656,5 +16656,34 @@
       "cafemeclaoband"
     ],
     "imageEmoji": "🎤"
+  },
+  {
+    "id": "kiandy-ranch-luis-vargas-navidad-2026-12-27",
+    "title": "Luis Vargas Fête de Noël — Kiandy Ranch",
+    "description": "Luis Vargas, El Rey Supremo, joue une soirée de Noël au Kiandy Ranch, secteur El Carril, Villa Isabela — dimanche 27 décembre 2026 à 21 h, avec Los Hermanos López en première partie, tôt sur scène. Prévente RD$1,000. Infos et réservations sur WhatsApp +1 849-657-0126. Ranch avec piscine à l'ouest du pueblo — pas la scène du Food Fest au parc municipal, ni D'Ocean Bar. BoletosExpress annonce le concert ; aucun billet n'y était en vente au moment de l'ajout.",
+    "date": "2026-12-27",
+    "time": "9:00 PM",
+    "location": "Villa Isabela",
+    "venue": "Kiandy Ranch",
+    "venueSlug": "kiandy-ranch-villa-isabela",
+    "address": "El Carril, Villa Isabela 57000 (Plus Code RWJJ+WG)",
+    "lat": 19.8323319,
+    "lng": -71.0686992,
+    "category": "christmas",
+    "categories": [
+      "music",
+      "concert"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$1,000",
+    "phone": "+18496570126",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.boletosexpress.com/luis-vargas-el-rey-supremo-rdvi/91531/",
+    "lineup": [
+      "Luis Vargas",
+      "Los Hermanos López"
+    ],
+    "imageEmoji": "🎄"
   }
 ]

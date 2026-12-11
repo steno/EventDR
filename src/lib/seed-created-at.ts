@@ -684,6 +684,7 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
     "2026-12-10T17:00:00.000Z",
   "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19":
     "2026-12-10T16:45:00.000Z",
+  "kiandy-ranch-luis-vargas-navidad-2026-12-27": "2026-12-11T12:00:00.000Z",
 };
 
 /** Fill missing `createdAt` from {@link SEED_CREATED_AT} (does not overwrite). */

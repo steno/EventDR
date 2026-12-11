@@ -2464,6 +2464,17 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "kiandy-ranch-villa-isabela",
+    verdictKey: "solid_visitor_activity",
+    crowdFit: ["local", "family", "mixed"],
+    axes: { recommend: 4.2, atmosphere: 4.2, value: 4.0, practical: 3.2 },
+    themes: [
+      { key: "family_friendly", sentiment: "positive", audience: "family" },
+      { key: "live_music", sentiment: "positive" },
+      { key: "easy_to_find", sentiment: "mixed", audience: "visitor" },
+    ],
+  }),
+  editorial({
     venueSlug: "mi-campito-bar-piscina",
     verdictKey: "strong_local_nightlife",
     crowdFit: ["local", "nightlife", "mixed"],

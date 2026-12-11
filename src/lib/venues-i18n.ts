@@ -1559,6 +1559,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Hôtel et résidence sur Calle Principal, Cabarete, en face de W — piscine, Coco-Cafe et espace événementiel à quelques pas de la plage. Réception +1 849-472-8725 · elkaoba.com.",
     },
   },
+  "kiandy-ranch-villa-isabela": {
+    name: {
+      es: "Kiandy Ranch",
+      fr: "Kiandy Ranch",
+    },
+    description: {
+      es: "Rancho con piscina y centro recreativo en El Carril, Villa Isabela — al oeste de la ciudad de Puerto Plata, camino a Playa La Ensenada. Piscina con palapas, fuente de piedra y tarima para noches con cartel. Google Maps clava el pin en el Plus Code RWJJ+WG, horario diurno que cierra alrededor de las 5 PM, y teléfono +1 809-915-1874. Las noches de concierto usan el WhatsApp del flyer. No es la glorieta del parque municipal ni D’Ocean Bar.",
+      fr: "Ranch avec piscine et centre de loisirs à El Carril, Villa Isabela — à l’ouest de Puerto Plata, sur la route de Playa La Ensenada. Piscine à palapas, fontaine en pierre et scène pour les soirées à l’affiche. Google Maps épingle le Plus Code RWJJ+WG, des horaires de jour qui ferment vers 17 h, et le téléphone +1 809-915-1874. Les nuits de concert passent par le WhatsApp du flyer. Pas la gloriette du parc municipal, ni D’Ocean Bar.",
+    },
+  },
   "plaza-40": {
     name: {
       es: "Plaza 40 (Casa 40)",
