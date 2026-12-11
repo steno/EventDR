@@ -12611,4 +12611,148 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG https://www.instagram.com/p/DgpyZFtRN5k/ — VIERNES 11.12.2026; ROGER SANTANA; 2X1 BRUGAL DOBLE RESERVA; LOC. DETRÁS DE SIBLINGS FOOD PARK, PUERTO PLATA. No start time or cover on art. Venue hours MIER-DOM 5PM-12AM. Pin rear yard 19.784398,-70.673168, not Siblings entrance, Toscana upstairs, or Lust Afterwork on Manolo Tavárez Justo. photoTags rogersantanaa.",
     updatedAt: "2026-12-10T14:00:00.000Z",
   },
+  {
+    eventId: "meclao-dembow-reggaeton-junier-lockward-2026-12-11",
+    body: "Friday dembow and reggaeton with Junier Lockward at Mecla'o on Luis Ginebra 49 — cover is not on the flyer, so reserve a table at 829-374-7028. This is the rooftop, not Alto's Afterwork the same Friday behind Siblings Food Park.",
+    localized: {
+      es: "Viernes de dembow y reggaetón con Junier Lockward en Mecla'o, Luis Ginebra 49 — el cover no está en el flyer, así que reserva mesa al 829-374-7028. Es el rooftop, no Alto's Afterwork el mismo viernes detrás de Siblings Food Park.",
+      fr: "Vendredi dembow et reggaeton avec Junier Lockward au Mecla'o, Luis Ginebra 49 — le cover n'est pas sur le flyer, réservez une table au 829-374-7028. C'est le rooftop, pas Alto's Afterwork le même vendredi derrière Siblings Food Park.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — reservations 829-374-7028",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — reservas 829-374-7028",
+      fr: "Cover à confirmer — réservations 829-374-7028",
+    },
+    attribution: "POP research · @meclaorooftop Dembow y Reggaetón flyer",
+    researchNotes:
+      "Editor story flyer @meclaorooftop — DEMBOW Y REGGAETON; VIE 11 DIC; JUNIER LOCKWARD; RESERVACIONES 829-374-7028; LUIS GINEBRA, NO. 49, PUERTO PLATA. Story audio line names DJ Roman, Maximiliano Bernard… not used as confirmed lineup. Existing venue pin 19.788312,-70.677453 reverse-geocodes to Av. Luis Ginebra. photoTags jlockward.",
+    updatedAt: "2026-12-10T18:30:00.000Z",
+  },
+  {
+    eventId: "twenty-disco-sabado-de-velocidad-2026-12-12",
+    body: "Saturday no-cover night at Twenty in Playa Dorada Mall with DJ Soky and DJ David Martínez — walk in without a cover charge, and don't mix it up with The Last Drink's Junier Lockward party the same Saturday by the bridge.",
+    localized: {
+      es: "Sábado sin cover en Twenty, Playa Dorada Mall, con DJ Soky y DJ David Martínez — entra sin cover y no lo confundas con la fiesta de Junier Lockward en The Last Drink el mismo sábado junto al puente.",
+      fr: "Samedi sans cover au Twenty, Playa Dorada Mall, avec DJ Soky et DJ David Martínez — entrez sans cover et ne le confondez pas avec la soirée Junier Lockward de The Last Drink le même samedi près du pont.",
+    },
+    priceFeel: "budget",
+    priceNote: "No cover — @twenty_disco_lounge",
+    priceNoteLocalized: {
+      es: "Sin cover — @twenty_disco_lounge",
+      fr: "Sans cover — @twenty_disco_lounge",
+    },
+    attribution: "POP research · @twenty_disco_lounge Sábado de Velocidad flyer",
+    researchNotes:
+      "Editor flyer + IG caption @twenty_disco_lounge — SÁBADO DE VELOCIDAD; Sábado 12 de diciembre; @djsoky y @djdavid.martinez; Twenty — Playa Dorada Mall, Puerto Plata; NO COVER. Existing venue pin 19.769476,-70.643033 reverse-geocodes to Calle Principal Playa Dorada. photoTags djsoky djdavid.martinez.",
+    updatedAt: "2026-12-10T18:15:00.000Z",
+  },
+  {
+    eventId: "punto-frio-domingo-monarka-2026-12-13",
+    body: "Sunday DJ Monarka live mix at Punto Frío on C/ Duarte 51 in Villa Progreso — cubetazo is RD$1,000, cover is not printed, and this is the Veragua bar, not a Cabarete strip club. WhatsApp 809-982-5850 before you ride inland.",
+    localized: {
+      es: "Domingo de live mix con DJ Monarka en Punto Frío, C/ Duarte 51, Villa Progreso — el cubetazo es RD$1,000, el cover no está impreso, y es el bar de Veragua, no un club de la franja de Cabarete. WhatsApp 809-982-5850 antes de subir tierra adentro.",
+      fr: "Dimanche live mix avec DJ Monarka au Punto Frío, C/ Duarte 51, Villa Progreso — le cubetazo est à RD$1,000, le cover n'est pas imprimé, et c'est le bar de Veragua, pas un club de la bande de Cabarete. WhatsApp 809-982-5850 avant de monter à l'intérieur.",
+    },
+    priceFeel: "budget",
+    priceNote: "Cover TBA · cubetazo RD$1,000 — WhatsApp 809-982-5850",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · cubetazo RD$1,000 — WhatsApp 809-982-5850",
+      fr: "Cover à confirmer · cubetazo RD$1,000 — WhatsApp 809-982-5850",
+    },
+    attribution: "POP research · @puntofrio_lifebar DJ Monarka flyer",
+    researchNotes:
+      "Editor flyer — PUNTO FRIO LIFE BAR; DOMINGO 13; DJ MONARKA EL THERIAN; LIVE MIX; CUBETAZO POR $1,000; INFO & RSV 809-982-5850; C/DUARTE #51, VILLA PROGRESO, VERAGUA G.H. Existing venue pin 19.66984,-70.36949 reverse-geocodes to Cabarete–Gaspar Hernández road, Veragua. photoTags dj_monarka.",
+    updatedAt: "2026-12-10T18:00:00.000Z",
+  },
+  {
+    eventId: "nueve-very-merry-mahjong-2026-12-16",
+    body: "Wednesday Christmas mahjong at Nueve on Luis Ginebra 45 — beginners take Mahjong 101 at 6 PM for RD$2,000 with only 12 spots, and open play starts at 7:30 PM for RD$500. Come for the lesson if you don't already play.",
+    localized: {
+      es: "Mahjong navideño el miércoles en Nueve, Luis Ginebra 45 — quien empieza toma Mahjong 101 a las 6 PM por RD$2,000 con solo 12 cupos, y el open play arranca a las 7:30 PM por RD$500. Ven a la clase si todavía no sabes jugar.",
+      fr: "Mahjong de Noël le mercredi au Nueve, Luis Ginebra 45 — les débutants prennent Mahjong 101 à 18 h pour RD$2,000 avec seulement 12 places, et l'open play commence à 19 h 30 pour RD$500. Venez au cours si vous ne savez pas encore jouer.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Open play RD$500 · Mahjong 101 RD$2,000",
+    priceNoteLocalized: {
+      es: "Open play RD$500 · Mahjong 101 RD$2,000",
+      fr: "Open play RD$500 · Mahjong 101 RD$2,000",
+    },
+    attribution: "POP research · @thehost_rd × Nueve mahjong flyer",
+    researchNotes:
+      "Editor flyer + caption @thehost_rd — A VERY MERRY MAHJONG PARTY; MAHJONG 101 Y OPEN PLAY; con Susana Maria; 16 DIC; miércoles 16 de diciembre en Nueve; mahjong party navideño; Mahjong 101 6:00 p.m. RD$2,000; Open Play desde 7:30 p.m. RD$500; trago de bienvenida, trinkets + rifas; 2x1 tequila y ginebra 7–9 PM; solo 12 cupos para Mahjong 101. Existing venue pin 19.7894175,-70.6788284 reverse-geocodes to Av. Luis Ginebra. photoTags thehost_rd soysusanamaria.",
+    updatedAt: "2026-12-10T17:45:00.000Z",
+  },
+  {
+    eventId: "pregame-roof-welcome-christmas-2026-12-16",
+    body: "Wednesday Welcome Christmas with Lizbeth Naar and Café Meclao Band from 8 PM across Pregame Roof and Ambar Lounge at Luis Ginebra 45 — RSVP (809) 781-8677. Same building as Nueve's mahjong night, different floor and a live band instead of tiles.",
+    localized: {
+      es: "Welcome Christmas el miércoles con Lizbeth Naar y Café Meclao Band desde las 8 PM en Pregame Roof y Ambar Lounge, Luis Ginebra 45 — RSVP (809) 781-8677. Mismo edificio que el mahjong de Nueve, otro piso y banda en vivo en vez de fichas.",
+      fr: "Welcome Christmas le mercredi avec Lizbeth Naar et Café Meclao Band dès 20 h au Pregame Roof et Ambar Lounge, Luis Ginebra 45 — RSVP (809) 781-8677. Même immeuble que le mahjong de Nueve, autre étage et groupe live plutôt que des tuiles.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — RSVP (809) 781-8677",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — RSVP (809) 781-8677",
+      fr: "Cover à confirmer — RSVP (809) 781-8677",
+    },
+    attribution: "POP research · @pregameroof Welcome Christmas flyer",
+    researchNotes:
+      "Editor flyer + caption @pregameroof — WELCOME CHRISTMAS; LIZBETH NAAR & CAFE MECLAO BAND EN VIVO; 16 DIC; a partir de las 8:00pm; RSVP (809) 781 8677; AVENIDA LUIS GINEBRA NO.45, SEGUNDO Y TERCER NIVEL, PUERTO PLATA. Existing Pregame pin 19.7894021,-70.678834 reverse-geocodes to Av. Luis Ginebra. photoTags lisbethnaar cafemeclaoband.",
+    updatedAt: "2026-12-10T17:30:00.000Z",
+  },
+  {
+    eventId: "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16",
+    body: "Free Wednesday evening at El Kaoba on Calle Principal — kids' Cabarete photos, awards, and live music with Lena Dardelet from 5:00 to 7:30 PM. Audience votes on site, so arrive in time to see the prints.",
+    localized: {
+      es: "Miércoles gratis en El Kaoba, Calle Principal — fotos de Cabarete hechas por jóvenes, premiación y música en vivo con Lena Dardelet de 5:00 a 7:30 PM. El público vota en el lugar, así que llega a tiempo para ver las fotos.",
+      fr: "Mercredi gratuit à El Kaoba, Calle Principal — photos de Cabarete par des jeunes, remise de prix et musique live avec Lena Dardelet de 17 h à 19 h 30. Le public vote sur place, arrivez à temps pour voir les tirages.",
+    },
+    priceFeel: "budget",
+    priceNote: "Free entry — open to all",
+    priceNoteLocalized: {
+      es: "Entrada libre — abierto a todos",
+      fr: "Entrée libre — ouvert à tous",
+    },
+    attribution: "POP research · @insidelens.dr Cabarete photo reveal flyer",
+    researchNotes:
+      "Editor flyer + caption @insidelens.dr — CABARETE a través de sus ojos; 16.12; 5:00–7:30 PM; Revelado y premiación; LENA DARDELET; EL KAOBA, CABARETE; Entrada libre · Abierto a todos. Pin OSM Hotel Kaoba 19.749299,-70.410094. Official site facade used as venue hero. photoTags lenadardelet insidelens.dr.",
+    updatedAt: "2026-12-10T17:15:00.000Z",
+  },
+  {
+    eventId: "twenty-disco-bellakeo-roger-santana-2026-12-19",
+    body: "Saturday Bellakeo at Twenty in Playa Dorada Mall, with Roger Santana as the first confirmed DJ — cover is not on the post, so check @twenty_disco_lounge before you go. Different night from his Alto's Afterwork set on 11 December.",
+    localized: {
+      es: "Bellakeo el sábado en Twenty, Playa Dorada Mall, con Roger Santana como primer DJ confirmado — el cover no está en el post, así que mira @twenty_disco_lounge antes de ir. Es otra noche, distinta de su set en Alto's Afterwork el 11 de diciembre.",
+      fr: "Bellakeo le samedi au Twenty, Playa Dorada Mall, avec Roger Santana comme premier DJ confirmé — le cover n'est pas sur le post, vérifiez @twenty_disco_lounge avant d'y aller. Autre soirée que son set chez Alto's Afterwork le 11 décembre.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @twenty_disco_lounge",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @twenty_disco_lounge",
+      fr: "Cover à confirmer — @twenty_disco_lounge",
+    },
+    attribution: "POP research · @twenty_disco_lounge Bellakeo flyer",
+    researchNotes:
+      "Editor flyer + caption @twenty_disco_lounge — BELLAKEO; sábado 19 de diciembre; PRIMER DJ CONFIRMADO: ROGER SANTANA; TWENTY DISCO & LOUNGE; Playa Dorada Mall, Puerto Plata; flyer date 19/12/26. Cover not printed. Existing venue pin 19.769476,-70.643033. photoTags rogersantanaa.",
+    updatedAt: "2026-12-10T17:00:00.000Z",
+  },
+  {
+    eventId: "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19",
+    body: "Saturday live music from 9 PM at Vaca Sagrada on Calle El Morro 44 — Café Meclao with Lisbeth Naar, dinner and a drink. Reserve at 809-757-2116, and use the Puerto Plata dining room, not the Santiago restaurant with the same name.",
+    localized: {
+      es: "Música en vivo el sábado desde las 9 PM en Vaca Sagrada, Calle El Morro 44 — Café Meclao con Lisbeth Naar, cena y un trago. Reserva al 809-757-2116, y usa el comedor de Puerto Plata, no el restaurante de Santiago con el mismo nombre.",
+      fr: "Musique live le samedi dès 21 h chez Vaca Sagrada, Calle El Morro 44 — Café Meclao avec Lisbeth Naar, dîner et un verre. Réservez au 809-757-2116, et allez à la salle de Puerto Plata, pas au restaurant de Santiago du même nom.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — reserve 809-757-2116",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — reserva 809-757-2116",
+      fr: "Cover à confirmer — réservez au 809-757-2116",
+    },
+    attribution: "POP research · @vacasagradard Café Meclao flyer",
+    researchNotes:
+      "Editor flyer + caption @vacasagradard — MÚSICA EN VIVO; CAFÉ MECLAO ft. LISBETH NAAR; SÁBADO 19 DE DICIEMBRE; A PARTIR DE LAS 9:00 PM; Reserva de mesa 809-757-2116. Puerto Plata place listing Calle El Morro 44, pin 19.792658,-70.687974, reverse-geocodes to Calle El Morro. Not Santiago Vaca Sagrada at 19.4563,-70.664171. Venue hero is the editor-supplied patio shot under the Vaca Sagrada Asadero Callejero sign. photoTags lisbethnaar cafemeclaoband.",
+    updatedAt: "2026-12-10T16:45:00.000Z",
+  },
 ];

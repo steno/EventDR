@@ -1560,6 +1560,22 @@ const FILE_TO_VENUE_SLUG = {
     "steven-cafe-tj-johnson-2026-12-24",
   "altos-afterwork-roger-santana-2026-12-11.jpg":
     "altos-afterwork-roger-santana-2026-12-11",
+  "meclao-dembow-reggaeton-junier-lockward-2026-12-11.jpg":
+    "meclao-dembow-reggaeton-junier-lockward-2026-12-11",
+  "twenty-disco-sabado-de-velocidad-2026-12-12.jpg":
+    "twenty-disco-sabado-de-velocidad-2026-12-12",
+  "punto-frio-domingo-monarka-2026-12-13.jpg":
+    "punto-frio-domingo-monarka-2026-12-13",
+  "nueve-very-merry-mahjong-2026-12-16.jpg":
+    "nueve-very-merry-mahjong-2026-12-16",
+  "pregame-roof-welcome-christmas-2026-12-16.jpg":
+    "pregame-roof-welcome-christmas-2026-12-16",
+  "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16.jpg":
+    "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16",
+  "twenty-disco-bellakeo-roger-santana-2026-12-19.jpg":
+    "twenty-disco-bellakeo-roger-santana-2026-12-19",
+  "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19.jpg":
+    "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg":
     "hard-rock-mj-tribute-dance-2026-12-11",
   "hard-rock-destino-montaner-2026-12-19.jpg":
@@ -1629,6 +1645,8 @@ const FILE_TO_VENUE_SLUG = {
   "the-grounds-cafe.jpg": "the-grounds-cafe",
   "plaza-40-interior.jpg": "plaza-40",
   "altos-afterwork-puerto-plata-patio.jpg": "altos-afterwork-puerto-plata",
+  "el-kaoba-cabarete-facade.jpg": "el-kaoba-cabarete",
+  "vaca-sagrada-puerto-plata-patio.jpg": "vaca-sagrada-puerto-plata",
   "castillo-mundo-king-facade.jpg": "castillo-mundo-king-facade",
   "037-bar-restaurant-entrance.jpg": "037-bar-restaurant",
   "goddess-la-diosa-cabarete-v2.jpg": "goddess-la-diosa-cabarete",

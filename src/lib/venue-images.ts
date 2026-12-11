@@ -288,6 +288,10 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "altos-afterwork-puerto-plata": "altos-afterwork-puerto-plata-patio.jpg",
   // POP-supplied — Castillo Mundo King facade / Mundo King sign (Camino del Llibre).
   "castillo-mundo-king": "castillo-mundo-king-facade.jpg",
+  // Official El Kaoba facade with the hotel sign (Calle Principal, Cabarete).
+  "el-kaoba-cabarete": "el-kaoba-cabarete-facade.jpg",
+  // POP-supplied patio tables under the Vaca Sagrada Asadero Callejero sign.
+  "vaca-sagrada-puerto-plata": "vaca-sagrada-puerto-plata-patio.jpg",
 };
 
 /** Cache-busted URL for general venue thumbnails / JSON-LD. */
@@ -323,6 +327,8 @@ const VENUE_HERO_OBJECT_POSITION: Record<string, string> = {
   "casa-tuva-cabarete": "object-top",
   // Facade storefront — keep the grounds sign / glass front at the top of the crop.
   "the-grounds-cafe": "object-top",
+  // Keep the Vaca Sagrada sign in wide card crops.
+  "vaca-sagrada-puerto-plata": "object-top",
 };
 
 export function getVenueHeroObjectPosition(slug: string): string {

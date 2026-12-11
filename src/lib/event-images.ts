@@ -1258,6 +1258,22 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "steven-cafe-tj-johnson-2026-12-24.jpg",
   "altos-afterwork-roger-santana-2026-12-11":
     "altos-afterwork-roger-santana-2026-12-11.jpg",
+  "meclao-dembow-reggaeton-junier-lockward-2026-12-11":
+    "meclao-dembow-reggaeton-junier-lockward-2026-12-11.jpg",
+  "twenty-disco-sabado-de-velocidad-2026-12-12":
+    "twenty-disco-sabado-de-velocidad-2026-12-12.jpg",
+  "punto-frio-domingo-monarka-2026-12-13":
+    "punto-frio-domingo-monarka-2026-12-13.jpg",
+  "nueve-very-merry-mahjong-2026-12-16":
+    "nueve-very-merry-mahjong-2026-12-16.jpg",
+  "pregame-roof-welcome-christmas-2026-12-16":
+    "pregame-roof-welcome-christmas-2026-12-16.jpg",
+  "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16":
+    "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16.jpg",
+  "twenty-disco-bellakeo-roger-santana-2026-12-19":
+    "twenty-disco-bellakeo-roger-santana-2026-12-19.jpg",
+  "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19":
+    "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19.jpg",
   "groundzero-viernes-locos": "groundzero-viernes-locos.jpg",
   "groundzero-sabados-latinos": "groundzero-sabados-latinos.jpg",
   "groundzero-jueves-de-frias": "groundzero-jueves-de-frias.jpg",
@@ -2221,6 +2237,14 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "aura-younjosh-marley-nye-2026-12-31.jpg",
   "steven-cafe-tj-johnson-2026-12-24.jpg",
   "altos-afterwork-roger-santana-2026-12-11.jpg",
+  "meclao-dembow-reggaeton-junier-lockward-2026-12-11.jpg",
+  "twenty-disco-sabado-de-velocidad-2026-12-12.jpg",
+  "punto-frio-domingo-monarka-2026-12-13.jpg",
+  "nueve-very-merry-mahjong-2026-12-16.jpg",
+  "pregame-roof-welcome-christmas-2026-12-16.jpg",
+  "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16.jpg",
+  "twenty-disco-bellakeo-roger-santana-2026-12-19.jpg",
+  "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19.jpg",
   "groundzero-domingos-en-tarima.jpg",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg",
   "hard-rock-destino-montaner-2026-12-19.jpg",

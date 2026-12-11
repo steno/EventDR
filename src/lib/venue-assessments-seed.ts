@@ -2433,6 +2433,26 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "vaca-sagrada-puerto-plata",
+    verdictKey: "strong_local_food",
+    crowdFit: ["local", "mixed"],
+    axes: { recommend: 3.7, atmosphere: 3.8, value: 4.0, practical: 3.6 },
+    themes: [
+      { key: "easy_to_find", sentiment: "mixed", audience: "visitor" },
+      { key: "good_for_guests", sentiment: "positive", audience: "local" },
+    ],
+  }),
+  editorial({
+    venueSlug: "el-kaoba-cabarete",
+    verdictKey: "reliable_visitor_pick",
+    crowdFit: ["visitor", "mixed"],
+    axes: { recommend: 4.0, atmosphere: 4.1, value: 3.9, practical: 4.2 },
+    themes: [
+      { key: "easy_to_find", sentiment: "positive", audience: "visitor" },
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+    ],
+  }),
+  editorial({
     venueSlug: "plaza-40",
     verdictKey: "reliable_visitor_pick",
     crowdFit: ["visitor", "local", "mixed"],

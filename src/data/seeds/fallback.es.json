@@ -16401,5 +16401,263 @@
       "rogersantanaa"
     ],
     "imageEmoji": "🎧"
+  },
+  {
+    "id": "meclao-dembow-reggaeton-junier-lockward-2026-12-11",
+    "title": "Mecla'o — Dembow y Reggaetón · Junier Lockward · 11 dic",
+    "description": "Noche de dembow y reggaetón con Junier Lockward en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — viernes 11 de diciembre 2026. Cover y hora de inicio no están impresos. Reservas 829-374-7028 · Instagram @meclaorooftop. Viernes de rooftop en Luis Ginebra — no es Roger Santana en Alto's Afterwork la misma noche detrás de Siblings Food Park, ni el Viernes de Pijama de Twenty Disco en Playa Dorada Mall.",
+    "date": "2026-12-11",
+    "location": "Puerto Plata",
+    "venue": "Mecla'o Rooftop Lounge",
+    "venueSlug": "meclao-rooftop",
+    "address": "Av. Luis Ginebra No. 49, Puerto Plata",
+    "lat": 19.788312,
+    "lng": -70.677453,
+    "phone": "+18293747028",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/meclaorooftop/",
+    "instagram": "meclaorooftop",
+    "lineup": [
+      "Junier Lockward",
+      "Dembow y Reggaetón"
+    ],
+    "photoTags": [
+      "jlockward"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "twenty-disco-sabado-de-velocidad-2026-12-12",
+    "title": "Twenty Disco — Sábado de Velocidad · 12 dic",
+    "description": "Sábado de Velocidad con DJ Soky y DJ David Martínez en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — sábado 12 de diciembre 2026. Sin cover. Sábado de disco en el mall — no es Party Alta Gama de The Last Drink con Junier Lockward la misma noche junto al Puente de la Guinea, ni el Viernes de Pijama de Twenty la noche anterior. Instagram @twenty_disco_lounge · @djsoky @djdavid.martinez.",
+    "date": "2026-12-12",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "DJ Soky",
+      "DJ David Martínez"
+    ],
+    "photoTags": [
+      "djsoky",
+      "djdavid.martinez"
+    ],
+    "imageEmoji": "⚡"
+  },
+  {
+    "id": "punto-frio-domingo-monarka-2026-12-13",
+    "title": "Punto Frío — DJ Monarka · Domingo 13 dic",
+    "description": "Live mix de DJ Monarka en Punto Frío Life Bar, C/ Duarte #51, Villa Progreso, Veragua — domingo 13 de diciembre 2026. Cubetazo por RD$1,000. Cover y hora de inicio no están impresos. Info y RSVP WhatsApp 809-982-5850 · Instagram @puntofrio_lifebar. Domingo de DJ en Veragua — no es la cabalgata Calentamiento de Aguinaldo la misma tarde en Veragua, ni la reapertura de noviembre de Punto Frío con Monarka.",
+    "date": "2026-12-13",
+    "location": "Veragua",
+    "venue": "Punto Frío Life Bar",
+    "venueSlug": "punto-frio-life-bar",
+    "address": "C/ Duarte #51, Villa Progreso, Veragua (Distrito Municipal Veragua), Gaspar Hernández",
+    "lat": 19.66984,
+    "lng": -70.36949,
+    "phone": "+18099825850",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/puntofrio_lifebar/",
+    "instagram": "puntofrio_lifebar",
+    "lineup": [
+      "DJ Monarka",
+      "El Therian",
+      "Live mix"
+    ],
+    "photoTags": [
+      "dj_monarka"
+    ],
+    "imageEmoji": "🍸"
+  },
+  {
+    "id": "nueve-very-merry-mahjong-2026-12-16",
+    "title": "Nueve — Very Merry Mahjong Party · 16 dic",
+    "description": "Very Merry Mahjong Party en Nueve Restaurante & Bar, Av. Luis Ginebra #45, Puerto Plata — miércoles 16 de diciembre 2026. Mahjong 101 con Susana María a las 6:00 PM, RD$2,000, solo 12 cupos. Open play desde las 7:30 PM, RD$500. Trago de bienvenida, trinkets y rifas; 2x1 en tequila y ginebra de 7:00 PM a 9:00 PM. Noche navideña de mahjong The Host × Nueve — no es el Game Night semanal de los miércoles en Nueve, ni Welcome Christmas de Pregame Roof la misma noche arriba en el No. 45. Instagram @thehost_rd / @nueve_rd.",
+    "date": "2026-12-16",
+    "time": "6:00 p. m.",
+    "location": "Puerto Plata",
+    "venue": "Nueve Restaurante & Bar",
+    "venueSlug": "nueve-puerto-plata",
+    "address": "Av. Luis Ginebra #45, Puerto Plata",
+    "lat": 19.7894175,
+    "lng": -70.6788284,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "culture"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$500",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/thehost_rd/",
+    "instagram": "nueve_rd",
+    "lineup": [
+      "Susana María",
+      "Mahjong 101",
+      "Open Play"
+    ],
+    "photoTags": [
+      "thehost_rd",
+      "soysusanamaria"
+    ],
+    "imageEmoji": "🀄"
+  },
+  {
+    "id": "pregame-roof-welcome-christmas-2026-12-16",
+    "title": "Pregame Roof — Welcome Christmas · 16 dic",
+    "description": "Welcome Christmas con Lizbeth Naar y Café Meclao Band en vivo en Pregame Roof y Ambar Lounge, Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata — miércoles 16 de diciembre 2026 desde las 8:00 PM. Cover no está impreso. RSVP (809) 781-8677. Noche navideña en vivo en Luis Ginebra — no es Very Merry Mahjong Party de Nueve el mismo miércoles abajo en el No. 45, ni Welcome Christmas de Latin Disco el 4 de diciembre.",
+    "date": "2026-12-16",
+    "time": "8:00 p. m.",
+    "location": "Puerto Plata",
+    "venue": "Pregame Roof",
+    "venueSlug": "pregame-roof-puerto-plata",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "phone": "+18097818677",
+    "category": "christmas",
+    "categories": [
+      "music",
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/pregameroof/",
+    "instagram": "pregameroof",
+    "lineup": [
+      "Lizbeth Naar",
+      "Café Meclao Band"
+    ],
+    "photoTags": [
+      "lisbethnaar",
+      "cafemeclaoband"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16",
+    "title": "El Kaoba — Cabarete a través de sus ojos · 16 dic",
+    "description": "Revelado y premiación de Cabarete a través de sus ojos en El Kaoba Hotel & Residence, Calle Principal, Cabarete — miércoles 16 de diciembre 2026, 5:00–7:30 PM. Exposición, música y baile en vivo con la invitada especial Lena Dardelet, más premio del jurado y del público. Entrada libre, abierto a todos. The Inside Lens Project. Noche de exposición gratis en Cabarete — no es Welcome Christmas de Pregame Roof ni la fiesta de mahjong de Nueve el mismo miércoles en Puerto Plata. Instagram @insidelens.dr.",
+    "date": "2026-12-16",
+    "time": "5:00 p. m.",
+    "location": "Cabarete",
+    "venue": "El Kaoba Hotel & Residence",
+    "venueSlug": "el-kaoba-cabarete",
+    "address": "Calle Principal, Cabarete",
+    "lat": 19.749299,
+    "lng": -70.410094,
+    "phone": "+18494728725",
+    "category": "culture",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/insidelens.dr/",
+    "instagram": "insidelens.dr",
+    "lineup": [
+      "Lena Dardelet",
+      "Photo reveal & awards",
+      "The Inside Lens Project"
+    ],
+    "photoTags": [
+      "lenadardelet",
+      "insidelens.dr"
+    ],
+    "imageEmoji": "📷"
+  },
+  {
+    "id": "twenty-disco-bellakeo-roger-santana-2026-12-19",
+    "title": "Twenty Disco — Bellakeo · Roger Santana · 19 dic",
+    "description": "Bellakeo vuelve con el DJ confirmado Roger Santana en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — sábado 19 de diciembre 2026. Cover no está impreso. Sábado de disco en el mall — no es Sábado de Velocidad de Twenty el 12 de diciembre, ni la noche de Roger Santana en Alto's Afterwork el 11 de diciembre. Instagram @twenty_disco_lounge · @rogersantanaa.",
+    "date": "2026-12-19",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "Roger Santana"
+    ],
+    "photoTags": [
+      "rogersantanaa"
+    ],
+    "imageEmoji": "🔥"
+  },
+  {
+    "id": "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19",
+    "title": "Vaca Sagrada — Café Meclao ft. Lisbeth Naar · 19 dic",
+    "description": "Música en vivo con Café Meclao ft. Lisbeth Naar en Vaca Sagrada, Calle El Morro 44, Puerto Plata — sábado 19 de diciembre 2026 desde las 9:00 PM. Cena, canto y tragos. Cover no está impreso. Reserva tu mesa al 809-757-2116 · Instagram @vacasagradard. Sábado en vivo en Calle El Morro — no es la Vaca Sagrada del mismo nombre en Santiago, ni Welcome Christmas de Pregame Roof con la misma banda el 16 de diciembre.",
+    "date": "2026-12-19",
+    "time": "9:00 p. m.",
+    "location": "Puerto Plata",
+    "venue": "Vaca Sagrada",
+    "venueSlug": "vaca-sagrada-puerto-plata",
+    "address": "Calle El Morro 44, Ensanche Miramar, Puerto Plata",
+    "lat": 19.792658,
+    "lng": -70.687974,
+    "phone": "+18097572116",
+    "category": "music",
+    "categories": [
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/vacasagradard/",
+    "instagram": "vacasagradard",
+    "lineup": [
+      "Café Meclao",
+      "Lisbeth Naar"
+    ],
+    "photoTags": [
+      "lisbethnaar",
+      "cafemeclaoband"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

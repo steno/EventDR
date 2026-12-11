@@ -14,6 +14,8 @@ export const VENUE_STREET_ADDRESS: Readonly<Record<string, string>> = {
   "plaza-40": "Calle Duarte #40, esquina Calle Imbert",
   "altos-afterwork-puerto-plata":
     "Detrás de Siblings Food Park, Av. Luis Ginebra",
+  "vaca-sagrada-puerto-plata": "Calle El Morro 44, Ensanche Miramar",
+  "el-kaoba-cabarete": "Calle Principal, Cabarete",
   "puente-la-guinea":
     "Camino Real between Aserradero & Regalado (Separación / José del Carmen Ariza)",
   "camara-comercio-puerto-plata": "Calle Beller No. 17, Salón de Eventos Fernando Cueto",

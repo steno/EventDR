@@ -672,6 +672,18 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "ya-habibi-grand-opening-2026-12-15": "2026-12-10T13:00:00.000Z",
   "lokuras-pop-melvin-swing-2026-12-13": "2026-12-10T12:30:00.000Z",
   "altos-afterwork-roger-santana-2026-12-11": "2026-12-10T14:00:00.000Z",
+  "meclao-dembow-reggaeton-junier-lockward-2026-12-11":
+    "2026-12-10T18:30:00.000Z",
+  "twenty-disco-sabado-de-velocidad-2026-12-12": "2026-12-10T18:15:00.000Z",
+  "punto-frio-domingo-monarka-2026-12-13": "2026-12-10T18:00:00.000Z",
+  "nueve-very-merry-mahjong-2026-12-16": "2026-12-10T17:45:00.000Z",
+  "pregame-roof-welcome-christmas-2026-12-16": "2026-12-10T17:30:00.000Z",
+  "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16":
+    "2026-12-10T17:15:00.000Z",
+  "twenty-disco-bellakeo-roger-santana-2026-12-19":
+    "2026-12-10T17:00:00.000Z",
+  "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19":
+    "2026-12-10T16:45:00.000Z",
 };
 
 /** Fill missing `createdAt` from {@link SEED_CREATED_AT} (does not overwrite). */

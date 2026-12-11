@@ -273,6 +273,8 @@ export const CURATED_FREE_EVENTS = new Set<string>([
   "terraza-isla-caballitos-mao-2026-12-04",
   "twenty-disco-pijama-christmas-2026-12-04",
   "twenty-disco-pijama-dj-yosma-2026-12-11",
+  "twenty-disco-sabado-de-velocidad-2026-12-12",
+  "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16",
   "estudio-crea-open-house-hecho-aqui-2026-12-12",
   "voyvoy-trivia-thursday",
   "rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25",

@@ -1539,6 +1539,26 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Afterwork décontracté derrière Siblings Food Park sur l’Av. Luis Ginebra, Puerto Plata — verres, musique et tables du soir du mercredi au dimanche 17 h–0 h. Le vendredi, spéciaux comme le 2x1 Brugal Doble Reserva. RSVP par DM Instagram @altosafterwork. Passez derrière le food park, pas chez Toscana à l’étage ni chez Lust Afterwork sur Manolo Tavárez Justo.",
     },
   },
+  "vaca-sagrada-puerto-plata": {
+    name: {
+      es: "Vaca Sagrada",
+      fr: "Vaca Sagrada",
+    },
+    description: {
+      es: "Restaurante en Calle El Morro 44, Ensanche Miramar, Puerto Plata — platos casuales y mesas de noche, con noches de música en vivo. Reserva 809-757-2116 · Instagram @vacasagradard. Es el comedor de Puerto Plata, no la Vaca Sagrada del mismo nombre en El Dorado, Santiago.",
+      fr: "Restaurant au Calle El Morro 44, Ensanche Miramar, Puerto Plata — plats décontractés et tables du soir, avec des soirées live. Réservation 809-757-2116 · Instagram @vacasagradard. C’est la salle de Puerto Plata, pas la Vaca Sagrada du même nom à El Dorado, Santiago.",
+    },
+  },
+  "el-kaoba-cabarete": {
+    name: {
+      es: "El Kaoba Hotel & Residence",
+      fr: "El Kaoba Hotel & Residence",
+    },
+    description: {
+      es: "Hotel y residencia en Calle Principal, Cabarete, frente a W — piscina, Coco-Cafe y espacio para eventos a poca distancia de la playa. Recepción +1 849-472-8725 · elkaoba.com.",
+      fr: "Hôtel et résidence sur Calle Principal, Cabarete, en face de W — piscine, Coco-Cafe et espace événementiel à quelques pas de la plage. Réception +1 849-472-8725 · elkaoba.com.",
+    },
+  },
   "plaza-40": {
     name: {
       es: "Plaza 40 (Casa 40)",

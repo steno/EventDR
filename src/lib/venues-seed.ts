@@ -2780,6 +2780,36 @@ export const SEED_VENUES: Venue[] = [
     website: "https://www.instagram.com/altosafterwork/",
   },
   {
+    slug: "vaca-sagrada-puerto-plata",
+    name: "Vaca Sagrada",
+    city: "Puerto Plata",
+    description:
+      "Restaurant at Calle El Morro 44, Ensanche Miramar, Puerto Plata — casual plates and evening tables, with billed live-music nights. Reserve 809-757-2116 · Instagram @vacasagradard. This is the Puerto Plata dining room, not the same-name Vaca Sagrada in El Dorado, Santiago.",
+    // Place listing pin for Vaca Sagrada, Calle El Morro 44, Puerto Plata
+    // (19.792658, -70.687974). Reverse-geocodes to Calle El Morro / Barrio Arenoso.
+    // Not Vaca Sagrada in El Dorado, Santiago (19.4563, -70.664171).
+    lat: 19.792658,
+    lng: -70.687974,
+    emoji: "🐄",
+    instagram: "vacasagradard",
+    website: "https://www.instagram.com/vacasagradard/?hl=en",
+    phone: "+18097572116",
+  },
+  {
+    slug: "el-kaoba-cabarete",
+    name: "El Kaoba Hotel & Residence",
+    city: "Cabarete",
+    description:
+      "Hotel and residence on Calle Principal, Cabarete, across from W — pool, Coco-Cafe, and event space a short walk from the beach. Reception +1 849-472-8725 · elkaoba.com.",
+    // OSM node Hotel Kaoba on Carretera Sosúa-Cabarete, Cabarete
+    // (19.749299, -70.410094). Matches the hotel listing pin, not Cabarete beach.
+    lat: 19.749299,
+    lng: -70.410094,
+    emoji: "🏨",
+    website: "https://www.elkaoba.com/",
+    phone: "+18494728725",
+  },
+  {
     slug: "plaza-40",
     name: "Plaza 40 (Casa 40)",
     city: "Puerto Plata",
@@ -3526,6 +3556,14 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
     pattern:
       /alto['’]?s?\s*after\s*work|altos\s*after\s*work|altosafterwork/i,
     slug: "altos-afterwork-puerto-plata",
+  },
+  {
+    pattern: /vaca\s*sagrada|vacasagradard/i,
+    slug: "vaca-sagrada-puerto-plata",
+  },
+  {
+    pattern: /el\s*kaoba|hotel\s*kaoba|kaoba\s*hotel/i,
+    slug: "el-kaoba-cabarete",
   },
 ];
 

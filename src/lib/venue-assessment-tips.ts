@@ -1697,6 +1697,22 @@ export const VENUE_TIP_COPY: Record<
       fr: "Passez derrière Siblings Food Park sur Luis Ginebra pour les tables du patio d’Alto’s, ouvert du mercredi au dimanche de 17 h à minuit — pas Toscana à l’étage dans la même plaza, ni Lust Afterwork fermé sur Manolo Tavárez Justo. Le spécial annoncé du vendredi est le 2x1 Brugal Doble Reserva ; RSVP par DM Instagram @altosafterwork.",
     },
   },
+  "vaca-sagrada-puerto-plata": {
+    body: "Calle El Morro 44 dining room in Puerto Plata for plates and billed live nights — pin this Vaca Sagrada, not the same-name restaurant in El Dorado, Santiago. Reserve a table at 809-757-2116 before a Saturday set.",
+    localized: {
+      en: "Calle El Morro 44 dining room in Puerto Plata for plates and billed live nights — pin this Vaca Sagrada, not the same-name restaurant in El Dorado, Santiago. Reserve a table at 809-757-2116 before a Saturday set.",
+      es: "Comedor en Calle El Morro 44, Puerto Plata, para platos y noches en vivo anunciadas — clava esta Vaca Sagrada, no el restaurante del mismo nombre en El Dorado, Santiago. Reserva mesa al 809-757-2116 antes de un set de sábado.",
+      fr: "Salle au Calle El Morro 44, Puerto Plata, pour les plats et les soirées live annoncées — épinglez cette Vaca Sagrada, pas le restaurant du même nom à El Dorado, Santiago. Réservez une table au 809-757-2116 avant un set du samedi.",
+    },
+  },
+  "el-kaoba-cabarete": {
+    body: "Calle Principal hotel across from W, a short walk from Cabarete beach — use the El Kaoba entrance for exhibitions and hotel events, and call reception at +1 849-472-8725 if you need the room.",
+    localized: {
+      en: "Calle Principal hotel across from W, a short walk from Cabarete beach — use the El Kaoba entrance for exhibitions and hotel events, and call reception at +1 849-472-8725 if you need the room.",
+      es: "Hotel en Calle Principal frente a W, a poca distancia de la playa de Cabarete — entra por El Kaoba para exposiciones y eventos del hotel, y llama a recepción al +1 849-472-8725 si necesitas el salón.",
+      fr: "Hôtel sur Calle Principal en face de W, à quelques pas de la plage de Cabarete — entrez par El Kaoba pour les expositions et événements de l’hôtel, et appelez la réception au +1 849-472-8725 si vous cherchez la salle.",
+    },
+  },
   "plaza-40": {
     body: "Historic-center house at Calle Duarte 40, two corners off Calle de las Sombrillas — recycled-art patio and eco shop (Plaza 40 / Casa 40), not the umbrella street itself; TripAdvisor’s managed hours run 11:30 AM–11 PM, breakfast from 9 AM Sat–Sun, so confirm @plaza40rd / +1 849-291-1300 before you walk over.",
     localized: {
