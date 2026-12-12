@@ -16688,5 +16688,96 @@
       "Los Hermanos López"
     ],
     "imageEmoji": "🎄"
+  },
+  {
+    "id": "chameleon-sunday-obsession-deeway-2026-12-13",
+    "title": "Chameleon Sunday Obsession — DJ DeeWay",
+    "description": "Sunday Obsession con set en vivo de DJ DeeWay en Chameleon Sport Bar, Sosúa Bay Center, Calle Alejo Martínez #1, El Batey, Sosúa — domingo 13 de diciembre de 2026. Noche de perreo; el cover no está impreso. Info y RSVP (829) 994-2304 · Instagram @chameleonsportbar · @deewayiam. Domingo en Sosúa Bay Center — no es DJ Monarka en Punto Frío, Veragua, esa misma noche.",
+    "date": "2026-12-13",
+    "location": "Sosúa",
+    "venue": "Chameleon Sport Bar",
+    "venueSlug": "chameleon-sport-bar",
+    "address": "Sosúa Bay Center, Calle Alejo Martínez #1, El Batey, Sosúa",
+    "lat": 19.762438,
+    "lng": -70.516813,
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18299942304",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/chameleonsportbar/",
+    "instagram": "chameleonsportbar",
+    "lineup": [
+      "DJ DeeWay",
+      "Sunday Obsession"
+    ],
+    "photoTags": [
+      "deewayiam"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "chameleon-rey-navidad-monarka-2026-12-27",
+    "title": "Chameleon El Rey de la Navidad — DJ Monarka",
+    "description": "El Rey de la Navidad con set en vivo de DJ Monarka en Chameleon Sport Bar, Sosúa Bay Center, Calle Alejo Martínez #1, El Batey, Sosúa — domingo 27 de diciembre de 2026. El cover no está impreso. Info y RSVP (829) 994-2304 · Instagram @chameleonsportbar. Fiesta de Navidad en El Batey — no es Luis Vargas en Kiandy Ranch, Villa Isabela, ese mismo domingo, ni los domingos anteriores de Monarka en Chameleon.",
+    "date": "2026-12-27",
+    "location": "Sosúa",
+    "venue": "Chameleon Sport Bar",
+    "venueSlug": "chameleon-sport-bar",
+    "address": "Sosúa Bay Center, Calle Alejo Martínez #1, El Batey, Sosúa",
+    "lat": 19.762438,
+    "lng": -70.516813,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18299942304",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/chameleonsportbar/",
+    "instagram": "chameleonsportbar",
+    "lineup": [
+      "DJ Monarka",
+      "El Rey de la Navidad"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "ambar-lounge-carlos-rivera-2026-12-12",
+    "title": "Ambar Lounge — Carlos Rivera · 12 dic",
+    "description": "Sábado con Carlos Rivera en Ambar Lounge POP, Avenida Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata — sábado 12 de diciembre de 2026. El cover no está impreso. RSVP (809) 781-8677 · Instagram @ambarloungepop. Sábado en Luis Ginebra — no es su sábado del 14 de noviembre en el mismo lounge, y el flyer nombra los pisos de Ambar, no un cartel aparte de Pregame Roof.",
+    "date": "2026-12-12",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "phone": "+18097818677",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "lineup": [
+      "Carlos Rivera"
+    ],
+    "photoTags": [
+      "djcarlosrivera_"
+    ],
+    "imageEmoji": "🎧"
   }
 ]

@@ -12776,4 +12776,58 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyers — Dom 27 diciembre; Luis Vargas El Rey Supremo; Fiesta de Navidad; opening temprano en tarima Los Hermanos López; preventa RD$1000; WhatsApp 849-657-0126. BoletosExpress https://www.boletosexpress.com/luis-vargas-el-rey-supremo-rdvi/91531/ lists Sun 27 Dec 2026 9:00pm, Kiandy Ranch Villa Isabela, opening Los Hermanos Lopez; no tickets on sale when seeded (so no ticketUrl — door presale stays on the flyer). New venue kiandy-ranch-villa-isabela. Google Maps pin 19.8323319,-71.0686992 Plus Code RWJJ+WG; phone (809) 915-1874; 4.2/185; daytime close ~5pm. Gallery second slide is the Los Hermanos López flyer. Both flyers are typography-heavy.",
     updatedAt: "2026-12-11T12:00:00.000Z",
   },
+  {
+    eventId: "chameleon-sunday-obsession-deeway-2026-12-13",
+    body: "Sunday live set with DJ DeeWay at Chameleon in Sosúa Bay Center — perreo night, cover not printed, so RSVP (829) 994-2304. The same Sunday DJ Monarka is at Punto Frío in Veragua, not on this floor.",
+    localized: {
+      es: "Set en vivo el domingo con DJ DeeWay en Chameleon, Sosúa Bay Center — noche de perreo, cover sin imprimir, así que RSVP (829) 994-2304. Ese mismo domingo DJ Monarka está en Punto Frío en Veragua, no en esta pista.",
+      fr: "Set live dimanche avec DJ DeeWay au Chameleon, Sosúa Bay Center — nuit perreo, cover non imprimé, donc RSVP (829) 994-2304. Le même dimanche DJ Monarka est au Punto Frío à Veragua, pas sur cette piste.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — RSVP (829) 994-2304 · @chameleonsportbar",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — RSVP (829) 994-2304 · @chameleonsportbar",
+      fr: "Cover à confirmer — RSVP (829) 994-2304 · @chameleonsportbar",
+    },
+    attribution: "POP research · @chameleonsportbar Sunday Obsession flyer",
+    researchNotes:
+      "Editor flyer + IG caption @chameleonsportbar — SUNDAY OBSESSION; live performance @deewayiam; Domingo 13 de diciembre; Sosúa Bay Center, Calle Alejo Martínez #1, El Batey; RSVP (829) 994-2304. Cover not printed. Existing pin 19.762438,-70.516813. Same Sunday as punto-frio-domingo-monarka-2026-12-13. photoTags deewayiam.",
+    updatedAt: "2026-12-11T21:00:00.000Z",
+  },
+  {
+    eventId: "chameleon-rey-navidad-monarka-2026-12-27",
+    body: "Sunday 27 Dec Christmas party at Chameleon with DJ Monarka — El Rey de la Navidad at Sosúa Bay Center, not Luis Vargas at Kiandy Ranch the same night. Cover is not printed; RSVP (829) 994-2304.",
+    localized: {
+      es: "Fiesta de Navidad el domingo 27 dic en Chameleon con DJ Monarka — El Rey de la Navidad en Sosúa Bay Center, no Luis Vargas en Kiandy Ranch esa misma noche. El cover no está impreso; RSVP (829) 994-2304.",
+      fr: "Fête de Noël le dimanche 27 déc. au Chameleon avec DJ Monarka — El Rey de la Navidad au Sosúa Bay Center, pas Luis Vargas au Kiandy Ranch le même soir. Le cover n'est pas imprimé ; RSVP (829) 994-2304.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — RSVP (829) 994-2304 · @chameleonsportbar",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — RSVP (829) 994-2304 · @chameleonsportbar",
+      fr: "Cover à confirmer — RSVP (829) 994-2304 · @chameleonsportbar",
+    },
+    attribution: "POP research · @chameleonsportbar El Rey de la Navidad flyer",
+    researchNotes:
+      "Editor flyer — EL REY DE LA NAVIDAD; DOMINGO 27 DICIEMBRE; live performance DJ MONARKA; Sosúa Bay Center Calle Alejo Martínez #1; RSVP (829) 994-2304. Cover not printed. Existing pin 19.762438,-70.516813. Same Sunday as kiandy-ranch-luis-vargas-navidad-2026-12-27. No @ printed for Monarka, so no photoTag (catalog has both dj_monarka and di_monarka).",
+    updatedAt: "2026-12-11T20:30:00.000Z",
+  },
+  {
+    eventId: "ambar-lounge-carlos-rivera-2026-12-12",
+    body: "Saturday 12 Dec with Carlos Rivera at Ambar Lounge on Luis Ginebra #45 — RSVP (809) 781-8677. This is the December Saturday, not his 14 Nov night, and the flyer names Ambar’s second and third level, not a separate Pregame Roof bill.",
+    localized: {
+      es: "Sábado 12 dic con Carlos Rivera en Ambar Lounge, Luis Ginebra #45 — RSVP (809) 781-8677. Es el sábado de diciembre, no su noche del 14 nov, y el flyer nombra el segundo y tercer nivel de Ambar, no un cartel aparte de Pregame Roof.",
+      fr: "Samedi 12 déc. avec Carlos Rivera à Ambar Lounge, Luis Ginebra #45 — RSVP (809) 781-8677. C'est le samedi de décembre, pas sa nuit du 14 nov., et le flyer nomme le deuxième et le troisième niveau d'Ambar, pas une affiche Pregame Roof à part.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — RSVP (809) 781-8677 / @ambarloungepop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — RSVP (809) 781-8677 / @ambarloungepop",
+      fr: "Cover à confirmer — RSVP (809) 781-8677 / @ambarloungepop",
+    },
+    attribution: "POP research · @ambarloungepop Carlos Rivera Saturday flyer",
+    researchNotes:
+      "Editor flyer — CARLOS RIVERA; SÁBADO 12; Av. Luis Ginebra No 45, segundo y tercer nivel, Puerto Plata; RSVP (809) 781-8677. Cover not printed. Existing pin 19.7894021,-70.678834. Not ambar-lounge-carlos-rivera-2026-11-14. photoTags djcarlosrivera_ from prior Ambar bill.",
+    updatedAt: "2026-12-11T20:00:00.000Z",
+  },
 ];

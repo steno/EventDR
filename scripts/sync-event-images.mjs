@@ -1169,6 +1169,12 @@ const FILE_TO_EVENT_ID = {
     "kiandy-ranch-luis-vargas-navidad-2026-12-27",
   "kiandy-ranch-luis-vargas-navidad-2026-12-27-hermanos-lopez.jpg":
     "kiandy-ranch-luis-vargas-navidad-2026-12-27-hermanos-lopez",
+  "chameleon-sunday-obsession-deeway-2026-12-13.jpg":
+    "chameleon-sunday-obsession-deeway-2026-12-13",
+  "chameleon-rey-navidad-monarka-2026-12-27.jpg":
+    "chameleon-rey-navidad-monarka-2026-12-27",
+  "ambar-lounge-carlos-rivera-2026-12-12.jpg":
+    "ambar-lounge-carlos-rivera-2026-12-12",
 };
 
 /** Same venue, same photo — copy after primary sync. */
