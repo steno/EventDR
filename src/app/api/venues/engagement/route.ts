@@ -4,6 +4,7 @@ import { getEventById } from "@/lib/get-event";
 import { getFirestoreDb, isFirebaseConfigured } from "@/lib/firebase/admin";
 import {
   getVenueEngagementScores,
+  recordVenueSave,
   recordVenueShare,
 } from "@/lib/firebase/venue-engagement";
 import {
@@ -24,6 +25,11 @@ export const dynamic = "force-dynamic";
 
 const SCORES_CACHE_CONTROL =
   "public, max-age=0, s-maxage=60, stale-while-revalidate=300";
+
+/** Dedupe key for venue-page shares (no event id). Must match event-id charset. */
+function venuePageShareCreditId(venueSlug: string): string {
+  return `venue__${venueSlug}`.slice(0, 160);
+}
 
 function unavailable() {
   return NextResponse.json(
@@ -85,6 +91,8 @@ export async function POST(request: NextRequest) {
   let body: {
     kind?: unknown;
     eventId?: unknown;
+    venueSlug?: unknown;
+    action?: unknown;
     deviceId?: unknown;
   };
   try {
@@ -95,8 +103,6 @@ export async function POST(request: NextRequest) {
 
   if (
     !isVenueEngagementKind(body.kind) ||
-    body.kind !== "share" ||
-    !isValidEngagementEventId(body.eventId) ||
     !isValidEngagementDeviceId(body.deviceId)
   ) {
     return NextResponse.json({ error: "Invalid request" }, { status: 400 });
@@ -109,19 +115,55 @@ export async function POST(request: NextRequest) {
   if (!db) return unavailable();
 
   try {
-    const venueSlug = await resolveVenueSlug(body.eventId);
-    if (!venueSlug) {
-      return NextResponse.json({ ok: true, recorded: false });
+    if (body.kind === "share") {
+      const directSlug =
+        typeof body.venueSlug === "string" &&
+        isValidVenueEngagementSlug(body.venueSlug)
+          ? body.venueSlug
+          : null;
+      const eventId =
+        typeof body.eventId === "string" &&
+        isValidEngagementEventId(body.eventId)
+          ? body.eventId
+          : null;
+
+      if (!directSlug && !eventId) {
+        return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+      }
+
+      const venueSlug = directSlug ?? (await resolveVenueSlug(eventId!));
+      if (!venueSlug) {
+        return NextResponse.json({ ok: true, recorded: false });
+      }
+      const creditId = eventId ?? venuePageShareCreditId(venueSlug);
+      const recorded = await recordVenueShare(
+        db,
+        venueSlug,
+        creditId,
+        body.deviceId,
+      );
+      return NextResponse.json({ ok: true, recorded, venueSlug });
     }
-    const recorded = await recordVenueShare(
+
+    // kind === "save" — venue detail bookmark (add / remove)
+    if (
+      !isValidVenueEngagementSlug(body.venueSlug) ||
+      (body.action !== "add" && body.action !== "remove")
+    ) {
+      return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+    }
+    await recordVenueSave(
       db,
-      venueSlug,
-      body.eventId,
-      body.deviceId,
+      body.venueSlug,
+      body.action === "add" ? 1 : -1,
     );
-    return NextResponse.json({ ok: true, recorded, venueSlug });
+    return NextResponse.json({
+      ok: true,
+      recorded: true,
+      venueSlug: body.venueSlug,
+    });
   } catch (error) {
-    console.error("venue engagement: share failed:", error);
+    console.error("venue engagement: write failed:", error);
     return unavailable();
   }
 }

@@ -14,6 +14,7 @@ import type { Event, Venue, VenueAssessment } from "@/lib/types";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import { VenueEventList } from "@/components/VenueEventList";
+import { VenueDetailActions } from "@/components/VenueDetailActions";
 import { StickyListHeader } from "@/components/StickyListHeader";
 import {
   useVenueDirections,
@@ -671,6 +672,9 @@ export function VenuePage({
                   className="mt-4"
                 />
               ) : null}
+
+              {/* Sticky Share + Save — same bottom chrome as event detail (no calendar/remind). */}
+              <VenueDetailActions venue={venue} locale={locale} dict={dict} />
             </div>
           </div>
         </div>

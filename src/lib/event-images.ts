@@ -36,7 +36,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "don-limon-3-anos-aniversario-2026-12-19":
     "don-limon-3-anos-aniversario-2026-12-19-v2.jpg",
   "jose-flash-party-runner-charamicos-2026-12-26":
-    "jose-flash-party-runner-charamicos-2026-12-26-v2.jpg",
+    "jose-flash-party-runner-charamicos-2026-12-26-v3.jpg",
   "037-lizandro-diaz-banda-tipica-2026-12-06":
     "037-lizandro-diaz-banda-tipica-2026-12-06-v3.jpg",
   "hard-rock-nye-hits-2026-12-31":
@@ -1282,6 +1282,10 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "chameleon-rey-navidad-monarka-2026-12-27.jpg",
   "ambar-lounge-carlos-rivera-2026-12-12":
     "ambar-lounge-carlos-rivera-2026-12-12.jpg",
+  "isabela-food-fest-dj-pau-morales-2026-12-20":
+    "isabela-food-fest-dj-pau-morales-2026-12-20.jpg",
+  "voyvoy-friday-vibes-allison-sade-2026-12-18":
+    "voyvoy-friday-vibes-allison-sade-2026-12-18.jpg",
   "groundzero-viernes-locos": "groundzero-viernes-locos.jpg",
   "groundzero-sabados-latinos": "groundzero-sabados-latinos.jpg",
   "groundzero-jueves-de-frias": "groundzero-jueves-de-frias.jpg",
@@ -1407,6 +1411,10 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "estudio-crea-open-house-hecho-aqui-2026-12-12": "object-center",
   "isabela-food-fest-dj-coca-2026-12-18": "object-center",
   "isabela-food-fest-dj-dobstim-2026-12-19": "object-center",
+  "isabela-food-fest-dj-pau-morales-2026-12-20": "object-top",
+  "voyvoy-friday-vibes-allison-sade-2026-12-18": "object-top",
+  "twenty-disco-bellakeo-roger-santana-2026-12-19": "object-center",
+  "jose-flash-party-runner-charamicos-2026-12-26": "object-center",
   "beyond-the-moon-ibiza-lounge-2026-12-18": "object-center",
   "aura-cigar-night-2026-12-12": "object-center",
   "aura-younjosh-marley-nye-2026-12-31": "object-center",
@@ -1780,6 +1788,18 @@ const EVENT_GALLERY_SLIDES: Record<
   string,
   Array<{ file: string; venueSlug?: string; label?: string }>
 > = {
+  "twenty-disco-bellakeo-roger-santana-2026-12-19": [
+    {
+      file: "twenty-disco-bellakeo-roger-santana-2026-12-19.jpg",
+      venueSlug: "twenty-disco-lounge",
+      label: "Roger Santana",
+    },
+    {
+      file: "twenty-disco-bellakeo-gaby-luna-2026-12-19-v2.jpg",
+      venueSlug: "twenty-disco-lounge",
+      label: "Gaby Luna",
+    },
+  ],
   "aqualia-kids-rave-host-2026-12-19": [
     {
       file: "aqualia-kids-rave-host-2026-12-19.jpg",
@@ -2185,6 +2205,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "don-limon-3-anos-aniversario-2026-12-19-v2.jpg",
   "jose-flash-party-runner-charamicos-2026-12-26.jpg",
   "jose-flash-party-runner-charamicos-2026-12-26-v2.jpg",
+  "jose-flash-party-runner-charamicos-2026-12-26-v3.jpg",
   "037-lizandro-diaz-banda-tipica-2026-12-06.jpg",
   "037-lizandro-diaz-banda-tipica-2026-12-06-v2.jpg",
   "037-lizandro-diaz-banda-tipica-2026-12-06-v3.jpg",
@@ -2269,6 +2290,11 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "pregame-roof-welcome-christmas-2026-12-16.jpg",
   "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16.jpg",
   "twenty-disco-bellakeo-roger-santana-2026-12-19.jpg",
+  "twenty-disco-bellakeo-roger-santana-2026-12-19-v2.jpg",
+  "twenty-disco-bellakeo-gaby-luna-2026-12-19.jpg",
+  "twenty-disco-bellakeo-gaby-luna-2026-12-19-v2.jpg",
+  "isabela-food-fest-dj-pau-morales-2026-12-20.jpg",
+  "voyvoy-friday-vibes-allison-sade-2026-12-18.jpg",
   "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19.jpg",
   "kiandy-ranch-luis-vargas-navidad-2026-12-27.jpg",
   "kiandy-ranch-luis-vargas-navidad-2026-12-27-hermanos-lopez.jpg",

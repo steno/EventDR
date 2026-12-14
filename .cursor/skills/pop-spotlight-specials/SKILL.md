@@ -93,8 +93,17 @@ curl -sS -X POST "$SITE_URL/api/cron/meta-post" \
 ### 2. Preview cards (required every time)
 
 For each id: `https://pop-event.com/api/ig-card/{id}.jpg` (or localhost while
-iterating). Confirm flyer fills the cream card (no cream letterbox; orange
-frame only outside).
+iterating). Confirm flyer fills the cream card (no cream letterbox; colored
+field only outside).
+
+**Outer share-mat color:** pick a **unique, fitting accent from that poster** —
+sweater orange, chrome grey, pool blue, night navy, hot red, etc. Do **not**
+default to brand orange→rose or terracotta just because auto-sampling failed
+(black/grey plates, earth hues skipped). If the preview mat clashes or looks
+generic vs the flyer, add a `STORY_FIELD_OVERRIDES` entry in
+`instagram-story-card-field.ts` before go-live and re-show the card. Still ban
+muddy earth share mats (taupe / olive / sand / dung brown); remap those to a
+vivid non-earth neighbor from the art.
 
 **Always show the user a visual sample of the IG card before they say post /
 go live.** Do not stop at a URL alone — fetch/open the card image so they can

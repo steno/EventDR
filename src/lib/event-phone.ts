@@ -150,6 +150,8 @@ const EVENT_PHONE_BY_ID: Record<string, string> = {
   "isabela-food-fest-la-perversa-2026-12-18": "+18293366802",
   "isabela-food-fest-dj-coca-2026-12-18": "+18293366802",
   "isabela-food-fest-dj-dobstim-2026-12-19": "+18293366802",
+  "isabela-food-fest-dj-pau-morales-2026-12-20": "+18293366802",
+  "voyvoy-friday-vibes-allison-sade-2026-12-18": "+18095710805",
   "isabela-food-fest-simpaticos-tipicos-2026-12-19": "+18293366802",
   "isabela-food-fest-kiry-curu-2026-12-19": "+18293366802",
   "aura-cigar-night-2026-12-12": "+18297870140",

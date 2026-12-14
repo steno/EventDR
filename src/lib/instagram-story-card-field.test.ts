@@ -173,4 +173,22 @@ describe("getStoryFieldOverride", () => {
     assert.equal(field.from, "#ff1f35");
     assert.equal(field.to, "#b00818");
   });
+
+  it("forces sweater-orange share mat for Casa de Arte Dos Corazones", () => {
+    const field = getStoryFieldOverride(
+      "casa-arte-sosua-dos-corazones-2026-12-15",
+    );
+    assert.ok(field);
+    assert.equal(field.from, "#f8720c");
+    assert.equal(field.to, "#c2410c");
+  });
+
+  it("forces chrome-grey share mat for Latin Disco La Fucking Vibra 2", () => {
+    const field = getStoryFieldOverride(
+      "disco-club-la-fucking-vibra-2-2026-12-15",
+    );
+    assert.ok(field);
+    assert.equal(field.from, "#9a9590");
+    assert.equal(field.to, "#1c1b1b");
+  });
 });

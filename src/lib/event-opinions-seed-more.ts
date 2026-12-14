@@ -11371,21 +11371,21 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "jose-flash-party-runner-charamicos-2026-12-26",
-    body: "Saturday 5:30 PM Party Runner at Los Charamicos with Jose Flash — RD$1,200 for the route, a DJ the whole way, two surprise stops, and a best-outfit gift; WhatsApp +1 809-761-0445, and don’t confuse it with El Prodigio at D’Ocean in Villa Isabela the same night.",
+    body: "Saturday 5:30 PM year-end Party Runner at Los Charamicos with Jose Flash and official DJ Deeway on the route — RD$1,200 for the course, two surprise stops, and a best-outfit gift; WhatsApp +1 809-761-0445, and don’t confuse it with El Prodigio at D’Ocean in Villa Isabela the same night.",
     localized: {
-      es: "Sábado 5:30 PM Party Runner en Los Charamicos con Jose Flash — RD$1,200 por el trayecto, DJ todo el camino, dos paradas sorpresa y regalo al mejor outfit; WhatsApp +1 809-761-0445, y no lo confundas con El Prodigio en D’Ocean en Villa Isabela esa misma noche.",
-      fr: "Samedi 17 h 30 Party Runner à Los Charamicos avec Jose Flash — RD$1,200 pour le parcours, DJ tout du long, deux arrêts surprise et cadeau meilleur outfit ; WhatsApp +1 809-761-0445, et ne le confondez pas avec El Prodigio au D’Ocean à Villa Isabela le même soir.",
+      es: "Sábado 5:30 PM Party Runner de fin de año en Los Charamicos con Jose Flash y DJ oficial Deeway en el recorrido — RD$1,200 por el trayecto, dos paradas sorpresa y regalo al mejor outfit; WhatsApp +1 809-761-0445, y no lo confundas con El Prodigio en D’Ocean en Villa Isabela esa misma noche.",
+      fr: "Samedi 17 h 30 Party Runner de fin d’année à Los Charamicos avec Jose Flash et DJ officiel Deeway sur le parcours — RD$1,200 pour le trajet, deux arrêts surprise et cadeau meilleur outfit ; WhatsApp +1 809-761-0445, et ne le confondez pas avec El Prodigio au D’Ocean à Villa Isabela le même soir.",
     },
     priceFeel: "moderate",
-    priceNote: "RD$1,200 — WA +1 809-761-0445 · @jose_flash_trainer29",
+    priceNote: "RD$1,200 — WA +1 809-761-0445 · @jose_flash_trainer29 / @deewayiam",
     priceNoteLocalized: {
-      es: "RD$1,200 — WA +1 809-761-0445 · @jose_flash_trainer29",
-      fr: "RD$1,200 — WA +1 809-761-0445 · @jose_flash_trainer29",
+      es: "RD$1,200 — WA +1 809-761-0445 · @jose_flash_trainer29 / @deewayiam",
+      fr: "RD$1,200 — WA +1 809-761-0445 · @jose_flash_trainer29 / @deewayiam",
     },
-    attribution: "POP research · @jose_flash_trainer29 Party Runner flyer",
+    attribution: "POP research · @jose_flash_trainer29 / @deewayiam Party Runner flyers",
     researchNotes:
-      "Editor flyer — Sáb 26 Dic 5:30 PM; Sosúa Los Charamicos; RD$1,200; regalos mejor outfit; 2 paradas sorpresa; DJ en todo el trayecto; WA 809-761-0445; @jose_flash_trainer29. photoTags jose_flash_trainer29. No age on art.",
-    updatedAt: "2026-11-30T19:00:00.000Z",
+      "Editor flyer + @deewayiam caption — Sáb 26 Dic 5:30 PM; Sosúa Los Charamicos; RD$1,200; DJ Deeway official; 2 paradas sorpresa; WA 809-761-0445; photoTags jose_flash_trainer29 deewayiam. Existing venue playa-los-charamicos — no new venue page. Hero bumped to -v3 Deeway flyer. No age on art.",
+    updatedAt: "2026-12-14T17:00:00.000Z",
   },
   {
     eventId: "037-lizandro-diaz-banda-tipica-2026-12-06",
@@ -12721,10 +12721,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "twenty-disco-bellakeo-roger-santana-2026-12-19",
-    body: "Saturday Bellakeo at Twenty in Playa Dorada Mall, with Roger Santana as the first confirmed DJ — cover is not on the post, so check @twenty_disco_lounge before you go. Different night from his Alto's Afterwork set on 11 December.",
+    body: "Saturday Bellakeo at Twenty in Playa Dorada Mall with Roger Santana and Gaby Luna both confirmed — cover still isn’t printed, so check @twenty_disco_lounge before you go. Different night from Roger’s Alto’s Afterwork set on 11 December.",
     localized: {
-      es: "Bellakeo el sábado en Twenty, Playa Dorada Mall, con Roger Santana como primer DJ confirmado — el cover no está en el post, así que mira @twenty_disco_lounge antes de ir. Es otra noche, distinta de su set en Alto's Afterwork el 11 de diciembre.",
-      fr: "Bellakeo le samedi au Twenty, Playa Dorada Mall, avec Roger Santana comme premier DJ confirmé — le cover n'est pas sur le post, vérifiez @twenty_disco_lounge avant d'y aller. Autre soirée que son set chez Alto's Afterwork le 11 décembre.",
+      es: "Bellakeo el sábado en Twenty, Playa Dorada Mall, con Roger Santana y Gaby Luna confirmados — el cover sigue sin imprimirse, así que mira @twenty_disco_lounge antes de ir. Es otra noche, distinta del set de Roger en Alto’s Afterwork el 11 de diciembre.",
+      fr: "Bellakeo le samedi au Twenty, Playa Dorada Mall, avec Roger Santana et Gaby Luna confirmés — le cover n’est toujours pas imprimé, vérifiez @twenty_disco_lounge avant d’y aller. Autre soirée que le set de Roger chez Alto’s Afterwork le 11 décembre.",
     },
     priceFeel: "varies",
     priceNote: "Cover TBA — @twenty_disco_lounge",
@@ -12732,10 +12732,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       es: "Cover por confirmar — @twenty_disco_lounge",
       fr: "Cover à confirmer — @twenty_disco_lounge",
     },
-    attribution: "POP research · @twenty_disco_lounge Bellakeo flyer",
+    attribution: "POP research · @twenty_disco_lounge Bellakeo flyers",
     researchNotes:
-      "Editor flyer + caption @twenty_disco_lounge — BELLAKEO; sábado 19 de diciembre; PRIMER DJ CONFIRMADO: ROGER SANTANA; TWENTY DISCO & LOUNGE; Playa Dorada Mall, Puerto Plata; flyer date 19/12/26. Cover not printed. Existing venue pin 19.769476,-70.643033. photoTags rogersantanaa.",
-    updatedAt: "2026-12-10T17:00:00.000Z",
+      "Editor flyers + caption @twenty_disco_lounge — BELLAKEO; sábado 19 de diciembre; multi-DJ Roger Santana + Gaby Luna (@djgabyluna); TWENTY DISCO & LOUNGE; Playa Dorada Mall; 19/12/26. Cover not printed. Hero keeps original Roger flyer; gallery Gaby slide is full Bellakeo flyer -v2 (not IG caption crop). Existing venue pin 19.769476,-70.643033. photoTags rogersantanaa djgabyluna.",
+    updatedAt: "2026-12-14T18:05:00.000Z",
   },
   {
     eventId: "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19",
@@ -12829,5 +12829,41 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — CARLOS RIVERA; SÁBADO 12; Av. Luis Ginebra No 45, segundo y tercer nivel, Puerto Plata; RSVP (809) 781-8677. Cover not printed. Existing pin 19.7894021,-70.678834. Not ambar-lounge-carlos-rivera-2026-11-14. photoTags djcarlosrivera_ from prior Ambar bill.",
     updatedAt: "2026-12-11T20:00:00.000Z",
+  },
+  {
+    eventId: "isabela-food-fest-dj-pau-morales-2026-12-20",
+    body: "Sunday DJ Pau Morales on the Parque Municipal Villa Isabela stage — same Dec 20 park night as Melcocha, Ronny Manuel, and Bulin 47’s gran cierre; festival tickets via todotickets.do / Plaza Lama, not his November Ambar Lounge set.",
+    localized: {
+      es: "Domingo con DJ Pau Morales en el escenario del Parque Municipal Villa Isabela — misma noche del 20 dic que Melcocha, Ronny Manuel y el gran cierre de Bulin 47; boletas del festival vía todotickets.do / Plaza Lama, no su set de noviembre en Ambar Lounge.",
+      fr: "Dimanche DJ Pau Morales sur la scène du Parque Municipal Villa Isabela — même soirée du 20 déc. que Melcocha, Ronny Manuel et le gran cierre Bulin 47 ; billets festival via todotickets.do / Plaza Lama, pas son set de novembre à Ambar Lounge.",
+    },
+    priceFeel: "varies",
+    priceNote: "Tickets todotickets.do / Plaza Lama — info +1 829-336-6802 · @isabelafoodfest",
+    priceNoteLocalized: {
+      es: "Boletas todotickets.do / Plaza Lama — info +1 829-336-6802 · @isabelafoodfest",
+      fr: "Billets todotickets.do / Plaza Lama — info +1 829-336-6802 · @isabelafoodfest",
+    },
+    attribution: "POP research · @isabelafoodfest DJ Pau Morales flyer",
+    researchNotes:
+      "Editor flyer — DOM 20 DIC; DJ PAU MORALES; Parque Villa Isabela; boletas Blumbox / todotickets.do / Plaza Lama; 829-336-6802; photoTags paumoralesdj. Same Sun as melcocha / ronny / bulin. Existing park pin 19.813027,-71.055725.",
+    updatedAt: "2026-12-14T17:00:00.000Z",
+  },
+  {
+    eventId: "voyvoy-friday-vibes-allison-sade-2026-12-18",
+    body: "Friday 7 PM bayfront live at VOYVOY with Allison Sade & The Daydreamers — no cover, and not Beyond the Moon at Ibiza Lounge the same Friday on Kite Beach.",
+    localized: {
+      es: "Viernes 7 PM en vivo frente a la bahía en VOYVOY con Allison Sade & The Daydreamers — sin cover, y no es Beyond the Moon en Ibiza Lounge el mismo viernes en Kite Beach.",
+      fr: "Vendredi 19 h live face à la baie au VOYVOY avec Allison Sade & The Daydreamers — sans cover, et pas Beyond the Moon à Ibiza Lounge le même vendredi sur Kite Beach.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover — @voyvoybar · +1 809-571-0805",
+    priceNoteLocalized: {
+      es: "Sin cover — @voyvoybar · +1 809-571-0805",
+      fr: "Sans cover — @voyvoybar · +1 809-571-0805",
+    },
+    attribution: "POP research · VOYVOY Friday Vibes Allison Sade flyer",
+    researchNotes:
+      "Editor flyer — Friday Vibes at voyvoy; ALLISON SADE & THE DAYDREAMERS; FRIDAY DEC 18TH; 7:00 PM; NO COVER. Existing VOYVOY pin 19.7502161,-70.4066784. photoTags allisonsadeofficial. Same Fri as beyond-the-moon-ibiza-lounge-2026-12-18.",
+    updatedAt: "2026-12-14T16:30:00.000Z",
   },
 ];

@@ -1274,6 +1274,19 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     ticketUrl: "https://todotickets.do",
     sourceUrl: "https://www.instagram.com/isabelafoodfest/",
   },
+  "isabela-food-fest-dj-pau-morales-2026-12-20": {
+    callForPricing: true,
+    phone: "+18293366802",
+    venueSlug: "parque-municipal-villa-isabela",
+    ticketUrl: "https://todotickets.do",
+    sourceUrl: "https://www.instagram.com/isabelafoodfest/",
+  },
+  "voyvoy-friday-vibes-allison-sade-2026-12-18": {
+    isFree: true,
+    phone: "+18095710805",
+    venueSlug: "voyvoy-cabarete",
+    sourceUrl: "https://www.instagram.com/voyvoybar/",
+  },
   "beyond-the-moon-ibiza-lounge-2026-12-18": {
     admissionPrice: "RD$500 · Early bird RD$300 (8–9 PM)",
     venueSlug: "ibiza-lounge-cabarete",
@@ -1462,6 +1475,11 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     phone: "+18097610445",
     venueSlug: "playa-los-charamicos",
     sourceUrl: "https://www.instagram.com/jose_flash_trainer29/",
+  },
+  "twenty-disco-bellakeo-roger-santana-2026-12-19": {
+    callForPricing: true,
+    venueSlug: "twenty-disco-lounge",
+    sourceUrl: "https://www.instagram.com/twenty_disco_lounge/",
   },
   "037-lizandro-diaz-banda-tipica-2026-12-06": {
     callForPricing: true,

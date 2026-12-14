@@ -688,6 +688,8 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "chameleon-sunday-obsession-deeway-2026-12-13": "2026-12-11T21:00:00.000Z",
   "chameleon-rey-navidad-monarka-2026-12-27": "2026-12-11T20:30:00.000Z",
   "ambar-lounge-carlos-rivera-2026-12-12": "2026-12-11T20:00:00.000Z",
+  "isabela-food-fest-dj-pau-morales-2026-12-20": "2026-12-14T17:00:00.000Z",
+  "voyvoy-friday-vibes-allison-sade-2026-12-18": "2026-12-14T16:30:00.000Z",
 };
 
 /** Fill missing `createdAt` from {@link SEED_CREATED_AT} (does not overwrite). */

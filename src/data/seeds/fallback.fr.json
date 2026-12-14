@@ -14532,8 +14532,8 @@
   },
   {
     "id": "jose-flash-party-runner-charamicos-2026-12-26",
-    "title": "Los Charamicos — Party Runner Jose Flash · 26 déc.",
-    "description": "Party Runner de fin de año de Jose Flash à Playa Los Charamicos, Sosúa — samedi 26 décembre 2026 à 17 h 30. RD$1,200 comprend un DJ sur tout le parcours, deux arrêts surprise et un cadeau pour le meilleur outfit. Réservation WhatsApp +1 809-761-0445 · Instagram @jose_flash_trainer29. Course de fin d’année sur la plage de Charamicos — pas la soirée típica d’El Prodigio au D’Ocean le même samedi à Villa Isabela.",
+    "title": "Los Charamicos — Party Runner · DJ Deeway · 26 déc.",
+    "description": "Party Runner de fin d’année de Jose Flash à Playa Los Charamicos, Sosúa — samedi 26 décembre 2026 à 17 h 30, avec DJ officiel Deeway (@deewayiam) sur le parcours. RD$1,200 comprend un DJ tout du long, deux arrêts surprise et un cadeau pour le meilleur outfit. Réservation WhatsApp +1 809-761-0445 · Instagram @jose_flash_trainer29 / @deewayiam. Course de fin d’année sur la plage de Charamicos — pas la soirée típica d’El Prodigio au D’Ocean le même samedi à Villa Isabela.",
     "date": "2026-12-26",
     "time": "17 h 30",
     "location": "Sosúa",
@@ -14555,10 +14555,12 @@
     "sourceUrl": "https://www.instagram.com/jose_flash_trainer29/",
     "instagram": "jose_flash_trainer29",
     "photoTags": [
-      "jose_flash_trainer29"
+      "jose_flash_trainer29",
+      "deewayiam"
     ],
     "lineup": [
       "Jose Flash",
+      "DJ Deeway",
       "DJ sur le parcours",
       "Deux arrêts surprise",
       "Cadeau meilleur outfit"
@@ -16597,8 +16599,8 @@
   },
   {
     "id": "twenty-disco-bellakeo-roger-santana-2026-12-19",
-    "title": "Twenty Disco — Bellakeo · Roger Santana · 19 déc",
-    "description": "Bellakeo revient avec le DJ confirmé Roger Santana au Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — samedi 19 décembre 2026. Cover non imprimé. Samedi disco au mall — pas Sábado de Velocidad de Twenty le 12 décembre, ni la soirée Roger Santana chez Alto's Afterwork le 11 décembre. Instagram @twenty_disco_lounge · @rogersantanaa.",
+    "title": "Twenty Disco — Bellakeo · 19 déc",
+    "description": "Bellakeo au Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — samedi 19 décembre 2026. DJs confirmés Roger Santana et Gaby Luna (@djgabyluna) pour la soirée urbaine / dembow. Cover non imprimé. Samedi disco au mall — pas Sábado de Velocidad de Twenty le 12 décembre, ni la soirée Roger Santana chez Alto’s Afterwork le 11 décembre. Instagram @twenty_disco_lounge · @rogersantanaa · @djgabyluna.",
     "date": "2026-12-19",
     "location": "Playa Dorada",
     "venue": "Twenty Disco Lounge",
@@ -16617,10 +16619,12 @@
     "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
     "instagram": "twenty_disco_lounge",
     "lineup": [
-      "Roger Santana"
+      "Roger Santana",
+      "Gaby Luna"
     ],
     "photoTags": [
-      "rogersantanaa"
+      "rogersantanaa",
+      "djgabyluna"
     ],
     "imageEmoji": "🔥"
   },
@@ -16776,5 +16780,68 @@
       "djcarlosrivera_"
     ],
     "imageEmoji": "🎧"
+  },
+  {
+    "id": "isabela-food-fest-dj-pau-morales-2026-12-20",
+    "title": "Isabela Food Fest — DJ Pau Morales · 20 déc",
+    "description": "DJ Pau Morales (DJ confirmé) à Isabela Food Fest, Parque Municipal Villa Isabela — dimanche 20 décembre 2026. Même soirée au parc que Ronny Manuel, DJ Melcocha et le gran cierre Bulin 47 ; billets du festival via todotickets.do, Blumbox et Plaza Lama. Infos et réservations +1 829-336-6802 · Instagram @isabelafoodfest / @paumoralesdj. Dimanche du festival de trois jours — pas son set de novembre à Ambar Lounge, ni le bill Dobstim du samedi.",
+    "date": "2026-12-20",
+    "location": "Villa Isabela",
+    "venue": "Parque Municipal Villa Isabela",
+    "venueSlug": "parque-municipal-villa-isabela",
+    "address": "Parque Municipal, Villa Isabela, Puerto Plata",
+    "lat": 19.813027,
+    "lng": -71.055725,
+    "phone": "+18293366802",
+    "category": "concert",
+    "categories": [
+      "festivals",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "ticketUrl": "https://todotickets.do",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/isabelafoodfest/",
+    "instagram": "isabelafoodfest",
+    "lineup": [
+      "DJ Pau Morales"
+    ],
+    "photoTags": [
+      "paumoralesdj"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "voyvoy-friday-vibes-allison-sade-2026-12-18",
+    "title": "VOYVOY — Friday Vibes · Allison Sade · 18 déc",
+    "description": "Friday Vibes avec Allison Sade & The Daydreamers au VOYVOY Cabarete Beach — vendredi 18 décembre 2026 à 19 h. Sans cover. Soirée live face à la baie — pas Beyond the Moon à Ibiza Lounge le même vendredi sur Kite Beach, ni ses bills Hard Rock Sosúa ou jeudis Aura précédents. Instagram @voyvoybar · @allisonsadeofficial · +1 809-571-0805.",
+    "date": "2026-12-18",
+    "time": "19 h",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "phone": "+18095710805",
+    "category": "concert",
+    "categories": [
+      "music",
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "Allison Sade & The Daydreamers"
+    ],
+    "photoTags": [
+      "allisonsadeofficial"
+    ],
+    "imageEmoji": "🎸"
   }
 ]

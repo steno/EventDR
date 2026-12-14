@@ -3,11 +3,15 @@ import { describe, it } from "node:test";
 import {
   buildEventShareCaption,
   buildInstagramClipboardText,
+  buildInstagramVenueClipboardText,
+  buildVenueShareCaption,
   buildWhatsAppShareMessage,
+  buildWhatsAppVenueShareMessage,
   getShareUrl,
+  getVenueShareUrl,
   isExternalSharePlatform,
 } from "./share";
-import type { Event } from "./types";
+import type { Event, Venue } from "./types";
 
 const sample: Event = {
   id: "allison-sade-aura-2026-09-17",
@@ -79,6 +83,55 @@ describe("instagram share", () => {
     assert.notEqual(
       clipboard,
       "https://pop-event.com/en/event/allison-sade-aura-2026-09-17",
+    );
+  });
+});
+
+const sampleVenue: Pick<Venue, "slug" | "name" | "city" | "description"> = {
+  slug: "aura-cabarete",
+  name: "Aura",
+  city: "Cabarete",
+  description: "Beachfront club with a late dance floor.",
+};
+
+describe("venue share", () => {
+  it("puts the canonical venue URL first for WhatsApp", () => {
+    const message = buildWhatsAppVenueShareMessage(sampleVenue, "en");
+    assert.match(
+      message,
+      /^https:\/\/pop-event\.com\/en\/venue\/aura-cabarete\?wa=2\n\n/,
+    );
+    assert.equal(message.includes(sampleVenue.name), true);
+    assert.equal(message.includes(sampleVenue.city), true);
+  });
+
+  it("encodes the URL-first WhatsApp venue message", () => {
+    const href = getVenueShareUrl("whatsapp", sampleVenue, "en");
+    assert.ok(href);
+    assert.equal(href.startsWith("https://wa.me/?text="), true);
+    const text = decodeURIComponent(href.slice("https://wa.me/?text=".length));
+    assert.equal(text, buildWhatsAppVenueShareMessage(sampleVenue, "en"));
+  });
+
+  it("keeps venue captions short", () => {
+    assert.equal(buildVenueShareCaption(sampleVenue), "Aura\nCabarete");
+    assert.equal(
+      buildVenueShareCaption(sampleVenue).includes(sampleVenue.description),
+      false,
+    );
+  });
+
+  it("copies venue description for Instagram caption", () => {
+    assert.equal(
+      buildInstagramVenueClipboardText(sampleVenue),
+      sampleVenue.description,
+    );
+    assert.equal(
+      buildInstagramVenueClipboardText({
+        name: "Aura",
+        description: "  ",
+      }),
+      "Aura",
     );
   });
 });

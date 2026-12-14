@@ -158,6 +158,18 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#1eb859",
     to: "#0f6a32",
   },
+  // Casa de Arte Dos Corazones — bright sweater orange from the choir plate
+  // (auto falls to brand orange→rose; lock the knit-orange stop pair).
+  "casa-arte-sosua-dos-corazones-2026-12-15": {
+    from: "#f8720c",
+    to: "#c2410c",
+  },
+  // Latin Disco La Fucking Vibra 2 — brushed chrome + charcoal (black/grey
+  // plate skips sampling → brand orange; match suit/metal greys instead).
+  "disco-club-la-fucking-vibra-2-2026-12-15": {
+    from: "#9a9590",
+    to: "#1c1b1b",
+  },
 };
 
 export function getStoryFieldOverride(

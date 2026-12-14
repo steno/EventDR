@@ -1,5 +1,5 @@
 import type { Locale } from "@/i18n/config";
-import type { Event } from "./types";
+import type { Event, Venue } from "./types";
 import { formatEventPlace } from "./event-location";
 import { formatEventDateRange } from "./format-date";
 import { SITE_URL } from "./site-url";
@@ -482,4 +482,185 @@ export async function shareEvent(event: Event): Promise<boolean> {
   } catch {
     return false;
   }
+}
+
+/* ── Venue share (sticky bar on /venue/[slug]) ───────────────────────── */
+
+/** Public HTTPS venue link for social crawlers. */
+export function getCanonicalVenueShareUrl(
+  venue: Pick<Venue, "slug">,
+  locale: Locale,
+): string {
+  return `${SITE_URL}/${locale}/venue/${venue.slug}`;
+}
+
+/** Canonical venue URL with a WhatsApp-only cache-bust query. */
+export function getWhatsAppVenueShareUrl(
+  venue: Pick<Venue, "slug">,
+  locale: Locale,
+): string {
+  return `${getCanonicalVenueShareUrl(venue, locale)}?wa=${WHATSAPP_SHARE_CACHE_BUST}`;
+}
+
+export function buildVenueShareCaption(
+  venue: Pick<Venue, "name" | "city">,
+): string {
+  return `${venue.name}\n${venue.city}`;
+}
+
+export function buildVenueShareText(
+  venue: Pick<Venue, "name" | "city" | "description">,
+): string {
+  const body = venue.description?.trim();
+  return body
+    ? `${buildVenueShareCaption(venue)}\n\n${body}`
+    : buildVenueShareCaption(venue);
+}
+
+export function buildWhatsAppVenueShareMessage(
+  venue: Pick<Venue, "slug" | "name" | "city">,
+  locale: Locale = "en",
+): string {
+  const url = getWhatsAppVenueShareUrl(venue, locale);
+  return `${url}\n\n${buildVenueShareCaption(venue)}`;
+}
+
+export function buildInstagramVenueClipboardText(
+  venue: Pick<Venue, "name" | "description">,
+): string {
+  const description = venue.description?.trim();
+  if (description) return description;
+  return venue.name.trim();
+}
+
+function buildFacebookVenueClipboardText(
+  venue: Pick<Venue, "slug" | "name" | "city" | "description">,
+  locale: Locale,
+): string {
+  const canonicalUrl = getCanonicalVenueShareUrl(venue, locale);
+  return `${buildVenueShareText(venue)}\n\n${canonicalUrl}`;
+}
+
+export function getFacebookVenueShareUrl(
+  venue: Pick<Venue, "slug" | "name">,
+  locale: Locale,
+): string {
+  const url = getCanonicalVenueShareUrl(venue, locale);
+  const encodedUrl = encodeURIComponent(url);
+  if (prefersMobileAppShare()) {
+    return getMobileFacebookSharerUrl(url);
+  }
+  const quote = encodeURIComponent(venue.name);
+  return `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}&quote=${quote}`;
+}
+
+export async function shareVenueToFacebook(
+  venue: Pick<Venue, "slug" | "name" | "city" | "description">,
+  locale: Locale,
+): Promise<"opened" | "copied" | "failed"> {
+  if (typeof window === "undefined") return "failed";
+
+  if (prefersMobileAppShare()) {
+    const copied = await copyText(buildFacebookVenueClipboardText(venue, locale));
+    return copied ? "copied" : "failed";
+  }
+
+  openExternalShare(getFacebookVenueShareUrl(venue, locale));
+  return "opened";
+}
+
+/**
+ * Instagram has no venue story card — copy caption (description or name).
+ * Optional native image share is event-only.
+ */
+export async function shareVenueToInstagram(
+  venue: Pick<Venue, "name" | "description">,
+): Promise<"copied" | "failed"> {
+  if (typeof window === "undefined") return "failed";
+  const caption = buildInstagramVenueClipboardText(venue);
+  return (await copyText(caption).catch(() => false)) ? "copied" : "failed";
+}
+
+export function getVenueShareUrl(
+  platform: SharePlatform,
+  venue: Pick<Venue, "slug" | "name" | "city" | "description">,
+  locale: Locale,
+): string | null {
+  const url = getCanonicalVenueShareUrl(venue, locale);
+  const text = buildVenueShareText(venue);
+
+  switch (platform) {
+    case "whatsapp":
+      return `https://wa.me/?text=${encodeURIComponent(buildWhatsAppVenueShareMessage(venue, locale))}`;
+    case "facebook":
+      return getFacebookVenueShareUrl(venue, locale);
+    case "instagram":
+      return null;
+    case "x":
+      return `https://twitter.com/intent/tweet?text=${encodeURIComponent(venue.name)}&url=${encodeURIComponent(url)}`;
+    case "telegram":
+      return `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(venue.name)}`;
+    case "email":
+      return `mailto:?subject=${encodeURIComponent(venue.name)}&body=${encodeURIComponent(`${text}\n\n${url}`)}`;
+    case "copy":
+    case "native":
+      return url;
+  }
+}
+
+export async function shareVenueNative(
+  venue: Pick<Venue, "slug" | "name" | "city">,
+  locale: Locale,
+): Promise<"shared" | "cancelled" | "failed"> {
+  if (!canUseNativeShare()) return "failed";
+
+  const url = getWhatsAppVenueShareUrl(venue, locale);
+  const caption = buildVenueShareCaption(venue);
+  const payload: ShareData = {
+    title: venue.name,
+    text: caption,
+  };
+  if (!isViewingShareUrl(url)) {
+    payload.url = url;
+  } else {
+    payload.text = `${url}\n\n${caption}`;
+  }
+
+  try {
+    await navigator.share(payload);
+    return "shared";
+  } catch (err) {
+    if (err instanceof Error && err.name === "AbortError") return "cancelled";
+    return "failed";
+  }
+}
+
+export async function copyVenueLink(
+  venue: Pick<Venue, "slug">,
+  locale: Locale,
+): Promise<boolean> {
+  return copyText(getCanonicalVenueShareUrl(venue, locale));
+}
+
+export async function shareVenueViaPlatform(
+  platform: SharePlatform,
+  venue: Pick<Venue, "slug" | "name" | "city" | "description">,
+  locale: Locale,
+): Promise<"shared" | "copied" | "opened" | "cancelled" | "failed"> {
+  if (platform === "native") {
+    const result = await shareVenueNative(venue, locale);
+    if (result === "shared") return "shared";
+    if (result === "cancelled") return "cancelled";
+    return "failed";
+  }
+
+  if (platform === "copy") {
+    return (await copyVenueLink(venue, locale)) ? "copied" : "failed";
+  }
+
+  const href = getVenueShareUrl(platform, venue, locale);
+  if (!href) return "failed";
+
+  openExternalShare(href);
+  return "opened";
 }

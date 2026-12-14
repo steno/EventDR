@@ -1463,6 +1463,8 @@ const FILE_TO_VENUE_SLUG = {
     "jose-flash-party-runner-charamicos-2026-12-26",
   "jose-flash-party-runner-charamicos-2026-12-26-v2.jpg":
     "jose-flash-party-runner-charamicos-2026-12-26",
+  "jose-flash-party-runner-charamicos-2026-12-26-v3.jpg":
+    "jose-flash-party-runner-charamicos-2026-12-26",
   "037-lizandro-diaz-banda-tipica-2026-12-06.jpg":
     "037-lizandro-diaz-banda-tipica-2026-12-06",
   "037-lizandro-diaz-banda-tipica-2026-12-06-v2.jpg":
@@ -1584,6 +1586,16 @@ const FILE_TO_VENUE_SLUG = {
     "el-kaoba-cabarete-a-traves-de-sus-ojos-2026-12-16",
   "twenty-disco-bellakeo-roger-santana-2026-12-19.jpg":
     "twenty-disco-bellakeo-roger-santana-2026-12-19",
+  "twenty-disco-bellakeo-roger-santana-2026-12-19-v2.jpg":
+    "twenty-disco-bellakeo-roger-santana-2026-12-19",
+  "twenty-disco-bellakeo-gaby-luna-2026-12-19.jpg":
+    "twenty-disco-bellakeo-roger-santana-2026-12-19",
+  "twenty-disco-bellakeo-gaby-luna-2026-12-19-v2.jpg":
+    "twenty-disco-bellakeo-roger-santana-2026-12-19",
+  "isabela-food-fest-dj-pau-morales-2026-12-20.jpg":
+    "isabela-food-fest-dj-pau-morales-2026-12-20",
+  "voyvoy-friday-vibes-allison-sade-2026-12-18.jpg":
+    "voyvoy-friday-vibes-allison-sade-2026-12-18",
   "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19.jpg":
     "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg":
