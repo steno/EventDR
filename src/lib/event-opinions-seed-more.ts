@@ -9379,10 +9379,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "aguinaldo-5k-navideno-2026-12-19",
-    body: "Christmas-dress evening 5K at the Malecón letters with Edwin Exercise and Manuel Fitness — RD$600, meet the Letrero at 6 PM, register on @__iamanuel; not Silent Run headphones and not Cabarete’s morning race.",
+    body: "Christmas-dress evening 5K at the Malecón letters with Edwin Exercise and Manuel Fitness — RD$600, meet the Letrero at 6 PM, DJ Soky confirmed on the live truck; register on @__iamanuel, not Silent Run headphones and not Cabarete’s morning race.",
     localized: {
-      es: "5K de tarde con vestimenta navideña en las letras del Malecón con Edwin Exercise y Manuel Fitness — RD$600, encuentro en el Letrero a las 6 PM, inscríbete en @__iamanuel; no es Silent Run con audífonos ni la carrera matutina de Cabarete.",
-      fr: "5K du soir en tenue de Noël aux lettres du Malecón avec Edwin Exercise et Manuel Fitness — RD$600, RDV au Letrero à 18 h, inscription sur @__iamanuel ; pas Silent Run casque et pas la course du matin à Cabarete.",
+      es: "5K de tarde con vestimenta navideña en las letras del Malecón con Edwin Exercise y Manuel Fitness — RD$600, encuentro en el Letrero a las 6 PM, DJ Soky confirmado en el camión; inscríbete en @__iamanuel, no es Silent Run con audífonos ni la carrera matutina de Cabarete.",
+      fr: "5K du soir en tenue de Noël aux lettres du Malecón avec Edwin Exercise et Manuel Fitness — RD$600, RDV au Letrero à 18 h, DJ Soky confirmé sur le camion ; inscription sur @__iamanuel, pas Silent Run casque et pas la course du matin à Cabarete.",
     },
     priceFeel: "budget",
     priceNote: "RD$600 p/p · register @__iamanuel link in bio",
@@ -9390,10 +9390,11 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       es: "RD$600 p/p · inscripción @__iamanuel link in bio",
       fr: "RD$600 p/p · inscription @__iamanuel link in bio",
     },
-    attribution: "POP research · @__iamanuel Aguinaldo 5K Navideño flyer",
+    attribution:
+      "POP research · @__iamanuel Aguinaldo 5K Navideño flyer · DJ Soky Confirmado gallery",
     researchNotes:
-      "Editor flyer + IG @__iamanuel — Sáb 19 dic 2026 6 PM; Letrero Malecón; RD$600; Edwin Exercise × Manuel Fitness; DJ truck, medical, hydration, after party; dress NAVIDEÑO. venueSlug letrero-puerto-plata.",
-    updatedAt: "2026-11-12T19:30:00.000Z",
+      "Editor flyer + IG @__iamanuel — Sáb 19 dic 2026 6 PM; Letrero Malecón; RD$600; Edwin Exercise × Manuel Fitness; DJ truck, medical, hydration, after party; dress NAVIDEÑO. venueSlug letrero-puerto-plata. 2026-12-15: DJ Soky Confirmado poster as gallery secondary (aguinaldo-5k-navideno-2026-12-19-dj-soky.jpg); hero stays -v2; lineup + photoTags djsoky.",
+    updatedAt: "2026-12-15T14:30:00.000Z",
   },
   {
     eventId: "waterworks-sosua-daily",
@@ -9602,10 +9603,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "ambar-lounge-reggaeton-la-residencia-2026-12-17",
-    body: "Third Thursday with Manny Figueroa, the penultimate date of the Ambar run. Tickets go through TIX, and the RSVP line (809) 781-8677 handles table questions, so message before you count on a walk-in spot.",
+    body: "Third Thursday with Manuel Figueroa, the penultimate date of the Ambar run. Tickets go through TIX, and the RSVP line (809) 781-8677 handles table questions, so message before you count on a walk-in spot.",
     localized: {
-      es: "Tercer jueves con Manny Figueroa, la penúltima fecha del ciclo de Ambar. Los tickets van por TIX y la línea RSVP (809) 781-8677 atiende las mesas; escribe antes de contar con un lugar de walk-in.",
-      fr: "Troisième jeudi avec Manny Figueroa, l’avant-dernière date du cycle Ambar. Les billets passent par TIX et la ligne RSVP (809) 781-8677 gère les tables ; écrivez avant de compter sur une place walk-in.",
+      es: "Tercer jueves con Manuel Figueroa, la penúltima fecha del ciclo de Ambar. Los tickets van por TIX y la línea RSVP (809) 781-8677 atiende las mesas; escribe antes de contar con un lugar de walk-in.",
+      fr: "Troisième jeudi avec Manuel Figueroa, l’avant-dernière date du cycle Ambar. Les billets passent par TIX et la ligne RSVP (809) 781-8677 gère les tables ; écrivez avant de compter sur une place walk-in.",
     },
     priceFeel: "varies",
     priceNote: "Tickets on TIX — cover TBA · (809) 781-8677 / @ambarloungepop",
@@ -9613,9 +9614,11 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       es: "Tickets en TIX — cover por confirmar · (809) 781-8677 / @ambarloungepop",
       fr: "Billets sur TIX — cover à confirmer · (809) 781-8677 / @ambarloungepop",
     },
-    attribution: "POP research · @ambarloungepop Reggaeton La Residencia flyer",
-    researchNotes: "Catalog split 2026-12-06 from the single La Residencia series listing into four dated nights (3 / 10 / 17 / 25 Dic). Flyer prints 3 DIC + TIX + Brugal; DJ per date from editor lineup.",
-    updatedAt: "2026-12-06T14:00:00.000Z",
+    attribution:
+      "POP research · @ambarloungepop Reggaeton La Residencia · Manuel Figueroa flyer",
+    researchNotes:
+      "Catalog split 2026-12-06 from the single La Residencia series listing into four dated nights (3 / 10 / 17 / 25 Dic). 2026-12-15: editor Manuel Figueroa date flyer (17 DIC) — filename bump ambar-lounge-reggaeton-la-residencia-2026-12-17-v2.jpg; TIX + Brugal.",
+    updatedAt: "2026-12-15T13:00:00.000Z",
   },
   {
     eventId: "ambar-lounge-reggaeton-la-residencia-2026-12-25",
@@ -12721,10 +12724,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "twenty-disco-bellakeo-roger-santana-2026-12-19",
-    body: "Saturday Bellakeo at Twenty in Playa Dorada Mall with Roger Santana and Gaby Luna both confirmed — cover still isn’t printed, so check @twenty_disco_lounge before you go. Different night from Roger’s Alto’s Afterwork set on 11 December.",
+    body: "Saturday Bellakeo at Twenty in Playa Dorada Mall with Roger Santana, Gaby Luna, and Yeffrey Estrella all confirmed — cover still isn’t printed, so check @twenty_disco_lounge before you go. Different night from Roger’s Alto’s Afterwork set on 11 December.",
     localized: {
-      es: "Bellakeo el sábado en Twenty, Playa Dorada Mall, con Roger Santana y Gaby Luna confirmados — el cover sigue sin imprimirse, así que mira @twenty_disco_lounge antes de ir. Es otra noche, distinta del set de Roger en Alto’s Afterwork el 11 de diciembre.",
-      fr: "Bellakeo le samedi au Twenty, Playa Dorada Mall, avec Roger Santana et Gaby Luna confirmés — le cover n’est toujours pas imprimé, vérifiez @twenty_disco_lounge avant d’y aller. Autre soirée que le set de Roger chez Alto’s Afterwork le 11 décembre.",
+      es: "Bellakeo el sábado en Twenty, Playa Dorada Mall, con Roger Santana, Gaby Luna y Yeffrey Estrella confirmados — el cover sigue sin imprimirse, así que mira @twenty_disco_lounge antes de ir. Es otra noche, distinta del set de Roger en Alto’s Afterwork el 11 de diciembre.",
+      fr: "Bellakeo le samedi au Twenty, Playa Dorada Mall, avec Roger Santana, Gaby Luna et Yeffrey Estrella confirmés — le cover n’est toujours pas imprimé, vérifiez @twenty_disco_lounge avant d’y aller. Autre soirée que le set de Roger chez Alto’s Afterwork le 11 décembre.",
     },
     priceFeel: "varies",
     priceNote: "Cover TBA — @twenty_disco_lounge",
@@ -12734,8 +12737,8 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · @twenty_disco_lounge Bellakeo flyers",
     researchNotes:
-      "Editor flyers + caption @twenty_disco_lounge — BELLAKEO; sábado 19 de diciembre; multi-DJ Roger Santana + Gaby Luna (@djgabyluna); TWENTY DISCO & LOUNGE; Playa Dorada Mall; 19/12/26. Cover not printed. Hero keeps original Roger flyer; gallery Gaby slide is full Bellakeo flyer -v2 (not IG caption crop). Existing venue pin 19.769476,-70.643033. photoTags rogersantanaa djgabyluna.",
-    updatedAt: "2026-12-14T18:05:00.000Z",
+      "Editor flyers + caption @twenty_disco_lounge — BELLAKEO; sábado 19 de diciembre; multi-DJ Roger Santana + Gaby Luna (@djgabyluna) + Yeffrey Estrella (@djyeffreyestrella); TWENTY DISCO & LOUNGE; Playa Dorada Mall; 19/12/26. Cover not printed. Hero keeps Roger flyer; gallery adds Gaby -v2 + Yeffrey Estrella slide. Existing venue pin 19.769476,-70.643033. photoTags rogersantanaa djgabyluna djyeffreyestrella.",
+    updatedAt: "2026-12-15T22:00:00.000Z",
   },
   {
     eventId: "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19",
@@ -12865,5 +12868,344 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — Friday Vibes at voyvoy; ALLISON SADE & THE DAYDREAMERS; FRIDAY DEC 18TH; 7:00 PM; NO COVER. Existing VOYVOY pin 19.7502161,-70.4066784. photoTags allisonsadeofficial. Same Fri as beyond-the-moon-ibiza-lounge-2026-12-18.",
     updatedAt: "2026-12-14T16:30:00.000Z",
+  },
+  {
+    eventId: "chameleon-navidad-muy-r-soky-2026-12-20",
+    body: "Christmas perreo Sunday with DJ Soky at Chameleon in Sosúa Bay Center — RSVP (829) 994-2304; holiday El Batey night, not Monarka’s Rey de la Navidad the following Sunday.",
+    localized: {
+      es: "Domingo de perreo navideño con DJ Soky en Chameleon en Sosúa Bay Center — RSVP (829) 994-2304; noche festiva en El Batey, no El Rey de la Navidad de Monarka el domingo siguiente.",
+      fr: "Dimanche perreo de Noël avec DJ Soky au Chameleon à Sosúa Bay Center — RSVP (829) 994-2304 ; soirée festive à El Batey, pas El Rey de la Navidad de Monarka le dimanche suivant.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — RSVP (829) 994-2304 · @chameleonsportbar",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — RSVP (829) 994-2304 · @chameleonsportbar",
+      fr: "Cover à confirmer — RSVP (829) 994-2304 · @chameleonsportbar",
+    },
+    attribution:
+      "POP research · @chameleonsportbar Navidad Muy R!! DJ Soky flyer + IG caption",
+    researchNotes:
+      "Editor flyer + IG caption @chameleonsportbar — DOMINGO 20 DICIEMBRE; NAVIDAD MUY R!!; LIVE PERFORMANCE DJ SOKY; Sosúa Bay Center; RSVP (829) 994-2304; photoTags djsoky. Christmas primary. Existing pin 19.762438,-70.516813. Not chameleon-rey-navidad-monarka-2026-12-27.",
+    updatedAt: "2026-12-15T15:00:00.000Z",
+  },
+  {
+    eventId: "toscana-nightclub-jacob-henriquez-2026-12-19",
+    body: "Típica accordion encore at Toscana’s Siblings segundo nivel — Jacob Henriquez y sus muchachos from 10 PM; confirm cover on @toscana_nightclub, and don’t confuse it with his 5 Dec Wakanda night.",
+    localized: {
+      es: "Bis de típico con acordeón en el segundo nivel de Siblings en Toscana — Jacob Henriquez y sus muchachos desde las 10 PM; confirma cover en @toscana_nightclub, y no lo confundas con su noche del 5 dic con Wakanda.",
+      fr: "Rappel típico accordéon au 2e niveau Siblings de Toscana — Jacob Henriquez y sus muchachos dès 22 h ; confirmez le cover sur @toscana_nightclub, et ne le confondez pas avec sa soirée du 5 déc. avec Wakanda.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @toscana_nightclub · Sat 19 Dec 10 PM",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @toscana_nightclub · sáb 19 dic 10 PM",
+      fr: "Cover à confirmer — @toscana_nightclub · sam 19 déc 22 h",
+    },
+    attribution:
+      "POP research · @toscana_nightclub Una Noche Típica Jacob Henriquez flyer + IG",
+    researchNotes:
+      "Editor flyer + IG @toscana_nightclub — SÁBADO 19 DE DICIEMBRE 10:00 P.M.; JACOB HENRIQUE Y SUS MUCHACHOS; Plaza Siblings 2do nivel; a petición del público. photoTags jacobhenriquezofficial. Existing pin 19.784313,-70.673503. Not toscana-nightclub-jacob-henriquez-2026-12-05.",
+    updatedAt: "2026-12-15T13:30:00.000Z",
+  },
+  {
+    eventId: "tef-grooves-natura-cabana-2026-12-19",
+    body: "Dinner-hour live at Natura Restaurant with TeF Grooves, 7–9:30 PM — book +1 849-214-7010; Cabarete boutique-hotel patio, not VOYVOY’s Christmas Saturday Session the same night on the bay.",
+    localized: {
+      es: "Música en vivo a la hora de la cena en Natura Restaurant con TeF Grooves, 7–9:30 PM — reserva +1 849-214-7010; patio de hotel boutique en Cabarete, no la Saturday Session navideña de VOYVOY la misma noche en la bahía.",
+      fr: "Live à l’heure du dîner au Natura Restaurant avec TeF Grooves, 19 h–21 h 30 — réservez +1 849-214-7010 ; patio hôtel boutique à Cabarete, pas la Saturday Session de Noël de VOYVOY la même soirée sur la baie.",
+    },
+    priceFeel: "varies",
+    priceNote: "Table booking +1 849-214-7010 · @naturacabana",
+    priceNoteLocalized: {
+      es: "Reserva mesa +1 849-214-7010 · @naturacabana",
+      fr: "Réservation table +1 849-214-7010 · @naturacabana",
+    },
+    attribution: "POP research · Natura Cabana TeF Grooves live music flyer",
+    researchNotes:
+      "Editor flyer — SATURDAY, DEC 19; 7 PM — 9:30 PM; TeF Grooves; Natura Restaurant / Natura Cabana Perla Marina Cabarete; BOOK YOUR TABLE +1 849 214 7010. Existing natura-cabana pin 19.7833499,-70.4621124. Same Sat as voyvoy-saturday-session-2026-12-19.",
+    updatedAt: "2026-12-15T13:00:00.000Z",
+  },
+  {
+    eventId: "voyvoy-saturday-session-2026-12-19",
+    body: "Christmas Saturday Session with Luca Pereyra and Jeanpi on the Cabarete bay — cover and start TBA on the flyer; late dance night, not TeF Grooves’ early Natura dinner set the same evening.",
+    localized: {
+      es: "Saturday Session de Navidad con Luca Pereyra y Jeanpi en la bahía de Cabarete — cover y hora TBA en el flyer; noche late de baile, no el set temprano de cena de TeF Grooves en Natura esa misma tarde.",
+      fr: "Saturday Session de Noël avec Luca Pereyra et Jeanpi sur la baie de Cabarete — cover et heure TBA sur le flyer ; soirée dance late, pas le set dinner tôt de TeF Grooves à Natura le même soir.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @voyvoybar · +1 809-571-0805",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @voyvoybar · +1 809-571-0805",
+      fr: "Cover à confirmer — @voyvoybar · +1 809-571-0805",
+    },
+    attribution:
+      "POP research · @voyvoybar Christmas Saturday Session Luca Pereyra / Jeanpi flyer",
+    researchNotes:
+      "Editor flyer — SATURDAY SESSION AT VOUVOU; LUCA PEREYRA · JEANPI; Christmas Santa surfing art; no date/start/cover. Next Saturday after 12 Dic session = 19 Dic 2026. Christmas primary. Existing VOYVOY pin. Same Sat as tef-grooves-natura-cabana-2026-12-19.",
+    updatedAt: "2026-12-15T14:30:00.000Z",
+  },
+  {
+    eventId: "voyvoy-saturday-session-2026-12-26",
+    body: "Post-Christmas Saturday Session with Ale Álvarez and Eduardo Peña on the bay — cover TBA; not Toscana’s Grinch night with Soky & Luna the same Saturday in Puerto Plata.",
+    localized: {
+      es: "Saturday Session post-Navidad con Ale Álvarez y Eduardo Peña en la bahía — cover TBA; no es la noche del Grinch en Toscana con Soky y Luna el mismo sábado en Puerto Plata.",
+      fr: "Saturday Session après Noël avec Ale Álvarez et Eduardo Peña sur la baie — cover TBA ; pas la soirée Grinch de Toscana avec Soky & Luna le même samedi à Puerto Plata.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — @voyvoybar · +1 809-571-0805",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — @voyvoybar · +1 809-571-0805",
+      fr: "Cover à confirmer — @voyvoybar · +1 809-571-0805",
+    },
+    attribution:
+      "POP research · @voyvoybar Saturday Session Ale Álvarez / Eduardo Peña flyer",
+    researchNotes:
+      "Editor flyer — SATURDAY SESSION AT VOYVOY; ALE ÁLVAREZ · EDUARDO PEÑA; sunset art; no date/start/cover. Assigned Sat 26 Dic 2026 (Saturday after Christmas Session 19 Dic). Existing VOYVOY pin. Same Sat as toscana-nightclub-grinch-soky-luna-2026-12-26.",
+    updatedAt: "2026-12-15T14:00:00.000Z",
+  },
+  {
+    eventId: "toscana-nightclub-grinch-soky-luna-2026-12-26",
+    body: "Christmas Grinch party at Toscana with DJ Soky and DJ Gaby Luna — RD$300 pre-sale / RD$500 door via 849-277-9659; Puerto Plata club night, not VOYVOY’s Ale / Eduardo Saturday Session the same date.",
+    localized: {
+      es: "Fiesta navideña del Grinch en Toscana con DJ Soky y DJ Gaby Luna — RD$300 preventa / RD$500 puerta vía 849-277-9659; noche de club en Puerto Plata, no la Saturday Session de Ale / Eduardo en VOYVOY la misma fecha.",
+      fr: "Soirée Grinch de Noël à Toscana avec DJ Soky et DJ Gaby Luna — RD$300 prévente / RD$500 porte via 849-277-9659 ; soirée club à Puerto Plata, pas la Saturday Session Ale / Eduardo à VOYVOY le même jour.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$300 pre-sale / RD$500 door — WhatsApp 849-277-9659",
+    priceNoteLocalized: {
+      es: "RD$300 preventa / RD$500 puerta — WhatsApp 849-277-9659",
+      fr: "RD$300 prévente / RD$500 porte — WhatsApp 849-277-9659",
+    },
+    attribution:
+      "POP research · @toscana_nightclub Se Desacató el Grinch flyer + IG caption",
+    researchNotes:
+      "Editor flyer + IG caption @toscana_nightclub — 26 de diciembre; DJ Gaby Luna & DJ Soky; ENTRADA 300 PRE-V / 500 puerta; WhatsApp 849-277-9659; Plaza Siblings 2do nivel. Christmas primary. photoTags djsoky, djgabyluna. Existing Toscana pin. Same Sat as voyvoy-saturday-session-2026-12-26.",
+    updatedAt: "2026-12-15T15:30:00.000Z",
+  },
+  {
+    eventId: "voyvoy-nye-randall-2026-12-31",
+    body: "Bayfront NYE at VOYVOY with international DJ Randall and a deep support lineup — cover at the door from 11 PM; not Aura’s Younjosh Marley or Hard Rock Hits the same night.",
+    localized: {
+      es: "Año Nuevo frente a la bahía en VOYVOY con el DJ internacional Randall y un lineup de soporte largo — cover en la puerta desde las 11 PM; no es Younjosh Marley de Aura ni Hits de Hard Rock la misma noche.",
+      fr: "Nouvel An face à la baie au VOYVOY avec le DJ international Randall et une longue lineup de soutien — cover à la porte dès 23 h ; pas Younjosh Marley d’Aura ni Hits du Hard Rock la même nuit.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover at door — @voyvoybar · +1 809-571-0805 · 11 PM–6 AM",
+    priceNoteLocalized: {
+      es: "Cover en la puerta — @voyvoybar · +1 809-571-0805 · 11 PM–6 AM",
+      fr: "Cover à la porte — @voyvoybar · +1 809-571-0805 · 23 h–6 h",
+    },
+    attribution: "POP research · @voyvoybar New Year's Eve Randall flyer",
+    researchNotes:
+      "Editor flyer — NEW YEAR'S Eve AT VOYVOY; RANDALL INTERNATIONAL DJ; Mohikaa, Fabrizio Paolucci, Oscar Rodriguez, Emilio Sanchez; 11:00 PM–6:00 AM; COVER AT DOOR. Christmas/NYE primary. Existing VOYVOY pin. Same night as aura-younjosh-marley-nye / hard-rock-nye-hits / aura-gatsby.",
+    updatedAt: "2026-12-15T16:00:00.000Z",
+  },
+  {
+    eventId: "groundzero-musica-sobre-ruedas-2026-12-20",
+    body: "Sunday car-audio meetup in the Ground Zero parking lot from 6 PM — RD$300, guest judge José Ramos, then neverita inside the disco at midnight; not Chameleon’s Navidad Muy R!! the same night in El Batey.",
+    localized: {
+      es: "Encuentro de audio el domingo en el parqueo de Ground Zero desde las 6 PM — RD$300, juez invitado José Ramos, y neverita dentro de la disco a medianoche; no es Navidad Muy R!! de Chameleon la misma noche en El Batey.",
+      fr: "Meetup car-audio dimanche sur le parking de Ground Zero dès 18 h — RD$300, juge invité José Ramos, puis neverita dans la disco à minuit ; pas Navidad Muy R!! de Chameleon la même nuit à El Batey.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$300 entry — @viralsosua / @groundzero_disco · +1 849-465-1313",
+    priceNoteLocalized: {
+      es: "Entrada RD$300 — @viralsosua / @groundzero_disco · +1 849-465-1313",
+      fr: "Entrée RD$300 — @viralsosua / @groundzero_disco · +1 849-465-1313",
+    },
+    attribution:
+      "POP research · @viralsosua Ground Zero música sobre ruedas main flyer",
+    researchNotes:
+      "Editor flyer — 20 DE DICIEMBRE desde 6 PM; parqueo Ground Zero; ENTRADA RD$300; juez José Ramos; midnight neverita in disco; organizers Anyelo Music + ViralSosua. Isabela-style hub + separate project seeds. Existing ground-zero-disco pin 19.7497279,-70.5630864. Same Sun as chameleon-navidad-muy-r-soky-2026-12-20.",
+    updatedAt: "2026-12-15T21:00:00.000Z",
+  },
+  {
+    eventId: "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20",
+    body: "Confirmed project La Maqui (Team Anyelo Music) on the Ground Zero parking-lot música sobre ruedas night — RD$300 for the main meetup; see the hub listing for the rest of the wall.",
+    localized: {
+      es: "Proyecto confirmado La Maqui (Team Anyelo Music) en la noche de música sobre ruedas del parqueo de Ground Zero — RD$300 de la entrada principal; mira el listado hub para el resto de proyectos.",
+      fr: "Projet confirmé La Maqui (Team Anyelo Music) sur la soirée música sobre ruedas du parking Ground Zero — RD$300 de l’entrée principale ; voir la fiche hub pour le reste.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$300 (main night) — @viralsosua · @crisostomoanyelo",
+    priceNoteLocalized: {
+      es: "RD$300 (noche principal) — @viralsosua · @crisostomoanyelo",
+      fr: "RD$300 (soirée principale) — @viralsosua · @crisostomoanyelo",
+    },
+    attribution: "POP research · @viralsosua La Maqui proyecto confirmado flyer",
+    researchNotes:
+      "Editor flyer + IG @viralsosua — LA MAQUI / TEAM ANYELO MUSIC; 20 dic; parqueo Ground Zero; related to groundzero-musica-sobre-ruedas-2026-12-20. photoTags crisostomoanyelo viralsosua.",
+    updatedAt: "2026-12-15T20:45:00.000Z",
+  },
+  {
+    eventId: "groundzero-musica-sobre-ruedas-el-baritico-hd-2026-12-20",
+    body: "Confirmed project El Baritico HD with Capellán Music on the same Ground Zero parking-lot Sunday — RD$300 via the main meetup, not a separate door.",
+    localized: {
+      es: "Proyecto confirmado El Baritico HD con Capellán Music el mismo domingo en el parqueo de Ground Zero — RD$300 vía la entrada principal, no una puerta aparte.",
+      fr: "Projet confirmé El Baritico HD avec Capellán Music le même dimanche sur le parking Ground Zero — RD$300 via l’entrée principale, pas une porte à part.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$300 (main night) — @viralsosua · @capellanmusic24",
+    priceNoteLocalized: {
+      es: "RD$300 (noche principal) — @viralsosua · @capellanmusic24",
+      fr: "RD$300 (soirée principale) — @viralsosua · @capellanmusic24",
+    },
+    attribution:
+      "POP research · @viralsosua El Baritico HD proyecto confirmado flyer",
+    researchNotes:
+      "Editor flyer + IG @viralsosua — EL BARITICO HD / TEAM CAPELLÁN MUSIC; 20 dic; related hub groundzero-musica-sobre-ruedas-2026-12-20. photoTags capellanmusic24.",
+    updatedAt: "2026-12-15T20:30:00.000Z",
+  },
+  {
+    eventId: "groundzero-musica-sobre-ruedas-el-murcielago-hd-2026-12-20",
+    body: "Confirmed project El Murciélago HD with Chapulín Music on the Ground Zero parking-lot Sunday — RD$300 via the main meetup.",
+    localized: {
+      es: "Proyecto confirmado El Murciélago HD con Chapulín Music el domingo en el parqueo de Ground Zero — RD$300 vía la entrada principal.",
+      fr: "Projet confirmé El Murciélago HD avec Chapulín Music le dimanche sur le parking Ground Zero — RD$300 via l’entrée principale.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$300 (main night) — @viralsosua · @chapulin.music",
+    priceNoteLocalized: {
+      es: "RD$300 (noche principal) — @viralsosua · @chapulin.music",
+      fr: "RD$300 (soirée principale) — @viralsosua · @chapulin.music",
+    },
+    attribution:
+      "POP research · @viralsosua El Murciélago HD proyecto confirmado flyer",
+    researchNotes:
+      "Editor flyer + IG @viralsosua — EL MURCIÉLAGO HD / CHAPULÍN MUSIC; 20 dic; related hub. photoTags chapulin.music.",
+    updatedAt: "2026-12-15T20:15:00.000Z",
+  },
+  {
+    eventId: "groundzero-musica-sobre-ruedas-la-lucada-2026-12-20",
+    body: "Confirmed project La Lucada (Team Ángelo Music) on the Ground Zero parking-lot Sunday — RD$300 via the main meetup.",
+    localized: {
+      es: "Proyecto confirmado La Lucada (Team Ángelo Music) el domingo en el parqueo de Ground Zero — RD$300 vía la entrada principal.",
+      fr: "Projet confirmé La Lucada (Team Ángelo Music) le dimanche sur le parking Ground Zero — RD$300 via l’entrée principale.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$300 (main night) — @viralsosua",
+    priceNoteLocalized: {
+      es: "RD$300 (noche principal) — @viralsosua",
+      fr: "RD$300 (soirée principale) — @viralsosua",
+    },
+    attribution:
+      "POP research · @viralsosua La Lucada proyecto confirmado flyer",
+    researchNotes:
+      "Editor flyer + IG @viralsosua — LA LUCADA / TEAM ÁNGELO MUSIC; 20 dic; related hub.",
+    updatedAt: "2026-12-15T20:00:00.000Z",
+  },
+  {
+    eventId: "groundzero-musica-sobre-ruedas-team-ciencia-2026-12-20",
+    body: "Confirmed project Team Ciencia Music on the Ground Zero parking-lot Sunday — RD$300 via the main meetup.",
+    localized: {
+      es: "Proyecto confirmado Team Ciencia Music el domingo en el parqueo de Ground Zero — RD$300 vía la entrada principal.",
+      fr: "Projet confirmé Team Ciencia Music le dimanche sur le parking Ground Zero — RD$300 via l’entrée principale.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$300 (main night) — @viralsosua",
+    priceNoteLocalized: {
+      es: "RD$300 (noche principal) — @viralsosua",
+      fr: "RD$300 (soirée principale) — @viralsosua",
+    },
+    attribution:
+      "POP research · @viralsosua Team Ciencia Music proyecto confirmado flyer",
+    researchNotes:
+      "Editor flyer + IG @viralsosua — TEAM CIENCIA MUSIC; 20 dic; related hub.",
+    updatedAt: "2026-12-15T19:45:00.000Z",
+  },
+  {
+    eventId: "groundzero-musica-sobre-ruedas-the-candy-2026-12-20",
+    body: "Confirmed project The Candy (Team La Fiera) on the Ground Zero parking-lot Sunday — RD$300 via the main meetup.",
+    localized: {
+      es: "Proyecto confirmado The Candy (Team La Fiera) el domingo en el parqueo de Ground Zero — RD$300 vía la entrada principal.",
+      fr: "Projet confirmé The Candy (Team La Fiera) le dimanche sur le parking Ground Zero — RD$300 via l’entrée principale.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$300 (main night) — @viralsosua",
+    priceNoteLocalized: {
+      es: "RD$300 (noche principal) — @viralsosua",
+      fr: "RD$300 (soirée principale) — @viralsosua",
+    },
+    attribution:
+      "POP research · @viralsosua The Candy / Team La Fiera proyecto confirmado flyer",
+    researchNotes:
+      "Editor flyer + IG @viralsosua — THE CANDY / TEAM LA FIERA; 20 dic; related hub.",
+    updatedAt: "2026-12-15T19:30:00.000Z",
+  },
+  {
+    eventId: "groundzero-musica-sobre-ruedas-punto-40-2026-12-20",
+    body: "Confirmed neverita-category project Punto 40 (Team Anyelo Music) on the Ground Zero parking-lot Sunday — RD$300 via the main meetup, with neverita continuing inside at midnight.",
+    localized: {
+      es: "Proyecto confirmado categoría neverita Punto 40 (Team Anyelo Music) el domingo en el parqueo de Ground Zero — RD$300 vía la entrada principal, con neverita dentro a medianoche.",
+      fr: "Projet confirmé catégorie neverita Punto 40 (Team Anyelo Music) le dimanche sur le parking Ground Zero — RD$300 via l’entrée principale, neverita dans la disco à minuit.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$300 (main night) — @viralsosua · @crisostomoanyelo",
+    priceNoteLocalized: {
+      es: "RD$300 (noche principal) — @viralsosua · @crisostomoanyelo",
+      fr: "RD$300 (soirée principale) — @viralsosua · @crisostomoanyelo",
+    },
+    attribution:
+      "POP research · @viralsosua Punto 40 categoría neverita flyer",
+    researchNotes:
+      "Editor flyer + IG @viralsosua — PUNTO 40 / CATEGORÍA NEVERITA / TEAM ANYELO MUSIC; 20 dic; related hub. photoTags crisostomoanyelo.",
+    updatedAt: "2026-12-15T19:15:00.000Z",
+  },
+  {
+    eventId: "ruta-navidena-plaza-independencia-2026-12-17",
+    body: "Free Thursday 8 PM Alcaldía Christmas concert at Plaza Independencia with Villalona, Chimbala, and Steffany Constanza — downtown park night, not Ambar’s Reggaeton La Residencia the same evening on Luis Ginebra.",
+    localized: {
+      es: "Concierto navideño gratis de la Alcaldía el jueves a las 8 PM en Plaza Independencia con Villalona, Chimbala y Steffany Constanza — noche de parque en el centro, no Reggaetón La Residencia de Ambar la misma tarde en Luis Ginebra.",
+      fr: "Concert de Noël gratuit de l’Alcaldía jeudi 20 h à Plaza Independencia avec Villalona, Chimbala et Steffany Constanza — soirée parc du centre, pas Reggaeton La Residencia d’Ambar le même soir sur Luis Ginebra.",
+    },
+    priceFeel: "free",
+    priceNote: "Free — @alcaldiaptopta · Plaza Independencia 8 PM",
+    priceNoteLocalized: {
+      es: "Gratis — @alcaldiaptopta · Plaza Independencia 8 PM",
+      fr: "Gratuit — @alcaldiaptopta · Plaza Independencia 20 h",
+    },
+    attribution:
+      "POP research · @alcaldiaptopta La Ruta Navideña flyer + IG caption",
+    researchNotes:
+      "Editor flyer + IG @alcaldiaptopta — JUE 17 DIC 8 PM; Plaza Parque Independencia; Steffany Constanza, Fernando Villalona, Chimbala; Christmas primary; ageHint family; free. Existing plaza-independencia pin. Same Thu as ambar-lounge-reggaeton-la-residencia-2026-12-17.",
+    updatedAt: "2026-12-15T22:00:00.000Z",
+  },
+  {
+    eventId: "hard-rock-nick-levesque-cavalier-son-2026-12-18",
+    body: "No-cover Friday 8 PM acoustic with Nick Levesque (The Cavalier Son) at Hard Rock Sosúa — reserve +1 849-505-7778; not his Aura Thursday or Ultra Infinity Wednesday residency nights.",
+    localized: {
+      es: "Viernes 8 PM acústico sin cover con Nick Levesque (The Cavalier Son) en Hard Rock Sosúa — reserva +1 849-505-7778; no es su jueves en Aura ni la residencia de miércoles en Ultra Infinity.",
+      fr: "Vendredi 20 h acoustique sans cover avec Nick Levesque (The Cavalier Son) au Hard Rock Sosúa — réservez +1 849-505-7778 ; pas son jeudi à Aura ni la résidence mercredi à Ultra Infinity.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover — reserve +1 849-505-7778 · @hardrockcafepuertoplata",
+    priceNoteLocalized: {
+      es: "Sin cover — reserva +1 849-505-7778 · @hardrockcafepuertoplata",
+      fr: "Sans cover — réservez +1 849-505-7778 · @hardrockcafepuertoplata",
+    },
+    attribution:
+      "POP research · @hardrockcafepuertoplata Nick Levesque / The Cavalier Son flyer",
+    researchNotes:
+      "Editor flyer + IG caption — FRI 18 DIC 8 PM; Nick Levesque The Cavalier Son; Sosúa / Hard Rock Puerto Plata; NO COVER; free reservation 849-505-7778. Existing hard-rock-sosua pin. Distinct from aura-cavalier-son-2026-12-10 / sea-horse-cavalier-son-2026-12-12 / ultra-infinity-nick-levesque-wednesdays-weekly.",
+    updatedAt: "2026-12-15T21:45:00.000Z",
+  },
+  {
+    eventId: "puerto-plata-beach-soccer-cup-2027",
+    body: "Third edition moves to Playa Dorada sand for 14–16 May 2027 — follow @puertoplatabeachsoccer for brackets; not the 2026 Charamicos weekend and not a mall nightlife pin.",
+    localized: {
+      es: "La tercera edición pasa a la arena de Playa Dorada del 14 al 16 de mayo de 2027 — sigue @puertoplatabeachsoccer para brackets; no es el fin de semana 2026 en Charamicos ni un pin de nightlife del mall.",
+      fr: "La troisième édition passe sur le sable de Playa Dorada du 14 au 16 mai 2027 — suivez @puertoplatabeachsoccer pour les brackets ; pas le week-end 2026 à Charamicos ni une épingle nightlife du mall.",
+    },
+    priceFeel: "varies",
+    priceNote: "Confirm on @puertoplatabeachsoccer · Playa Dorada 14–16 May 2027",
+    priceNoteLocalized: {
+      es: "Confirma en @puertoplatabeachsoccer · Playa Dorada 14–16 mayo 2027",
+      fr: "Confirmez sur @puertoplatabeachsoccer · Playa Dorada 14–16 mai 2027",
+    },
+    attribution:
+      "POP research · @puertoplatabeachsoccer Beach Soccer Cup 2027 flyer",
+    researchNotes:
+      "Editor flyer + IG @puertoplatabeachsoccer — Puerto Plata Beach Soccer Cup 2027; 14–16 mayo 2027; Playa Dorada; tercera edición. New venueSlug playa-dorada pin 19.7732,-70.6538. Distinct from puerto-plata-beach-soccer-2026 (Charamicos Aug 2026). ageHint family.",
+    updatedAt: "2026-12-15T21:30:00.000Z",
   },
 ];

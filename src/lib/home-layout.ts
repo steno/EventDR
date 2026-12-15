@@ -72,8 +72,19 @@ export const HOME_CHRISTMAS_LIMIT = 6;
  */
 export const HOME_ISABELA_FOOD_FEST_LIMIT = 20;
 
+/**
+ * Ground Zero Música Sobre Ruedas home rail shows every matching listing
+ * (no 6-card cap). Used for bootstrap / picks exclusion only — the UI
+ * passes `limit={null}`.
+ */
+export const HOME_GROUND_ZERO_MUSICA_LIMIT = 20;
+
 /** Anchor listing for the three-day Isabela Food Fest weekend. */
 export const ISABELA_FOOD_FEST_ANCHOR_ID = "isabela-food-fest-2026-12-18";
+
+/** Anchor listing for Ground Zero Música Sobre Ruedas (hub + project bills). */
+export const GROUND_ZERO_MUSICA_ANCHOR_ID =
+  "groundzero-musica-sobre-ruedas-2026-12-20";
 
 /**
  * Local calendar window for the home Halloween rail (America/Santo_Domingo).
@@ -95,6 +106,14 @@ export const CHRISTMAS_RAIL_END_MD = "01-06";
  */
 export const ISABELA_FOOD_FEST_RAIL_START_ISO = "2026-12-01";
 export const ISABELA_FOOD_FEST_RAIL_END_ISO = "2026-12-20";
+
+/**
+ * Ground Zero Música Sobre Ruedas home rail (America/Santo_Domingo) — from
+ * seed day through the parking-lot Sunday so the project wall surfaces
+ * ahead of 20 Dec.
+ */
+export const GROUND_ZERO_MUSICA_RAIL_START_ISO = "2026-12-15";
+export const GROUND_ZERO_MUSICA_RAIL_END_ISO = "2026-12-20";
 
 /** Id / title markers for costume / haunted Halloween listings (not “Halloween weekend” boxing copy). */
 const HALLOWEEN_ID_RE =
@@ -129,6 +148,11 @@ export function isIsabelaFoodFestListing(event: Event): boolean {
   return event.id.startsWith("isabela-food-fest-");
 }
 
+/** True for Ground Zero Música Sobre Ruedas listings (hub + project ids). */
+export function isGroundZeroMusicaListing(event: Event): boolean {
+  return event.id.startsWith("groundzero-musica-sobre-ruedas-");
+}
+
 /** Home Halloween section is visible inside the seasonal calendar window. */
 export function isHalloweenRailActive(now: Date = new Date()): boolean {
   const day = localDateISO(now);
@@ -147,6 +171,15 @@ export function isIsabelaFoodFestRailActive(now: Date = new Date()): boolean {
   return (
     day >= ISABELA_FOOD_FEST_RAIL_START_ISO &&
     day <= ISABELA_FOOD_FEST_RAIL_END_ISO
+  );
+}
+
+/** Home Ground Zero Música Sobre Ruedas section is visible Dec 15–20. */
+export function isGroundZeroMusicaRailActive(now: Date = new Date()): boolean {
+  const day = localDateISO(now);
+  return (
+    day >= GROUND_ZERO_MUSICA_RAIL_START_ISO &&
+    day <= GROUND_ZERO_MUSICA_RAIL_END_ISO
   );
 }
 
@@ -762,6 +795,16 @@ export interface IsabelaFoodFestHighlightOptions extends TodayHighlightOptions {
   limit?: number;
 }
 
+export interface GroundZeroMusicaHighlightOptions extends TodayHighlightOptions {
+  /** Skip events already featured in today’s carousels. */
+  excludeIds?: readonly string[];
+  /**
+   * Diversity head size only — full matching list is returned so home can
+   * scroll every project bill (`limit={null}` in the UI).
+   */
+  limit?: number;
+}
+
 function getSeasonalHighlightEvents(
   events: Event[],
   options: {
@@ -850,6 +893,29 @@ export function getIsabelaFoodFestHighlightEvents(
   });
   if (matched.length === 0) return matched;
   const anchor = matched.find((e) => e.id === ISABELA_FOOD_FEST_ANCHOR_ID);
+  if (!anchor) return matched;
+  return [anchor, ...matched.filter((e) => e.id !== anchor.id)];
+}
+
+/**
+ * Ground Zero Música Sobre Ruedas project wall for the home rail. Empty
+ * outside Dec 15–20 or when no future listings remain. Hub listing leads
+ * when present.
+ */
+export function getGroundZeroMusicaHighlightEvents(
+  events: Event[],
+  options: GroundZeroMusicaHighlightOptions = {},
+): Event[] {
+  const now = options.now ?? new Date();
+  if (!isGroundZeroMusicaRailActive(now)) return [];
+  const matched = getSeasonalHighlightEvents(events, {
+    now,
+    excludeIds: options.excludeIds,
+    limit: options.limit ?? HOME_GROUND_ZERO_MUSICA_LIMIT,
+    match: isGroundZeroMusicaListing,
+  });
+  if (matched.length === 0) return matched;
+  const anchor = matched.find((e) => e.id === GROUND_ZERO_MUSICA_ANCHOR_ID);
   if (!anchor) return matched;
   return [anchor, ...matched.filter((e) => e.id !== anchor.id)];
 }
@@ -1090,6 +1156,11 @@ export interface HomeDiscoverLayout {
    * stripped from Weekend / Coming up while live.
    */
   isabelaFoodFestEvents: Event[];
+  /**
+   * Ground Zero Música Sobre Ruedas rail (empty outside Dec 15–20). Hub +
+   * project bills — stripped from Weekend / Coming up while live.
+   */
+  groundZeroMusicaEvents: Event[];
   /** Weekend highlights (Fri–Sun), excluding today’s visible carousels. */
   weekendEvents: Event[];
   /** Recently added highlights (by `createdAt`, newest first). */
@@ -1104,7 +1175,8 @@ export interface HomeDiscoverLayout {
 
 /**
  * One filter+sort pass for home hero, today’s specials, today, Halloween,
- * Christmas, Isabela Food Fest, weekend, recently added, coming up, and picks.
+ * Christmas, Isabela Food Fest, Ground Zero Música Sobre Ruedas, weekend,
+ * recently added, coming up, and picks.
  */
 export function getHomeDiscoverLayout(
   events: Event[],
@@ -1118,6 +1190,7 @@ export function getHomeDiscoverLayout(
       halloweenEvents: [],
       christmasEvents: [],
       isabelaFoodFestEvents: [],
+      groundZeroMusicaEvents: [],
       weekendEvents: [],
       newEvents: [],
       comingUpEvents: [],
@@ -1150,6 +1223,10 @@ export function getHomeDiscoverLayout(
     ...options,
     excludeIds: todayVisibleIds,
   });
+  const groundZeroMusicaEvents = getGroundZeroMusicaHighlightEvents(events, {
+    ...options,
+    excludeIds: todayVisibleIds,
+  });
   // While a seasonal rail is live, drop every matching listing from Weekend —
   // not only the visible carousel head — so leftovers don’t reappear.
   const halloweenExcludeIds = isHalloweenRailActive(options.now)
@@ -1161,10 +1238,14 @@ export function getHomeDiscoverLayout(
   const isabelaFoodFestExcludeIds = isIsabelaFoodFestRailActive(options.now)
     ? events.filter(isIsabelaFoodFestListing).map((e) => e.id)
     : [];
+  const groundZeroMusicaExcludeIds = isGroundZeroMusicaRailActive(options.now)
+    ? events.filter(isGroundZeroMusicaListing).map((e) => e.id)
+    : [];
   const seasonalExcludeIds = [
     ...halloweenExcludeIds,
     ...christmasExcludeIds,
     ...isabelaFoodFestExcludeIds,
+    ...groundZeroMusicaExcludeIds,
   ];
 
   const weekendEvents = getWeekendHighlightEvents(events, {
@@ -1178,6 +1259,7 @@ export function getHomeDiscoverLayout(
     ...halloweenEvents.slice(0, HOME_HALLOWEEN_LIMIT),
     ...christmasEvents.slice(0, HOME_CHRISTMAS_LIMIT),
     ...isabelaFoodFestEvents.slice(0, HOME_ISABELA_FOOD_FEST_LIMIT),
+    ...groundZeroMusicaEvents.slice(0, HOME_GROUND_ZERO_MUSICA_LIMIT),
     ...weekendEvents.slice(0, HOME_WEEKEND_LIMIT),
   ]
     .filter((e) => {
@@ -1219,6 +1301,7 @@ export function getHomeDiscoverLayout(
     halloweenEvents,
     christmasEvents,
     isabelaFoodFestEvents,
+    groundZeroMusicaEvents,
     weekendEvents,
     newEvents,
     comingUpEvents,
@@ -1304,6 +1387,7 @@ export function collectHomeBootstrapEvents(
   add(layout.halloweenEvents.slice(0, HOME_HALLOWEEN_LIMIT));
   add(layout.christmasEvents.slice(0, HOME_CHRISTMAS_LIMIT));
   add(layout.isabelaFoodFestEvents.slice(0, HOME_ISABELA_FOOD_FEST_LIMIT));
+  add(layout.groundZeroMusicaEvents.slice(0, HOME_GROUND_ZERO_MUSICA_LIMIT));
   add(layout.weekendEvents.slice(0, HOME_WEEKEND_LIMIT));
   add(layout.comingUpEvents.slice(0, HOME_COMING_UP_LIMIT));
   add(layout.newEvents.slice(0, HOME_NEW_LIMIT));

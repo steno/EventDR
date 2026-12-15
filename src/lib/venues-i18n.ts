@@ -715,6 +715,12 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Plage locale de Sosúa à l'ouest d'El Batey — siège du Puerto Plata Beach Soccer et journées sportives familiales en bord de mer.",
     },
   },
+  "playa-dorada": {
+    description: {
+      es: "Corredor de playa resort al este del centro de Puerto Plata — deportes en la arena, franja hotelera y sede de playa del Puerto Plata Beach Soccer Cup.",
+      fr: "Corridor de plage resort à l’est du centre de Puerto Plata — sports sur le sable, bande hôtelière et plage hôte du Puerto Plata Beach Soccer Cup.",
+    },
+  },
   "victrola-037": {
     description: {
       es: "Café-arte y restaurante en el Malecón de Puerto Plata — murales, cocina criolla, cócteles y punto de encuentro para experiencias frente al mar en Av. Gregorio Luperón esq. Padre Castellanos.",

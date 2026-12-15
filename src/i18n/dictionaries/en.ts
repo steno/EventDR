@@ -129,6 +129,11 @@ export type Dictionary = {
     seeAllChristmas: string;
     /** Home Isabela Food Fest rail (Dec 1–20 while the weekend bill is live). */
     isabelaFoodFest: string;
+    /**
+     * Home Ground Zero Música Sobre Ruedas rail (Dec 15–20 while the
+     * project wall is live).
+     */
+    groundZeroMusica: string;
     /** Home section: Fri–Sun highlights after Happening today. */
     thisWeekend: string;
     /** Home “This weekend” see-all when more than the visible slides. */
@@ -910,6 +915,7 @@ export const en: Dictionary = {
     christmas: "Navidad",
     seeAllChristmas: "More Navidad",
     isabelaFoodFest: "Isabela Food Fest",
+    groundZeroMusica: "Música Sobre Ruedas",
     thisWeekend: "The weekend",
     seeAllWeekend: "More weekend",
     recentlyAdded: "Just added",

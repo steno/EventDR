@@ -1321,6 +1321,17 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "playa-dorada",
+    verdictKey: "popular_public_space",
+    crowdFit: ["local", "visitor", "family", "mixed"],
+    axes: { recommend: 4.3, atmosphere: 4.4, value: 4.0, practical: 3.8 },
+    themes: [
+      { key: "beachfront", sentiment: "positive" },
+      { key: "family_friendly", sentiment: "positive", audience: "family" },
+      { key: "tourist_crowds", sentiment: "mixed", audience: "visitor" },
+    ],
+  }),
+  editorial({
     venueSlug: "meclao-rooftop",
     verdictKey: "strong_visitor_nightlife",
     crowdFit: ["nightlife", "visitor", "mixed"],

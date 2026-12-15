@@ -1302,6 +1302,18 @@ export const SEED_VENUES: Venue[] = [
     instagram: "puertoplatabeachsoccer",
   },
   {
+    slug: "playa-dorada",
+    name: "Playa Dorada",
+    city: "Puerto Plata",
+    description:
+      "Resort beach corridor east of downtown Puerto Plata — sand sports, hotel strip, and host beach for the Puerto Plata Beach Soccer Cup.",
+    // Google Maps — Playa Dorada beach / Blue JackTar shoreline corridor.
+    lat: 19.7732,
+    lng: -70.6538,
+    emoji: "🏖️",
+    instagram: "puertoplatabeachsoccer",
+  },
+  {
     slug: "parque-nacional-el-choco",
     name: "Parque Nacional El Choco",
     city: "Cabarete",

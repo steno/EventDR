@@ -1096,9 +1096,44 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "ambar-lounge-reggaeton-la-residencia-2026-12-10":
     "ambar-lounge-reggaeton-la-residencia-2026-12.jpg",
   "ambar-lounge-reggaeton-la-residencia-2026-12-17":
-    "ambar-lounge-reggaeton-la-residencia-2026-12.jpg",
+    "ambar-lounge-reggaeton-la-residencia-2026-12-17-v2.jpg",
   "ambar-lounge-reggaeton-la-residencia-2026-12-25":
     "ambar-lounge-reggaeton-la-residencia-2026-12.jpg",
+  "chameleon-navidad-muy-r-soky-2026-12-20":
+    "chameleon-navidad-muy-r-soky-2026-12-20.jpg",
+  "toscana-nightclub-jacob-henriquez-2026-12-19":
+    "toscana-nightclub-jacob-henriquez-2026-12-19.jpg",
+  "tef-grooves-natura-cabana-2026-12-19":
+    "tef-grooves-natura-cabana-2026-12-19.jpg",
+  "voyvoy-saturday-session-2026-12-19":
+    "voyvoy-saturday-session-2026-12-19.jpg",
+  "voyvoy-saturday-session-2026-12-26":
+    "voyvoy-saturday-session-2026-12-26.jpg",
+  "toscana-nightclub-grinch-soky-luna-2026-12-26":
+    "toscana-nightclub-grinch-soky-luna-2026-12-26.jpg",
+  "voyvoy-nye-randall-2026-12-31": "voyvoy-nye-randall-2026-12-31.jpg",
+  "groundzero-musica-sobre-ruedas-2026-12-20":
+    "groundzero-musica-sobre-ruedas-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20":
+    "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-el-baritico-hd-2026-12-20":
+    "groundzero-musica-sobre-ruedas-el-baritico-hd-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-el-murcielago-hd-2026-12-20":
+    "groundzero-musica-sobre-ruedas-el-murcielago-hd-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-la-lucada-2026-12-20":
+    "groundzero-musica-sobre-ruedas-la-lucada-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-team-ciencia-2026-12-20":
+    "groundzero-musica-sobre-ruedas-team-ciencia-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-the-candy-2026-12-20":
+    "groundzero-musica-sobre-ruedas-the-candy-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-punto-40-2026-12-20":
+    "groundzero-musica-sobre-ruedas-punto-40-2026-12-20.jpg",
+  "ruta-navidena-plaza-independencia-2026-12-17":
+    "ruta-navidena-plaza-independencia-2026-12-17.jpg",
+  "hard-rock-nick-levesque-cavalier-son-2026-12-18":
+    "hard-rock-nick-levesque-cavalier-son-2026-12-18.jpg",
+  "puerto-plata-beach-soccer-cup-2027":
+    "puerto-plata-beach-soccer-cup-2027.jpg",
   "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14":
     "twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.jpg",
   "twenty-disco-money-heist-2026-11-21":
@@ -1799,6 +1834,11 @@ const EVENT_GALLERY_SLIDES: Record<
       venueSlug: "twenty-disco-lounge",
       label: "Gaby Luna",
     },
+    {
+      file: "twenty-disco-bellakeo-yeffrey-estrella-2026-12-19.jpg",
+      venueSlug: "twenty-disco-lounge",
+      label: "Yeffrey Estrella",
+    },
   ],
   "aqualia-kids-rave-host-2026-12-19": [
     {
@@ -2138,6 +2178,18 @@ const EVENT_GALLERY_SLIDES: Record<
       label: "Los Hermanos López",
     },
   ],
+  "aguinaldo-5k-navideno-2026-12-19": [
+    {
+      file: "aguinaldo-5k-navideno-2026-12-19-v2.jpg",
+      venueSlug: "letrero-puerto-plata",
+      label: "Aguinaldo 5K",
+    },
+    {
+      file: "aguinaldo-5k-navideno-2026-12-19-dj-soky.jpg",
+      venueSlug: "letrero-puerto-plata",
+      label: "DJ Soky",
+    },
+  ],
 };
 
 export function getEventGallerySlides(
@@ -2293,6 +2345,10 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "twenty-disco-bellakeo-roger-santana-2026-12-19-v2.jpg",
   "twenty-disco-bellakeo-gaby-luna-2026-12-19.jpg",
   "twenty-disco-bellakeo-gaby-luna-2026-12-19-v2.jpg",
+  "twenty-disco-bellakeo-yeffrey-estrella-2026-12-19.jpg",
+  "ruta-navidena-plaza-independencia-2026-12-17.jpg",
+  "hard-rock-nick-levesque-cavalier-son-2026-12-18.jpg",
+  "puerto-plata-beach-soccer-cup-2027.jpg",
   "isabela-food-fest-dj-pau-morales-2026-12-20.jpg",
   "voyvoy-friday-vibes-allison-sade-2026-12-18.jpg",
   "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19.jpg",
@@ -2301,6 +2357,22 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "chameleon-sunday-obsession-deeway-2026-12-13.jpg",
   "chameleon-rey-navidad-monarka-2026-12-27.jpg",
   "ambar-lounge-carlos-rivera-2026-12-12.jpg",
+  "ambar-lounge-reggaeton-la-residencia-2026-12-17-v2.jpg",
+  "chameleon-navidad-muy-r-soky-2026-12-20.jpg",
+  "toscana-nightclub-jacob-henriquez-2026-12-19.jpg",
+  "tef-grooves-natura-cabana-2026-12-19.jpg",
+  "voyvoy-saturday-session-2026-12-19.jpg",
+  "voyvoy-saturday-session-2026-12-26.jpg",
+  "toscana-nightclub-grinch-soky-luna-2026-12-26.jpg",
+  "voyvoy-nye-randall-2026-12-31.jpg",
+  "groundzero-musica-sobre-ruedas-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-el-baritico-hd-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-el-murcielago-hd-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-la-lucada-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-team-ciencia-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-the-candy-2026-12-20.jpg",
+  "groundzero-musica-sobre-ruedas-punto-40-2026-12-20.jpg",
   "groundzero-domingos-en-tarima.jpg",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg",
   "hard-rock-destino-montaner-2026-12-19.jpg",
@@ -2432,6 +2504,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "dominican-surf-festival-2026-12-10.jpg",
   "aguinaldo-5k-navideno-2026-12-19.jpg",
   "aguinaldo-5k-navideno-2026-12-19-v2.jpg",
+  "aguinaldo-5k-navideno-2026-12-19-dj-soky.jpg",
   "grand-prix-deury-banda-2026-11-13.jpg",
   "grand-prix-caballitos-2026-11-20.jpg",
   "punto-frio-reapertura-gta-monarka-2026-11-21.jpg",

@@ -972,6 +972,22 @@ function HomeApp({
                   />
 
                   <TodayHighlights
+                    events={discoverLayout.groundZeroMusicaEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    title={dict.events.groundZeroMusica}
+                    limit={null}
+                    hideSeeAll
+                    listTimeRange="all"
+                    showDate
+                    mobilePairSlides
+                    denseDesktop
+                    scrollAll
+                    returnTo={homePath}
+                  />
+
+                  <TodayHighlights
                     events={discoverLayout.weekendEvents}
                     locale={locale}
                     dict={dict}

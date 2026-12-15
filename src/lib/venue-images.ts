@@ -112,6 +112,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "macorix-house-of-rum": "macorix-house-of-rum.jpg",
   // Filename bump — full orange Victorian facade (clearer than palm-obstructed prior).
   "casa-de-la-cultura": "casa-de-la-cultura-facade-v2.jpg",
+  // POP-supplied — terracotta facade + group at Pedro Clisante entrance.
+  "casa-de-arte-sosua": "casa-de-arte-sosua-facade.jpg",
   "handmade-the-brand": "handmade-the-brand.jpeg",
   "parque-jose-briceno": "parque-jose-briceno.jpg",
   "gregorio-luperon-airport": "gregorio-luperon-airport.jpg",
@@ -147,6 +149,7 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "playa-encuentro": "playa-encuentro.jpg",
   "coconuts-playa-encuentro": "coconuts-playa-encuentro.jpg",
   "playa-los-charamicos": "playa-los-charamicos.jpg",
+  "playa-dorada": "playa-dorada.jpg",
   // Filename bump — tiki bar interior (branded pizza stays on Wednesday open mic).
   "la-chabola-cabarete": "la-chabola-bar.jpg",
   // Filename bump — branded lounge interior (Domingos Pal Pueblo flyer stays on the event).
@@ -327,6 +330,8 @@ const VENUE_HERO_OBJECT_POSITION: Record<string, string> = {
   "tiki-bar-cabarete": "object-top",
   // Portrait deck — keep patio tables + ocean edge in wide card crops.
   "casa-tuva-cabarete": "object-top",
+  // Portrait facade — keep Casa de Arte wall lettering in wide card crops.
+  "casa-de-arte-sosua": "object-top",
   // Facade storefront — keep the grounds sign / glass front at the top of the crop.
   "the-grounds-cafe": "object-top",
   // Keep the Vaca Sagrada sign in wide card crops.

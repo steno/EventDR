@@ -7,17 +7,21 @@ import {
   getChristmasHighlightEvents,
   getHalloweenHighlightEvents,
   getHomeDiscoverLayout,
+  getGroundZeroMusicaHighlightEvents,
   getIsabelaFoodFestHighlightEvents,
   getNewHighlightEvents,
   getTodayHighlightEvents,
   getTodaySpecialEvents,
   getWeekendHighlightEvents,
+  GROUND_ZERO_MUSICA_ANCHOR_ID,
   HOME_NEW_LIMIT,
   HOME_TODAY_LIMIT,
   HOME_WEEKEND_LIMIT,
   ISABELA_FOOD_FEST_ANCHOR_ID,
   isChristmasListing,
   isChristmasRailActive,
+  isGroundZeroMusicaListing,
+  isGroundZeroMusicaRailActive,
   isHalloweenListing,
   isHalloweenRailActive,
   isIsabelaFoodFestListing,
@@ -55,6 +59,12 @@ const ISABELA_FOOD_FEST_SEASON = new Date("2026-12-07T19:00:00.000Z");
 
 /** Wednesday Dec 16, 2026 15:00 AST — weekend before the fest. */
 const ISABELA_FOOD_FEST_WEEK = new Date("2026-12-16T19:00:00.000Z");
+
+/** Monday Dec 15, 2026 15:00 AST — Ground Zero Música Sobre Ruedas rail window. */
+const GROUND_ZERO_MUSICA_SEASON = new Date("2026-12-15T19:00:00.000Z");
+
+/** Wednesday Dec 16, 2026 15:00 AST — weekend before the parking-lot Sunday. */
+const GROUND_ZERO_MUSICA_WEEK = new Date("2026-12-16T19:00:00.000Z");
 
 function event(
   partial: Partial<Event> & Pick<Event, "id" | "title" | "date" | "time">,
@@ -1150,6 +1160,138 @@ describe("Isabela Food Fest home rail", () => {
     assert.ok(
       layout.weekendEvents.some((e) => e.id === otherSat.id),
       "non-fest weekend one-offs still fill This weekend",
+    );
+  });
+});
+
+describe("Ground Zero Música Sobre Ruedas home rail", () => {
+  it("matches only groundzero-musica-sobre-ruedas- ids", () => {
+    assert.equal(
+      isGroundZeroMusicaListing(
+        event({
+          id: GROUND_ZERO_MUSICA_ANCHOR_ID,
+          title: "Ground Zero — Música Sobre Ruedas · 20 Dic",
+          date: "2026-12-20",
+          time: "From 6:00 PM",
+        }),
+      ),
+      true,
+    );
+    assert.equal(
+      isGroundZeroMusicaListing(
+        event({
+          id: "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20",
+          title: "Ground Zero Música Sobre Ruedas — La Maqui · 20 Dic",
+          date: "2026-12-20",
+          time: "From 6:00 PM",
+        }),
+      ),
+      true,
+    );
+    assert.equal(
+      isGroundZeroMusicaListing(
+        event({
+          id: "groundzero-omega-2026-12-18",
+          title: "Ground Zero — Omega El Fuerte · 18 Dic",
+          date: "2026-12-18",
+          time: "10:00 PM",
+        }),
+      ),
+      false,
+    );
+  });
+
+  it("is active Dec 15–20 only", () => {
+    assert.equal(isGroundZeroMusicaRailActive(GROUND_ZERO_MUSICA_SEASON), true);
+    assert.equal(
+      isGroundZeroMusicaRailActive(new Date("2026-12-14T19:00:00.000Z")),
+      false,
+    );
+    assert.equal(
+      isGroundZeroMusicaRailActive(new Date("2026-12-15T19:00:00.000Z")),
+      true,
+    );
+    assert.equal(
+      isGroundZeroMusicaRailActive(new Date("2026-12-20T19:00:00.000Z")),
+      true,
+    );
+    assert.equal(
+      isGroundZeroMusicaRailActive(new Date("2026-12-21T19:00:00.000Z")),
+      false,
+    );
+  });
+
+  it("returns every project listing with the hub anchor first", () => {
+    const maqui = event({
+      id: "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20",
+      title: "Ground Zero Música Sobre Ruedas — La Maqui · 20 Dic",
+      date: "2026-12-20",
+      time: "From 6:00 PM",
+      venueSlug: "ground-zero-disco",
+    });
+    const candy = event({
+      id: "groundzero-musica-sobre-ruedas-the-candy-2026-12-20",
+      title: "Ground Zero Música Sobre Ruedas — The Candy · 20 Dic",
+      date: "2026-12-20",
+      time: "From 6:00 PM",
+      venueSlug: "ground-zero-disco",
+    });
+    const anchor = event({
+      id: GROUND_ZERO_MUSICA_ANCHOR_ID,
+      title: "Ground Zero — Música Sobre Ruedas · 20 Dic",
+      date: "2026-12-20",
+      time: "From 6:00 PM",
+      venueSlug: "ground-zero-disco",
+    });
+    const ids = getGroundZeroMusicaHighlightEvents([maqui, candy, anchor], {
+      now: GROUND_ZERO_MUSICA_SEASON,
+    }).map((e) => e.id);
+    assert.deepEqual(ids, [
+      GROUND_ZERO_MUSICA_ANCHOR_ID,
+      "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20",
+      "groundzero-musica-sobre-ruedas-the-candy-2026-12-20",
+    ]);
+    assert.deepEqual(
+      getGroundZeroMusicaHighlightEvents([maqui, candy, anchor], {
+        now: FRIDAY,
+      }),
+      [],
+    );
+  });
+
+  it("keeps Música Sobre Ruedas out of Weekend while the rail is live", () => {
+    const hub = event({
+      id: GROUND_ZERO_MUSICA_ANCHOR_ID,
+      title: "Ground Zero — Música Sobre Ruedas · 20 Dic",
+      date: "2026-12-20",
+      time: "From 6:00 PM",
+      venueSlug: "ground-zero-disco",
+    });
+    const otherSat = event({
+      id: "saturday-concert",
+      title: "Saturday Concert",
+      date: "2026-12-19",
+      time: "8:00 PM",
+      category: "concert",
+      venueSlug: "anfiteatro-la-puntilla",
+    });
+
+    const layout = getHomeDiscoverLayout([hub, otherSat], {
+      now: GROUND_ZERO_MUSICA_WEEK,
+      shuffleSeed: "layout-ground-zero-musica",
+    });
+
+    assert.ok(
+      layout.groundZeroMusicaEvents.some((e) => e.id === hub.id),
+      "hub listing should lead the Música Sobre Ruedas rail",
+    );
+    assert.ok(
+      !layout.weekendEvents.some((e) => e.id === hub.id),
+      "Música Sobre Ruedas must not also sit in This weekend while the rail is live",
+    );
+    assert.ok(
+      layout.weekendEvents.some((e) => e.id === otherSat.id),
+      "non-group weekend one-offs still fill This weekend",
     );
   });
 });

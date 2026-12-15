@@ -133,6 +133,7 @@ export const es: Dictionary = {
     christmas: "Navidad",
     seeAllChristmas: "Más Navidad",
     isabelaFoodFest: "Isabela Food Fest",
+    groundZeroMusica: "Música Sobre Ruedas",
     thisWeekend: "El fin de semana",
     seeAllWeekend: "Más finde",
     recentlyAdded: "Recién agregados",

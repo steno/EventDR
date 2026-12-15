@@ -11312,7 +11312,7 @@
   {
     "id": "aguinaldo-5k-navideno-2026-12-19",
     "title": "Aguinaldo 5K Navideño — Letrero Puerto Plata",
-    "description": "Aguinaldo 5K Navideño con Edwin Exercise y Manuel Fitness — sábado 19 de diciembre 2026 a las 6:00 PM, punto de encuentro Malecón (Letrero de Puerto Plata). Carrera/caminata 5K de vestimenta navideña con camión con DJ en vivo, asistencia médica, hidratación, after party y sorpresas. Costo RD$600 p/p; inscríbete vía Instagram @__iamanuel (enlace en el perfil). No es Silent Run 5K ni el Cabarete Run Festival.",
+    "description": "Aguinaldo 5K Navideño con Edwin Exercise y Manuel Fitness — sábado 19 de diciembre 2026 a las 6:00 PM, punto de encuentro Malecón (Letrero de Puerto Plata). Carrera/caminata 5K de vestimenta navideña con camión con DJ en vivo (DJ Soky confirmado), asistencia médica, hidratación, after party y sorpresas. Costo RD$600 p/p; inscríbete vía Instagram @__iamanuel (enlace en el perfil). No es Silent Run 5K ni el Cabarete Run Festival.",
     "date": "2026-12-19",
     "time": "6:00 PM",
     "location": "Puerto Plata",
@@ -11337,9 +11337,13 @@
       "Edwin Exercise",
       "Manuel Fitness",
       "Camión con DJ en vivo",
-      "After party"
+      "After party",
+      "DJ Soky"
     ],
-    "imageEmoji": "🏃"
+    "imageEmoji": "🏃",
+    "photoTags": [
+      "djsoky"
+    ]
   },
   {
     "id": "grand-prix-deury-banda-2026-11-13",
@@ -11609,8 +11613,8 @@
   },
   {
     "id": "ambar-lounge-reggaeton-la-residencia-2026-12-17",
-    "title": "Ambar Lounge Reggaetón — Manny Figueroa · 17 dic",
-    "description": "Reggaetón La Residencia el jueves 17 de diciembre de 2026: Manny Figueroa en Ambar Lounge POP, Av. Luis Ginebra n.º 45 (segundo y tercer nivel), Puerto Plata. Tickets en TIX; RSVP (809) 781-8677 · Instagram @ambarloungepop. Brugal. Noche en el centro, Luis Ginebra — no es Bandoleras Fridays ni Mecla'o Rooftop en el n.º 49.",
+    "title": "Ambar Lounge Reggaetón — Manuel Figueroa · 17 dic",
+    "description": "Reggaetón La Residencia el jueves 17 de diciembre de 2026: Manuel Figueroa en Ambar Lounge POP, Av. Luis Ginebra n.º 45 (segundo y tercer nivel), Puerto Plata. Tickets en TIX; RSVP (809) 781-8677 · Instagram @ambarloungepop. Brugal. Noche en el centro, Luis Ginebra — no es Bandoleras Fridays ni Mecla'o Rooftop en el n.º 49.",
     "date": "2026-12-17",
     "location": "Puerto Plata",
     "venue": "Ambar Lounge POP",
@@ -11632,7 +11636,7 @@
       "dance"
     ],
     "lineup": [
-      "Manny Figueroa"
+      "Manuel Figueroa"
     ]
   },
   {
@@ -16603,7 +16607,7 @@
   {
     "id": "twenty-disco-bellakeo-roger-santana-2026-12-19",
     "title": "Twenty Disco — Bellakeo · 19 dic",
-    "description": "Bellakeo en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — sábado 19 de diciembre 2026. DJs confirmados Roger Santana y Gaby Luna (@djgabyluna) en la noche urbana / dembow. Cover no está impreso. Sábado de disco en el mall — no es Sábado de Velocidad de Twenty el 12 de diciembre, ni la noche de Roger Santana en Alto’s Afterwork el 11 de diciembre. Instagram @twenty_disco_lounge · @rogersantanaa · @djgabyluna.",
+    "description": "Bellakeo en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — sábado 19 de diciembre de 2026. DJs confirmados Roger Santana, Gaby Luna (@djgabyluna) y Yeffrey Estrella (@djyeffreyestrella) en el bill urbano / dembow. Cover no impreso. Disco del mall el sábado — no es el Sábado de Velocidad del 12 de diciembre, ni el Afterwork de Alto’s con Roger Santana el 11. Instagram @twenty_disco_lounge · @rogersantanaa · @djgabyluna · @djyeffreyestrella.",
     "date": "2026-12-19",
     "location": "Playa Dorada",
     "venue": "Twenty Disco Lounge",
@@ -16623,11 +16627,13 @@
     "instagram": "twenty_disco_lounge",
     "lineup": [
       "Roger Santana",
-      "Gaby Luna"
+      "Gaby Luna",
+      "Yeffrey Estrella"
     ],
     "photoTags": [
       "rogersantanaa",
-      "djgabyluna"
+      "djgabyluna",
+      "djyeffreyestrella"
     ],
     "imageEmoji": "🔥"
   },
@@ -16846,5 +16852,597 @@
       "allisonsadeofficial"
     ],
     "imageEmoji": "🎸"
+  },
+  {
+    "id": "chameleon-navidad-muy-r-soky-2026-12-20",
+    "title": "Chameleon Navidad Muy R!! — DJ Soky · 20 dic",
+    "description": "Navidad Muy R!! perreo navideño con presentación en vivo de DJ Soky en Chameleon Sport Bar, Sosúa Bay Center, Calle Alejo Martínez #1, El Batey, Sosúa — domingo 20 de diciembre de 2026. Cover no impreso. Info y RSVP (829) 994-2304 · Instagram @chameleonsportbar · @djsoky. Domingo de Navidad en El Batey — no es Bulin 47 / DJ Melcocha del Isabela Food Fest el mismo día en Villa Isabela, ni El Rey de la Navidad con Monarka el 27 dic en Chameleon.",
+    "date": "2026-12-20",
+    "location": "Sosúa",
+    "venue": "Chameleon Sport Bar",
+    "venueSlug": "chameleon-sport-bar",
+    "address": "Sosúa Bay Center, Calle Alejo Martínez #1, El Batey, Sosúa",
+    "lat": 19.762438,
+    "lng": -70.516813,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18299942304",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/chameleonsportbar/",
+    "instagram": "chameleonsportbar",
+    "lineup": [
+      "DJ Soky",
+      "Navidad Muy R!!"
+    ],
+    "photoTags": [
+      "djsoky"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "toscana-nightclub-jacob-henriquez-2026-12-19",
+    "title": "Toscana — Una Noche Típica · Jacob Henriquez · 19 dic",
+    "description": "A petición del público, Toscana Nightclub repite Una Noche Típica con Jacob Henriquez y sus muchachos en vivo — sábado 19 de diciembre de 2026 a las 10:00 p. m., Plaza Siblings Food Park, segundo nivel, Av. Luis Ginebra, Puerto Plata (junto al Palacio de Justicia). Noche de merengue típico; cover no impreso. Confirma en Instagram @toscana_nightclub · @jacobhenriquezofficial. Bill típico del club — no es su noche del 5 de diciembre con DJ Wakanda, ni La Más Doll de Chameleon el mismo sábado en Sosúa.",
+    "date": "2026-12-19",
+    "time": "10:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Toscana Nightclub",
+    "venueSlug": "toscana-nightclub",
+    "address": "Plaza Siblings Food Park, segundo nivel, Av. Luis Ginebra, Puerto Plata (al lado del Palacio de Justicia)",
+    "lat": 19.784313,
+    "lng": -70.673503,
+    "category": "parties",
+    "categories": [
+      "music",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/toscana_nightclub/",
+    "instagram": "toscana_nightclub",
+    "lineup": [
+      "Jacob Henriquez",
+      "Y sus muchachos",
+      "Música típica"
+    ],
+    "photoTags": [
+      "jacobhenriquezofficial"
+    ],
+    "imageEmoji": "🪗"
+  },
+  {
+    "id": "tef-grooves-natura-cabana-2026-12-19",
+    "title": "TeF Grooves en Natura — 19 dic",
+    "description": "Música en vivo con TeF Grooves en Natura Restaurant, Natura Cabana Boutique Hotel & Spa, Paseo del Sol 5 / Perla Marina, Cabarete — sábado 19 de diciembre de 2026, 7:00–9:30 p. m. Set de cena en la noche de música del sábado de Natura. Reserva mesa +1 849-214-7010 · naturacabana.com · Instagram @naturacabana. Música de cena en Cabarete — no es Francesca & Samuele el 12 de diciembre en Natura, ni la Saturday Session navideña de VOYVOY la misma noche en la bahía.",
+    "date": "2026-12-19",
+    "time": "7:00 PM – 9:30 PM",
+    "location": "Cabarete",
+    "venue": "Natura Cabana",
+    "venueSlug": "natura-cabana",
+    "address": "Paseo del Sol 5, Cabarete",
+    "lat": 19.7833499,
+    "lng": -70.4621124,
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18492147010",
+    "sourceType": "flyer",
+    "sourceUrl": "https://naturacabana.com/events/",
+    "instagram": "naturacabana",
+    "lineup": [
+      "TeF Grooves"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "voyvoy-saturday-session-2026-12-19",
+    "title": "VOYVOY Saturday Session de Navidad — Luca Pereyra & Jeanpi · 19 dic",
+    "description": "Saturday Session de Navidad en VOYVOY Cabarete el sábado 19 de diciembre de 2026 — Luca Pereyra y Jeanpi. Hora de inicio y cover no van en el flyer; energía de baile frente a la bahía hasta tarde (abierto hasta las 3:00 a. m. los sábados). Instagram @voyvoybar · +1 809-571-0805. Session navideña — no es TeF Grooves en Natura esa misma tarde, ni el Año Nuevo con Randall el 31 dic en VOYVOY.",
+    "date": "2026-12-19",
+    "time": "Until 3:00 AM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18095710805",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "Luca Pereyra",
+      "Jeanpi"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "voyvoy-saturday-session-2026-12-26",
+    "title": "VOYVOY Saturday Session — Ale Álvarez & Eduardo Peña · 26 dic",
+    "description": "Saturday Session en VOYVOY Cabarete el sábado 26 de diciembre de 2026 — Ale Álvarez y Eduardo Peña. Hora de inicio y cover no van en el flyer; energía de baile frente a la bahía hasta tarde (abierto hasta las 3:00 a. m. los sábados). Instagram @voyvoybar · +1 809-571-0805. Session post-Navidad — no es la noche del Grinch en Toscana con DJ Soky y DJ Gaby Luna el mismo sábado en Puerto Plata, ni la session de Luca Pereyra / Jeanpi del 19 de diciembre.",
+    "date": "2026-12-26",
+    "time": "Until 3:00 AM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18095710805",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "Ale Álvarez",
+      "Eduardo Peña"
+    ],
+    "imageEmoji": "🪩"
+  },
+  {
+    "id": "toscana-nightclub-grinch-soky-luna-2026-12-26",
+    "title": "Toscana — Se Desacató el Grinch · DJ Soky & DJ Luna · 26 dic",
+    "description": "Esta Navidad el Grinch se desacató: fiesta navideña en Toscana Nightclub con DJ Soky y DJ Gaby Luna (DJ Luna) — sábado 26 de diciembre de 2026, Plaza Siblings Food Park, segundo nivel, Av. Luis Ginebra, Puerto Plata (junto al Palacio de Justicia). Preventa RD$300 / RD$500 en la puerta; entradas WhatsApp 849-277-9659 · Instagram @toscana_nightclub · @djsoky · @djgabyluna. Noche de club navideña — no es la Saturday Session de Ale Álvarez / Eduardo Peña en VOYVOY la misma noche en Cabarete, ni El Rey de la Navidad de Chameleon el 27 dic en Sosúa.",
+    "date": "2026-12-26",
+    "location": "Puerto Plata",
+    "venue": "Toscana Nightclub",
+    "venueSlug": "toscana-nightclub",
+    "address": "Plaza Siblings Food Park, segundo nivel, Av. Luis Ginebra, Puerto Plata (al lado del Palacio de Justicia)",
+    "lat": 19.784313,
+    "lng": -70.673503,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$300 preventa / RD$500 puerta",
+    "phone": "+18492779659",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/toscana_nightclub/",
+    "instagram": "toscana_nightclub",
+    "lineup": [
+      "DJ Soky",
+      "DJ Gaby Luna",
+      "Se Desacató el Grinch"
+    ],
+    "photoTags": [
+      "djsoky",
+      "djgabyluna"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "voyvoy-nye-randall-2026-12-31",
+    "title": "VOYVOY Año Nuevo — Randall · 31 dic",
+    "description": "Año Nuevo en VOYVOY Cabarete con el DJ internacional Randall, más Mohikaa, Fabrizio Paolucci, Oscar Rodriguez y Emilio Sanchez — miércoles 31 de diciembre de 2026, 11:00 p. m.–6:00 a. m. Cover en la puerta. Cuenta regresiva frente a la bahía — no es Younjosh Marley ni Gatsby de Aura la misma noche, ni Hits NYE de Hard Rock Café Puerto Plata. Instagram @voyvoybar · +1 809-571-0805.",
+    "date": "2026-12-31",
+    "time": "11:00 PM – 6:00 AM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18095710805",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "Randall",
+      "Mohikaa",
+      "Fabrizio Paolucci",
+      "Oscar Rodriguez",
+      "Emilio Sanchez"
+    ],
+    "imageEmoji": "🎆"
+  },
+  {
+    "date": "2026-12-20",
+    "location": "Sosúa",
+    "venue": "Ground Zero Discoteca",
+    "venueSlug": "ground-zero-disco",
+    "address": "Parqueo de la discoteca Ground Zero, Carretera Puerto Plata–Sosúa (frente al Aeropuerto Gregorio Luperón), Sosúa",
+    "lat": 19.7497279,
+    "lng": -70.5630864,
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$300",
+    "phone": "+18494651313",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/viralsosua/",
+    "instagram": "viralsosua",
+    "category": "parties",
+    "categories": [
+      "music",
+      "festivals"
+    ],
+    "id": "groundzero-musica-sobre-ruedas-2026-12-20",
+    "title": "Ground Zero — Música Sobre Ruedas · 20 dic",
+    "description": "Música sobre ruedas y música de neveritas en el parqueo de Ground Zero Discoteca, carretera Puerto Plata–Sosúa frente al Aeropuerto Gregorio Luperón — domingo 20 de diciembre de 2026 desde las 6:00 p. m. Juez invitado José Ramos; organizadores Anyelo Music y ViralSosua; entrada RD$300. A las 12:00 de la noche, música de neverita en la discoteca. Proyectos confirmados (listados aparte): La Maqui, El Baritico HD, El Murciélago HD, La Lucada, Team Ciencia Music, The Candy y Punto 40. Instagram @viralsosua / @groundzero_disco · reservas +1 849-465-1313. Domingo de audio en el parqueo — no es Omega el 18 dic en Ground Zero, ni Navidad Muy R!! de Chameleon el mismo domingo en El Batey.",
+    "time": "Desde las 6:00 PM",
+    "lineup": [
+      "José Ramos — juez invitado",
+      "La Maqui — Team Anyelo Music",
+      "El Baritico HD — Team Capellán Music",
+      "El Murciélago HD — Chapulín Music",
+      "La Lucada — Team Ángelo Music",
+      "Team Ciencia Music",
+      "The Candy — Team La Fiera",
+      "Punto 40 — categoría neverita",
+      "Música de neverita en la discoteca — 12:00 AM"
+    ],
+    "photoTags": [
+      "viralsosua",
+      "crisostomoanyelo"
+    ],
+    "imageEmoji": "🔊"
+  },
+  {
+    "date": "2026-12-20",
+    "location": "Sosúa",
+    "venue": "Ground Zero Discoteca",
+    "venueSlug": "ground-zero-disco",
+    "address": "Parqueo de la discoteca Ground Zero, Carretera Puerto Plata–Sosúa (frente al Aeropuerto Gregorio Luperón), Sosúa",
+    "lat": 19.7497279,
+    "lng": -70.5630864,
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$300",
+    "phone": "+18494651313",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/viralsosua/",
+    "instagram": "viralsosua",
+    "category": "parties",
+    "categories": [
+      "music",
+      "festivals"
+    ],
+    "id": "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20",
+    "title": "Ground Zero Música Sobre Ruedas — La Maqui · 20 dic",
+    "description": "Proyecto confirmado: La Maqui (Team Anyelo Music) en el encuentro de música sobre ruedas en el parqueo de Ground Zero — domingo 20 de diciembre de 2026 desde las 6:00 p. m., carretera Puerto Plata–Sosúa frente al Aeropuerto Gregorio Luperón. Entrada RD$300 de la noche principal; ver el listado principal de Ground Zero Música Sobre Ruedas para todos los proyectos. Instagram @viralsosua · @crisostomoanyelo · @groundzero_disco. Proyecto de audio — no es El Baritico HD / Capellán Music el mismo domingo, ni Navidad Muy R!! de Chameleon en El Batey.",
+    "time": "Desde las 6:00 PM",
+    "lineup": [
+      "La Maqui",
+      "Team Anyelo Music"
+    ],
+    "photoTags": [
+      "crisostomoanyelo",
+      "viralsosua"
+    ],
+    "imageEmoji": "🔊"
+  },
+  {
+    "date": "2026-12-20",
+    "location": "Sosúa",
+    "venue": "Ground Zero Discoteca",
+    "venueSlug": "ground-zero-disco",
+    "address": "Parqueo de la discoteca Ground Zero, Carretera Puerto Plata–Sosúa (frente al Aeropuerto Gregorio Luperón), Sosúa",
+    "lat": 19.7497279,
+    "lng": -70.5630864,
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$300",
+    "phone": "+18494651313",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/viralsosua/",
+    "instagram": "viralsosua",
+    "category": "parties",
+    "categories": [
+      "music",
+      "festivals"
+    ],
+    "id": "groundzero-musica-sobre-ruedas-el-baritico-hd-2026-12-20",
+    "title": "Ground Zero Música Sobre Ruedas — El Baritico HD · 20 dic",
+    "description": "Proyecto confirmado: El Baritico HD con Team Capellán Music (@capellanmusic24) en el encuentro de música sobre ruedas en el parqueo de Ground Zero — domingo 20 de diciembre de 2026 desde las 6:00 p. m. Entrada RD$300 de la noche principal; ver el listado principal de Ground Zero Música Sobre Ruedas. Instagram @viralsosua · @groundzero_disco. Proyecto de audio — no es La Maqui / Anyelo Music el mismo domingo.",
+    "time": "Desde las 6:00 PM",
+    "lineup": [
+      "El Baritico HD",
+      "Team Capellán Music"
+    ],
+    "photoTags": [
+      "capellanmusic24",
+      "viralsosua"
+    ],
+    "imageEmoji": "🔊"
+  },
+  {
+    "date": "2026-12-20",
+    "location": "Sosúa",
+    "venue": "Ground Zero Discoteca",
+    "venueSlug": "ground-zero-disco",
+    "address": "Parqueo de la discoteca Ground Zero, Carretera Puerto Plata–Sosúa (frente al Aeropuerto Gregorio Luperón), Sosúa",
+    "lat": 19.7497279,
+    "lng": -70.5630864,
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$300",
+    "phone": "+18494651313",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/viralsosua/",
+    "instagram": "viralsosua",
+    "category": "parties",
+    "categories": [
+      "music",
+      "festivals"
+    ],
+    "id": "groundzero-musica-sobre-ruedas-el-murcielago-hd-2026-12-20",
+    "title": "Ground Zero Música Sobre Ruedas — El Murciélago HD · 20 dic",
+    "description": "Proyecto confirmado: El Murciélago HD con Chapulín Music (@chapulin.music) en el encuentro de música sobre ruedas en el parqueo de Ground Zero — domingo 20 de diciembre de 2026 desde las 6:00 p. m. Entrada RD$300 de la noche principal; ver el listado principal. Instagram @viralsosua · @groundzero_disco. Proyecto de audio — no es The Candy / Team La Fiera el mismo domingo.",
+    "time": "Desde las 6:00 PM",
+    "lineup": [
+      "El Murciélago HD",
+      "Chapulín Music"
+    ],
+    "photoTags": [
+      "chapulin.music",
+      "viralsosua"
+    ],
+    "imageEmoji": "🔊"
+  },
+  {
+    "date": "2026-12-20",
+    "location": "Sosúa",
+    "venue": "Ground Zero Discoteca",
+    "venueSlug": "ground-zero-disco",
+    "address": "Parqueo de la discoteca Ground Zero, Carretera Puerto Plata–Sosúa (frente al Aeropuerto Gregorio Luperón), Sosúa",
+    "lat": 19.7497279,
+    "lng": -70.5630864,
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$300",
+    "phone": "+18494651313",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/viralsosua/",
+    "instagram": "viralsosua",
+    "category": "parties",
+    "categories": [
+      "music",
+      "festivals"
+    ],
+    "id": "groundzero-musica-sobre-ruedas-la-lucada-2026-12-20",
+    "title": "Ground Zero Música Sobre Ruedas — La Lucada · 20 dic",
+    "description": "Proyecto confirmado: La Lucada (Team Ángelo Music) en el encuentro de música sobre ruedas en el parqueo de Ground Zero — domingo 20 de diciembre de 2026 desde las 6:00 p. m. Entrada RD$300 de la noche principal; ver el listado principal. Instagram @viralsosua · @groundzero_disco. Proyecto de audio — no es Team Ciencia Music el mismo domingo.",
+    "time": "Desde las 6:00 PM",
+    "lineup": [
+      "La Lucada",
+      "Team Ángelo Music"
+    ],
+    "photoTags": [
+      "viralsosua"
+    ],
+    "imageEmoji": "🔊"
+  },
+  {
+    "date": "2026-12-20",
+    "location": "Sosúa",
+    "venue": "Ground Zero Discoteca",
+    "venueSlug": "ground-zero-disco",
+    "address": "Parqueo de la discoteca Ground Zero, Carretera Puerto Plata–Sosúa (frente al Aeropuerto Gregorio Luperón), Sosúa",
+    "lat": 19.7497279,
+    "lng": -70.5630864,
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$300",
+    "phone": "+18494651313",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/viralsosua/",
+    "instagram": "viralsosua",
+    "category": "parties",
+    "categories": [
+      "music",
+      "festivals"
+    ],
+    "id": "groundzero-musica-sobre-ruedas-team-ciencia-2026-12-20",
+    "title": "Ground Zero Música Sobre Ruedas — Team Ciencia Music · 20 dic",
+    "description": "Proyecto confirmado: Team Ciencia Music en el encuentro de música sobre ruedas en el parqueo de Ground Zero — domingo 20 de diciembre de 2026 desde las 6:00 p. m. Entrada RD$300 de la noche principal; ver el listado principal. Instagram @viralsosua · @groundzero_disco. Proyecto de audio — no es La Lucada el mismo domingo.",
+    "time": "Desde las 6:00 PM",
+    "lineup": [
+      "Team Ciencia Music"
+    ],
+    "photoTags": [
+      "viralsosua"
+    ],
+    "imageEmoji": "🔊"
+  },
+  {
+    "date": "2026-12-20",
+    "location": "Sosúa",
+    "venue": "Ground Zero Discoteca",
+    "venueSlug": "ground-zero-disco",
+    "address": "Parqueo de la discoteca Ground Zero, Carretera Puerto Plata–Sosúa (frente al Aeropuerto Gregorio Luperón), Sosúa",
+    "lat": 19.7497279,
+    "lng": -70.5630864,
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$300",
+    "phone": "+18494651313",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/viralsosua/",
+    "instagram": "viralsosua",
+    "category": "parties",
+    "categories": [
+      "music",
+      "festivals"
+    ],
+    "id": "groundzero-musica-sobre-ruedas-the-candy-2026-12-20",
+    "title": "Ground Zero Música Sobre Ruedas — The Candy · 20 dic",
+    "description": "Proyecto confirmado: The Candy (Team La Fiera) en el encuentro de música sobre ruedas en el parqueo de Ground Zero — domingo 20 de diciembre de 2026 desde las 6:00 p. m. Entrada RD$300 de la noche principal; ver el listado principal. Instagram @viralsosua · @groundzero_disco. Proyecto de audio — no es El Murciélago HD / Chapulín Music el mismo domingo.",
+    "time": "Desde las 6:00 PM",
+    "lineup": [
+      "The Candy",
+      "Team La Fiera"
+    ],
+    "photoTags": [
+      "viralsosua"
+    ],
+    "imageEmoji": "🔊"
+  },
+  {
+    "date": "2026-12-20",
+    "location": "Sosúa",
+    "venue": "Ground Zero Discoteca",
+    "venueSlug": "ground-zero-disco",
+    "address": "Parqueo de la discoteca Ground Zero, Carretera Puerto Plata–Sosúa (frente al Aeropuerto Gregorio Luperón), Sosúa",
+    "lat": 19.7497279,
+    "lng": -70.5630864,
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$300",
+    "phone": "+18494651313",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/viralsosua/",
+    "instagram": "viralsosua",
+    "category": "parties",
+    "categories": [
+      "music",
+      "festivals"
+    ],
+    "id": "groundzero-musica-sobre-ruedas-punto-40-2026-12-20",
+    "title": "Ground Zero Música Sobre Ruedas — Punto 40 · 20 dic",
+    "description": "Proyecto confirmado: Punto 40 (categoría neverita, Team Anyelo Music) en el encuentro de música sobre ruedas en el parqueo de Ground Zero — domingo 20 de diciembre de 2026 desde las 6:00 p. m. Entrada RD$300 de la noche principal; a medianoche continúa la música de neverita en la discoteca. Ver el listado principal. Instagram @viralsosua · @crisostomoanyelo · @groundzero_disco. Categoría neverita — no es el sistema de La Maqui el mismo domingo.",
+    "time": "Desde las 6:00 PM",
+    "lineup": [
+      "Punto 40",
+      "Categoría neverita",
+      "Team Anyelo Music"
+    ],
+    "photoTags": [
+      "crisostomoanyelo",
+      "viralsosua"
+    ],
+    "imageEmoji": "🔊"
+  },
+  {
+    "id": "ruta-navidena-plaza-independencia-2026-12-17",
+    "title": "La Ruta Navideña — Villalona × Chimbala · 17 dic",
+    "description": "La Ruta Navideña (Alcaldía de Puerto Plata) con Steffany Constanza, Fernando Villalona (El Mayimbe) y Chimbala — jueves 17 de diciembre de 2026 a las 8:00 p. m., Plaza Parque Independencia, Puerto Plata. Concierto municipal navideño gratis bajo “Los aguinaldos que nos unen.” Instagram @alcaldiaptopta. Bill de Navidad en el parque del centro — no es Reggaetón La Residencia de Ambar Lounge el mismo jueves en Luis Ginebra, ni el set de Nick Levesque en Hard Rock la noche siguiente en Sosúa.",
+    "date": "2026-12-17",
+    "time": "8:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Independence Park",
+    "venueSlug": "plaza-independencia",
+    "address": "Plaza Parque Independencia, Puerto Plata",
+    "lat": 19.7976623,
+    "lng": -70.6932862,
+    "category": "christmas",
+    "categories": [
+      "music",
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/alcaldiaptopta/",
+    "instagram": "alcaldiaptopta",
+    "lineup": [
+      "Steffany Constanza",
+      "Fernando Villalona",
+      "Chimbala",
+      "La Ruta Navideña"
+    ],
+    "imageEmoji": "🎄",
+    "ageHint": "family"
+  },
+  {
+    "id": "hard-rock-nick-levesque-cavalier-son-2026-12-18",
+    "title": "Hard Rock — Nick Levesque · The Cavalier Son · 18 dic",
+    "description": "Música en vivo con Nick Levesque (The Cavalier Son) en Hard Rock Cafe Puerto Plata, Calle Duarte 7, El Batey Sosúa — viernes 18 de diciembre de 2026 a las 8:00 p. m. Sin cover; reserva gratis WhatsApp +1 849-505-7778 · Instagram @hardrockcafepuertoplata. Set de viernes en Hard Rock del centro — no es su Cavalier Son del jueves 10 dic en Aura, ni el sábado 12 dic en Sea Horse, ni la residencia de miércoles en Ultra Infinity.",
+    "date": "2026-12-18",
+    "time": "8:00 PM",
+    "location": "Sosúa",
+    "venue": "Hard Rock Cafe Puerto Plata",
+    "venueSlug": "hard-rock-sosua",
+    "address": "Calle Duarte 7, El Batey, Sosúa",
+    "lat": 19.7634107,
+    "lng": -70.5162309,
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18495057778",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/hardrockcafepuertoplata/",
+    "instagram": "hardrockcafepuertoplata",
+    "lineup": [
+      "Nick Levesque",
+      "The Cavalier Son"
+    ],
+    "imageEmoji": "🎸"
+  },
+  {
+    "id": "puerto-plata-beach-soccer-cup-2027",
+    "title": "Puerto Plata Beach Soccer Cup 2027 — Playa Dorada",
+    "description": "Tercera edición del Puerto Plata Beach Soccer Cup en Playa Dorada — del miércoles 14 al viernes 16 de mayo de 2027. Tres días de fútbol playa en la arena del resort (“¡La emoción vuelve a la arena!”). Confirma horarios e inscripción de equipos en Instagram @puertoplatabeachsoccer. Fin de semana deportivo en playa de resort — no es la edición 2026 en Charamicos (21–23 ago), ni un listado de nightlife del mall de Playa Dorada.",
+    "date": "2027-05-14",
+    "endDate": "2027-05-16",
+    "location": "Playa Dorada",
+    "venue": "Playa Dorada",
+    "venueSlug": "playa-dorada",
+    "address": "Playa Dorada, Puerto Plata",
+    "lat": 19.7732,
+    "lng": -70.6538,
+    "category": "sports",
+    "categories": [
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/puertoplatabeachsoccer/",
+    "instagram": "puertoplatabeachsoccer",
+    "lineup": [
+      "Puerto Plata Beach Soccer Cup 2027",
+      "14–16 mayo · Playa Dorada"
+    ],
+    "imageEmoji": "⚽",
+    "ageHint": "family"
   }
 ]

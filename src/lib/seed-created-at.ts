@@ -690,6 +690,33 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "ambar-lounge-carlos-rivera-2026-12-12": "2026-12-11T20:00:00.000Z",
   "isabela-food-fest-dj-pau-morales-2026-12-20": "2026-12-14T17:00:00.000Z",
   "voyvoy-friday-vibes-allison-sade-2026-12-18": "2026-12-14T16:30:00.000Z",
+  "voyvoy-nye-randall-2026-12-31": "2026-12-15T16:00:00.000Z",
+  "toscana-nightclub-grinch-soky-luna-2026-12-26": "2026-12-15T15:30:00.000Z",
+  "chameleon-navidad-muy-r-soky-2026-12-20": "2026-12-15T15:00:00.000Z",
+  "voyvoy-saturday-session-2026-12-19": "2026-12-15T14:30:00.000Z",
+  "voyvoy-saturday-session-2026-12-26": "2026-12-15T14:00:00.000Z",
+  "toscana-nightclub-jacob-henriquez-2026-12-19": "2026-12-15T13:30:00.000Z",
+  "tef-grooves-natura-cabana-2026-12-19": "2026-12-15T13:00:00.000Z",
+  "groundzero-musica-sobre-ruedas-2026-12-20": "2026-12-15T21:00:00.000Z",
+  "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20":
+    "2026-12-15T20:45:00.000Z",
+  "groundzero-musica-sobre-ruedas-el-baritico-hd-2026-12-20":
+    "2026-12-15T20:30:00.000Z",
+  "groundzero-musica-sobre-ruedas-el-murcielago-hd-2026-12-20":
+    "2026-12-15T20:15:00.000Z",
+  "groundzero-musica-sobre-ruedas-la-lucada-2026-12-20":
+    "2026-12-15T20:00:00.000Z",
+  "groundzero-musica-sobre-ruedas-team-ciencia-2026-12-20":
+    "2026-12-15T19:45:00.000Z",
+  "groundzero-musica-sobre-ruedas-the-candy-2026-12-20":
+    "2026-12-15T19:30:00.000Z",
+  "groundzero-musica-sobre-ruedas-punto-40-2026-12-20":
+    "2026-12-15T19:15:00.000Z",
+  "ruta-navidena-plaza-independencia-2026-12-17":
+    "2026-12-15T22:00:00.000Z",
+  "hard-rock-nick-levesque-cavalier-son-2026-12-18":
+    "2026-12-15T21:45:00.000Z",
+  "puerto-plata-beach-soccer-cup-2027": "2026-12-15T21:30:00.000Z",
 };
 
 /** Fill missing `createdAt` from {@link SEED_CREATED_AT} (does not overwrite). */

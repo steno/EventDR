@@ -921,6 +921,14 @@ export const VENUE_TIP_COPY: Record<
       fr: "Plage locale de Sosúa à l'ouest d'El Batey — beach soccer et énergie de quartier ; moins polie que la strip touristique de la baie.",
     },
   },
+  "playa-dorada": {
+    body: "Resort sand east of downtown — beach soccer cups and hotel-strip days; pin the public beach corridor, not a specific lobby, and expect paid resort access on some stretches.",
+    localized: {
+      en: "Resort sand east of downtown — beach soccer cups and hotel-strip days; pin the public beach corridor, not a specific lobby, and expect paid resort access on some stretches.",
+      es: "Arena de resort al este del centro — copas de fútbol playa y días de franja hotelera; clava el corredor público de playa, no un lobby concreto, y espera acceso de resort de pago en tramos.",
+      fr: "Sable resort à l’est du centre — coupes de beach soccer et journées bande hôtelière ; épinglez le corridor public de plage, pas un lobby précis, et attendez-vous à des accès resort payants sur certains tronçons.",
+    },
+  },
   "meclao-rooftop": {
     body: "Luis Ginebra rooftop for live sets and late cocktails — closed Mondays, weekends run later; reserve 829-374-7028 / @meclaorooftop before peak nights so you don’t treat the door as a guaranteed walk-in.",
     localized: {

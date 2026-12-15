@@ -614,6 +614,8 @@ const FILE_TO_EVENT_ID = {
   "aguinaldo-5k-navideno-2026-12-19.jpg": "aguinaldo-5k-navideno-2026-12-19",
   "aguinaldo-5k-navideno-2026-12-19-v2.jpg":
     "aguinaldo-5k-navideno-2026-12-19",
+  "aguinaldo-5k-navideno-2026-12-19-dj-soky.jpg":
+    "aguinaldo-5k-navideno-2026-12-19",
   "waterworks-sosua-daily.jpg": "waterworks-sosua-daily",
   "grand-prix-deury-banda-2026-11-13.jpg": "grand-prix-deury-banda-2026-11-13",
   "cedaky-show-navideno-2026-11-14.jpg": "cedaky-show-navideno-2026-11-14",
@@ -1175,6 +1177,45 @@ const FILE_TO_EVENT_ID = {
     "chameleon-rey-navidad-monarka-2026-12-27",
   "ambar-lounge-carlos-rivera-2026-12-12.jpg":
     "ambar-lounge-carlos-rivera-2026-12-12",
+  "ambar-lounge-reggaeton-la-residencia-2026-12-17-v2.jpg":
+    "ambar-lounge-reggaeton-la-residencia-2026-12-17",
+  "chameleon-navidad-muy-r-soky-2026-12-20.jpg":
+    "chameleon-navidad-muy-r-soky-2026-12-20",
+  "toscana-nightclub-jacob-henriquez-2026-12-19.jpg":
+    "toscana-nightclub-jacob-henriquez-2026-12-19",
+  "tef-grooves-natura-cabana-2026-12-19.jpg":
+    "tef-grooves-natura-cabana-2026-12-19",
+  "voyvoy-saturday-session-2026-12-19.jpg":
+    "voyvoy-saturday-session-2026-12-19",
+  "voyvoy-saturday-session-2026-12-26.jpg":
+    "voyvoy-saturday-session-2026-12-26",
+  "toscana-nightclub-grinch-soky-luna-2026-12-26.jpg":
+    "toscana-nightclub-grinch-soky-luna-2026-12-26",
+  "voyvoy-nye-randall-2026-12-31.jpg": "voyvoy-nye-randall-2026-12-31",
+  "groundzero-musica-sobre-ruedas-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-2026-12-20",
+  "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20",
+  "groundzero-musica-sobre-ruedas-el-baritico-hd-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-el-baritico-hd-2026-12-20",
+  "groundzero-musica-sobre-ruedas-el-murcielago-hd-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-el-murcielago-hd-2026-12-20",
+  "groundzero-musica-sobre-ruedas-la-lucada-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-la-lucada-2026-12-20",
+  "groundzero-musica-sobre-ruedas-team-ciencia-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-team-ciencia-2026-12-20",
+  "groundzero-musica-sobre-ruedas-the-candy-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-the-candy-2026-12-20",
+  "groundzero-musica-sobre-ruedas-punto-40-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-punto-40-2026-12-20",
+  "twenty-disco-bellakeo-yeffrey-estrella-2026-12-19.jpg":
+    "twenty-disco-bellakeo-roger-santana-2026-12-19",
+  "ruta-navidena-plaza-independencia-2026-12-17.jpg":
+    "ruta-navidena-plaza-independencia-2026-12-17",
+  "hard-rock-nick-levesque-cavalier-son-2026-12-18.jpg":
+    "hard-rock-nick-levesque-cavalier-son-2026-12-18",
+  "puerto-plata-beach-soccer-cup-2027.jpg":
+    "puerto-plata-beach-soccer-cup-2027",
 };
 
 /** Same venue, same photo — copy after primary sync. */
@@ -1596,6 +1637,45 @@ const FILE_TO_VENUE_SLUG = {
     "isabela-food-fest-dj-pau-morales-2026-12-20",
   "voyvoy-friday-vibes-allison-sade-2026-12-18.jpg":
     "voyvoy-friday-vibes-allison-sade-2026-12-18",
+  "ambar-lounge-reggaeton-la-residencia-2026-12-17-v2.jpg":
+    "ambar-lounge-reggaeton-la-residencia-2026-12-17",
+  "chameleon-navidad-muy-r-soky-2026-12-20.jpg":
+    "chameleon-navidad-muy-r-soky-2026-12-20",
+  "toscana-nightclub-jacob-henriquez-2026-12-19.jpg":
+    "toscana-nightclub-jacob-henriquez-2026-12-19",
+  "tef-grooves-natura-cabana-2026-12-19.jpg":
+    "tef-grooves-natura-cabana-2026-12-19",
+  "voyvoy-saturday-session-2026-12-19.jpg":
+    "voyvoy-saturday-session-2026-12-19",
+  "voyvoy-saturday-session-2026-12-26.jpg":
+    "voyvoy-saturday-session-2026-12-26",
+  "toscana-nightclub-grinch-soky-luna-2026-12-26.jpg":
+    "toscana-nightclub-grinch-soky-luna-2026-12-26",
+  "voyvoy-nye-randall-2026-12-31.jpg": "voyvoy-nye-randall-2026-12-31",
+  "groundzero-musica-sobre-ruedas-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-2026-12-20",
+  "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-la-maqui-2026-12-20",
+  "groundzero-musica-sobre-ruedas-el-baritico-hd-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-el-baritico-hd-2026-12-20",
+  "groundzero-musica-sobre-ruedas-el-murcielago-hd-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-el-murcielago-hd-2026-12-20",
+  "groundzero-musica-sobre-ruedas-la-lucada-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-la-lucada-2026-12-20",
+  "groundzero-musica-sobre-ruedas-team-ciencia-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-team-ciencia-2026-12-20",
+  "groundzero-musica-sobre-ruedas-the-candy-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-the-candy-2026-12-20",
+  "groundzero-musica-sobre-ruedas-punto-40-2026-12-20.jpg":
+    "groundzero-musica-sobre-ruedas-punto-40-2026-12-20",
+  "twenty-disco-bellakeo-yeffrey-estrella-2026-12-19.jpg":
+    "twenty-disco-bellakeo-roger-santana-2026-12-19",
+  "ruta-navidena-plaza-independencia-2026-12-17.jpg":
+    "ruta-navidena-plaza-independencia-2026-12-17",
+  "hard-rock-nick-levesque-cavalier-son-2026-12-18.jpg":
+    "hard-rock-nick-levesque-cavalier-son-2026-12-18",
+  "puerto-plata-beach-soccer-cup-2027.jpg":
+    "puerto-plata-beach-soccer-cup-2027",
   "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19.jpg":
     "vaca-sagrada-cafe-meclao-lisbeth-naar-2026-12-19",
   "hard-rock-mj-tribute-dance-2026-12-11.jpg":
