@@ -24,6 +24,7 @@ import {
 } from "@/lib/meta-post";
 import { getPublicEvents } from "@/lib/public-events";
 import { SITE_URL } from "@/lib/site-url";
+import { structureSpotlightCaptionBody } from "@/lib/spotlight-caption";
 import type { Event } from "@/lib/types";
 import { getSeedVenue } from "@/lib/venues-seed";
 
@@ -668,40 +669,27 @@ export function buildTodaySpotlightCaption(
 }
 
 /**
- * One Instagram post per event — not a grouped carousel caption.
- * Prefer the app event description (Share → Instagram clipboard copy); fall
- * back to title · time · place when description is missing.
- * Gallery-expanded slots use a short artist/cover lead + place/time.
+ * One Instagram / Facebook photo caption per event — not a grouped carousel.
+ * Structured body (title, lead, lineup/facts as bullets) from the app
+ * description; fall back to title + time/place when description is missing.
+ * Gallery-expanded slots use artist/cover lead + place/time bullets.
  */
 export function buildSingleEventSpotlightCaption(
   event: TodaySpotlightEvent,
   locale: Locale,
   _dateISO = localDateISO(),
 ): string {
-  const label = event.galleryLabel?.trim();
-  let body: string | undefined;
-  if (label && event.gallerySlide != null) {
-    const bits = [label];
-    const title = displayTitle(event.title);
-    if (title && !title.toLowerCase().includes(label.toLowerCase())) {
-      bits.push(title);
-    }
-    const when = shortEventTime(event.time);
-    if (when) bits.push(when);
-    const place = shortPlace(event);
-    if (place) bits.push(place);
-    body = bits.join(" · ");
-  } else {
-    body = event.description?.trim();
-    if (!body) {
-      const bits = [displayTitle(event.title)];
-      const when = shortEventTime(event.time);
-      if (when) bits.push(when);
-      const place = shortPlace(event);
-      if (place) bits.push(place);
-      body = bits.join(" · ");
-    }
-  }
+  const body = structureSpotlightCaptionBody(
+    {
+      title: event.title,
+      time: event.time,
+      place: shortPlace(event) || undefined,
+      description: event.description,
+      galleryLabel: event.galleryLabel,
+      gallerySlide: event.gallerySlide,
+    },
+    locale,
+  );
   const lines = [
     body,
     "",

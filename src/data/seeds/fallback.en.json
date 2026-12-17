@@ -17442,5 +17442,74 @@
     ],
     "imageEmoji": "⚽",
     "ageHint": "family"
+  },
+  {
+    "id": "lokuras-pop-caballitos-junior-2026-12-20",
+    "title": "Lokura's Pop — Los Caballitos Junior · 20 Dic",
+    "description": "Domingo de Típico with Los Caballitos Junior at Lokura's Pop Bar Café, Calle Profesor Juan Bosch #11 next to Nuevo Color, Puerto Plata — Sunday 20 December 2026. Totally free live concert; start time isn’t printed. Reservations 809-586-8052 · 809-753-7221 · Instagram @lokuraspop. Centro Sunday accordion night — not Lokura’s Melvin Swing on 13 Dic, not the 6 Dic Caballitos Padre & Jr bill here, and not Ground Zero’s Música Sobre Ruedas the same Sunday on the Sosúa highway.",
+    "date": "2026-12-20",
+    "location": "Puerto Plata",
+    "venue": "Lokura's Pop Bar Café",
+    "venueSlug": "lokuras-pop",
+    "address": "Calle Profesor Juan Bosch #11, next to Nuevo Color, Puerto Plata",
+    "lat": 19.79875,
+    "lng": -70.69395,
+    "phone": "+18095868052",
+    "category": "music",
+    "categories": [
+      "performances",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "instagram": "lokuraspop",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/lokuraspop/",
+    "lineup": [
+      "Los Caballitos Junior",
+      "Domingo de Típico",
+      "Concierto en vivo totalmente gratis"
+    ],
+    "imageEmoji": "🪗",
+    "photoTags": [
+      "lokuraspop"
+    ]
+  },
+  {
+    "id": "meclao-frankely-bday-black-white-2026-12-26",
+    "title": "Mecla'o — Frankely B-Day Black & White · 26 Dic",
+    "description": "Frankely B-Day: Black and White at Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — Saturday 26 December 2026 with Camilo Taveras, DJ Choco, and DJ Chris Plasencia. Dress code black and white; host Randy Desing. Cover and start time are not printed. Reservations 829-374-7028 · Instagram @meclaorooftop. Luis Ginebra rooftop Saturday — not Aura’s BLANCO Camilo Taveras night on 19 Dic in Cabarete, and not Green One’s Mitch López live the same Saturday in Playa Dorada.",
+    "date": "2026-12-26",
+    "location": "Puerto Plata",
+    "venue": "Mecla'o Rooftop Lounge",
+    "venueSlug": "meclao-rooftop",
+    "address": "Av. Luis Ginebra No. 49, Puerto Plata",
+    "lat": 19.788312,
+    "lng": -70.677453,
+    "phone": "+18293747028",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "instagram": "meclaorooftop",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/meclaorooftop/",
+    "lineup": [
+      "Camilo Taveras",
+      "DJ Choco",
+      "DJ Chris Plasencia",
+      "Frankely B-Day",
+      "Black and White"
+    ],
+    "photoTags": [
+      "ch.17x",
+      "chrisplasencia_"
+    ],
+    "imageEmoji": "🖤"
   }
 ]

@@ -113,6 +113,10 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "motion-by-the-ocean-encuentro-2026-12-13.jpg",
   "lokuras-pop-melvin-swing-2026-12-13":
     "lokuras-pop-melvin-swing-2026-12-13.jpg",
+  "lokuras-pop-caballitos-junior-2026-12-20":
+    "lokuras-pop-caballitos-junior-2026-12-20.jpg",
+  "meclao-frankely-bday-black-white-2026-12-26":
+    "meclao-frankely-bday-black-white-2026-12-26.jpg",
   "ya-habibi-grand-opening-2026-12-15":
     "ya-habibi-grand-opening-2026-12-15.jpg",
   "lokuras-pop-caballitos-padre-jr-2026-12-06":
@@ -1541,6 +1545,8 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "dominican-surf-festival-2026-12-10": "object-center",
   "motion-by-the-ocean-encuentro-2026-12-13": "object-center",
   "lokuras-pop-melvin-swing-2026-12-13": "object-center",
+  "lokuras-pop-caballitos-junior-2026-12-20": "object-center",
+  "meclao-frankely-bday-black-white-2026-12-26": "object-center",
   "ya-habibi-grand-opening-2026-12-15": "object-center",
   "aguinaldo-5k-navideno-2026-12-19": "object-center",
   "waterworks-sosua-daily": "object-center",
@@ -2322,6 +2328,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "cab-skateboarding-mini-ramp-jam-2026-12-12.jpg",
   "motion-by-the-ocean-encuentro-2026-12-13.jpg",
   "lokuras-pop-melvin-swing-2026-12-13.jpg",
+  "lokuras-pop-caballitos-junior-2026-12-20.jpg",
+  "meclao-frankely-bday-black-white-2026-12-26.jpg",
   "ya-habibi-grand-opening-2026-12-15.jpg",
   "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg",
   "terraza-isla-caballitos-mao-2026-12-04.jpg",

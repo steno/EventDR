@@ -760,7 +760,7 @@ describe("buildTodaySpotlightCaption", () => {
 });
 
 describe("buildSingleEventSpotlightCaption", () => {
-  it("uses the app description like Share → Instagram", () => {
+  it("structures the app description with line breaks and bullets", () => {
     const caption = buildSingleEventSpotlightCaption(
       {
         id: "luxury-club-exotic-friday",
@@ -776,10 +776,12 @@ describe("buildSingleEventSpotlightCaption", () => {
       "es",
       "2026-11-20",
     );
+    assert.match(caption, /^Exotic Friday/);
     assert.match(caption, /Todos los viernes — Exotic Friday/);
-    assert.match(caption, /RSVP \+1 829-848-4259/);
+    assert.match(caption, /• 10pm/);
+    assert.match(caption, /• Luxury Club Puerto Plata/);
+    assert.match(caption, /\+1 829-848-4259/);
     assert.doesNotMatch(caption, /No te pierdas/);
-    assert.doesNotMatch(caption, /•/);
     assert.match(
       caption,
       /Más en pop-event.com\/es\/event\/luxury-club-exotic-friday/,
@@ -787,7 +789,7 @@ describe("buildSingleEventSpotlightCaption", () => {
     assert.match(caption, /#POPEvents/);
   });
 
-  it("falls back to title · time · place without a description", () => {
+  it("falls back to title + time/place bullets without a description", () => {
     const caption = buildSingleEventSpotlightCaption(
       {
         id: "a",
@@ -800,7 +802,9 @@ describe("buildSingleEventSpotlightCaption", () => {
       "en",
       "2026-08-20",
     );
-    assert.match(caption, /Viernes Locos · 11pm · Ground Zero/);
+    assert.match(caption, /^Viernes Locos/);
+    assert.match(caption, /• 11pm/);
+    assert.match(caption, /• Ground Zero/);
     assert.match(caption, /More at pop-event.com\/en\/event\/a/);
     assert.match(caption, /#POPEvents/);
   });

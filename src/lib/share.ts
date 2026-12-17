@@ -3,6 +3,7 @@ import type { Event, Venue } from "./types";
 import { formatEventPlace } from "./event-location";
 import { formatEventDateRange } from "./format-date";
 import { SITE_URL } from "./site-url";
+import { structureSpotlightCaptionBody } from "./spotlight-caption";
 
 export type SharePlatform =
   | "native"
@@ -181,15 +182,27 @@ function buildFacebookClipboardText(event: Event, locale: Locale): string {
 
 /**
  * Instagram has no public web sharer. The share button copies this caption
- * so the user can paste it into a feed post or Reel.
+ * so the user can paste it into a feed post or Reel. Same structured body as
+ * Meta spotlight captions (title / lead / bullets) — no URL or hashtags.
  */
 export function buildInstagramClipboardText(
   event: Event,
-  _locale: Locale,
+  locale: Locale,
 ): string {
-  const description = event.description?.trim();
-  if (description) return description;
-  return event.title.trim();
+  const place =
+    formatEventPlace(event).split(",")[0]?.trim() ||
+    event.location?.split(",")[0]?.trim() ||
+    event.location?.trim() ||
+    undefined;
+  return structureSpotlightCaptionBody(
+    {
+      title: event.title,
+      time: event.time,
+      place,
+      description: event.description,
+    },
+    locale,
+  );
 }
 
 /**

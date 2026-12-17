@@ -219,9 +219,11 @@ were `es` vs `en`. Do not commit unless asked.
 - **Facebook album** caption stays the short bullet list from
   `buildTodaySpotlightCaption` (intro + picks + `/when/today` or
   `/when/tomorrow`).
-- **Instagram** per-event captions use the **app event description** (same
-  body as Share → Instagram clipboard), then “Más en” / “More at” + event
-  URL + hashtags — `buildSingleEventSpotlightCaption`. Applies to today’s
+- **Instagram / per-photo** captions use a **structured** body from the app
+  description (`structureSpotlightCaptionBody` → title, lead, lineup/facts as
+  bullets; catalog “not X / not Y” tails stripped), then “Más en” / “More at”
+  + event URL + hashtags — `buildSingleEventSpotlightCaption`. Same body as
+  Share → Instagram clipboard (without URL/hashtags). Applies to today’s
   specials, tomorrow’s specials, and “this post”.
 - Hashtags stay the shared North Coast set from `weekendMetaHashtags()`.
 - Do not invent bilingual Franken-captions. One locale per post.

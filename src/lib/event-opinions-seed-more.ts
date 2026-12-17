@@ -13208,4 +13208,42 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG @puertoplatabeachsoccer — Puerto Plata Beach Soccer Cup 2027; 14–16 mayo 2027; Playa Dorada; tercera edición. New venueSlug playa-dorada pin 19.7732,-70.6538. Distinct from puerto-plata-beach-soccer-2026 (Charamicos Aug 2026). ageHint family.",
     updatedAt: "2026-12-15T21:30:00.000Z",
   },
+  {
+    eventId: "lokuras-pop-caballitos-junior-2026-12-20",
+    body: "Free Sunday típico with Los Caballitos Junior at Lokura’s on Juan Bosch #11 next to Nuevo Color — centro café-bar accordion night; start time isn’t printed, so RSVP 809-586-8052 before you walk over, and don’t mix it with Ground Zero’s car-audio Sunday the same day.",
+    localized: {
+      es: "Típico gratis el domingo con Los Caballitos Junior en Lokura’s en Juan Bosch #11 al lado de Nuevo Color — noche de acordeón en café-bar del centro; la hora no está impresa, así que reserva al 809-586-8052 antes de ir, y no lo confundas con el domingo de car audio en Ground Zero el mismo día.",
+      fr: "Típico gratuit le dimanche avec Los Caballitos Junior chez Lokura’s au 11 Juan Bosch, à côté de Nuevo Color — soirée accordéon café-bar en centro ; l’heure n’est pas imprimée, donc réservez au 809-586-8052 avant d’y aller, et ne le confondez pas avec le dimanche car-audio de Ground Zero le même jour.",
+    },
+    priceFeel: "free",
+    priceNote: "Free entry · drinks/picadera on you — RSVP 809-586-8052",
+    priceNoteLocalized: {
+      es: "Entrada gratis · tragos/picadera por tu cuenta — reservas 809-586-8052",
+      fr: "Entrée gratuite · verres/picadera à votre charge — réservations 809-586-8052",
+    },
+    attribution:
+      "POP research · @lokuraspop Domingo de Típico / Los Caballitos Junior flyer + caption",
+    researchNotes:
+      "Editor flyer + IG @lokuraspop — ¡Este domingo se baila típico!; Los Caballitos Junior; concierto en vivo totalmente gratis; RSVP 809-586-8052 / 809-753-7221; Calle Prof. Juan Bosch #11 al lado de Nuevo Color. No start time on art. Distinct from lokuras-pop-caballitos-padre-jr-2026-12-06, lokuras-pop-melvin-swing-2026-12-13, groundzero-musica-sobre-ruedas-2026-12-20.",
+    updatedAt: "2026-12-17T15:00:00.000Z",
+  },
+  {
+    eventId: "meclao-frankely-bday-black-white-2026-12-26",
+    body: "Saturday Frankely B-Day black-and-white rooftop at Mecla'o with Camilo Taveras, DJ Choco, and Chris Plasencia — dress the code, reserve 829-374-7028, and don’t pin Aura’s BLANCO Camilo night from 19 Dic or Green One’s Mitch López the same Saturday.",
+    localized: {
+      es: "Sábado Frankely B-Day blanco y negro en el rooftop de Mecla'o con Camilo Taveras, DJ Choco y Chris Plasencia — viste el dress code, reserva 829-374-7028, y no pines BLANCO de Aura con Camilo del 19 dic ni Mitch López en Green One el mismo sábado.",
+      fr: "Samedi Frankely B-Day noir et blanc sur le rooftop Mecla'o avec Camilo Taveras, DJ Choco et Chris Plasencia — respectez le dress code, réservez 829-374-7028, et n’épinglez pas BLANCO d’Aura avec Camilo du 19 déc ni Mitch López à Green One le même samedi.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — reservations 829-374-7028 · @meclaorooftop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — reservas 829-374-7028 · @meclaorooftop",
+      fr: "Cover à confirmer — réservations 829-374-7028 · @meclaorooftop",
+    },
+    attribution:
+      "POP research · @meclaorooftop Frankely B-Day Black and White flyer",
+    researchNotes:
+      "Editor flyer @meclaorooftop — FRANKELY B-DAY BLACK AND WHITE; SAB 26 DIC; CAMILO TAVERAS; DJ CHOCO X DJ CHRIS PLASENCIA; DRESS CODE BLANCO Y NEGRO; HOST RANDY DESING; RESERVACIONES 829-374-7028; LUIS GINEBRA NO. 49. No start/cover on art. photoTags ch.17x, chrisplasencia_. Distinct from aura-blanco-camilo-taveras-2026-12-19 and green-one-mitch-lopez-2026-12-26.",
+    updatedAt: "2026-12-17T16:00:00.000Z",
+  },
 ];

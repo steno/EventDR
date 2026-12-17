@@ -61,25 +61,28 @@ describe("instagram share", () => {
     assert.equal(isExternalSharePlatform("instagram"), true);
   });
 
-  it("copies the event description for an Instagram caption", () => {
-    assert.equal(
-      buildInstagramClipboardText(sample, "en"),
-      sample.description,
-    );
+  it("copies a structured Instagram caption from the event", () => {
+    const clipboard = buildInstagramClipboardText(sample, "en");
+    assert.match(clipboard, /^Allison Sade at Aura/);
+    assert.match(clipboard, /Long body with https:\/\/instagram\.com\/someone/);
+    assert.match(clipboard, /• 8pm/);
+    assert.match(clipboard, /• Cabarete/);
   });
 
   it("falls back to the title when description is empty", () => {
-    assert.equal(
-      buildInstagramClipboardText({ ...sample, description: "  " }, "en"),
-      sample.title,
+    const clipboard = buildInstagramClipboardText(
+      { ...sample, description: "  " },
+      "en",
     );
+    assert.match(clipboard, /^Allison Sade at Aura/);
+    assert.match(clipboard, /• 8pm/);
   });
 
   it("does not put the long description in the Web Share text field", () => {
     // Regression: navigator.share({ files, text: description }) kills the
     // iOS/Safari sheet. Clipboard caption and share `text` must stay separate.
     const clipboard = buildInstagramClipboardText(sample, "en");
-    assert.equal(clipboard, sample.description);
+    assert.match(clipboard, /Long body with/);
     assert.notEqual(
       clipboard,
       "https://pop-event.com/en/event/allison-sade-aura-2026-09-17",
