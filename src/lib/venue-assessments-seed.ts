@@ -1841,6 +1841,17 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
     ],
   }),
   editorial({
+    venueSlug: "front-loop-cabarete",
+    verdictKey: "strong_visitor_beach",
+    crowdFit: ["visitor", "mixed", "family"],
+    axes: { recommend: 4.4, atmosphere: 4.5, value: 3.8, practical: 4.0 },
+    themes: [
+      { key: "beachfront", sentiment: "positive", audience: "visitor" },
+      { key: "live_music", sentiment: "positive" },
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+    ],
+  }),
+  editorial({
     venueSlug: "skina-puerto-plata",
     verdictKey: "strong_local_food",
     crowdFit: ["local", "family", "mixed", "visitor"],

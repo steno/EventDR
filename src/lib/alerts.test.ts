@@ -550,30 +550,46 @@ describe("Atléticos Serie Final Game 3 Bonao continuation", () => {
 });
 
 describe("Zona Acapella Club closure until further notice", () => {
-  it("marks the venue and Oct 4 Domingo Típico closed from 2 Oct", () => {
-    const venueInput: { slug: string; temporarilyClosed?: boolean } = {
+  it("marks the venue and Oct 4 Domingo Típico permanently closed from 2 Oct", () => {
+    const venueInput: {
+      slug: string;
+      temporarilyClosed?: boolean;
+      permanentlyClosed?: boolean;
+    } = {
       slug: "zona-acapella-club",
     };
     assert.equal(
-      applyActiveEditorialClosureToVenue(venueInput, "2026-10-01").temporarilyClosed,
+      applyActiveEditorialClosureToVenue(venueInput, "2026-10-01")
+        .permanentlyClosed,
       undefined,
     );
     assert.equal(
-      applyActiveEditorialClosureToVenue(venueInput, "2026-10-02").temporarilyClosed,
+      applyActiveEditorialClosureToVenue(venueInput, "2026-10-02")
+        .permanentlyClosed,
       true,
     );
     assert.equal(
-      applyActiveEditorialClosureToVenue(venueInput, "2026-11-01").temporarilyClosed,
+      applyActiveEditorialClosureToVenue(venueInput, "2026-10-02")
+        .temporarilyClosed,
+      undefined,
+    );
+    assert.equal(
+      applyActiveEditorialClosureToVenue(venueInput, "2026-11-01")
+        .permanentlyClosed,
       true,
     );
 
-    const event: { id: string; venueSlug: string; temporarilyClosed?: boolean } =
-      {
-        id: "chiche-almonte-zona-acapella-2026-10-04",
-        venueSlug: "zona-acapella-club",
-      };
+    const event: {
+      id: string;
+      venueSlug: string;
+      temporarilyClosed?: boolean;
+      permanentlyClosed?: boolean;
+    } = {
+      id: "chiche-almonte-zona-acapella-2026-10-04",
+      venueSlug: "zona-acapella-club",
+    };
     assert.equal(
-      applyActiveEditorialClosure(event, "2026-10-04").temporarilyClosed,
+      applyActiveEditorialClosure(event, "2026-10-04").permanentlyClosed,
       true,
     );
   });
@@ -617,5 +633,92 @@ describe("Zona Acapella Club closure until further notice", () => {
       now: new Date("2026-10-02T16:00:00.000Z"),
     });
     assert.ok(!cab.some((a) => a.id === "zona-acapella-club-closed-2026-10"));
+  });
+});
+
+describe("Mecla'o Rooftop farewell after New Year’s", () => {
+  it("shows a Puerto Plata watch through 31 Dec without marking the venue closed", () => {
+    const watch = EDITORIAL_ALERTS.find(
+      (a) => a.id === "meclao-rooftop-closing-nye-2026",
+    );
+    assert.ok(watch);
+    assert.equal(watch.kind, "watch");
+    assert.equal(isAlertActive(watch, "2026-12-18"), true);
+    assert.equal(isAlertActive(watch, "2026-12-31"), true);
+    assert.equal(isAlertActive(watch, "2027-01-01"), false);
+
+    const venueInput: { slug: string; temporarilyClosed?: boolean } = {
+      slug: "meclao-rooftop",
+    };
+    assert.equal(
+      applyActiveEditorialClosureToVenue(venueInput, "2026-12-18")
+        .temporarilyClosed,
+      undefined,
+    );
+
+    const pp = getHomeAlerts({
+      locale: "en",
+      dict,
+      citySlug: "puerto-plata",
+      now: new Date("2026-12-18T16:00:00.000Z"),
+      limit: 20,
+    });
+    assert.ok(pp.some((a) => a.id === "meclao-rooftop-closing-nye-2026"));
+
+    const cab = getHomeAlerts({
+      locale: "en",
+      dict,
+      citySlug: "cabarete",
+      now: new Date("2026-12-18T16:00:00.000Z"),
+      limit: 20,
+    });
+    assert.ok(!cab.some((a) => a.id === "meclao-rooftop-closing-nye-2026"));
+  });
+
+  it("switches to Permanently closed on venue and events from 1 Jan 2027", () => {
+    const closed = EDITORIAL_ALERTS.find(
+      (a) => a.id === "meclao-rooftop-closed-2027",
+    );
+    assert.ok(closed);
+    assert.equal(closed.kind, "closure");
+    assert.equal(closed.closureStatus, "closed");
+    assert.equal(closed.reopensOn, undefined);
+    assert.equal(isAlertActive(closed, "2026-12-31"), false);
+    assert.equal(isAlertActive(closed, "2027-01-01"), true);
+
+    const venue = applyActiveEditorialClosureToVenue(
+      {
+        slug: "meclao-rooftop",
+        temporarilyClosed: undefined as boolean | undefined,
+        permanentlyClosed: undefined as boolean | undefined,
+      },
+      "2027-01-01",
+    );
+    assert.equal(venue.permanentlyClosed, true);
+    assert.equal(venue.temporarilyClosed, undefined);
+
+    const liveNights = applyActiveEditorialClosure(
+      {
+        id: "meclao-rooftop-live-nights",
+        venueSlug: "meclao-rooftop",
+        temporarilyClosed: undefined as boolean | undefined,
+        permanentlyClosed: undefined as boolean | undefined,
+      },
+      "2027-01-01",
+    );
+    assert.equal(liveNights.permanentlyClosed, true);
+    assert.equal(liveNights.temporarilyClosed, undefined);
+
+    const pp = getHomeAlerts({
+      locale: "en",
+      dict,
+      citySlug: "puerto-plata",
+      now: new Date("2027-01-01T16:00:00.000Z"),
+      limit: 20,
+    });
+    const alert = pp.find((a) => a.id === "meclao-rooftop-closed-2027");
+    assert.ok(alert);
+    assert.equal(alert.closureStatus, "closed");
+    assert.ok(!pp.some((a) => a.id === "meclao-rooftop-closing-nye-2026"));
   });
 });

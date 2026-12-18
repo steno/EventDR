@@ -304,6 +304,42 @@ export const EDITORIAL_ALERTS: readonly EditorialAlert[] = [
     },
   },
   {
+    // Farewell window — still open through 31 Dec; do not mark venue closed yet.
+    id: "meclao-rooftop-closing-nye-2026",
+    kind: "watch",
+    until: "2026-12-31",
+    citySlugs: ["puerto-plata"],
+    href: { type: "venue", slug: "meclao-rooftop" },
+    title: {
+      en: "Mecla'o Rooftop closing after New Year’s",
+      es: "Mecla'o Rooftop cierra después de Año Nuevo",
+      fr: "Mecla'o Rooftop ferme après le Nouvel An",
+    },
+    summary: {
+      en: "Open only through end of 2026 — last nights before farewell (@meclaorooftop).",
+      es: "Abierto solo hasta fin de 2026 — últimas noches antes de la despedida (@meclaorooftop).",
+      fr: "Ouvert seulement jusqu’à fin 2026 — dernières soirées avant l’adieu (@meclaorooftop).",
+    },
+  },
+  {
+    id: "meclao-rooftop-closed-2027",
+    kind: "closure",
+    closureStatus: "closed",
+    from: "2027-01-01",
+    citySlugs: ["puerto-plata"],
+    href: { type: "venue", slug: "meclao-rooftop" },
+    title: {
+      en: "Mecla'o Rooftop is closed",
+      es: "Mecla'o Rooftop está cerrado",
+      fr: "Mecla'o Rooftop est fermé",
+    },
+    summary: {
+      en: "Farewell after 9 years — check @meclaorooftop for any next chapter.",
+      es: "Despedida tras 9 años — revisa @meclaorooftop por el próximo capítulo.",
+      fr: "Adieu après 9 ans — vérifiez @meclaorooftop pour le prochain chapitre.",
+    },
+  },
+  {
     id: "cabarete-boxing-open-sparring-pause-2026-10",
     kind: "watch",
     from: "2026-10-29",
@@ -486,22 +522,77 @@ export function venueHasActiveClosureAlert(slug: string, today: string): boolean
   return false;
 }
 
+/** Active editorial closure alert matching this event, if any. */
+function matchingClosureAlertForEvent(
+  event: { id: string; venueSlug?: string },
+  today: string,
+): EditorialAlert | undefined {
+  for (const alert of activeClosureAlerts(today)) {
+    if (alert.exceptEventIds?.includes(event.id)) continue;
+    if (alert.href.type === "event" && alert.href.id === event.id) return alert;
+    if (
+      event.venueSlug &&
+      (alert.closesVenueSlugs?.includes(event.venueSlug) ||
+        (alert.href.type === "venue" && alert.href.slug === event.venueSlug))
+    ) {
+      return alert;
+    }
+  }
+  return undefined;
+}
+
+/** Active editorial closure alert matching this venue, if any. */
+function matchingClosureAlertForVenue(
+  slug: string,
+  today: string,
+): EditorialAlert | undefined {
+  for (const alert of activeClosureAlerts(today)) {
+    if (alert.href.type === "venue" && alert.href.slug === slug) return alert;
+    if (alert.closesVenueSlugs?.includes(slug)) return alert;
+  }
+  return undefined;
+}
+
+function withEditorialClosureFlags<
+  T extends { temporarilyClosed?: boolean; permanentlyClosed?: boolean },
+>(item: T, alert: EditorialAlert | undefined): T {
+  if (!alert) return item;
+  // Farewell / until-further-notice → permanent badge; repair + temp pause → temp.
+  if (alert.closureStatus === "closed") {
+    return { ...item, permanentlyClosed: true };
+  }
+  return { ...item, temporarilyClosed: true };
+}
+
 /** Mark the event closed while its editorial maintenance window is live. */
 export function applyActiveEditorialClosure<
-  T extends { id: string; venueSlug?: string; temporarilyClosed?: boolean },
+  T extends {
+    id: string;
+    venueSlug?: string;
+    temporarilyClosed?: boolean;
+    permanentlyClosed?: boolean;
+  },
 >(event: T, today: string): T {
-  if (event.temporarilyClosed) return event;
-  if (!eventHasActiveClosureAlert(event, today)) return event;
-  return { ...event, temporarilyClosed: true };
+  if (event.temporarilyClosed || event.permanentlyClosed) return event;
+  return withEditorialClosureFlags(
+    event,
+    matchingClosureAlertForEvent(event, today),
+  );
 }
 
 /** Mark the venue closed while its editorial maintenance window is live. */
 export function applyActiveEditorialClosureToVenue<
-  T extends { slug: string; temporarilyClosed?: boolean },
+  T extends {
+    slug: string;
+    temporarilyClosed?: boolean;
+    permanentlyClosed?: boolean;
+  },
 >(venue: T, today: string): T {
-  if (venue.temporarilyClosed) return venue;
-  if (!venueHasActiveClosureAlert(venue.slug, today)) return venue;
-  return { ...venue, temporarilyClosed: true };
+  if (venue.temporarilyClosed || venue.permanentlyClosed) return venue;
+  return withEditorialClosureFlags(
+    venue,
+    matchingClosureAlertForVenue(venue.slug, today),
+  );
 }
 
 function alertMatchesCity(

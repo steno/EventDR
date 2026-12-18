@@ -683,7 +683,7 @@ function isOvernightSpillFromPriorOccurrence(event: Event, now: Date): boolean {
  * a weekly that already played and rolled forward to next week.
  */
 function isStillRelevantForNew(event: Event, now: Date): boolean {
-  if (event.temporarilyClosed) return false;
+  if (event.temporarilyClosed || event.permanentlyClosed) return false;
   const status = getEventLiveStatus(event, now);
   if (status === "live" || status === "ending") return true;
 
@@ -818,7 +818,13 @@ function getSeasonalHighlightEvents(
   const today = localDateISO(options.now);
 
   const matched = events.filter((event) => {
-    if (exclude.has(event.id) || event.temporarilyClosed) return false;
+    if (
+      exclude.has(event.id) ||
+      event.temporarilyClosed ||
+      event.permanentlyClosed
+    ) {
+      return false;
+    }
     if (!options.match(event)) return false;
     if (isRecurringEvent(event)) return false;
     const end = (event.endDate ?? event.date)?.trim();
@@ -938,6 +944,7 @@ export function getWeekendHighlightEvents(
     (event) =>
       !exclude.has(event.id) &&
       !event.temporarilyClosed &&
+      !event.permanentlyClosed &&
       !isRecurringEvent(event),
   );
   if (matched.length === 0) return [];
@@ -978,7 +985,13 @@ export function getComingUpHighlightEvents(
   const weekend = skipWeekend ? getWeekendListingBounds(now) : null;
 
   const pool = events.filter((event) => {
-    if (exclude.has(event.id) || event.temporarilyClosed) return false;
+    if (
+      exclude.has(event.id) ||
+      event.temporarilyClosed ||
+      event.permanentlyClosed
+    ) {
+      return false;
+    }
     if (isRecurringEvent(event)) return false;
     const start = event.date?.trim();
     if (!start || start <= today || start > horizonEnd) return false;
@@ -1423,7 +1436,10 @@ export function collectHomeBootstrapVenues(
   }
 
   for (const venue of venues) {
-    if (venue.temporarilyClosed && poolSlugs.has(venue.slug)) {
+    if (
+      (venue.temporarilyClosed || venue.permanentlyClosed) &&
+      poolSlugs.has(venue.slug)
+    ) {
       bySlug.set(venue.slug, venue);
     }
   }

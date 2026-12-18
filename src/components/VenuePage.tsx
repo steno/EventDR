@@ -545,7 +545,11 @@ export function VenuePage({
                   />
                 ) : null}
 
-                {venue.temporarilyClosed ? (
+                {venue.permanentlyClosed ? (
+                  <span className="mt-3 inline-flex w-fit items-center rounded-full bg-rose-50 px-3 py-1 text-xs font-bold uppercase tracking-wide text-rose-700 ring-1 ring-rose-200 dark:bg-rose-950/40 dark:text-rose-400 dark:ring-rose-900/60">
+                    {dict.events.permanentlyClosed}
+                  </span>
+                ) : venue.temporarilyClosed ? (
                   <span className="mt-3 inline-flex w-fit items-center rounded-full bg-rose-50 px-3 py-1 text-xs font-bold uppercase tracking-wide text-rose-700 ring-1 ring-rose-200 dark:bg-rose-950/40 dark:text-rose-400 dark:ring-rose-900/60">
                     {dict.events.temporarilyClosed}
                   </span>

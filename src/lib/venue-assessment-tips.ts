@@ -930,11 +930,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "meclao-rooftop": {
-    body: "Luis Ginebra rooftop for live sets and late cocktails — closed Mondays, weekends run later; reserve 829-374-7028 / @meclaorooftop before peak nights so you don’t treat the door as a guaranteed walk-in.",
+    body: "Closing after New Year’s — open only through end of 2026 (@meclaorooftop farewell). Luis Ginebra rooftop for the last live sets; still closed Mondays; reserve 829-374-7028 before peak nights, and don’t plan visits in 2027.",
     localized: {
-      en: "Luis Ginebra rooftop for live sets and late cocktails — closed Mondays, weekends run later; reserve 829-374-7028 / @meclaorooftop before peak nights so you don’t treat the door as a guaranteed walk-in.",
-      es: "Rooftop en Luis Ginebra para sets en vivo y cócteles tarde — cerrado lunes, fines de semana más tarde; reserva 829-374-7028 / @meclaorooftop antes de noches pico para no tratar la puerta como walk-in seguro.",
-      fr: "Rooftop Luis Ginebra pour sets live et cocktails tardifs — fermé lundi, week-ends plus tard ; réservez 829-374-7028 / @meclaorooftop avant les soirées de pointe pour ne pas traiter la porte comme un walk-in garanti.",
+      en: "Closing after New Year’s — open only through end of 2026 (@meclaorooftop farewell). Luis Ginebra rooftop for the last live sets; still closed Mondays; reserve 829-374-7028 before peak nights, and don’t plan visits in 2027.",
+      es: "Cierra después de Año Nuevo — abierto solo hasta fin de 2026 (despedida @meclaorooftop). Rooftop en Luis Ginebra para los últimos sets; sigue cerrado lunes; reserva 829-374-7028 antes de noches pico, y no planees visitas en 2027.",
+      fr: "Ferme après le Nouvel An — ouvert seulement jusqu’à fin 2026 (adieu @meclaorooftop). Rooftop Luis Ginebra pour les derniers sets ; toujours fermé lundi ; réservez 829-374-7028 avant les soirées de pointe, et ne planifiez pas 2027.",
     },
   },
   "el-mirador-de-finely": {
@@ -1279,6 +1279,14 @@ export const VENUE_TIP_COPY: Record<
       en: "Caribbean plates on Ariza with a cathedral-view terrace — centro nightlife-adjacent, not a beach club. Climb to the upper level if you came for the view.",
       es: "Platos caribeños en Ariza con terraza a la catedral — pegado a la noche del centro, no un beach club. Sube al nivel de arriba si viniste por la vista.",
       fr: "Assiettes caribéennes sur Ariza avec terrasse vue cathédrale — collé à la nuit du centre, pas un beach club. Montez à l’étage si vous venez pour la vue.",
+    },
+  },
+  "front-loop-cabarete": {
+    body: "On the sand at Le Reef — Saturday Tyson Soul from 6 PM is the early beach dinner live; call +1 849-591-1497 for a table before the set. Not VOYVOY’s late Saturday Sessions further east on the bay.",
+    localized: {
+      en: "On the sand at Le Reef — Saturday Tyson Soul from 6 PM is the early beach dinner live; call +1 849-591-1497 for a table before the set. Not VOYVOY’s late Saturday Sessions further east on the bay.",
+      es: "En la arena en Le Reef — el sábado Tyson Soul desde las 6 PM es el live temprano de cena en la playa; llama al +1 849-591-1497 para mesa antes del set. No son las Saturday Sessions tardías de VOYVOY más al este en la bahía.",
+      fr: "Sur le sable à Le Reef — le samedi Tyson Soul dès 18 h est le live dîner tôt sur la plage ; appelez le +1 849-591-1497 pour une table avant le set. Pas les Saturday Sessions tardives de VOYVOY plus à l’est sur la baie.",
     },
   },
   "skina-puerto-plata": {

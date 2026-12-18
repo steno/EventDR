@@ -112,6 +112,7 @@ const SKIP_STATUSES = new Set([
   "ended",
   "closedToday",
   "temporarilyClosed",
+  "permanentlyClosed",
 ]);
 
 export type TodaySpotlightEvent = {

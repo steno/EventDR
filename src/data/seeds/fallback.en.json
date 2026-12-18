@@ -17663,5 +17663,35 @@
       "djgabyluna"
     ],
     "imageEmoji": "🎄"
+  },
+  {
+    "id": "sambalu-christmas-eve-cafe-meclao-2026-12-24",
+    "title": "Sambalú Christmas Eve — Café Meclao Band",
+    "description": "Christmas Eve Session at Sambalú Restaurant, José del Carmen Ariza #35 (corner Duarte), Puerto Plata historic center — Thursday 24 December 2026 from 8:00 PM. Special Christmas buffet plus a glass of wine with Café Meclao Band live. Confirm buffet price and tables via Instagram @sambalu.rd or +1 809-959-4771. Centro Nochebuena dining with live band — not Mecla’o Rooftop’s Feliz Navidad with Sebastian Crozz the same night, and not Mecla’o’s Navidad Pal Pueblo on Christmas Day.",
+    "date": "2026-12-24",
+    "time": "8:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Sambalú Restaurant",
+    "venueSlug": "sambalu-puerto-plata",
+    "address": "José del Carmen Ariza #35 (corner Duarte), Puerto Plata",
+    "lat": 19.79795,
+    "lng": -70.69345,
+    "phone": "+18099594771",
+    "category": "christmas",
+    "categories": [
+      "music",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "instagram": "sambalu.rd",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/sambalu.rd/",
+    "lineup": [
+      "Café Meclao Band",
+      "Christmas buffet + glass of wine"
+    ],
+    "imageEmoji": "🎄"
   }
 ]

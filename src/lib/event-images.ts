@@ -127,6 +127,9 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "meclao-feliz-navidad-sebastian-crozz-2026-12-24.jpg",
   "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25":
     "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25.jpg",
+  "sambalu-christmas-eve-cafe-meclao-2026-12-24":
+    "sambalu-christmas-eve-cafe-meclao-2026-12-24.jpg",
+  "front-loop-tyson-soul-saturdays": "front-loop-tyson-soul-saturdays.jpg",
   "ya-habibi-grand-opening-2026-12-15":
     "ya-habibi-grand-opening-2026-12-15.jpg",
   "lokuras-pop-caballitos-padre-jr-2026-12-06":
@@ -1562,6 +1565,8 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "moa-cabrera-rancho-catalina-2026-12-20": "object-[58%_42%]",
   "meclao-feliz-navidad-sebastian-crozz-2026-12-24": "object-[50%_38%]",
   "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25": "object-[50%_38%]",
+  "sambalu-christmas-eve-cafe-meclao-2026-12-24": "object-[50%_42%]",
+  "front-loop-tyson-soul-saturdays": "object-[50%_62%]",
   "ya-habibi-grand-opening-2026-12-15": "object-center",
   "aguinaldo-5k-navideno-2026-12-19": "object-center",
   "waterworks-sosua-daily": "object-center",
@@ -2350,6 +2355,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "moa-cabrera-rancho-catalina-2026-12-20.jpg",
   "meclao-feliz-navidad-sebastian-crozz-2026-12-24.jpg",
   "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25.jpg",
+  "sambalu-christmas-eve-cafe-meclao-2026-12-24.jpg",
+  "front-loop-tyson-soul-saturdays.jpg",
   "ya-habibi-grand-opening-2026-12-15.jpg",
   "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg",
   "terraza-isla-caballitos-mao-2026-12-04.jpg",

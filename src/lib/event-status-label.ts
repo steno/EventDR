@@ -42,6 +42,8 @@ export function formatEventLiveStatusLabel(
       return dict.events.closedForToday;
     case "temporarilyClosed":
       return dict.events.temporarilyClosed;
+    case "permanentlyClosed":
+      return dict.events.permanentlyClosed;
     case "soldOut":
       return dict.events.soldOut;
     case "ended":
@@ -100,6 +102,12 @@ export function resolveLiveStatusDisplay(
   now: Date = new Date(),
   options?: LiveStatusDisplayOptions,
 ): LiveStatusDisplay | null {
+  if (event.permanentlyClosed) {
+    return {
+      status: "permanentlyClosed",
+      label: dict.events.permanentlyClosed,
+    };
+  }
   if (event.temporarilyClosed) {
     return {
       status: "temporarilyClosed",
@@ -213,6 +221,7 @@ export function eventStatusBadgeClass(
       case "closedToday":
         return "bg-violet-600 text-white shadow-[0_1px_2px_rgba(0,0,0,0.4)]";
       case "temporarilyClosed":
+      case "permanentlyClosed":
       case "soldOut":
         return "bg-rose-600 text-white shadow-[0_1px_2px_rgba(0,0,0,0.4)]";
       case "ended":
@@ -237,6 +246,7 @@ export function eventStatusBadgeClass(
     case "closedToday":
       return "bg-violet-50 text-violet-800 dark:bg-violet-500/25 dark:text-violet-200 dark:ring-1 dark:ring-violet-400/35";
     case "temporarilyClosed":
+    case "permanentlyClosed":
       return "bg-rose-50 text-rose-800 dark:bg-rose-500/25 dark:text-rose-200 dark:ring-1 dark:ring-rose-400/35";
     case "soldOut":
       return "bg-rose-50 text-rose-800 dark:bg-rose-500/25 dark:text-rose-200 dark:ring-1 dark:ring-rose-400/35";

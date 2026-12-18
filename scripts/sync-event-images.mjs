@@ -1224,6 +1224,9 @@ const FILE_TO_EVENT_ID = {
     "moa-cabrera-rancho-catalina-2026-12-20",
   "meclao-feliz-navidad-sebastian-crozz-2026-12-24.jpg":
     "meclao-feliz-navidad-sebastian-crozz-2026-12-24",
+  "sambalu-christmas-eve-cafe-meclao-2026-12-24.jpg":
+    "sambalu-christmas-eve-cafe-meclao-2026-12-24",
+  "front-loop-tyson-soul-saturdays.jpg": "front-loop-tyson-soul-saturdays",
   "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25.jpg":
     "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25",
 };
@@ -1759,6 +1762,7 @@ const FILE_TO_VENUE_SLUG = {
   "altos-afterwork-puerto-plata-patio.jpg": "altos-afterwork-puerto-plata",
   "el-kaoba-cabarete-facade.jpg": "el-kaoba-cabarete",
   "vaca-sagrada-puerto-plata-patio.jpg": "vaca-sagrada-puerto-plata",
+  "front-loop-cabarete.jpg": "front-loop-cabarete",
   "kiandy-ranch-villa-isabela.jpg": "kiandy-ranch-villa-isabela",
   "castillo-mundo-king-facade.jpg": "castillo-mundo-king-facade",
   "037-bar-restaurant-entrance.jpg": "037-bar-restaurant",

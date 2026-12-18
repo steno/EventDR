@@ -244,16 +244,20 @@ const EventCardComponent = ({
 
   if (isCards) {
     const titleId = `event-card-title-${event.id}`;
-    const peekStatus: EventLiveStatus | null = event.temporarilyClosed
-      ? "temporarilyClosed"
-      : event.soldOut
-        ? "soldOut"
-        : liveStatus;
-    const peekStatusLabel = event.temporarilyClosed
-      ? dict.events.temporarilyClosed
-      : event.soldOut
-        ? dict.events.soldOut
-        : liveStatusLabel;
+    const peekStatus: EventLiveStatus | null = event.permanentlyClosed
+      ? "permanentlyClosed"
+      : event.temporarilyClosed
+        ? "temporarilyClosed"
+        : event.soldOut
+          ? "soldOut"
+          : liveStatus;
+    const peekStatusLabel = event.permanentlyClosed
+      ? dict.events.permanentlyClosed
+      : event.temporarilyClosed
+        ? dict.events.temporarilyClosed
+        : event.soldOut
+          ? dict.events.soldOut
+          : liveStatusLabel;
     const dateLabel = formatEventDateRange(event.date, locale, {
       endDate: event.endDate,
       short: true,

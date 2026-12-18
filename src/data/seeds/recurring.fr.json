@@ -1644,7 +1644,7 @@
   {
     "id": "meclao-rooftop-live-nights",
     "title": "Musique live au Mecla'o Rooftop",
-    "description": "Rooftop sur l'Av. Luis Ginebra avec musique live, cocktails et vue sur la ville. Mardi–jeudi et dimanche 18 h–2 h ; vendredi–samedi 18 h–4 h. Fermé le lundi. Confirmez les portes @meclaorooftop · réservez 829-374-7028. Budget typique DOP 500–1 000.",
+    "description": "Rooftop sur l'Av. Luis Ginebra avec musique live, cocktails et vue sur la ville — ouvert seulement jusqu’à fin 2026 (le lieu ferme après le Nouvel An). Mardi–jeudi et dimanche 18 h–2 h ; vendredi–samedi 18 h–4 h. Fermé le lundi. Confirmez les portes @meclaorooftop · réservez 829-374-7028. Budget typique DOP 500–1 000.",
     "date": "2026-01-01",
     "time": "6:00 PM – 2:00 AM",
     "location": "Puerto Plata",
@@ -3944,5 +3944,35 @@
       "Monopoly"
     ],
     "imageEmoji": "🎲"
+  },
+  {
+    "id": "front-loop-tyson-soul-saturdays",
+    "title": "Samedis Front Loop — Tyson Soul Experience",
+    "description": "Musique live chaque samedi dès 18 h avec Tyson Soul Experience au Front Loop sur Playa Cabarete (bande Le Reef Condos) — cuisine, cocktails et brise océane sur le sable. Réservations +1 849-591-1497 · Instagram @frontloopcab · frontloopcabarete.com. Live hebdo en front de mer — pas les Saturday Sessions tardives de VOYVOY sur la même baie, ni le samedi live de Smiley’s à Sosúa.",
+    "date": "2026-01-01",
+    "time": "Dès 18 h",
+    "location": "Cabarete",
+    "venue": "Front Loop Cabarete",
+    "venueSlug": "front-loop-cabarete",
+    "address": "Playa Cabarete (Le Reef Condos), Cabarete",
+    "lat": 19.750301,
+    "lng": -70.40957,
+    "category": "music",
+    "categories": [
+      "food-drinks"
+    ],
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 6,
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18495911497",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/frontloopcab/",
+    "instagram": "frontloopcab",
+    "lineup": [
+      "Tyson Soul Experience"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

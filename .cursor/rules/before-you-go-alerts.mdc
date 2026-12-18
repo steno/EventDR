@@ -18,6 +18,8 @@ Required on every `kind: "closure"` alert:
 | `temporary` | Temp closed | Known short pause (holiday, seasonal, soft close) |
 | `repair` | Closed for repair | Remodel, rebuild, maintenance, refurbishment |
 
+`closureStatus: "closed"` also sets `permanentlyClosed` on matching venue + event pages (badge: Permanently closed). `temporary` / `repair` set `temporarilyClosed`.
+
 Auto venue closures (`temporarilyClosed` without an editorial card) use `temporary`.
 
 ## Reopen date vs compact summary

@@ -893,10 +893,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   {
     eventId: "meclao-rooftop-live-nights",
     seriesKey: "meclao-rooftop:weekly",
-    body: "Go after 9 PM for the live set — Monday is dark, and weekends run past 2 AM.",
+    body: "Last weeks on Luis Ginebra — they’re open only through end of 2026, so go after 9 PM for a live set before New Year’s; Monday stays dark.",
     localized: {
-      es: "Ve después de las 9 PM por el set en vivo — el lunes está cerrado, y el fin de semana pasa de las 2 AM.",
-      fr: "Allez après 21 h pour le set live — lundi fermé, et le week-end dépasse 2 h.",
+      es: "Últimas semanas en Luis Ginebra — solo abren hasta fin de 2026, así que ve después de las 9 PM por un set en vivo antes de Año Nuevo; el lunes sigue cerrado.",
+      fr: "Dernières semaines sur Luis Ginebra — ouverts seulement jusqu’à fin 2026, allez après 21 h pour un set live avant le Nouvel An ; lundi reste fermé.",
     },
     priceFeel: "moderate",
     priceNote: "Typical Google spend DOP 500–1,000 — cocktails and rooftop, not a colmado night",
@@ -904,12 +904,13 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       es: "Gasto típico en Google DOP 500–1,000 — cócteles y rooftop, no noche de colmado",
       fr: "Budget Google typique DOP 500–1 000 — cocktails rooftop, pas soirée de quartier",
     },
-    attribution: "POP research · @meclaorooftop + listing hours",
+    attribution: "POP research · @meclaorooftop farewell + listing hours",
     ratingCite: "Google 4.5",
     googleRating: 4.5,
     googleReviewCount: 364,
-    researchNotes: "Closed Mon; Tue–Thu/Sun 6pm–2am; Fri–Sat 6pm–4am; Av. Luis Ginebra.",
-    updatedAt: "2026-08-17T13:00:00.000Z",
+    researchNotes:
+      "Venue farewell (@meclaorooftop): open only through end of 2026 / closing after New Year’s. Closed Mon; Tue–Thu/Sun 6pm–2am; Fri–Sat 6pm–4am; Av. Luis Ginebra.",
+    updatedAt: "2026-12-18T18:00:00.000Z",
   },
   {
     eventId: "terraza-ocean-world-evenings",
@@ -13338,5 +13339,43 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — NAVIDAD Pal Pueblo; VIE 25 DIC; GABY LUNA; @MECLAOROFTOP; 829-374-7028; Luis Ginebra No. 49. Christmas primary. photoTags djgabyluna. Distinct from meclao-feliz-navidad-sebastian-crozz-2026-12-24, rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25, meclao-frankely-bday-black-white-2026-12-26.",
     updatedAt: "2026-12-17T18:30:00.000Z",
+  },
+  {
+    eventId: "sambalu-christmas-eve-cafe-meclao-2026-12-24",
+    body: "Centro Nochebuena with a named buffet + wine and Café Meclao Band on Ariza — book the terrace table; don’t confuse it with Mecla’o’s rooftop Feliz Navidad the same Eve.",
+    localized: {
+      es: "Nochebuena en el centro con buffet + vino y Café Meclao Band en Ariza — reserva la terraza; no la confundas con Feliz Navidad del rooftop de Mecla’o la misma Nochebuena.",
+      fr: "Réveillon en centre-ville avec buffet + vin et Café Meclao Band sur Ariza — réservez la terrasse ; ne le confondez pas avec Feliz Navidad du rooftop Mecla’o le même soir.",
+    },
+    priceFeel: "varies",
+    priceNote: "Buffet price TBA — tables @sambalu.rd / +1 809-959-4771",
+    priceNoteLocalized: {
+      es: "Precio del buffet por confirmar — mesas @sambalu.rd / +1 809-959-4771",
+      fr: "Prix du buffet à confirmer — tables @sambalu.rd / +1 809-959-4771",
+    },
+    attribution: "POP research · @sambalu.rd Christmas Eve Session flyer",
+    researchNotes:
+      "Editor flyer — SAMBALÚ PRESENTA; Christmas Eve Session; 24 DIC; HORA 8:00PM; CAFÉ MECLAO BAND; BUFFET ESPECIAL + COPA DE VINO. Venue pin José del Carmen Ariza #35 (19.79795, -70.69345). Christmas primary + music + food-drinks. Distinct from meclao-feliz-navidad-sebastian-crozz-2026-12-24 same night.",
+    updatedAt: "2026-12-18T16:00:00.000Z",
+  },
+  {
+    eventId: "front-loop-tyson-soul-saturdays",
+    seriesKey: "front-loop-cabarete:weekly:6",
+    body: "Early Saturday live on Cabarete sand at Front Loop — Tyson Soul from 6 PM with dinner tables; pick this over VOYVOY’s late Saturday Sessions if you want ocean breeze before midnight.",
+    localized: {
+      es: "Live temprano del sábado en la arena de Cabarete en Front Loop — Tyson Soul desde las 6 PM con mesas de cena; elige esto sobre las Saturday Sessions tardías de VOYVOY si quieres brisa antes de medianoche.",
+      fr: "Live tôt le samedi sur le sable de Cabarete au Front Loop — Tyson Soul dès 18 h avec tables de dîner ; choisissez ceci plutôt que les Saturday Sessions tardives de VOYVOY si vous voulez la brise avant minuit.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — restaurant spend; +1 849-591-1497 · @frontloopcab",
+    priceNoteLocalized: {
+      es: "Cover no impreso — gasto de restaurante; +1 849-591-1497 · @frontloopcab",
+      fr: "Cover non imprimé — dépense restaurant ; +1 849-591-1497 · @frontloopcab",
+    },
+    attribution: "POP research · @frontloopcab Saturday live flyer + frontloopcabarete.com",
+    ratingCite: "Google 4.5/5 · 400+ reviews",
+    researchNotes:
+      "Editor flyer — LIVE MUSIC; TYSON SOUL EXPERIENCE; EVERY SATURDAY · 6 PM; Front Loop. Caption: Cabarete Beach; +1 (849) 591-1497; @frontloopcab. New venue pin 19.750301, -70.40957 (Le Reef / Cabarete Beach). Distinct from voyvoy Saturday Sessions and smileys-saturday-live.",
+    updatedAt: "2026-12-18T15:00:00.000Z",
   },
 ];

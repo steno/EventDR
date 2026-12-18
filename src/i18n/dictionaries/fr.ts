@@ -162,6 +162,7 @@ export const fr: Dictionary = {
     closedForToday: "Fermé aujourd'hui",
     eventEnded: "Terminé",
     temporarilyClosed: "Fermé temporairement",
+    permanentlyClosed: "Fermé définitivement",
     soldOut: "Complet",
     allDay: "Toute la journée",
     viewDetails: "Voir détails",

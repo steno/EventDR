@@ -2563,6 +2563,18 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "meclao-rooftop",
     sourceUrl: "https://www.instagram.com/meclaorooftop/",
   },
+  "sambalu-christmas-eve-cafe-meclao-2026-12-24": {
+    callForPricing: true,
+    phone: "+18099594771",
+    venueSlug: "sambalu-puerto-plata",
+    sourceUrl: "https://www.instagram.com/sambalu.rd/",
+  },
+  "front-loop-tyson-soul-saturdays": {
+    callForPricing: true,
+    phone: "+18495911497",
+    venueSlug: "front-loop-cabarete",
+    sourceUrl: "https://www.instagram.com/frontloopcab/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

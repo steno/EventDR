@@ -4,7 +4,7 @@ import { addDaysISO, APP_TIMEZONE, localDateISO } from "./event-dates";
 /** Fields used for live/ended status (recurrence may arrive as string from filters). */
 export type EventLiveFields = Pick<
   Event,
-  "date" | "endDate" | "time" | "temporarilyClosed" | "soldOut"
+  "date" | "endDate" | "time" | "temporarilyClosed" | "permanentlyClosed" | "soldOut"
 > & {
   recurrence?: Event["recurrence"] | string;
   /** Optional — used to keep untimed club nights past the daytime 6 PM cutoff. */
@@ -68,6 +68,7 @@ export type EventLiveStatus =
   | "ending"
   | "closedToday"
   | "temporarilyClosed"
+  | "permanentlyClosed"
   | "soldOut"
   | "ended"
   | "unknown";
@@ -527,6 +528,7 @@ export function getEventLiveStatus(
   event: EventLiveFields,
   now: Date = new Date(),
 ): EventLiveStatus {
+  if (event.permanentlyClosed) return "permanentlyClosed";
   if (event.temporarilyClosed) return "temporarilyClosed";
   // soldOut is a badge only — keep calendar live/upcoming/ended for list sort.
 
@@ -687,7 +689,9 @@ function isLateNightSpecialSpill(
   event: EventLiveFields,
   now: Date,
 ): boolean {
-  if (event.recurrence || event.temporarilyClosed) return false;
+  if (event.recurrence || event.temporarilyClosed || event.permanentlyClosed) {
+    return false;
+  }
   const today = localDateISO(now);
   const yesterday = addDaysISO(today, -1);
   if (event.date?.trim() !== yesterday) return false;
@@ -720,7 +724,7 @@ export function isListedTodaySpecial(
   // Pick<Event, "recurrence"> without a cast.
   if (event.recurrence) return false;
   // Cancelled / closed one-offs stay off the rail (alert + detail still OK).
-  if (event.temporarilyClosed) return false;
+  if (event.temporarilyClosed || event.permanentlyClosed) return false;
   // Sports viewing / multi-night screen blocks stay off Today’s specials
   // (Flip Flop / Victrola / Hard Rock watch nights → Happening today).
   // Multi-day participatory sports festivals still count on their start day.

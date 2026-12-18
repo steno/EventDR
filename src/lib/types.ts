@@ -62,6 +62,8 @@ export interface Venue {
   googleReviewsFetchedAt?: string;
   /** Show a "Temporarily closed" tag while the venue is shut for maintenance, etc. */
   temporarilyClosed?: boolean;
+  /** Show a "Permanently closed" tag after a farewell / no-reopen closure. */
+  permanentlyClosed?: boolean;
 }
 
 /** Crowd fit for venue assessments — aligns with home local/visitor pools. */
@@ -213,6 +215,8 @@ export interface Event {
   categories?: EventCategory[];
   /** Show a "Temporarily closed" tag on cards while the venue/event is paused. */
   temporarilyClosed?: boolean;
+  /** Show a "Permanently closed" tag after a farewell / no-reopen closure. */
+  permanentlyClosed?: boolean;
   /** Show a "Sold out" tag when tickets/spots are gone but the listing stays visible. */
   soldOut?: boolean;
   format: EventFormat;

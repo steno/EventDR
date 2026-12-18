@@ -182,6 +182,8 @@ const EVENT_PHONE_BY_ID: Record<string, string> = {
   "moa-cabrera-rancho-catalina-2026-12-20": "+18097813737",
   "meclao-feliz-navidad-sebastian-crozz-2026-12-24": "+18293747028",
   "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25": "+18293747028",
+  "sambalu-christmas-eve-cafe-meclao-2026-12-24": "+18099594771",
+  "front-loop-tyson-soul-saturdays": "+18495911497",
   "hideout-christmas-edition-jhon-parra-2026-12-19": "+18096902559",
   "bazar-navideno-dream-project-cabarete-2026-12-20": "+18494967073",
   "hard-rock-anne-live-2026-11-14": "+18495057778",

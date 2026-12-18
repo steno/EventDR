@@ -71,18 +71,22 @@ export function EventCardMeta({
   liveStatusLabel = null,
 }: EventCardMetaProps) {
   const recurrenceLabel = formatRecurrenceLabel(event, locale, dict);
-  // A temporary closure overrides the live/ended badge so guests aren't told an
+  // A closure overrides the live/ended badge so guests aren't told an
   // event is "Happening now" while the venue is shut.
-  const badgeStatus: EventLiveStatus | null = event.temporarilyClosed
-    ? "temporarilyClosed"
-    : event.soldOut
-      ? "soldOut"
-      : liveStatus;
-  const badgeLabel = event.temporarilyClosed
-    ? dict.events.temporarilyClosed
-    : event.soldOut
-      ? dict.events.soldOut
-      : liveStatusLabel;
+  const badgeStatus: EventLiveStatus | null = event.permanentlyClosed
+    ? "permanentlyClosed"
+    : event.temporarilyClosed
+      ? "temporarilyClosed"
+      : event.soldOut
+        ? "soldOut"
+        : liveStatus;
+  const badgeLabel = event.permanentlyClosed
+    ? dict.events.permanentlyClosed
+    : event.temporarilyClosed
+      ? dict.events.temporarilyClosed
+      : event.soldOut
+        ? dict.events.soldOut
+        : liveStatusLabel;
   const dateLabel = formatEventDateRange(event.date, locale, {
     endDate: event.endDate,
     short: true,

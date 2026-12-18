@@ -162,6 +162,7 @@ export const es: Dictionary = {
     closedForToday: "Cerrado por hoy",
     eventEnded: "Finalizado",
     temporarilyClosed: "Cerrado temporalmente",
+    permanentlyClosed: "Cerrado permanentemente",
     soldOut: "Agotado",
     allDay: "Todo el día",
     viewDetails: "Ver detalles",

@@ -1644,7 +1644,7 @@
   {
     "id": "meclao-rooftop-live-nights",
     "title": "Música en vivo en Mecla'o Rooftop",
-    "description": "Rooftop en Av. Luis Ginebra con música en vivo, cócteles y vista de la ciudad. Martes–jueves y domingo 6:00 PM–2:00 AM; viernes–sábado 6:00 PM–4:00 AM. Cerrado los lunes. Confirma puertas @meclaorooftop · reserva 829-374-7028. Gasto típico DOP 500–1,000.",
+    "description": "Rooftop en Av. Luis Ginebra con música en vivo, cócteles y vista de la ciudad — abierto solo hasta fin de 2026 (el local cierra después de Año Nuevo). Martes–jueves y domingo 6:00 PM–2:00 AM; viernes–sábado 6:00 PM–4:00 AM. Cerrado los lunes. Confirma puertas @meclaorooftop · reserva 829-374-7028. Gasto típico DOP 500–1,000.",
     "date": "2026-01-01",
     "time": "6:00 PM – 2:00 AM",
     "location": "Puerto Plata",
@@ -3944,5 +3944,35 @@
       "Monopoly"
     ],
     "imageEmoji": "🎲"
+  },
+  {
+    "id": "front-loop-tyson-soul-saturdays",
+    "title": "Sábados en Front Loop — Tyson Soul Experience",
+    "description": "Música en vivo cada sábado desde las 6:00 PM con Tyson Soul Experience en Front Loop en Playa Cabarete (franja Le Reef Condos) — comida, cócteles y brisa del mar en la arena. Reservas +1 849-591-1497 · Instagram @frontloopcab · frontloopcabarete.com. Live semanal en la playa — no son las Saturday Sessions tardías de VOYVOY en la misma bahía, ni el sábado en vivo de Smiley's en Sosúa.",
+    "date": "2026-01-01",
+    "time": "Desde las 6:00 PM",
+    "location": "Cabarete",
+    "venue": "Front Loop Cabarete",
+    "venueSlug": "front-loop-cabarete",
+    "address": "Playa Cabarete (Le Reef Condos), Cabarete",
+    "lat": 19.750301,
+    "lng": -70.40957,
+    "category": "music",
+    "categories": [
+      "food-drinks"
+    ],
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 6,
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18495911497",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/frontloopcab/",
+    "instagram": "frontloopcab",
+    "lineup": [
+      "Tyson Soul Experience"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

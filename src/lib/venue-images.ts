@@ -223,6 +223,7 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
     "rancho-catalina-puerto-plata-terrace-dining.jpg",
   "ristorante-passatore-playa-dorada": "ristorante-passatore-playa-dorada.jpg",
   "sambalu-puerto-plata": "sambalu-puerto-plata.jpg",
+  "front-loop-cabarete": "front-loop-cabarete.jpg",
   "skina-puerto-plata": "skina-puerto-plata.jpg",
   "sun-club-costa-norte-sosua": "sun-club-costa-norte-sosua.jpg",
   "lokuras-pop": "lokuras-pop-interior.jpg",

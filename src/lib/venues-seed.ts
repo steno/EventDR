@@ -1464,7 +1464,7 @@ export const SEED_VENUES: Venue[] = [
     name: "Mecla'o Rooftop Lounge",
     city: "Puerto Plata",
     description:
-      "Rooftop lounge on Av. Luis Ginebra — live music, cocktails, and city views. Closed Mondays; weekends run later. Reserve 829-374-7028 / Instagram @meclaorooftop.",
+      "Rooftop lounge on Av. Luis Ginebra — live music, cocktails, and city views. Closing after New Year’s: open only through end of 2026 (venue farewell). Closed Mondays; weekends run later. Reserve 829-374-7028 / Instagram @meclaorooftop.",
     lat: 19.788312,
     lng: -70.677453,
     emoji: "🎶",
@@ -2808,6 +2808,22 @@ export const SEED_VENUES: Venue[] = [
     phone: "+18097572116",
   },
   {
+    slug: "front-loop-cabarete",
+    name: "Front Loop Cabarete",
+    city: "Cabarete",
+    description:
+      "Beachfront restaurant and bar on Cabarete Beach at Le Reef Condos — Caribbean/international plates, cocktails, and Saturday live music from 6 PM. Open daily ~8 AM–11 PM. Reservations +1 849-591-1497 · Instagram @frontloopcab · frontloopcabarete.com.",
+    // Google Places — Front Loop Cabarete / Cabarete Beach (Le Reef strip).
+    lat: 19.750301,
+    lng: -70.40957,
+    emoji: "🌴",
+    instagram: "frontloopcab",
+    website: "https://frontloopcabarete.com/",
+    phone: "+18495911497",
+    googleRating: 4.5,
+    googleRatingFetchedAt: "2026-12-18T00:00:00.000Z",
+  },
+  {
     slug: "el-kaoba-cabarete",
     name: "El Kaoba Hotel & Residence",
     city: "Cabarete",
@@ -3597,6 +3613,10 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   {
     pattern: /kiandy\s*ranch|centro\s*recreativo\s*kiandy/i,
     slug: "kiandy-ranch-villa-isabela",
+  },
+  {
+    pattern: /front\s*loop(\s*cabarete)?|frontloopcab/i,
+    slug: "front-loop-cabarete",
   },
 ];
 

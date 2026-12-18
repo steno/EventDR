@@ -169,6 +169,7 @@ export type Dictionary = {
     closedForToday: string;
     eventEnded: string;
     temporarilyClosed: string;
+    permanentlyClosed: string;
     soldOut: string;
     allDay: string;
     viewDetails: string;
@@ -944,6 +945,7 @@ export const en: Dictionary = {
     closedForToday: "Closed for the day",
     eventEnded: "Ended",
     temporarilyClosed: "Temporarily closed",
+    permanentlyClosed: "Permanently closed",
     soldOut: "Sold out",
     allDay: "All day",
     viewDetails: "View details",

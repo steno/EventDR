@@ -310,16 +310,20 @@ export function EventDetailSheet({
   const eventOpinion = eventOpinionRaw
     ? withGoogleRating(eventOpinionRaw, venueRating)
     : null;
-  const liveStatus = event.temporarilyClosed
-    ? ("temporarilyClosed" as const)
-    : event.soldOut
-      ? ("soldOut" as const)
-      : liveDisplay?.status ?? null;
-  const liveStatusLabel = event.temporarilyClosed
-    ? dict.events.temporarilyClosed
-    : event.soldOut
-      ? dict.events.soldOut
-      : liveDisplay?.label ?? null;
+  const liveStatus = event.permanentlyClosed
+    ? ("permanentlyClosed" as const)
+    : event.temporarilyClosed
+      ? ("temporarilyClosed" as const)
+      : event.soldOut
+        ? ("soldOut" as const)
+        : liveDisplay?.status ?? null;
+  const liveStatusLabel = event.permanentlyClosed
+    ? dict.events.permanentlyClosed
+    : event.temporarilyClosed
+      ? dict.events.temporarilyClosed
+      : event.soldOut
+        ? dict.events.soldOut
+        : liveDisplay?.label ?? null;
   const timeLabel = formatEventTimeForList(event.time, {
     recurrence: event.recurrence,
     allDayLabel: dict.events.allDay,

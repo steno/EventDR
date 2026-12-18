@@ -783,8 +783,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
   },
   "meclao-rooftop": {
     description: {
-      es: "Rooftop en Av. Luis Ginebra — música en vivo, cócteles y vista de la ciudad. Cerrado los lunes; los fines de semana cierra más tarde. Reserva 829-374-7028 / Instagram @meclaorooftop.",
-      fr: "Rooftop sur l'Av. Luis Ginebra — musique live, cocktails et vue ville. Fermé le lundi ; week-ends plus tardifs. Réservez 829-374-7028 / Instagram @meclaorooftop.",
+      es: "Rooftop en Av. Luis Ginebra — música en vivo, cócteles y vista de la ciudad. Cierra después de Año Nuevo: abierto solo hasta fin de 2026 (despedida del local). Cerrado los lunes; los fines de semana cierra más tarde. Reserva 829-374-7028 / Instagram @meclaorooftop.",
+      fr: "Rooftop sur l'Av. Luis Ginebra — musique live, cocktails et vue ville. Ferme après le Nouvel An : ouvert seulement jusqu’à fin 2026 (adieu du lieu). Fermé le lundi ; week-ends plus tardifs. Réservez 829-374-7028 / Instagram @meclaorooftop.",
     },
   },
   "kviar-costa-dorada": {
@@ -977,6 +977,12 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
     description: {
       es: "Restaurante caribeño en José del Carmen Ariza #35 (esq. Duarte) — dos niveles con terraza hacia la catedral en el centro histórico.",
       fr: "Restaurant caribéen au José del Carmen Ariza n° 35 (angle Duarte) — deux niveaux avec terrasse vue cathédrale dans le centre historique.",
+    },
+  },
+  "front-loop-cabarete": {
+    description: {
+      es: "Restaurante y bar frente a la playa en Playa Cabarete (Le Reef Condos) — platos caribeños/internacionales, cócteles y música en vivo los sábados desde las 6 PM. Diario ~8:00 AM–11:00 PM. Reservas +1 849-591-1497 · Instagram @frontloopcab · frontloopcabarete.com.",
+      fr: "Restaurant-bar en front de mer sur Playa Cabarete (Le Reef Condos) — cuisine caribéenne/internationale, cocktails et musique live le samedi dès 18 h. Tous les jours ~8 h–23 h. Réservations +1 849-591-1497 · Instagram @frontloopcab · frontloopcabarete.com.",
     },
   },
   "skina-puerto-plata": {
