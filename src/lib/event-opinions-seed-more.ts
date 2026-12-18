@@ -10823,10 +10823,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "aura-blanco-camilo-taveras-2026-12-19",
-    body: "Saturday 8 PM BLANCO at Aura — North Side bills Joaco Venegas and Camilo Taveras; buy 3er Chance on TIX (cheaper tiers sold out) and table via +1 849-263-1109. Not Hard Rock Mágica Navidad the same day or Green One’s pajama brunch that morning.",
+    body: "Saturday 8 PM BLANCO at Aura — North Side bills Yona Ramz, Camilo Taveras, and Joaco Venegas with Elkin Rodriguez B2B Fernando Duran opening; buy 3er Chance on TIX (cheaper tiers sold out) and table via +1 849-263-1109. Not Mecla’o’s Aniversario #9 the same night or Green One’s pajama brunch that morning.",
     localized: {
-      es: "Sábado 8 PM BLANCO en Aura — North Side pone a Joaco Venegas y Camilo Taveras; compra 3er Chance en TIX (tiers más baratos agotados) y mesa vía +1 849-263-1109. No es Mágica Navidad de Hard Rock el mismo día ni el pajama brunch de Green One esa mañana.",
-      fr: "Samedi 20 h BLANCO à Aura — North Side programme Joaco Venegas et Camilo Taveras ; achetez 3e Chance sur TIX (paliers moins chers épuisés) et table via +1 849-263-1109. Pas Mágica Navidad de Hard Rock le même jour ni le pajama brunch Green One ce matin-là.",
+      es: "Sábado 8 PM BLANCO en Aura — North Side pone a Yona Ramz, Camilo Taveras y Joaco Venegas con opening Elkin Rodriguez B2B Fernando Duran; compra 3er Chance en TIX (tiers más baratos agotados) y mesa vía +1 849-263-1109. No es el Aniversario #9 de Mecla’o la misma noche ni el pajama brunch de Green One esa mañana.",
+      fr: "Samedi 20 h BLANCO à Aura — North Side programme Yona Ramz, Camilo Taveras et Joaco Venegas avec opening Elkin Rodriguez B2B Fernando Duran ; achetez 3e Chance sur TIX (paliers moins chers épuisés) et table via +1 849-263-1109. Pas l’Aniversario #9 de Mecla’o le même soir ni le pajama brunch Green One ce matin-là.",
     },
     priceFeel: "moderate",
     priceNote: "3er Chance RD$1,200 on TIX · tables +1 849-263-1109 · @northsiderd_",
@@ -10836,8 +10836,8 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · North Side BLANCO flyers + TIX",
     researchNotes:
-      "Editor flyers + TIX v3.tix.do/events/blanco — 19|12|26 8PM; Joaco Venegas; Camilo Taveras; North Side (@northsiderd_); Aura; Brugal; Red Bull; Early Bird RD$800 / Second Chance RD$1,000 sold out; 3er Chance RD$1,200; RSVP 849-263-1109.",
-    updatedAt: "2026-12-08T21:00:00.000Z",
+      "Editor flyer refresh + TIX v3.tix.do/events/blanco — 19|12|26 8PM; Yona Ramz; Camilo Taveras; Joaco Venegas; opening Elkin Rodriguez B2B Fernando Duran; North Side (@northsiderd_); Aura; Brugal; Red Bull; Early Bird RD$800 / Second Chance RD$1,000 sold out; 3er Chance RD$1,200; RSVP 849-263-1109. Hero -v3.",
+    updatedAt: "2026-12-18T19:00:00.000Z",
   },
   {
     eventId: "green-one-xmas-pajama-brunch-2026-12-19",
@@ -13377,5 +13377,60 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — LIVE MUSIC; TYSON SOUL EXPERIENCE; EVERY SATURDAY · 6 PM; Front Loop. Caption: Cabarete Beach; +1 (849) 591-1497; @frontloopcab. New venue pin 19.750301, -70.40957 (Le Reef / Cabarete Beach). Distinct from voyvoy Saturday Sessions and smileys-saturday-live.",
     updatedAt: "2026-12-18T15:00:00.000Z",
+  },
+  {
+    eventId: "meclao-aniversario-9-chris-plasencia-2026-12-19",
+    body: "Saturday Aniversario #9 on the Luis Ginebra rooftop with Chris Plasencia — reserve 829-374-7028 for the farewell-year party, and don’t pin Aura’s BLANCO white party the same night in Cabarete or Frankely’s black-and-white Mecla’o night on 26 Dic.",
+    localized: {
+      es: "Sábado Aniversario #9 en el rooftop de Luis Ginebra con Chris Plasencia — reserva 829-374-7028 para la fiesta del año de despedida, y no pines BLANCO de Aura la misma noche en Cabarete ni el Frankely black-and-white de Mecla’o el 26 dic.",
+      fr: "Samedi Aniversario #9 sur le rooftop Luis Ginebra avec Chris Plasencia — réservez 829-374-7028 pour la fête de l’année d’adieu, et n’épinglez pas BLANCO d’Aura le même soir à Cabarete ni le Frankely noir et blanc de Mecla’o le 26 déc.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — reserve 829-374-7028 · @meclaorooftop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — reserva 829-374-7028 · @meclaorooftop",
+      fr: "Cover à confirmer — réservez 829-374-7028 · @meclaorooftop",
+    },
+    attribution: "POP research · @meclaorooftop Aniversario #9 Chris Plasencia flyer",
+    researchNotes:
+      "Editor flyer + IG caption @meclaorooftop — Aniversario Meclao #9; SAB 19 DIC; CHRIS PLASENCIA (@chrisplasencia_); #9aniversario; último año; RESERVACIONES 829-374-7028; LUIS GINEBRA NO. 49. No start/cover on art. Existing venue pin 19.788312,-70.677453. photoTags chrisplasencia_. Distinct from aura-blanco-camilo-taveras-2026-12-19 and meclao-frankely-bday-black-white-2026-12-26.",
+    updatedAt: "2026-12-18T18:00:00.000Z",
+  },
+  {
+    eventId: "fortaleza-taller-ramon-francisco-2026-12-20",
+    body: "Sunday 4 PM family literary evening at Fortaleza San Felipe — piano, violins, poems on La Puntilla; confirm admission with @museosanfelipe before you treat it as a free drop-in, and don’t confuse it with Natura Market Holiday the same afternoon in Cabarete.",
+    localized: {
+      es: "Domingo 4 PM noche familiar literaria en Fortaleza San Felipe — piano, violines y poemas en La Puntilla; confirma entrada con @museosanfelipe antes de tratarlo como drop-in gratis, y no lo confundas con Natura Market Holiday esa misma tarde en Cabarete.",
+      fr: "Dimanche 16 h soirée familiale littéraire à Fortaleza San Felipe — piano, violons et poèmes à La Puntilla ; confirmez l’entrée avec @museosanfelipe avant de le traiter comme un drop-in gratuit, et ne le confondez pas avec Natura Market Holiday le même après-midi à Cabarete.",
+    },
+    priceFeel: "varies",
+    priceNote: "Admission TBA — @museosanfelipe · Historic Center Puerto Plata",
+    priceNoteLocalized: {
+      es: "Entrada por confirmar — @museosanfelipe · Historic Center Puerto Plata",
+      fr: "Entrée à confirmer — @museosanfelipe · Historic Center Puerto Plata",
+    },
+    attribution:
+      "POP research · Historic Center Puerto Plata / Ramón Francisco Literary Workshop flyer",
+    researchNotes:
+      "Editor flyer — Historic Center Puerto Plata; Ramón Francisco Literary Workshop; Sunday December 20, 2026 4:00 p.m.; San Felipe Fortress Museum; piano, violins, poems and stories. ageHint family. Existing fortress pin 19.8041466,-70.6958831. Distinct from natura-market-holiday-2026-12-20 and lokuras-pop-caballitos-junior-2026-12-20.",
+    updatedAt: "2026-12-18T17:00:00.000Z",
+  },
+  {
+    eventId: "ambar-lounge-necro-2026-12-19",
+    body: "Saturday NECRO all-black at Ambar with Corniele and Darvin Estrella — RSVP (809) 781-8677, and don’t confuse it with Aura’s BLANCO white party the same night in Cabarete or Mecla’o’s Aniversario #9 at No. 49.",
+    localized: {
+      es: "Sábado NECRO all-black en Ambar con Corniele y Darvin Estrella — RSVP (809) 781-8677, y no lo confundas con BLANCO de Aura la misma noche en Cabarete ni el Aniversario #9 de Mecla’o en el n.º 49.",
+      fr: "Samedi NECRO all-black à Ambar avec Corniele et Darvin Estrella — RSVP (809) 781-8677, et ne le confondez pas avec BLANCO d’Aura le même soir à Cabarete ni l’Aniversario #9 de Mecla’o au n° 49.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — RSVP (809) 781-8677 · @ambarloungepop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — RSVP (809) 781-8677 · @ambarloungepop",
+      fr: "Cover à confirmer — RSVP (809) 781-8677 · @ambarloungepop",
+    },
+    attribution: "POP research · @ambarloungepop NECRO flyer + caption",
+    researchNotes:
+      "Editor flyer + IG caption @ambarloungepop — NECRO; ALL BLACK IS BETTER; SÁB 19; DJ CORNIELE (@corniele_); DARVIN ESTRELLA (@darvinestrella); AV LUIS GINEBRA NO.45; RSVP (809) 781-8677. No start/cover on art. Existing Ambar pin 19.7894021,-70.678834. Distinct from aura-blanco-camilo-taveras-2026-12-19 and meclao-aniversario-9-chris-plasencia-2026-12-19.",
+    updatedAt: "2026-12-18T19:00:00.000Z",
   },
 ];

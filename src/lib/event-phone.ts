@@ -201,6 +201,8 @@ const EVENT_PHONE_BY_ID: Record<string, string> = {
   "bellas-artes-muestra-didactica-navidad-2026-12-10": "+18098017825",
   "kite-street-son-de-keka-navidad-2026-12-12": "+18097698732",
   "aura-blanco-camilo-taveras-2026-12-19": "+18492631109",
+  "meclao-aniversario-9-chris-plasencia-2026-12-19": "+18293747028",
+  "ambar-lounge-necro-2026-12-19": "+18097818677",
   "green-one-xmas-pajama-brunch-2026-12-19": "+18295218298",
   "natura-market-holiday-2026-12-20": "+18492147010",
   "chameleon-mananitas-kreizy-k-2026-12-05": "+18299942304",

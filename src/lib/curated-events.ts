@@ -2054,6 +2054,23 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     phone: "+18492631109",
     venueSlug: "aura-beach-club-cabarete",
   },
+  "meclao-aniversario-9-chris-plasencia-2026-12-19": {
+    callForPricing: true,
+    phone: "+18293747028",
+    venueSlug: "meclao-rooftop",
+    sourceUrl: "https://www.instagram.com/meclaorooftop/",
+  },
+  "fortaleza-taller-ramon-francisco-2026-12-20": {
+    callForPricing: true,
+    venueSlug: "fortaleza-san-felipe",
+    sourceUrl: "https://www.instagram.com/museosanfelipe/",
+  },
+  "ambar-lounge-necro-2026-12-19": {
+    callForPricing: true,
+    phone: "+18097818677",
+    venueSlug: "ambar-lounge-pop",
+    sourceUrl: "https://www.instagram.com/ambarloungepop/",
+  },
   "green-one-xmas-pajama-brunch-2026-12-19": {
     callForPricing: true,
     phone: "+18295218298",

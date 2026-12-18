@@ -193,7 +193,13 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "kite-street-son-de-keka-navidad-2026-12-12":
     "kite-street-son-de-keka-navidad-2026-12-12.jpg",
   "aura-blanco-camilo-taveras-2026-12-19":
-    "aura-blanco-camilo-taveras-2026-12-19.jpg",
+    "aura-blanco-camilo-taveras-2026-12-19-v3.jpg",
+  "meclao-aniversario-9-chris-plasencia-2026-12-19":
+    "meclao-aniversario-9-chris-plasencia-2026-12-19.jpg",
+  "fortaleza-taller-ramon-francisco-2026-12-20":
+    "fortaleza-taller-ramon-francisco-2026-12-20.jpg",
+  "ambar-lounge-necro-2026-12-19":
+    "ambar-lounge-necro-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1544,6 +1550,9 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "bellas-artes-muestra-didactica-navidad-2026-12-10": "object-center",
   "kite-street-son-de-keka-navidad-2026-12-12": "object-center",
   "aura-blanco-camilo-taveras-2026-12-19": "object-center",
+  "meclao-aniversario-9-chris-plasencia-2026-12-19": "object-center",
+  "fortaleza-taller-ramon-francisco-2026-12-20": "object-center",
+  "ambar-lounge-necro-2026-12-19": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -2130,6 +2139,11 @@ const EVENT_GALLERY_SLIDES: Record<
   ],
   "aura-blanco-camilo-taveras-2026-12-19": [
     {
+      file: "aura-blanco-camilo-taveras-2026-12-19-v3.jpg",
+      venueSlug: "aura-beach-club-cabarete",
+      label: "Yona · Camilo · Joaco",
+    },
+    {
       file: "aura-blanco-camilo-taveras-2026-12-19.jpg",
       venueSlug: "aura-beach-club-cabarete",
       label: "Camilo Taveras",
@@ -2510,8 +2524,12 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "kite-street-son-de-keka-navidad-2026-12-12.jpg",
   "aura-blanco-camilo-taveras-2026-12-19.jpg",
   "aura-blanco-camilo-taveras-2026-12-19-v2.jpg",
+  "aura-blanco-camilo-taveras-2026-12-19-v3.jpg",
   "aura-blanco-joaco-venegas-2026-12-19.jpg",
   "aura-blanco-camilo-taveras-2026-12-19-table-map.jpg",
+  "meclao-aniversario-9-chris-plasencia-2026-12-19.jpg",
+  "fortaleza-taller-ramon-francisco-2026-12-20.jpg",
+  "ambar-lounge-necro-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",

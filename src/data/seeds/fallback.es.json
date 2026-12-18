@@ -13447,8 +13447,8 @@
     "trending": true,
     "sourceType": "flyer",
     "id": "aura-blanco-camilo-taveras-2026-12-19",
-    "title": "Aura BLANCO — Joaco Venegas × Camilo Taveras · 19 dic",
-    "description": "BLANCO white party en Aura Beach Club Cabarete, Calle Principal — sábado 19 de diciembre 2026 desde las 8:00 PM, organizado por North Side con Joaco Venegas y Camilo Taveras (Brugal / Red Bull). Mapa de mesas con VIP de backstage, mesas 1–16 y mesas A; reservaciones +1 849-263-1109 · tickets en TIX (Early Bird RD$800 y Second Chance RD$1,000 agotados; 3er Chance RD$1,200) · Instagram @northsiderd_ / @auracabarete. Sábado de beach club en Cabarete — no es Mágica Navidad de Hard Rock el mismo día en Sosúa, ni el XMAS Pajama Brunch de Green One esa mañana en Playa Dorada.",
+    "title": "Aura BLANCO — Yona Ramz × Camilo × Joaco · 19 dic",
+    "description": "BLANCO white party en Aura Beach Club Cabarete, Calle Principal — sábado 19 de diciembre 2026 desde las 8:00 PM, organizado por North Side con Yona Ramz, Camilo Taveras y Joaco Venegas; opening set Elkin Rodriguez B2B Fernando Duran (Brugal / Red Bull). Mapa de mesas con VIP de backstage, mesas 1–16 y mesas A; reservaciones +1 849-263-1109 · tickets en TIX (Early Bird RD$800 y Second Chance RD$1,000 agotados; 3er Chance RD$1,200) · Instagram @northsiderd_ / @auracabarete. Sábado de beach club en Cabarete — no es el Aniversario #9 de Mecla’o con Chris Plasencia la misma noche en Puerto Plata, ni el XMAS Pajama Brunch de Green One esa mañana en Playa Dorada.",
     "date": "2026-12-19",
     "category": "parties",
     "categories": [
@@ -13458,8 +13458,10 @@
     "sourceUrl": "https://v3.tix.do/events/blanco",
     "instagram": "auracabarete",
     "lineup": [
-      "Joaco Venegas",
+      "Yona Ramz",
       "Camilo Taveras",
+      "Joaco Venegas",
+      "Elkin Rodriguez B2B Fernando Duran",
       "North Side",
       "BLANCO"
     ],
@@ -13475,7 +13477,8 @@
     "ticketUrl": "https://v3.tix.do/events/blanco",
     "admissionPrice": "RD$1,200",
     "photoTags": [
-      "northsiderd_"
+      "northsiderd_",
+      "yonaramzmusic"
     ]
   },
   {
@@ -17695,5 +17698,103 @@
       "Buffet especial + copa de vino"
     ],
     "imageEmoji": "🎄"
+  },
+  {
+    "date": "2026-12-19",
+    "location": "Puerto Plata",
+    "venue": "Mecla'o Rooftop Lounge",
+    "venueSlug": "meclao-rooftop",
+    "address": "Av. Luis Ginebra No. 49, Puerto Plata",
+    "lat": 19.788312,
+    "lng": -70.677453,
+    "phone": "+18293747028",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "instagram": "meclaorooftop",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/meclaorooftop/",
+    "photoTags": [
+      "chrisplasencia_"
+    ],
+    "id": "meclao-aniversario-9-chris-plasencia-2026-12-19",
+    "title": "Mecla'o — Aniversario #9 · Chris Plasencia",
+    "description": "Aniversario Meclao #9 con Chris Plasencia en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — sábado 19 de diciembre 2026. Cover y hora de inicio no están impresos. Reservas 829-374-7028 · Instagram @meclaorooftop. Sábado en el rooftop de Luis Ginebra por el 9.º aniversario / último año juntos — no es BLANCO de Aura con Yona Ramz la misma noche en Cabarete, ni el Frankely B-Day Black & White de Mecla’o el 26 dic.",
+    "lineup": [
+      "Chris Plasencia",
+      "Aniversario Meclao #9"
+    ],
+    "imageEmoji": "🎉"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "4:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Fortaleza San Felipe",
+    "venueSlug": "fortaleza-san-felipe",
+    "address": "Av. Gral. Gregorio Luperón, Puerto Plata",
+    "lat": 19.8041466,
+    "lng": -70.6958831,
+    "category": "culture",
+    "categories": [
+      "music",
+      "festivals"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "ageHint": "family",
+    "instagram": "museosanfelipe",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/museosanfelipe/",
+    "id": "fortaleza-taller-ramon-francisco-2026-12-20",
+    "title": "Fortaleza San Felipe — Noche literaria · 20 dic",
+    "description": "Noche familiar literaria y musical junto al mar en el Museo Fortaleza San Felipe, Av. Gral. Gregorio Luperón, Puerto Plata — domingo 20 de diciembre 2026 a las 4:00 PM. El Taller Literario Ramón Francisco y Historic Center Puerto Plata invitan a piano, violines, poemas y cuentos al atardecer. Confirma entrada vía @museosanfelipe. Domingo en La Puntilla — no es Natura Market Holiday esa misma tarde en Cabarete, ni Caballitos Junior de Lokura ese día.",
+    "lineup": [
+      "Taller Literario Ramón Francisco",
+      "Historic Center Puerto Plata",
+      "Piano, violines, poemas y cuentos"
+    ],
+    "imageEmoji": "🎻"
+  },
+  {
+    "id": "ambar-lounge-necro-2026-12-19",
+    "date": "2026-12-19",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "phone": "+18097818677",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "photoTags": [
+      "corniele_",
+      "darvinestrella"
+    ],
+    "title": "Ambar Lounge — NECRO · 19 dic",
+    "description": "NECRO — All Black Is Better en Ambar Lounge POP, Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata — sábado 19 de diciembre 2026 con DJ Corniele y Darvin Estrella. Cover y hora de inicio no están impresos. RSVP (809) 781-8677 · Instagram @ambarloungepop. Sábado all-black en Luis Ginebra — no es BLANCO de Aura la misma noche en Cabarete, ni el Aniversario #9 de Mecla’o con Chris Plasencia en el n.º 49.",
+    "lineup": [
+      "NECRO",
+      "DJ Corniele",
+      "Darvin Estrella",
+      "All Black Is Better"
+    ],
+    "imageEmoji": "🖤"
   }
 ]
