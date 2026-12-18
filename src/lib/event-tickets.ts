@@ -396,6 +396,7 @@ export const CURATED_FREE_EVENTS = new Set<string>([
   "hard-rock-allison-sade-2026-11-27",
   "ivano-rancho-catalina-2026-12-06",
   "ayluin-castro-rancho-catalina-2026-12-13",
+  "moa-cabrera-rancho-catalina-2026-12-20",
   "casa-arte-sosua-morphy-legado-2026-11-14",
   "casa-arte-sosua-dos-corazones-2026-12-15",
   "bazar-navideno-dream-project-cabarete-2026-12-20",

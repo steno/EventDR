@@ -17510,5 +17510,93 @@
       "chrisplasencia_"
     ],
     "imageEmoji": "🖤"
+  },
+  {
+    "id": "hideout-christmas-edition-jhon-parra-2026-12-19",
+    "title": "The Hideout — Christmas Edition · Jhon Parra",
+    "description": "Christmas Edition avec beats de Jhon Parra au The Hideout, Av. Luis Ginebra n° 56, Puerto Plata — samedi 19 décembre 2026. Verre de bienvenue à l’arrivée ; cover et heure de début à confirmer au lounge. Habillé chic, montez au 2e étage — pas Cigar Town en bas, pas Mercadillo Fest Christmas Fest à La Quinta Rosa le même samedi, ni Bellakeo au Twenty Disco ce soir-là au Playa Dorada Mall. Réservez +1 809-690-2559 · Instagram @thehideoutpop · DJ @djhxnparra.",
+    "date": "2026-12-19",
+    "location": "Puerto Plata",
+    "venue": "The Hideout",
+    "venueSlug": "the-hideout-puerto-plata",
+    "address": "Av. Luis Ginebra #56, Puerto Plata",
+    "lat": 19.79168,
+    "lng": -70.68032,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18096902559",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/thehideoutpop/",
+    "instagram": "thehideoutpop",
+    "lineup": [
+      "Jhon Parra",
+      "Christmas Edition",
+      "Verre de bienvenue"
+    ],
+    "photoTags": [
+      "djhxnparra"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "la-quinta-rosa-goals-girlies-2027-01-09",
+    "title": "La Quinta Rosa — Goals & Girlies · 9 janv.",
+    "description": "Goals & Girlies — plus qu’un atelier vision board à La Quinta Rosa (est. 1912), Calle 12 de Julio n° 88, Puerto Plata — samedi 9 janvier 2027 à 14 h. La Quinta Rosa × La Casita Creativa. Prévente US$65 jusqu’au 25 décembre (DM @laquintarosapop) ; l’entrée inclut matériel, goodie bag, toast, apéritifs, tirages et marques partenaires. Après-midi atelier dans la maison victorienne rose — pas Mercadillo Fest Christmas Fest dans la même maison les 19–20 déc., ni The Gingerbread House afterwork du 17 déc.",
+    "date": "2027-01-09",
+    "time": "2:00 PM",
+    "location": "Puerto Plata",
+    "venue": "La Quinta Rosa",
+    "venueSlug": "la-quinta-rosa",
+    "address": "Calle 12 de Julio #88, Puerto Plata",
+    "lat": 19.7948,
+    "lng": -70.6849,
+    "category": "culture",
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "US$65",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/laquintarosapop/",
+    "instagram": "laquintarosapop",
+    "lineup": [
+      "La Casita Creativa",
+      "Atelier vision board",
+      "Goodie bag · toast · apéritifs · tirages"
+    ],
+    "imageEmoji": "🎯"
+  },
+  {
+    "id": "moa-cabrera-rancho-catalina-2026-12-20",
+    "title": "Moa Cabrera au Rancho La Catalina · 20 déc",
+    "description": "Musique live avec Moa Cabrera au Rancho La Catalina Restaurant, El Cupey, Puerto Plata — dimanche 20 décembre 2026 à 14 h 30. Pas de cover. Déjeuner ranch avec set d’après-midi — même créneau dimanche 14 h 30 que les récents bills Catalina (Ayluin Castro 13 déc., Ivano 6 déc.). Réservations +1 809-781-3737 · Instagram @rancholacatalina. Après-midi ranch — pas Música Sobre Ruedas à Ground Zero le même dimanche, ni Caballitos Junior chez Lokura’s en centro.",
+    "date": "2026-12-20",
+    "time": "2:30 PM",
+    "location": "Puerto Plata",
+    "venue": "Rancho La Catalina",
+    "venueSlug": "rancho-catalina-puerto-plata",
+    "address": "El Cupey, Puerto Plata",
+    "lat": 19.7371866,
+    "lng": -70.7253286,
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18097813737",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/rancholacatalina/",
+    "instagram": "rancholacatalina",
+    "lineup": [
+      "Moa Cabrera"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

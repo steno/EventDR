@@ -117,6 +117,12 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "lokuras-pop-caballitos-junior-2026-12-20.jpg",
   "meclao-frankely-bday-black-white-2026-12-26":
     "meclao-frankely-bday-black-white-2026-12-26.jpg",
+  "hideout-christmas-edition-jhon-parra-2026-12-19":
+    "hideout-christmas-edition-jhon-parra-2026-12-19.jpg",
+  "la-quinta-rosa-goals-girlies-2027-01-09":
+    "la-quinta-rosa-goals-girlies-2027-01-09.jpg",
+  "moa-cabrera-rancho-catalina-2026-12-20":
+    "moa-cabrera-rancho-catalina-2026-12-20.jpg",
   "ya-habibi-grand-opening-2026-12-15":
     "ya-habibi-grand-opening-2026-12-15.jpg",
   "lokuras-pop-caballitos-padre-jr-2026-12-06":
@@ -1547,6 +1553,9 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "lokuras-pop-melvin-swing-2026-12-13": "object-center",
   "lokuras-pop-caballitos-junior-2026-12-20": "object-center",
   "meclao-frankely-bday-black-white-2026-12-26": "object-center",
+  "hideout-christmas-edition-jhon-parra-2026-12-19": "object-center",
+  "la-quinta-rosa-goals-girlies-2027-01-09": "object-center",
+  "moa-cabrera-rancho-catalina-2026-12-20": "object-[58%_42%]",
   "ya-habibi-grand-opening-2026-12-15": "object-center",
   "aguinaldo-5k-navideno-2026-12-19": "object-center",
   "waterworks-sosua-daily": "object-center",
@@ -2330,6 +2339,9 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "lokuras-pop-melvin-swing-2026-12-13.jpg",
   "lokuras-pop-caballitos-junior-2026-12-20.jpg",
   "meclao-frankely-bday-black-white-2026-12-26.jpg",
+  "hideout-christmas-edition-jhon-parra-2026-12-19.jpg",
+  "la-quinta-rosa-goals-girlies-2027-01-09.jpg",
+  "moa-cabrera-rancho-catalina-2026-12-20.jpg",
   "ya-habibi-grand-opening-2026-12-15.jpg",
   "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg",
   "terraza-isla-caballitos-mao-2026-12-04.jpg",

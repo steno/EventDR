@@ -13246,4 +13246,59 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer @meclaorooftop — FRANKELY B-DAY BLACK AND WHITE; SAB 26 DIC; CAMILO TAVERAS; DJ CHOCO X DJ CHRIS PLASENCIA; DRESS CODE BLANCO Y NEGRO; HOST RANDY DESING; RESERVACIONES 829-374-7028; LUIS GINEBRA NO. 49. No start/cover on art. photoTags ch.17x, chrisplasencia_. Distinct from aura-blanco-camilo-taveras-2026-12-19 and green-one-mitch-lopez-2026-12-26.",
     updatedAt: "2026-12-17T16:00:00.000Z",
   },
+  {
+    eventId: "hideout-christmas-edition-jhon-parra-2026-12-19",
+    body: "Saturday Christmas Edition upstairs at The Hideout with Jhon Parra — welcome drink to open, cover/doors TBA at Luis Ginebra #56 segundo nivel; dress the night, don’t pin Cigar Town downstairs or Mercadillo Fest at La Quinta Rosa the same Saturday.",
+    localized: {
+      es: "Sábado Christmas Edition arriba en The Hideout con Jhon Parra — trago de bienvenida al abrir, cover/puertas por confirmar en Luis Ginebra #56 segundo nivel; viste la noche, no pines Cigar Town abajo ni Mercadillo Fest en La Quinta Rosa el mismo sábado.",
+      fr: "Samedi Christmas Edition à l’étage au The Hideout avec Jhon Parra — verre de bienvenue à l’ouverture, cover/portes à confirmer au 56 Luis Ginebra 2e ; habillez la soirée, n’épinglez pas Cigar Town en bas ni Mercadillo Fest à La Quinta Rosa le même samedi.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — welcome drink · reserve +1 809-690-2559 / @thehideoutpop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — trago de bienvenida · reserva +1 809-690-2559 / @thehideoutpop",
+      fr: "Cover à confirmer — verre de bienvenue · réservez +1 809-690-2559 / @thehideoutpop",
+    },
+    attribution: "POP research · @thehideoutpop Christmas Edition flyer + caption",
+    researchNotes:
+      "Editor flyer + IG @thehideoutpop — Christmas Edition; Sábado 19/12; Beats by Jhon Parra / @djhxnparra; trago de bienvenida; The Hideout Luis Ginebra #56. No start/cover on art. Primary christmas. Distinct from mercadillo-fest-la-quinta-rosa-2026-12-19 and twenty-disco Bellakeo same Sat.",
+    updatedAt: "2026-12-17T18:00:00.000Z",
+  },
+  {
+    eventId: "la-quinta-rosa-goals-girlies-2027-01-09",
+    body: "Saturday 2 PM vision-board workshop at the pink 1912 house — La Quinta Rosa × La Casita Creativa, US$65 preventa through Christmas via DM; materials, goodie bag, toast, and aperitivos are on the ticket, and don’t mix it with December’s Mercadillo Fest or Gingerbread House at the same address.",
+    localized: {
+      es: "Sábado 2 PM de taller de vision board en la casa rosa de 1912 — La Quinta Rosa × La Casita Creativa, preventa US$65 hasta Navidad por DM; materiales, goodie bag, brindis y aperitivos van en la entrada, y no lo mezcles con el Mercadillo Fest de diciembre ni The Gingerbread House en la misma dirección.",
+      fr: "Samedi 14 h atelier vision board dans la maison rose de 1912 — La Quinta Rosa × La Casita Creativa, prévente US$65 jusqu’à Noël via DM ; matériel, goodie bag, toast et apéritifs sont inclus, et ne le confondez pas avec le Mercadillo Fest de décembre ni The Gingerbread House à la même adresse.",
+    },
+    priceFeel: "upscale",
+    priceNote: "US$65 preventa through 25 Dec — DM @laquintarosapop",
+    priceNoteLocalized: {
+      es: "US$65 preventa hasta el 25 dic — DM @laquintarosapop",
+      fr: "US$65 prévente jusqu’au 25 déc. — DM @laquintarosapop",
+    },
+    attribution:
+      "POP research · @laquintarosapop Goals & Girlies flyer + caption",
+    researchNotes:
+      "Editor flyer + IG @laquintarosapop — Goals & Girlies; Sábado 9.1.27 2:00 PM; La Quinta Rosa × La Casita Creativa; Preventa US$65 hasta 25 dic; includes goodie bags, materiales, aperitivos, brindis, rifas. Culture workshop — not christmas primary.",
+    updatedAt: "2026-12-17T17:30:00.000Z",
+  },
+  {
+    eventId: "moa-cabrera-rancho-catalina-2026-12-20",
+    body: "Sunday 2:30 PM ranch live with Moa Cabrera — no-cover El Cupey lunch slot like Ayluin the week before; book a table for the set with the meal, not Ground Zero’s car-audio Sunday or Lokura’s Caballitos Junior the same afternoon downtown.",
+    localized: {
+      es: "Domingo 2:30 PM de live en el rancho con Moa Cabrera — el mismo slot sin cover de almuerzo en El Cupey que Ayluin la semana anterior; reserva mesa si quieres el set con la comida, no el domingo de car audio en Ground Zero ni Caballitos Junior en Lokura’s el mismo día en el centro.",
+      fr: "Dimanche 14 h 30 live au ranch avec Moa Cabrera — même créneau déjeuner sans cover à El Cupey qu’Ayluin la semaine d’avant ; réservez une table pour le set avec le repas, pas le dimanche car-audio de Ground Zero ni Caballitos Junior chez Lokura’s le même après-midi en centro.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover — pay for ranch dining; +1 809-781-3737 / @rancholacatalina",
+    priceNoteLocalized: {
+      es: "Sin cover — pagas la comida del rancho; +1 809-781-3737 / @rancholacatalina",
+      fr: "Pas de cover — vous payez le repas ranch ; +1 809-781-3737 / @rancholacatalina",
+    },
+    attribution: "POP research · @rancholacatalina · Moa Cabrera flyer",
+    researchNotes:
+      "Editor flyer — DICIEMBRE 20 | 2:30PM; Moa Cabrera; NO COVER; Rancho La Catalina Restaurant. Same Sun as groundzero-musica-sobre-ruedas + lokuras-pop-caballitos-junior-2026-12-20.",
+    updatedAt: "2026-12-17T17:00:00.000Z",
+  },
 ];

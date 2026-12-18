@@ -2533,6 +2533,24 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
       },
     },
   },
+  "hideout-christmas-edition-jhon-parra-2026-12-19": {
+    callForPricing: true,
+    phone: "+18096902559",
+    venueSlug: "the-hideout-puerto-plata",
+    sourceUrl: "https://www.instagram.com/thehideoutpop/",
+  },
+  "la-quinta-rosa-goals-girlies-2027-01-09": {
+    isFree: false,
+    admissionPrice: "US$65",
+    venueSlug: "la-quinta-rosa",
+    sourceUrl: "https://www.instagram.com/laquintarosapop/",
+  },
+  "moa-cabrera-rancho-catalina-2026-12-20": {
+    isFree: true,
+    phone: "+18097813737",
+    venueSlug: "rancho-catalina-puerto-plata",
+    sourceUrl: "https://www.instagram.com/rancholacatalina/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

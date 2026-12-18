@@ -1216,6 +1216,12 @@ const FILE_TO_EVENT_ID = {
     "hard-rock-nick-levesque-cavalier-son-2026-12-18",
   "puerto-plata-beach-soccer-cup-2027.jpg":
     "puerto-plata-beach-soccer-cup-2027",
+  "hideout-christmas-edition-jhon-parra-2026-12-19.jpg":
+    "hideout-christmas-edition-jhon-parra-2026-12-19",
+  "la-quinta-rosa-goals-girlies-2027-01-09.jpg":
+    "la-quinta-rosa-goals-girlies-2027-01-09",
+  "moa-cabrera-rancho-catalina-2026-12-20.jpg":
+    "moa-cabrera-rancho-catalina-2026-12-20",
 };
 
 /** Same venue, same photo — copy after primary sync. */
