@@ -17601,5 +17601,69 @@
       "Moa Cabrera"
     ],
     "imageEmoji": "🎤"
+  },
+  {
+    "id": "meclao-feliz-navidad-sebastian-crozz-2026-12-24",
+    "title": "Mecla'o — Feliz Navidad · Sebastian Crozz · 24 dic",
+    "description": "Feliz Navidad con Sebastian Crozz en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — jueves 24 de diciembre 2026 (Nochebuena). Cover y hora de inicio no están impresos. Reservas 829-374-7028 · Instagram @meclaorooftop · DJ @sebastiancrozz. Nochebuena en el rooftop de Luis Ginebra — no es Navidad Pal Pueblo con Gaby Luna la noche siguiente (25 dic), ni el live de Navidad de Rancho La Catalina el 25 dic.",
+    "date": "2026-12-24",
+    "location": "Puerto Plata",
+    "venue": "Mecla'o Rooftop Lounge",
+    "venueSlug": "meclao-rooftop",
+    "address": "Av. Luis Ginebra No. 49, Puerto Plata",
+    "lat": 19.788312,
+    "lng": -70.677453,
+    "phone": "+18293747028",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "instagram": "meclaorooftop",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/meclaorooftop/",
+    "lineup": [
+      "Sebastian Crozz",
+      "Feliz Navidad"
+    ],
+    "photoTags": [
+      "sebastiancrozz"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25",
+    "title": "Mecla'o — Navidad Pal Pueblo · Gaby Luna · 25 dic",
+    "description": "Navidad Pal Pueblo con Gaby Luna en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — viernes 25 de diciembre 2026 (Navidad). Cover y hora de inicio no están impresos. Reservas 829-374-7028 · Instagram @meclaorooftop · DJ @djgabyluna. Navidad en el rooftop de Luis Ginebra — no es Feliz Navidad con Sebastian Crozz la noche anterior (24 dic), ni el live de Navidad de Rancho La Catalina la misma tarde, ni Frankely B-Day Black & White la noche siguiente (26 dic).",
+    "date": "2026-12-25",
+    "location": "Puerto Plata",
+    "venue": "Mecla'o Rooftop Lounge",
+    "venueSlug": "meclao-rooftop",
+    "address": "Av. Luis Ginebra No. 49, Puerto Plata",
+    "lat": 19.788312,
+    "lng": -70.677453,
+    "phone": "+18293747028",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "instagram": "meclaorooftop",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/meclaorooftop/",
+    "lineup": [
+      "Gaby Luna",
+      "Navidad Pal Pueblo"
+    ],
+    "photoTags": [
+      "djgabyluna"
+    ],
+    "imageEmoji": "🎄"
   }
 ]

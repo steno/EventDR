@@ -123,6 +123,10 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "la-quinta-rosa-goals-girlies-2027-01-09.jpg",
   "moa-cabrera-rancho-catalina-2026-12-20":
     "moa-cabrera-rancho-catalina-2026-12-20.jpg",
+  "meclao-feliz-navidad-sebastian-crozz-2026-12-24":
+    "meclao-feliz-navidad-sebastian-crozz-2026-12-24.jpg",
+  "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25":
+    "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25.jpg",
   "ya-habibi-grand-opening-2026-12-15":
     "ya-habibi-grand-opening-2026-12-15.jpg",
   "lokuras-pop-caballitos-padre-jr-2026-12-06":
@@ -1556,6 +1560,8 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "hideout-christmas-edition-jhon-parra-2026-12-19": "object-center",
   "la-quinta-rosa-goals-girlies-2027-01-09": "object-center",
   "moa-cabrera-rancho-catalina-2026-12-20": "object-[58%_42%]",
+  "meclao-feliz-navidad-sebastian-crozz-2026-12-24": "object-[50%_38%]",
+  "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25": "object-[50%_38%]",
   "ya-habibi-grand-opening-2026-12-15": "object-center",
   "aguinaldo-5k-navideno-2026-12-19": "object-center",
   "waterworks-sosua-daily": "object-center",
@@ -2342,6 +2348,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "hideout-christmas-edition-jhon-parra-2026-12-19.jpg",
   "la-quinta-rosa-goals-girlies-2027-01-09.jpg",
   "moa-cabrera-rancho-catalina-2026-12-20.jpg",
+  "meclao-feliz-navidad-sebastian-crozz-2026-12-24.jpg",
+  "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25.jpg",
   "ya-habibi-grand-opening-2026-12-15.jpg",
   "lokuras-pop-caballitos-padre-jr-2026-12-06-v2.jpg",
   "terraza-isla-caballitos-mao-2026-12-04.jpg",

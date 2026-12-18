@@ -1222,6 +1222,10 @@ const FILE_TO_EVENT_ID = {
     "la-quinta-rosa-goals-girlies-2027-01-09",
   "moa-cabrera-rancho-catalina-2026-12-20.jpg":
     "moa-cabrera-rancho-catalina-2026-12-20",
+  "meclao-feliz-navidad-sebastian-crozz-2026-12-24.jpg":
+    "meclao-feliz-navidad-sebastian-crozz-2026-12-24",
+  "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25.jpg":
+    "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25",
 };
 
 /** Same venue, same photo — copy after primary sync. */

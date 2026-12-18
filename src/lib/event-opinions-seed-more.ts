@@ -13301,4 +13301,42 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — DICIEMBRE 20 | 2:30PM; Moa Cabrera; NO COVER; Rancho La Catalina Restaurant. Same Sun as groundzero-musica-sobre-ruedas + lokuras-pop-caballitos-junior-2026-12-20.",
     updatedAt: "2026-12-17T17:00:00.000Z",
   },
+  {
+    eventId: "meclao-feliz-navidad-sebastian-crozz-2026-12-24",
+    body: "Christmas Eve Feliz Navidad with Sebastian Crozz on the Luis Ginebra 49 rooftop — reserve 829-374-7028 before you treat it as walk-in, and don’t pin Gaby Luna’s Navidad Pal Pueblo the next night or Rancho’s Christmas Day live.",
+    localized: {
+      es: "Nochebuena Feliz Navidad con Sebastian Crozz en el rooftop de Luis Ginebra 49 — reserva 829-374-7028 antes de tratarlo como walk-in, y no pines Navidad Pal Pueblo con Gaby Luna la noche siguiente ni el live de Navidad del rancho.",
+      fr: "Veille de Noël Feliz Navidad avec Sebastian Crozz sur le rooftop Luis Ginebra 49 — réservez 829-374-7028 avant de le traiter en walk-in, et n’épinglez pas Navidad Pal Pueblo avec Gaby Luna le lendemain ni le live de Noël du ranch.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — reservations 829-374-7028 · @meclaorooftop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — reservas 829-374-7028 · @meclaorooftop",
+      fr: "Cover à confirmer — réservations 829-374-7028 · @meclaorooftop",
+    },
+    attribution:
+      "POP research · @meclaorooftop Feliz Navidad Sebastian Crozz flyer",
+    researchNotes:
+      "Editor flyer — Feliz Navidad; JUE 24 DIC; SEBASTIAN CROZZ; @MECLAOROFTOP; 829-374-7028; Luis Ginebra No. 49. Christmas primary. photoTags sebastiancrozz. Distinct from meclao-navidad-pal-pueblo-gaby-luna-2026-12-25 and rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25.",
+    updatedAt: "2026-12-17T19:00:00.000Z",
+  },
+  {
+    eventId: "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25",
+    body: "Christmas Day Navidad Pal Pueblo with Gaby Luna on the same Mecla'o rooftop — reserve 829-374-7028, and don’t mix it with Crozz’s Feliz Navidad Eve set, Rancho’s Christmas Day afternoon, or Frankely B-Day the next night.",
+    localized: {
+      es: "Navidad Pal Pueblo el 25 con Gaby Luna en el mismo rooftop de Mecla'o — reserva 829-374-7028, y no lo mezcles con Feliz Navidad de Crozz en Nochebuena, el live de Navidad del rancho esa tarde, ni Frankely B-Day la noche siguiente.",
+      fr: "Navidad Pal Pueblo le 25 avec Gaby Luna sur le même rooftop Mecla'o — réservez 829-374-7028, et ne le confondez pas avec Feliz Navidad de Crozz la veille, le live de Noël du ranch cet après-midi, ni Frankely B-Day le lendemain.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — reservations 829-374-7028 · @meclaorooftop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — reservas 829-374-7028 · @meclaorooftop",
+      fr: "Cover à confirmer — réservations 829-374-7028 · @meclaorooftop",
+    },
+    attribution:
+      "POP research · @meclaorooftop Navidad Pal Pueblo Gaby Luna flyer",
+    researchNotes:
+      "Editor flyer — NAVIDAD Pal Pueblo; VIE 25 DIC; GABY LUNA; @MECLAOROFTOP; 829-374-7028; Luis Ginebra No. 49. Christmas primary. photoTags djgabyluna. Distinct from meclao-feliz-navidad-sebastian-crozz-2026-12-24, rancho-catalina-navidad-daniel-galan-cafe-colao-2026-12-25, meclao-frankely-bday-black-white-2026-12-26.",
+    updatedAt: "2026-12-17T18:30:00.000Z",
+  },
 ];

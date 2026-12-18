@@ -2551,6 +2551,18 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "rancho-catalina-puerto-plata",
     sourceUrl: "https://www.instagram.com/rancholacatalina/",
   },
+  "meclao-feliz-navidad-sebastian-crozz-2026-12-24": {
+    callForPricing: true,
+    phone: "+18293747028",
+    venueSlug: "meclao-rooftop",
+    sourceUrl: "https://www.instagram.com/meclaorooftop/",
+  },
+  "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25": {
+    callForPricing: true,
+    phone: "+18293747028",
+    venueSlug: "meclao-rooftop",
+    sourceUrl: "https://www.instagram.com/meclaorooftop/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

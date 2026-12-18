@@ -6,7 +6,6 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { Map as MapIcon, Search, X } from "lucide-react";
 import { HeaderPrefsMenu } from "@/components/HeaderPrefsMenu";
-import { SoundCloudHeaderToggle } from "@/components/GlobalSoundCloudPlayer";
 import { getBrandAssets } from "@/lib/brand-assets";
 import { clearHomeArea } from "@/lib/cities";
 import {
@@ -131,7 +130,7 @@ export function AppHeader({
             </span>
           ) : null}
         </Link>
-        <SoundCloudHeaderToggle />
+        {/* SoundCloudHeaderToggle — hidden for now */}
         <HeaderPrefsMenu locale={locale} dict={dict} />
         {searchToggle ? (
           <button

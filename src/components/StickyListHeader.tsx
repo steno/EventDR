@@ -7,7 +7,6 @@ import { useRouter } from "next/navigation";
 import { ArrowLeft, House } from "lucide-react";
 import { AppHeader } from "@/components/AppHeader";
 import { HeaderPrefsMenu } from "@/components/HeaderPrefsMenu";
-import { SoundCloudHeaderToggle } from "@/components/GlobalSoundCloudPlayer";
 import { warmRoute, warmRoutesIdle } from "@/components/IntentLink";
 import { useScrollChromeVisible } from "@/hooks/useScrollChrome";
 import type { Locale } from "@/i18n/config";
@@ -170,7 +169,7 @@ function CompactChromeRow({
       </div>
       <div className="ml-auto flex shrink-0 items-center gap-1.5 sm:gap-2">
         {showWeather ? <WeatherWidget locale={locale} dict={dict} /> : null}
-        <SoundCloudHeaderToggle />
+        {/* SoundCloudHeaderToggle — hidden for now */}
         <HeaderPrefsMenu locale={locale} dict={dict} />
       </div>
     </div>
