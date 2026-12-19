@@ -581,6 +581,8 @@ const FILE_TO_EVENT_ID = {
     "aura-blanco-camilo-taveras-2026-12-19",
   "aura-blanco-camilo-taveras-2026-12-19-table-map.jpg":
     "aura-blanco-camilo-taveras-2026-12-19",
+  "la-lola-blanco-2026-12-19.jpg":
+    "aura-blanco-camilo-taveras-2026-12-19",
   "meclao-aniversario-9-chris-plasencia-2026-12-19.jpg":
     "meclao-aniversario-9-chris-plasencia-2026-12-19",
   "fortaleza-taller-ramon-francisco-2026-12-20.jpg":

@@ -10751,10 +10751,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "kite-street-son-de-keka-navidad-2026-12-12",
-    body: "Saturday 6 PM Christmas dance with El Son de Keka under the chichiguas on Calle Sánchez — centro histórico hang, not Umbrella Street and not Aura BLANCO the next Saturday.",
+    body: "Saturday 6 PM Christmas dance with El Son de Keka under the chichiguas on Calle Sánchez — centro histórico hang, not Umbrella Street and not BLANCO the next Saturday.",
     localized: {
-      es: "Sábado 6 PM baile navideño con El Son de Keka bajo las chichiguas en Calle Sánchez — hang del centro histórico, no Calle de las Sombrillas ni BLANCO de Aura el sábado siguiente.",
-      fr: "Samedi 18 h danse de Noël avec El Son de Keka sous les cerfs-volants sur Calle Sánchez — hang du centre historique, pas Umbrella Street ni BLANCO d’Aura le samedi suivant.",
+      es: "Sábado 6 PM baile navideño con El Son de Keka bajo las chichiguas en Calle Sánchez — hang del centro histórico, no Calle de las Sombrillas ni BLANCO el sábado siguiente.",
+      fr: "Samedi 18 h danse de Noël avec El Son de Keka sous les cerfs-volants sur Calle Sánchez — hang du centre historique, pas Umbrella Street ni BLANCO le samedi suivant.",
     },
     priceFeel: "varies",
     priceNote: "Confirm doors · @kitestreetpop / +1 809-769-8732",
@@ -10823,28 +10823,28 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "aura-blanco-camilo-taveras-2026-12-19",
-    body: "Saturday 8 PM BLANCO at Aura — North Side bills Yona Ramz, Camilo Taveras, and Joaco Venegas with Elkin Rodriguez B2B Fernando Duran opening; buy 3er Chance on TIX (cheaper tiers sold out) and table via +1 849-263-1109. Not Mecla’o’s Aniversario #9 the same night or Green One’s pajama brunch that morning.",
+    body: "Saturday 9 PM BLANCO at La Lola on the Malecón — North Side moved the bill from Aura; same Yona Ramz, Camilo Taveras, and Joaco Venegas lineup. Last Chance RD$1,300 on TIX, extra tables via +1 849-263-1109. TIX still says Aura / 8 PM, so follow North Side’s La Lola update. Not Mecla’o’s Aniversario #9 the same night.",
     localized: {
-      es: "Sábado 8 PM BLANCO en Aura — North Side pone a Yona Ramz, Camilo Taveras y Joaco Venegas con opening Elkin Rodriguez B2B Fernando Duran; compra 3er Chance en TIX (tiers más baratos agotados) y mesa vía +1 849-263-1109. No es el Aniversario #9 de Mecla’o la misma noche ni el pajama brunch de Green One esa mañana.",
-      fr: "Samedi 20 h BLANCO à Aura — North Side programme Yona Ramz, Camilo Taveras et Joaco Venegas avec opening Elkin Rodriguez B2B Fernando Duran ; achetez 3e Chance sur TIX (paliers moins chers épuisés) et table via +1 849-263-1109. Pas l’Aniversario #9 de Mecla’o le même soir ni le pajama brunch Green One ce matin-là.",
+      es: "Sábado 9 PM BLANCO en La Lola en el Malecón — North Side movió el cartel desde Aura; mismo lineup Yona Ramz, Camilo Taveras y Joaco Venegas. Last Chance RD$1,300 en TIX, mesas extras vía +1 849-263-1109. TIX todavía dice Aura / 8 PM, así que sigue la actualización de North Side a La Lola. No es el Aniversario #9 de Mecla’o la misma noche.",
+      fr: "Samedi 21 h BLANCO à La Lola sur le Malecón — North Side a déplacé l’affiche depuis Aura ; même lineup Yona Ramz, Camilo Taveras et Joaco Venegas. Last Chance RD$1,300 sur TIX, tables extra via +1 849-263-1109. TIX indique encore Aura / 20 h, suivez donc la mise à jour North Side vers La Lola. Pas l’Aniversario #9 de Mecla’o le même soir.",
     },
     priceFeel: "moderate",
-    priceNote: "3er Chance RD$1,200 on TIX · tables +1 849-263-1109 · @northsiderd_",
+    priceNote: "Last Chance RD$1,300 on TIX · extra tables +1 849-263-1109 · @northsiderd_",
     priceNoteLocalized: {
-      es: "3er Chance RD$1,200 en TIX · mesas +1 849-263-1109 · @northsiderd_",
-      fr: "3e Chance RD$1,200 sur TIX · tables +1 849-263-1109 · @northsiderd_",
+      es: "Last Chance RD$1,300 en TIX · mesas extras +1 849-263-1109 · @northsiderd_",
+      fr: "Last Chance RD$1,300 sur TIX · tables extra +1 849-263-1109 · @northsiderd_",
     },
-    attribution: "POP research · North Side BLANCO flyers + TIX",
+    attribution: "POP research · North Side BLANCO venue-move posts + TIX",
     researchNotes:
-      "Editor flyer refresh + TIX v3.tix.do/events/blanco — 19|12|26 8PM; Yona Ramz; Camilo Taveras; Joaco Venegas; opening Elkin Rodriguez B2B Fernando Duran; North Side (@northsiderd_); Aura; Brugal; Red Bull; Early Bird RD$800 / Second Chance RD$1,000 sold out; 3er Chance RD$1,200; RSVP 849-263-1109. Hero -v3.",
-    updatedAt: "2026-12-18T19:00:00.000Z",
+      "IG @northsiderd_ aviso 19 Dec — trasladar BLANCO a La Lola Beach Club; caption Que placer volver a casa @lalolabeachclub. Follow-up: See u tonight @lalolabeachclub a partir de las 9:00pm; mesas y muebles extras 849-263-1109. New flyer logos Camilo Taveras / North Side / La Lola beach; Yona Ramz | Camilo Taveras | Joaco Venegas; opening Elkin Rodriguez B2B Fernando Duran; 19|12|26; Brugal / Red Bull. TIX v3.tix.do/events/blanco still lists Aura Beach Club Cabarete / 8:00 PM; Early Bird / Second Chance / 3er Chance sold out; Last Chance RD$1,300. Existing La Lola pin 19.789103,-70.669808.",
+    updatedAt: "2026-12-19T14:30:00.000Z",
   },
   {
     eventId: "green-one-xmas-pajama-brunch-2026-12-19",
-    body: "Saturday 11 AM pajama brunch on the Green One Playa Dorada pool deck — RSVP by 10 Dec; gated residential access, not Aura’s BLANCO that night.",
+    body: "Saturday 11 AM pajama brunch on the Green One Playa Dorada pool deck — RSVP by 10 Dec; gated residential access, not BLANCO at La Lola that night.",
     localized: {
-      es: "Sábado 11 AM pajama brunch en el deck de piscina de Green One Playa Dorada — RSVP antes del 10 dic; acceso residencial controlado, no el BLANCO de Aura esa noche.",
-      fr: "Samedi 11 h pajama brunch sur le deck piscine de Green One Playa Dorada — RSVP avant le 10 déc. ; accès résidentiel contrôlé, pas le BLANCO d’Aura le soir.",
+      es: "Sábado 11 AM pajama brunch en el deck de piscina de Green One Playa Dorada — RSVP antes del 10 dic; acceso residencial controlado, no el BLANCO de La Lola esa noche.",
+      fr: "Samedi 11 h pajama brunch sur le deck piscine de Green One Playa Dorada — RSVP avant le 10 déc. ; accès résidentiel contrôlé, pas le BLANCO de La Lola le soir.",
     },
     priceFeel: "varies",
     priceNote: "RSVP by 10 Dec · +1 829-521-8298 · greenoneplayadorada.com",
@@ -11485,10 +11485,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "sapphic-poetry-night-crea-2026-12-19",
-    body: "Saturday 5:30 PM upstairs at Estudio CREA — poetry, open mic, kombucha cocktails, and Nattmusic closing; RD$200 RSVP / RD$300 door via @estudiocrea.online, not Aura Blanco or Don Limón the same night.",
+    body: "Saturday 5:30 PM upstairs at Estudio CREA — poetry, open mic, kombucha cocktails, and Nattmusic closing; RD$200 RSVP / RD$300 door via @estudiocrea.online, not La Lola Blanco or Don Limón the same night.",
     localized: {
-      es: "Sábado 5:30 PM arriba en Estudio CREA — poesía, open mic, cócteles de kombucha y cierre de Nattmusic; RD$200 RSVP / RD$300 puerta vía @estudiocrea.online, no Aura Blanco ni Don Limón esa misma noche.",
-      fr: "Samedi 17 h 30 à l’étage d’Estudio CREA — poésie, open mic, cocktails kombucha et clôture Nattmusic ; RD$200 RSVP / RD$300 porte via @estudiocrea.online, pas Aura Blanco ni Don Limón la même nuit.",
+      es: "Sábado 5:30 PM arriba en Estudio CREA — poesía, open mic, cócteles de kombucha y cierre de Nattmusic; RD$200 RSVP / RD$300 puerta vía @estudiocrea.online, no Blanco de La Lola ni Don Limón esa misma noche.",
+      fr: "Samedi 17 h 30 à l’étage d’Estudio CREA — poésie, open mic, cocktails kombucha et clôture Nattmusic ; RD$200 RSVP / RD$300 porte via @estudiocrea.online, pas Blanco de La Lola ni Don Limón la même nuit.",
     },
     priceFeel: "budget",
     priceNote: "RD$200 RSVP · RD$300 door · @estudiocrea.online",
@@ -13230,10 +13230,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "meclao-frankely-bday-black-white-2026-12-26",
-    body: "Saturday Frankely B-Day black-and-white rooftop at Mecla'o with Camilo Taveras, DJ Choco, and Chris Plasencia — dress the code, reserve 829-374-7028, and don’t pin Aura’s BLANCO Camilo night from 19 Dic or Green One’s Mitch López the same Saturday.",
+    body: "Saturday Frankely B-Day black-and-white rooftop at Mecla'o with Camilo Taveras, DJ Choco, and Chris Plasencia — dress the code, reserve 829-374-7028, and don’t pin La Lola’s BLANCO Camilo night from 19 Dic or Green One’s Mitch López the same Saturday.",
     localized: {
-      es: "Sábado Frankely B-Day blanco y negro en el rooftop de Mecla'o con Camilo Taveras, DJ Choco y Chris Plasencia — viste el dress code, reserva 829-374-7028, y no pines BLANCO de Aura con Camilo del 19 dic ni Mitch López en Green One el mismo sábado.",
-      fr: "Samedi Frankely B-Day noir et blanc sur le rooftop Mecla'o avec Camilo Taveras, DJ Choco et Chris Plasencia — respectez le dress code, réservez 829-374-7028, et n’épinglez pas BLANCO d’Aura avec Camilo du 19 déc ni Mitch López à Green One le même samedi.",
+      es: "Sábado Frankely B-Day blanco y negro en el rooftop de Mecla'o con Camilo Taveras, DJ Choco y Chris Plasencia — viste el dress code, reserva 829-374-7028, y no pines BLANCO de La Lola con Camilo del 19 dic ni Mitch López en Green One el mismo sábado.",
+      fr: "Samedi Frankely B-Day noir et blanc sur le rooftop Mecla'o avec Camilo Taveras, DJ Choco et Chris Plasencia — respectez le dress code, réservez 829-374-7028, et n’épinglez pas BLANCO de La Lola avec Camilo du 19 déc ni Mitch López à Green One le même samedi.",
     },
     priceFeel: "varies",
     priceNote: "Cover TBA — reservations 829-374-7028 · @meclaorooftop",
@@ -13380,10 +13380,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "meclao-aniversario-9-chris-plasencia-2026-12-19",
-    body: "Saturday Aniversario #9 on the Luis Ginebra rooftop with Chris Plasencia — reserve 829-374-7028 for the farewell-year party, and don’t pin Aura’s BLANCO white party the same night in Cabarete or Frankely’s black-and-white Mecla’o night on 26 Dic.",
+    body: "Saturday Aniversario #9 on the Luis Ginebra rooftop with Chris Plasencia — reserve 829-374-7028 for the farewell-year party, and don’t pin La Lola’s BLANCO white party the same night on the Malecón or Frankely’s black-and-white Mecla’o night on 26 Dic.",
     localized: {
-      es: "Sábado Aniversario #9 en el rooftop de Luis Ginebra con Chris Plasencia — reserva 829-374-7028 para la fiesta del año de despedida, y no pines BLANCO de Aura la misma noche en Cabarete ni el Frankely black-and-white de Mecla’o el 26 dic.",
-      fr: "Samedi Aniversario #9 sur le rooftop Luis Ginebra avec Chris Plasencia — réservez 829-374-7028 pour la fête de l’année d’adieu, et n’épinglez pas BLANCO d’Aura le même soir à Cabarete ni le Frankely noir et blanc de Mecla’o le 26 déc.",
+      es: "Sábado Aniversario #9 en el rooftop de Luis Ginebra con Chris Plasencia — reserva 829-374-7028 para la fiesta del año de despedida, y no pines BLANCO de La Lola la misma noche en el Malecón ni el Frankely black-and-white de Mecla’o el 26 dic.",
+      fr: "Samedi Aniversario #9 sur le rooftop Luis Ginebra avec Chris Plasencia — réservez 829-374-7028 pour la fête de l’année d’adieu, et n’épinglez pas BLANCO de La Lola le même soir sur le Malecón ni le Frankely noir et blanc de Mecla’o le 26 déc.",
     },
     priceFeel: "varies",
     priceNote: "Cover TBA — reserve 829-374-7028 · @meclaorooftop",
@@ -13417,10 +13417,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "ambar-lounge-necro-2026-12-19",
-    body: "Saturday NECRO all-black at Ambar with Corniele and Darvin Estrella — RSVP (809) 781-8677, and don’t confuse it with Aura’s BLANCO white party the same night in Cabarete or Mecla’o’s Aniversario #9 at No. 49.",
+    body: "Saturday NECRO all-black at Ambar with Corniele and Darvin Estrella — RSVP (809) 781-8677, and don’t confuse it with La Lola’s BLANCO white party the same night on the Malecón or Mecla’o’s Aniversario #9 at No. 49.",
     localized: {
-      es: "Sábado NECRO all-black en Ambar con Corniele y Darvin Estrella — RSVP (809) 781-8677, y no lo confundas con BLANCO de Aura la misma noche en Cabarete ni el Aniversario #9 de Mecla’o en el n.º 49.",
-      fr: "Samedi NECRO all-black à Ambar avec Corniele et Darvin Estrella — RSVP (809) 781-8677, et ne le confondez pas avec BLANCO d’Aura le même soir à Cabarete ni l’Aniversario #9 de Mecla’o au n° 49.",
+      es: "Sábado NECRO all-black en Ambar con Corniele y Darvin Estrella — RSVP (809) 781-8677, y no lo confundas con BLANCO de La Lola la misma noche en el Malecón ni el Aniversario #9 de Mecla’o en el n.º 49.",
+      fr: "Samedi NECRO all-black à Ambar avec Corniele et Darvin Estrella — RSVP (809) 781-8677, et ne le confondez pas avec BLANCO de La Lola le même soir sur le Malecón ni l’Aniversario #9 de Mecla’o au n° 49.",
     },
     priceFeel: "varies",
     priceNote: "Cover TBA — RSVP (809) 781-8677 · @ambarloungepop",

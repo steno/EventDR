@@ -193,7 +193,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "kite-street-son-de-keka-navidad-2026-12-12":
     "kite-street-son-de-keka-navidad-2026-12-12.jpg",
   "aura-blanco-camilo-taveras-2026-12-19":
-    "aura-blanco-camilo-taveras-2026-12-19-v3.jpg",
+    "la-lola-blanco-2026-12-19.jpg",
   "meclao-aniversario-9-chris-plasencia-2026-12-19":
     "meclao-aniversario-9-chris-plasencia-2026-12-19.jpg",
   "fortaleza-taller-ramon-francisco-2026-12-20":
@@ -2139,24 +2139,9 @@ const EVENT_GALLERY_SLIDES: Record<
   ],
   "aura-blanco-camilo-taveras-2026-12-19": [
     {
-      file: "aura-blanco-camilo-taveras-2026-12-19-v3.jpg",
-      venueSlug: "aura-beach-club-cabarete",
+      file: "la-lola-blanco-2026-12-19.jpg",
+      venueSlug: "la-lola-malecon",
       label: "Yona · Camilo · Joaco",
-    },
-    {
-      file: "aura-blanco-camilo-taveras-2026-12-19.jpg",
-      venueSlug: "aura-beach-club-cabarete",
-      label: "Camilo Taveras",
-    },
-    {
-      file: "aura-blanco-joaco-venegas-2026-12-19.jpg",
-      venueSlug: "aura-beach-club-cabarete",
-      label: "Joaco Venegas",
-    },
-    {
-      file: "aura-blanco-camilo-taveras-2026-12-19-table-map.jpg",
-      venueSlug: "aura-beach-club-cabarete",
-      label: "Table map",
     },
   ],
   "castillo-mundo-king-daily": [
@@ -2527,6 +2512,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "aura-blanco-camilo-taveras-2026-12-19-v3.jpg",
   "aura-blanco-joaco-venegas-2026-12-19.jpg",
   "aura-blanco-camilo-taveras-2026-12-19-table-map.jpg",
+  "la-lola-blanco-2026-12-19.jpg",
   "meclao-aniversario-9-chris-plasencia-2026-12-19.jpg",
   "fortaleza-taller-ramon-francisco-2026-12-20.jpg",
   "ambar-lounge-necro-2026-12-19.jpg",

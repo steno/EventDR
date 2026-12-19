@@ -13419,7 +13419,7 @@
     "sourceType": "flyer",
     "id": "kite-street-son-de-keka-navidad-2026-12-12",
     "title": "Kite Street — Navidad con El Son de Keka · 12 dic",
-    "description": "Navidad con El Son de Keka en Kite Street POP (Calle de las Chichiguas / Calle Sánchez), centro histórico de Puerto Plata — sábado 12 de diciembre 2026 a las 6:00 PM. Noche de baile navideña bajo las chichiguas con El Son de Keka. Instagram @kitestreetpop. Hang navideño del centro — no es Calle de las Sombrillas, ni BLANCO de Aura el sábado siguiente.",
+    "description": "Navidad con El Son de Keka en Kite Street POP (Calle de las Chichiguas / Calle Sánchez), centro histórico de Puerto Plata — sábado 12 de diciembre 2026 a las 6:00 PM. Noche de baile navideña bajo las chichiguas con El Son de Keka. Instagram @kitestreetpop. Hang navideño del centro — no es Calle de las Sombrillas, ni BLANCO el sábado siguiente.",
     "date": "2026-12-12",
     "time": "6:00 PM",
     "category": "christmas",
@@ -13447,16 +13447,16 @@
     "trending": true,
     "sourceType": "flyer",
     "id": "aura-blanco-camilo-taveras-2026-12-19",
-    "title": "Aura BLANCO — Yona Ramz × Camilo × Joaco · 19 dic",
-    "description": "BLANCO white party en Aura Beach Club Cabarete, Calle Principal — sábado 19 de diciembre 2026 desde las 8:00 PM, organizado por North Side con Yona Ramz, Camilo Taveras y Joaco Venegas; opening set Elkin Rodriguez B2B Fernando Duran (Brugal / Red Bull). Mapa de mesas con VIP de backstage, mesas 1–16 y mesas A; reservaciones +1 849-263-1109 · tickets en TIX (Early Bird RD$800 y Second Chance RD$1,000 agotados; 3er Chance RD$1,200) · Instagram @northsiderd_ / @auracabarete. Sábado de beach club en Cabarete — no es el Aniversario #9 de Mecla’o con Chris Plasencia la misma noche en Puerto Plata, ni el XMAS Pajama Brunch de Green One esa mañana en Playa Dorada.",
+    "title": "La Lola BLANCO — Yona Ramz × Camilo × Joaco · 19 dic",
+    "description": "BLANCO white party en La Lola Beach Club, Avenida Gregorio Luperón (Malecón), Puerto Plata — sábado 19 de diciembre 2026 desde las 9:00 PM. North Side trasladó el cartel desde Aura Cabarete; el lineup sigue con Yona Ramz, Camilo Taveras y Joaco Venegas, opening Elkin Rodriguez B2B Fernando Duran (Brugal / Red Bull). Mesas extras vía +1 849-263-1109 · tickets en TIX (Last Chance RD$1,300; tiers anteriores agotados) · Instagram @northsiderd_ / @lalolabeachclub. TIX todavía lista Aura y las 8:00 PM — sigue la actualización de North Side: La Lola / 9:00 PM. Sábado de beach club en el Malecón — no es el Aniversario #9 de Mecla’o con Chris Plasencia la misma noche en el centro, ni ALEVA Color Vibe en La Lola la mañana siguiente.",
     "date": "2026-12-19",
     "category": "parties",
     "categories": [
       "music",
       "dance"
     ],
-    "sourceUrl": "https://v3.tix.do/events/blanco",
-    "instagram": "auracabarete",
+    "sourceUrl": "https://www.instagram.com/northsiderd_/p/DhHGR-nBAmf/",
+    "instagram": "northsiderd_",
     "lineup": [
       "Yona Ramz",
       "Camilo Taveras",
@@ -13467,18 +13467,20 @@
     ],
     "imageEmoji": "🤍",
     "phone": "+18492631109",
-    "venue": "Aura Beach Club Cabarete",
-    "venueSlug": "aura-beach-club-cabarete",
-    "address": "Calle Principal, Cabarete",
-    "lat": 19.7500769,
-    "lng": -70.4070417,
-    "location": "Cabarete",
-    "time": "8:00 PM",
+    "venue": "La Lola Beach Club",
+    "venueSlug": "la-lola-malecon",
+    "address": "Avenida Gregorio Luperón (Malecón), Puerto Plata",
+    "lat": 19.789103,
+    "lng": -70.669808,
+    "location": "Puerto Plata",
+    "time": "9:00 PM",
     "ticketUrl": "https://v3.tix.do/events/blanco",
-    "admissionPrice": "RD$1,200",
+    "admissionPrice": "RD$1,300",
     "photoTags": [
       "northsiderd_",
-      "yonaramzmusic"
+      "yonaramzmusic",
+      "djcamilotaveras",
+      "joacovenegasdr"
     ]
   },
   {
@@ -13487,7 +13489,7 @@
     "sourceType": "flyer",
     "id": "green-one-xmas-pajama-brunch-2026-12-19",
     "title": "Green One — XMAS Pajama Brunch · 19 dic",
-    "description": "XMAS Pajama Brunch en Green One Sports Bar (casa club / piscina Green One Playa Dorada), Carretera Luperón Km 5 — sábado 19 de diciembre 2026 a las 11:00 AM. RSVP a más tardar el 10 de diciembre 2026. El acceso de invitados puede ser controlado — confirma antes del Uber · +1 829-521-8298 · greenoneplayadorada.com. Brunch de piscina residencial en Playa Dorada — no es la white party BLANCO de Aura esa noche en Cabarete.",
+    "description": "XMAS Pajama Brunch en Green One Sports Bar (casa club / piscina Green One Playa Dorada), Carretera Luperón Km 5 — sábado 19 de diciembre 2026 a las 11:00 AM. RSVP a más tardar el 10 de diciembre 2026. El acceso de invitados puede ser controlado — confirma antes del Uber · +1 829-521-8298 · greenoneplayadorada.com. Brunch de piscina residencial en Playa Dorada — no es la white party BLANCO esa noche en La Lola en el Malecón.",
     "date": "2026-12-19",
     "time": "11:00 AM",
     "category": "christmas",
@@ -14702,7 +14704,7 @@
   {
     "id": "sapphic-poetry-night-crea-2026-12-19",
     "title": "Sapphic Poetry Night — Estudio CREA · 19 dic",
-    "description": "Sapphic Poetry Night en Estudio CREA, Plaza Popular (arriba del Banco Popular), Cabarete — sábado 19 de diciembre 2026 a las 5:30 PM. Poesía, acoustic jam, open mic, cócteles de kombucha de Cian’s Apothecary y DJ set de cierre de Nattmusic (@_nattmusic). Con @hija.de.atabey y @cians.apothecary. RD$200 RSVP · RD$300 en puerta; RSVP y sign-up de performers vía Instagram @estudiocrea.online. Noche de arte comunitaria inclusiva arriba — no el Blanco Camilo Taveras de Aura ni el 3er aniversario de Don Limón el mismo sábado.",
+    "description": "Sapphic Poetry Night en Estudio CREA, Plaza Popular (arriba del Banco Popular), Cabarete — sábado 19 de diciembre 2026 a las 5:30 PM. Poesía, acoustic jam, open mic, cócteles de kombucha de Cian’s Apothecary y DJ set de cierre de Nattmusic (@_nattmusic). Con @hija.de.atabey y @cians.apothecary. RD$200 RSVP · RD$300 en puerta; RSVP y sign-up de performers vía Instagram @estudiocrea.online. Noche de arte comunitaria inclusiva arriba — no el Blanco Camilo Taveras de La Lola ni el 3er aniversario de Don Limón el mismo sábado.",
     "date": "2026-12-19",
     "time": "5:30 PM",
     "location": "Cabarete",
@@ -17484,7 +17486,7 @@
   {
     "id": "meclao-frankely-bday-black-white-2026-12-26",
     "title": "Mecla'o — Frankely B-Day Black & White · 26 dic",
-    "description": "Frankely B-Day: Black and White en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — sábado 26 de diciembre 2026 con Camilo Taveras, DJ Choco y DJ Chris Plasencia. Dress code blanco y negro; host Randy Desing. Cover y hora de inicio no están impresos. Reservas 829-374-7028 · Instagram @meclaorooftop. Sábado en el rooftop de Luis Ginebra — no es BLANCO de Aura con Camilo Taveras el 19 dic en Cabarete, ni Mitch López en vivo en Green One el mismo sábado en Playa Dorada.",
+    "description": "Frankely B-Day: Black and White en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — sábado 26 de diciembre 2026 con Camilo Taveras, DJ Choco y DJ Chris Plasencia. Dress code blanco y negro; host Randy Desing. Cover y hora de inicio no están impresos. Reservas 829-374-7028 · Instagram @meclaorooftop. Sábado en el rooftop de Luis Ginebra — no es BLANCO de La Lola con Camilo Taveras el 19 dic en el Malecón, ni Mitch López en vivo en Green One el mismo sábado en Playa Dorada.",
     "date": "2026-12-26",
     "location": "Puerto Plata",
     "venue": "Mecla'o Rooftop Lounge",
@@ -17724,7 +17726,7 @@
     ],
     "id": "meclao-aniversario-9-chris-plasencia-2026-12-19",
     "title": "Mecla'o — Aniversario #9 · Chris Plasencia",
-    "description": "Aniversario Meclao #9 con Chris Plasencia en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — sábado 19 de diciembre 2026. Cover y hora de inicio no están impresos. Reservas 829-374-7028 · Instagram @meclaorooftop. Sábado en el rooftop de Luis Ginebra por el 9.º aniversario / último año juntos — no es BLANCO de Aura con Yona Ramz la misma noche en Cabarete, ni el Frankely B-Day Black & White de Mecla’o el 26 dic.",
+    "description": "Aniversario Meclao #9 con Chris Plasencia en Mecla'o Rooftop Lounge, Av. Luis Ginebra No. 49, Puerto Plata — sábado 19 de diciembre 2026. Cover y hora de inicio no están impresos. Reservas 829-374-7028 · Instagram @meclaorooftop. Sábado en el rooftop de Luis Ginebra por el 9.º aniversario / último año juntos — no es BLANCO de La Lola con Yona Ramz la misma noche en el Malecón, ni el Frankely B-Day Black & White de Mecla’o el 26 dic.",
     "lineup": [
       "Chris Plasencia",
       "Aniversario Meclao #9"
@@ -17788,7 +17790,7 @@
       "darvinestrella"
     ],
     "title": "Ambar Lounge — NECRO · 19 dic",
-    "description": "NECRO — All Black Is Better en Ambar Lounge POP, Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata — sábado 19 de diciembre 2026 con DJ Corniele y Darvin Estrella. Cover y hora de inicio no están impresos. RSVP (809) 781-8677 · Instagram @ambarloungepop. Sábado all-black en Luis Ginebra — no es BLANCO de Aura la misma noche en Cabarete, ni el Aniversario #9 de Mecla’o con Chris Plasencia en el n.º 49.",
+    "description": "NECRO — All Black Is Better en Ambar Lounge POP, Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata — sábado 19 de diciembre 2026 con DJ Corniele y Darvin Estrella. Cover y hora de inicio no están impresos. RSVP (809) 781-8677 · Instagram @ambarloungepop. Sábado all-black en Luis Ginebra — no es BLANCO de La Lola la misma noche en el Malecón, ni el Aniversario #9 de Mecla’o con Chris Plasencia en el n.º 49.",
     "lineup": [
       "NECRO",
       "DJ Corniele",

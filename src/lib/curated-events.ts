@@ -2050,9 +2050,10 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
   },
   "aura-blanco-camilo-taveras-2026-12-19": {
     isFree: false,
-    admissionPrice: "RD$1,200",
+    admissionPrice: "RD$1,300",
     phone: "+18492631109",
-    venueSlug: "aura-beach-club-cabarete",
+    venueSlug: "la-lola-malecon",
+    sourceUrl: "https://www.instagram.com/northsiderd_/p/DhHGR-nBAmf/",
   },
   "meclao-aniversario-9-chris-plasencia-2026-12-19": {
     callForPricing: true,
