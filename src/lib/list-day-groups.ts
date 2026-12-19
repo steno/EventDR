@@ -37,6 +37,15 @@ export function browseDayHeadingDate(
   return today;
 }
 
+/** Calendar date for the Today / Tomorrow listing heading. */
+export function listingDayForTimeRange(
+  range: "today" | "tomorrow",
+  now: Date = new Date(),
+): string {
+  const today = localDateISO(now);
+  return range === "today" ? today : addDaysISO(today, 1);
+}
+
 /** Keep each day's existing order, but put calendar days in date order. */
 export function eventsInCalendarOrder<T extends DatedEvent>(
   events: T[],

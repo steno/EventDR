@@ -43,6 +43,7 @@ import { clusterRecurringVenueEvents } from "@/lib/venue-recurring-siblings";
 import {
   eventsInAllBrowseOrder,
   eventsInWeekendOrder,
+  listingDayForTimeRange,
   splitAllBrowseSections,
   splitWeekendDayGroups,
 } from "@/lib/list-day-groups";
@@ -484,18 +485,42 @@ export function FilteredEventList({
     calendarRecurringTotal > calendarRecurring.length;
 
   /**
+   * Mobile / mid All-tab: stacked day headings + card grids (xl uses fold).
+   * Today / Tomorrow: one sticky date bar for that calendar day (same chrome
+   * as All). Recurring nights stay under the day — a weekly tail would hide
+   * them from a single-day chip. Venue `sectionTitle` lists stay ungrouped.
+   *
    * Truncated grids fill leftover columns with extra events so More events
    * can sit on a complete row. The add-event teaser only appears once the
    * full list is already on screen.
    */
-  /** Mobile / mid All-tab: stacked day headings + card grids (xl uses fold). */
-  const allListSections = useMemo(
-    () =>
-      activeRange === "all" && !(allBrowseSections && isXlShell)
-        ? splitAllBrowseSections(visibleEvents)
-        : null,
-    [activeRange, allBrowseSections, isXlShell, visibleEvents],
-  );
+  const allListSections = useMemo(() => {
+    if (activeRange === "all" && !(allBrowseSections && isXlShell)) {
+      return splitAllBrowseSections(visibleEvents);
+    }
+    if (
+      !sectionTitle &&
+      (activeRange === "today" || activeRange === "tomorrow") &&
+      visibleEvents.length > 0
+    ) {
+      return {
+        days: [
+          {
+            date: listingDayForTimeRange(activeRange),
+            events: visibleEvents,
+          },
+        ],
+        recurring: [] as typeof visibleEvents,
+      };
+    }
+    return null;
+  }, [
+    activeRange,
+    allBrowseSections,
+    isXlShell,
+    sectionTitle,
+    visibleEvents,
+  ]);
 
   // Day/section stickies mount after chrome may already be tucked — re-apply hide attrs.
   useLayoutEffect(() => {
@@ -517,7 +542,10 @@ export function FilteredEventList({
   // End teaser (when the last day is already full) starts a fresh row.
   const fillSpan =
     view === "cards"
-      ? activeRange === "weekend" || activeRange === "all"
+      ? activeRange === "weekend" ||
+        activeRange === "all" ||
+        activeRange === "today" ||
+        activeRange === "tomorrow"
         ? "full"
         : leftover || "full"
       : undefined;

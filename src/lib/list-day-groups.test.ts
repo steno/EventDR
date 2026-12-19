@@ -7,6 +7,7 @@ import {
   eventsInAllBrowseOrder,
   eventsInCalendarOrder,
   eventsInWeekendOrder,
+  listingDayForTimeRange,
   splitAllBrowseSections,
   splitWeekendDayGroups,
   weekendHeadingDate,
@@ -63,6 +64,18 @@ describe("browseDayHeadingDate", () => {
       ),
       "2026-11-01",
     );
+  });
+});
+
+describe("listingDayForTimeRange", () => {
+  const saturday = new Date("2026-12-19T15:00:00-04:00");
+
+  it("returns today for the Today chip", () => {
+    assert.equal(listingDayForTimeRange("today", saturday), "2026-12-19");
+  });
+
+  it("returns the next calendar day for Tomorrow", () => {
+    assert.equal(listingDayForTimeRange("tomorrow", saturday), "2026-12-20");
   });
 });
 
