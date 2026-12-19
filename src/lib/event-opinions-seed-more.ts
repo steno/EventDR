@@ -11210,11 +11210,11 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     updatedAt: "2026-11-27T17:15:00.000Z",
   },
   {
-    eventId: "aqualia-kids-rave-host-2026-12-19",
-    body: "Saturday 4:30 PM The Host × AqualiaKids rave in La Estancia — RD$1,800 per child (2 for RD$3,000), adults free, ages 2+ with a guardian; register on @thehost_rd bio, not Spot Land Laser Tag.",
+    eventId: "aqualia-kids-rave-host-2026-12-26",
+    body: "Saturday 26 Dec 4:30 PM The Host × AqualiaKids rave in La Estancia (moved from the 19th) — RD$1,800 per child (2 for RD$3,000), adults free, ages 2+ with a guardian; register on @thehost_rd bio, not Spot Land Laser Tag.",
     localized: {
-      es: "Sábado 4:30 PM Kids Rave The Host × AqualiaKids en La Estancia — RD$1,800 por niño (2 por RD$3,000), adultos gratis, desde 2 años con tutor; inscríbete en la bio de @thehost_rd, no es Laser Tag de Spot Land.",
-      fr: "Samedi 16 h 30 Kids Rave The Host × AqualiaKids à La Estancia — RD$1,800 par enfant (2 pour RD$3,000), adultes gratuits, dès 2 ans avec tuteur ; inscription via bio @thehost_rd, pas le Laser Tag Spot Land.",
+      es: "Sábado 26 dic 4:30 PM Kids Rave The Host × AqualiaKids en La Estancia (movido del 19) — RD$1,800 por niño (2 por RD$3,000), adultos gratis, desde 2 años con tutor; inscríbete en la bio de @thehost_rd, no es Laser Tag de Spot Land.",
+      fr: "Samedi 26 déc 16 h 30 Kids Rave The Host × AqualiaKids à La Estancia (reporté du 19) — RD$1,800 par enfant (2 pour RD$3,000), adultes gratuits, dès 2 ans avec tuteur ; inscription via bio @thehost_rd, pas le Laser Tag Spot Land.",
     },
     priceFeel: "moderate",
     priceNote: "RD$1,800 / child · 2 for RD$3,000 · adults free — @thehost_rd bio form",
@@ -11222,10 +11222,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       es: "RD$1,800 / niño · 2 por RD$3,000 · adultos gratis — formulario bio @thehost_rd",
       fr: "RD$1,800 / enfant · 2 pour RD$3,000 · adultes gratuits — formulaire bio @thehost_rd",
     },
-    attribution: "POP research · @thehost_rd × @aqualiakids Kids Rave carousel",
+    attribution: "POP research · @thehost_rd × @aqualiakids Kids Rave reschedule flyer",
     researchNotes:
-      "Editor carousel — THE HOST X AQUALIAKIDS; KIDS RAVE; 19 DIC 4:30PM; Aqualia Kids Indoor Playground; RD$1800 / 2x3000; adults free; ages 2+; guardian required; DJ, goodie bag, pintacaritas, snacks; form in bio.",
-    updatedAt: "2026-11-28T16:00:00.000Z",
+      "Editor flyer — THE HOST X AQUALIAKIDS; KIDS RAVE; 26 DIC 4:30PM (moved from 19 DIC); Aqualia Kids Indoor Playground; RD$1800 / 2x3000; adults free; ages 2+; guardian required; DJ, goodie bag, pintacaritas, snacks; form in bio.",
+    updatedAt: "2026-12-18T21:30:00.000Z",
   },
   {
     eventId: "spotland-fit-fusion-night-volumen-2-2026-12-03",

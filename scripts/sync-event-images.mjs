@@ -1483,11 +1483,11 @@ const FILE_TO_VENUE_SLUG = {
     "hard-rock-trio-los-panchos-alisha-2027-02-14",
   "isabela-food-fest-el-nene-amenazzy-2026-12-19.jpg":
     "isabela-food-fest-el-nene-amenazzy-2026-12-19",
-  "aqualia-kids-rave-host-2026-12-19.jpg": "aqualia-kids-rave-host-2026-12-19",
+  "aqualia-kids-rave-host-2026-12-26.jpg": "aqualia-kids-rave-host-2026-12-26",
   "aqualia-kids-rave-host-2026-12-19-incluye.jpg":
-    "aqualia-kids-rave-host-2026-12-19",
+    "aqualia-kids-rave-host-2026-12-26",
   "aqualia-kids-rave-host-2026-12-19-info.jpg":
-    "aqualia-kids-rave-host-2026-12-19",
+    "aqualia-kids-rave-host-2026-12-26",
   "spotland-fit-fusion-night-volumen-2-2026-12-03.jpg":
     "spotland-fit-fusion-night-volumen-2-2026-12-03",
   "spotland-fit-fusion-night-volumen-2-2026-12-03-v2.jpg":
