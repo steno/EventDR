@@ -1471,6 +1471,8 @@ const FILE_TO_VENUE_SLUG = {
   "037-bar-meneo-agapito-2026-11-28.jpg": "037-bar-meneo-agapito-2026-11-28",
   "evolution-2ble-k-bujia-planton-2026-12-19.jpg":
     "evolution-2ble-k-bujia-planton-2026-12-19",
+  "evolution-2ble-k-bujia-planton-2026-12-19-v2.jpg":
+    "evolution-2ble-k-bujia-planton-2026-12-19",
   "los-primos-noche-de-perreo-dj-flaco-2026-11-28.jpg":
     "los-primos-noche-de-perreo-dj-flaco-2026-11-28",
   "tiki-bar-retromix-poche-jaquez-2026-11-28.jpg":

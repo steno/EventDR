@@ -11062,10 +11062,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "evolution-2ble-k-bujia-planton-2026-12-19",
-    body: "Saturday club bill at Evolution Antigua Villana with 2BLE K, Bujía Lirical, and Plantón RD plus DJs Yordy / Maikol — San Marcos perreo night, not Isabela Food Fest the same weekend; cover TBA, and the room posts no menores.",
+    body: "Saturday club bill at Evolution Antigua Villana with El Rapper RD, 2BLE K, Bujía Lirical, and Plantón RD plus DJs Yordy / Maikol — San Marcos perreo night, not Isabela Food Fest the same weekend; cover TBA, and the room posts no menores.",
     localized: {
-      es: "Cartel de sábado en Evolution Antigua Villana con 2BLE K, Bujía Lirical y Plantón RD más DJs Yordy / Maikol — noche de perreo en San Marcos, no Isabela Food Fest ese fin de semana; cover por confirmar, y la sala anuncia no menores.",
-      fr: "Affiche du samedi à Evolution Antigua Villana avec 2BLE K, Bujía Lirical et Plantón RD plus DJs Yordy / Maikol — soirée perreo à San Marcos, pas Isabela Food Fest ce week-end ; cover à confirmer, et la salle affiche no menores.",
+      es: "Cartel de sábado en Evolution Antigua Villana con El Rapper RD, 2BLE K, Bujía Lirical y Plantón RD más DJs Yordy / Maikol — noche de perreo en San Marcos, no Isabela Food Fest ese fin de semana; cover por confirmar, y la sala anuncia no menores.",
+      fr: "Affiche du samedi à Evolution Antigua Villana avec El Rapper RD, 2BLE K, Bujía Lirical et Plantón RD plus DJs Yordy / Maikol — soirée perreo à San Marcos, pas Isabela Food Fest ce week-end ; cover à confirmer, et la salle affiche no menores.",
     },
     priceFeel: "varies",
     priceNote: "Cover TBA · 18+ door — @evolution_disco_club146 · +1 849-253-5178",
@@ -11074,10 +11074,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       fr: "Cover à confirmer · porte 18+ — @evolution_disco_club146 · +1 849-253-5178",
     },
     attribution:
-      "POP research · @evolution_disco_club146 2BLE K / Bujía / Plantón flyer + caption",
+      "POP research · @evolution_disco_club146 El Rapper RD / 2BLE K / Bujía / Plantón flyer + caption",
     researchNotes:
-      "Editor flyer + IG — Sáb 19 Dic; 2BLE K; Bujía Lirical; Plantón RD; DJ Yordy Mundial; DJ Maikol El MVP; Respira Tu Dema; San Marcos; Tao Préstamos / Kako 40. photoTags elplantonrd bujialiricalrd dj_maikol yordymundial29 respiratudema031. ageHint 18-plus (venue no menores).",
-    updatedAt: "2026-11-27T15:45:00.000Z",
+      "Editor flyer refresh 19 Dec — Sáb 19 Dic; El Rapper RD added; 2BLE K; Bujía Lirical; Plantón RD; DJ Yordy Mundial; DJ Maikol El MVP; Respira Tu Dema; San Marcos; Tao Préstamos / Kako 40. photoTags elplantonrd bujialiricalrd dj_maikol yordymundial29 respiratudema031. ageHint 18-plus (venue no menores). Hero filename bump v2.",
+    updatedAt: "2026-12-19T19:30:00.000Z",
   },
   {
     eventId: "los-primos-noche-de-perreo-dj-flaco-2026-11-28",
@@ -11704,10 +11704,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "vinoteca-meneo-agapito-2026-12-19",
-    body: "Free Christmas típico from 10 PM at Vinoteca / Hotel Marien Costa Dorada with Meneo La Voz and Agapito Almonte — wine-house accordion night, not Evolution’s 2BLE K club bill the same Saturday and not their 037 Malecón set on 28 Nov; WhatsApp +1 849-451-1197 for tables.",
+    body: "Free Christmas típico from 10 PM at Vinoteca / Hotel Marien Costa Dorada with Meneo La Voz and Agapito Almonte — wine-house accordion night, not Evolution’s El Rapper RD / 2BLE K club bill the same Saturday and not their 037 Malecón set on 28 Nov; WhatsApp +1 849-451-1197 for tables.",
     localized: {
-      es: "Típico navideño gratis desde las 10 PM en Vinoteca / Hotel Marien Costa Dorada con Meneo La Voz y Agapito Almonte — noche de acordeón de vinoteca, no el cartel 2BLE K de Evolution el mismo sábado ni su set en 037 Malecón del 28 nov; WhatsApp +1 849-451-1197 para mesas.",
-      fr: "Típico de Noël gratuit dès 22 h à Vinoteca / Hotel Marien Costa Dorada avec Meneo La Voz et Agapito Almonte — soirée accordéon wine house, pas le bill 2BLE K d’Evolution le même samedi ni leur set au 037 Malecón du 28 nov. ; WhatsApp +1 849-451-1197 pour les tables.",
+      es: "Típico navideño gratis desde las 10 PM en Vinoteca / Hotel Marien Costa Dorada con Meneo La Voz y Agapito Almonte — noche de acordeón de vinoteca, no el cartel El Rapper RD / 2BLE K de Evolution el mismo sábado ni su set en 037 Malecón del 28 nov; WhatsApp +1 849-451-1197 para mesas.",
+      fr: "Típico de Noël gratuit dès 22 h à Vinoteca / Hotel Marien Costa Dorada avec Meneo La Voz et Agapito Almonte — soirée accordéon wine house, pas le bill El Rapper RD / 2BLE K d’Evolution le même samedi ni leur set au 037 Malecón du 28 nov. ; WhatsApp +1 849-451-1197 pour les tables.",
     },
     priceFeel: "free",
     priceNote: "Free entry — WA +1 849-451-1197 · @vinotecamarienpp",

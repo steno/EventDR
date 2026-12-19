@@ -1174,7 +1174,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "037-bar-meneo-agapito-2026-11-28":
     "037-bar-meneo-agapito-2026-11-28.jpg",
   "evolution-2ble-k-bujia-planton-2026-12-19":
-    "evolution-2ble-k-bujia-planton-2026-12-19.jpg",
+    "evolution-2ble-k-bujia-planton-2026-12-19-v2.jpg",
   "los-primos-noche-de-perreo-dj-flaco-2026-11-28":
     "los-primos-noche-de-perreo-dj-flaco-2026-11-28.jpg",
   "tiki-bar-retromix-poche-jaquez-2026-11-28":
@@ -2446,6 +2446,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "docean-bar-el-prodigio-2026-12-26-v2.jpg",
   "037-bar-meneo-agapito-2026-11-28.jpg",
   "evolution-2ble-k-bujia-planton-2026-12-19.jpg",
+  "evolution-2ble-k-bujia-planton-2026-12-19-v2.jpg",
   "los-primos-noche-de-perreo-dj-flaco-2026-11-28.jpg",
   "tiki-bar-retromix-poche-jaquez-2026-11-28.jpg",
   "santa-fe-nye-2026-12-31-v2.jpg",
