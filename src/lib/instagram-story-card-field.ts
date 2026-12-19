@@ -170,6 +170,18 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#9a9590",
     to: "#1c1b1b",
   },
+  // Ambar NECRO — all-black plate; auto sampling skips black and falls to
+  // brand orange. Dark anthracite share mat (user pick).
+  "ambar-lounge-necro-2026-12-19": {
+    from: "#3a3f44",
+    to: "#1c2024",
+  },
+  // Mecla'o Aniversario #9 — match the SAB 19 gold gradient on the flyer
+  // (highlight #ffd85f → deep gold #d27c0f). Auto sampling remaps amber hues.
+  "meclao-aniversario-9-chris-plasencia-2026-12-19": {
+    from: "#ffd85f",
+    to: "#d27c0f",
+  },
 };
 
 export function getStoryFieldOverride(
