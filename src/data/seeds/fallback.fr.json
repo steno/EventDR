@@ -16951,9 +16951,42 @@
   },
   {
     "id": "voyvoy-saturday-session-2026-12-19",
-    "title": "VOYVOY Saturday Session de Noël — Luca Pereyra & Jeanpi · 19 déc",
-    "description": "Saturday Session de Noël à VOYVOY Cabarete le samedi 19 décembre 2026 — Luca Pereyra et Jeanpi. Heure de début et cover absents du flyer ; énergie dance face à la baie jusqu’à tard (ouvert jusqu’à 3 h les samedis). Instagram @voyvoybar · +1 809-571-0805. Session de Noël — pas TeF Grooves à Natura le même soir, ni le Nouvel An Randall le 31 déc à VOYVOY.",
+    "title": "VOYVOY Saturday Session — Ale Álvarez & Eduardo Peña · 19 déc",
+    "description": "Saturday Session à VOYVOY Cabarete le samedi 19 décembre 2026 — Ale Álvarez et Eduardo Peña, 22 h–4 h, entrée libre. Énergie dance face à la baie sur Cabarete Beach. Instagram @voyvoybar · +1 809-571-0805. Pas TeF Grooves à Natura le même soir, ni la session de Noël Luca Pereyra / Jeanpi le 26 déc à VOYVOY.",
     "date": "2026-12-19",
+    "time": "10:00 PM–4:00 AM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18095710805",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/p/DhEE3FWJWRt/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "Ale Álvarez",
+      "Eduardo Peña"
+    ],
+    "imageEmoji": "🪩",
+    "photoTags": [
+      "alejandroalvarezzbr",
+      "eduardopenam_"
+    ]
+  },
+  {
+    "id": "voyvoy-saturday-session-2026-12-26",
+    "title": "VOYVOY Saturday Session de Noël — Luca Pereyra & Jeanpi · 26 déc",
+    "description": "Saturday Session de Noël à VOYVOY Cabarete le samedi 26 décembre 2026 — Luca Pereyra et Jeanpi. Heure de début et cover absents du flyer ; énergie dance face à la baie jusqu’à tard (ouvert jusqu’à 3 h les samedis). Instagram @voyvoybar · +1 809-571-0805. Session de Noël — pas la soirée Grinch de Toscana avec DJ Soky & DJ Gaby Luna le même samedi à Puerto Plata, ni la session Ale Álvarez / Eduardo Peña du 19 décembre.",
+    "date": "2026-12-26",
     "time": "Until 3:00 AM",
     "location": "Cabarete",
     "venue": "VOYVOY Cabarete",
@@ -16979,38 +17012,9 @@
     "imageEmoji": "🎄"
   },
   {
-    "id": "voyvoy-saturday-session-2026-12-26",
-    "title": "VOYVOY Saturday Session — Ale Álvarez & Eduardo Peña · 26 déc",
-    "description": "Saturday Session à VOYVOY Cabarete le samedi 26 décembre 2026 — Ale Álvarez et Eduardo Peña. Heure de début et cover absents du flyer ; énergie dance face à la baie jusqu’à tard (ouvert jusqu’à 3 h les samedis). Instagram @voyvoybar · +1 809-571-0805. Session après Noël — pas la soirée Grinch de Toscana avec DJ Soky & DJ Gaby Luna le même samedi à Puerto Plata, ni la session Luca Pereyra / Jeanpi du 19 décembre.",
-    "date": "2026-12-26",
-    "time": "Until 3:00 AM",
-    "location": "Cabarete",
-    "venue": "VOYVOY Cabarete",
-    "venueSlug": "voyvoy-cabarete",
-    "lat": 19.7502161,
-    "lng": -70.4066784,
-    "category": "parties",
-    "categories": [
-      "music",
-      "dance"
-    ],
-    "format": "physical",
-    "trending": true,
-    "callForPricing": true,
-    "phone": "+18095710805",
-    "sourceType": "flyer",
-    "sourceUrl": "https://www.instagram.com/voyvoybar/",
-    "instagram": "voyvoybar",
-    "lineup": [
-      "Ale Álvarez",
-      "Eduardo Peña"
-    ],
-    "imageEmoji": "🪩"
-  },
-  {
     "id": "toscana-nightclub-grinch-soky-luna-2026-12-26",
     "title": "Toscana — Se Desacató el Grinch · DJ Soky & DJ Luna · 26 déc",
-    "description": "Esta Navidad el Grinch se desacató : soirée de Noël à Toscana Nightclub avec DJ Soky et DJ Gaby Luna (DJ Luna) — samedi 26 décembre 2026, Plaza Siblings Food Park, segundo nivel, Av. Luis Ginebra, Puerto Plata (à côté du Palacio de Justicia). Prévente RD$300 / RD$500 à la porte ; billets WhatsApp 849-277-9659 · Instagram @toscana_nightclub · @djsoky · @djgabyluna. Soirée club de Noël — pas la Saturday Session Ale Álvarez / Eduardo Peña à VOYVOY la même nuit à Cabarete, ni El Rey de la Navidad de Chameleon le 27 déc à Sosúa.",
+    "description": "Esta Navidad el Grinch se desacató : soirée de Noël à Toscana Nightclub avec DJ Soky et DJ Gaby Luna (DJ Luna) — samedi 26 décembre 2026, Plaza Siblings Food Park, segundo nivel, Av. Luis Ginebra, Puerto Plata (à côté du Palacio de Justicia). Prévente RD$300 / RD$500 à la porte ; billets WhatsApp 849-277-9659 · Instagram @toscana_nightclub · @djsoky · @djgabyluna. Soirée club de Noël — pas la Saturday Session de Noël Luca Pereyra / Jeanpi à VOYVOY la même nuit à Cabarete, ni El Rey de la Navidad de Chameleon le 27 déc à Sosúa.",
     "date": "2026-12-26",
     "location": "Puerto Plata",
     "venue": "Toscana Nightclub",

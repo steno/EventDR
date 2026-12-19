@@ -1129,9 +1129,9 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "tef-grooves-natura-cabana-2026-12-19":
     "tef-grooves-natura-cabana-2026-12-19.jpg",
   "voyvoy-saturday-session-2026-12-19":
-    "voyvoy-saturday-session-2026-12-19.jpg",
+    "voyvoy-saturday-session-2026-12-19-v2.jpg",
   "voyvoy-saturday-session-2026-12-26":
-    "voyvoy-saturday-session-2026-12-26.jpg",
+    "voyvoy-saturday-session-2026-12-26-v2.jpg",
   "toscana-nightclub-grinch-soky-luna-2026-12-26":
     "toscana-nightclub-grinch-soky-luna-2026-12-26.jpg",
   "voyvoy-nye-randall-2026-12-31": "voyvoy-nye-randall-2026-12-31.jpg",
@@ -2397,7 +2397,9 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "toscana-nightclub-jacob-henriquez-2026-12-19-v2.jpg",
   "tef-grooves-natura-cabana-2026-12-19.jpg",
   "voyvoy-saturday-session-2026-12-19.jpg",
+  "voyvoy-saturday-session-2026-12-19-v2.jpg",
   "voyvoy-saturday-session-2026-12-26.jpg",
+  "voyvoy-saturday-session-2026-12-26-v2.jpg",
   "toscana-nightclub-grinch-soky-luna-2026-12-26.jpg",
   "voyvoy-nye-randall-2026-12-31.jpg",
   "groundzero-musica-sobre-ruedas-2026-12-20.jpg",

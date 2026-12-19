@@ -1198,7 +1198,11 @@ const FILE_TO_EVENT_ID = {
     "tef-grooves-natura-cabana-2026-12-19",
   "voyvoy-saturday-session-2026-12-19.jpg":
     "voyvoy-saturday-session-2026-12-19",
+  "voyvoy-saturday-session-2026-12-19-v2.jpg":
+    "voyvoy-saturday-session-2026-12-19",
   "voyvoy-saturday-session-2026-12-26.jpg":
+    "voyvoy-saturday-session-2026-12-26",
+  "voyvoy-saturday-session-2026-12-26-v2.jpg":
     "voyvoy-saturday-session-2026-12-26",
   "toscana-nightclub-grinch-soky-luna-2026-12-26.jpg":
     "toscana-nightclub-grinch-soky-luna-2026-12-26",
@@ -1675,7 +1679,11 @@ const FILE_TO_VENUE_SLUG = {
     "tef-grooves-natura-cabana-2026-12-19",
   "voyvoy-saturday-session-2026-12-19.jpg":
     "voyvoy-saturday-session-2026-12-19",
+  "voyvoy-saturday-session-2026-12-19-v2.jpg":
+    "voyvoy-saturday-session-2026-12-19",
   "voyvoy-saturday-session-2026-12-26.jpg":
+    "voyvoy-saturday-session-2026-12-26",
+  "voyvoy-saturday-session-2026-12-26-v2.jpg":
     "voyvoy-saturday-session-2026-12-26",
   "toscana-nightclub-grinch-soky-luna-2026-12-26.jpg":
     "toscana-nightclub-grinch-soky-luna-2026-12-26",

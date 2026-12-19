@@ -1305,10 +1305,10 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     sourceUrl: "https://naturacabana.com/events/",
   },
   "voyvoy-saturday-session-2026-12-19": {
-    callForPricing: true,
+    isFree: true,
     phone: "+18095710805",
     venueSlug: "voyvoy-cabarete",
-    sourceUrl: "https://www.instagram.com/voyvoybar/",
+    sourceUrl: "https://www.instagram.com/p/DhEE3FWJWRt/",
   },
   "voyvoy-saturday-session-2026-12-26": {
     callForPricing: true,

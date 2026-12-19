@@ -12928,10 +12928,29 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "voyvoy-saturday-session-2026-12-19",
-    body: "Christmas Saturday Session with Luca Pereyra and Jeanpi on the Cabarete bay — cover and start TBA on the flyer; late dance night, not TeF Grooves’ early Natura dinner set the same evening.",
+    body: "No-cover Saturday Session with Ale Álvarez and Eduardo Peña on the Cabarete bay, 10:00 PM–4:00 AM — late beach dance night, not TeF Grooves’ early Natura dinner set the same evening.",
     localized: {
-      es: "Saturday Session de Navidad con Luca Pereyra y Jeanpi en la bahía de Cabarete — cover y hora TBA en el flyer; noche late de baile, no el set temprano de cena de TeF Grooves en Natura esa misma tarde.",
-      fr: "Saturday Session de Noël avec Luca Pereyra et Jeanpi sur la baie de Cabarete — cover et heure TBA sur le flyer ; soirée dance late, pas le set dinner tôt de TeF Grooves à Natura le même soir.",
+      es: "Saturday Session sin cover con Ale Álvarez y Eduardo Peña en la bahía de Cabarete, 10:00 PM–4:00 AM — noche late de baile en la playa, no el set temprano de cena de TeF Grooves en Natura esa misma tarde.",
+      fr: "Saturday Session entrée libre avec Ale Álvarez et Eduardo Peña sur la baie de Cabarete, 22 h–4 h — soirée dance late sur la plage, pas le set dinner tôt de TeF Grooves à Natura le même soir.",
+    },
+    priceFeel: "budget",
+    priceNote: "No cover — @voyvoybar · +1 809-571-0805",
+    priceNoteLocalized: {
+      es: "Sin cover — @voyvoybar · +1 809-571-0805",
+      fr: "Entrée libre — @voyvoybar · +1 809-571-0805",
+    },
+    attribution:
+      "POP research · @voyvoybar Saturday Session Ale Álvarez / Eduardo Peña flyer + IG caption",
+    researchNotes:
+      "IG @voyvoybar post DhEE3FWJWRt — Saturday Session December 19th; Music by @alejandroalvarezzbr @eduardopenam_; 10:00 pm–04:00 am; flyer header SATURDAY DECEMBER 19TH / 10:00 P.M. NO COVER. Hero filename bump to -v2 after 19/26 swap. Existing VOYVOY pin. Same Sat as tef-grooves-natura-cabana-2026-12-19. photoTags alejandroalvarezzbr, eduardopenam_.",
+    updatedAt: "2026-12-19T22:20:00.000Z",
+  },
+  {
+    eventId: "voyvoy-saturday-session-2026-12-26",
+    body: "Christmas Saturday Session with Luca Pereyra and Jeanpi on the bay — cover TBA; not Toscana’s Grinch night with Soky & Luna the same Saturday in Puerto Plata.",
+    localized: {
+      es: "Saturday Session de Navidad con Luca Pereyra y Jeanpi en la bahía — cover TBA; no es la noche del Grinch en Toscana con Soky y Luna el mismo sábado en Puerto Plata.",
+      fr: "Saturday Session de Noël avec Luca Pereyra et Jeanpi sur la baie — cover TBA ; pas la soirée Grinch de Toscana avec Soky & Luna le même samedi à Puerto Plata.",
     },
     priceFeel: "varies",
     priceNote: "Cover TBA — @voyvoybar · +1 809-571-0805",
@@ -12942,34 +12961,15 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     attribution:
       "POP research · @voyvoybar Christmas Saturday Session Luca Pereyra / Jeanpi flyer",
     researchNotes:
-      "Editor flyer — SATURDAY SESSION AT VOUVOU; LUCA PEREYRA · JEANPI; Christmas Santa surfing art; no date/start/cover. Next Saturday after 12 Dic session = 19 Dic 2026. Christmas primary. Existing VOYVOY pin. Same Sat as tef-grooves-natura-cabana-2026-12-19.",
-    updatedAt: "2026-12-15T14:30:00.000Z",
-  },
-  {
-    eventId: "voyvoy-saturday-session-2026-12-26",
-    body: "Post-Christmas Saturday Session with Ale Álvarez and Eduardo Peña on the bay — cover TBA; not Toscana’s Grinch night with Soky & Luna the same Saturday in Puerto Plata.",
-    localized: {
-      es: "Saturday Session post-Navidad con Ale Álvarez y Eduardo Peña en la bahía — cover TBA; no es la noche del Grinch en Toscana con Soky y Luna el mismo sábado en Puerto Plata.",
-      fr: "Saturday Session après Noël avec Ale Álvarez et Eduardo Peña sur la baie — cover TBA ; pas la soirée Grinch de Toscana avec Soky & Luna le même samedi à Puerto Plata.",
-    },
-    priceFeel: "varies",
-    priceNote: "Cover TBA — @voyvoybar · +1 809-571-0805",
-    priceNoteLocalized: {
-      es: "Cover por confirmar — @voyvoybar · +1 809-571-0805",
-      fr: "Cover à confirmer — @voyvoybar · +1 809-571-0805",
-    },
-    attribution:
-      "POP research · @voyvoybar Saturday Session Ale Álvarez / Eduardo Peña flyer",
-    researchNotes:
-      "Editor flyer — SATURDAY SESSION AT VOYVOY; ALE ÁLVAREZ · EDUARDO PEÑA; sunset art; no date/start/cover. Assigned Sat 26 Dic 2026 (Saturday after Christmas Session 19 Dic). Existing VOYVOY pin. Same Sat as toscana-nightclub-grinch-soky-luna-2026-12-26.",
-    updatedAt: "2026-12-15T14:00:00.000Z",
+      "Editor flyer — SATURDAY SESSION AT VOYVOU; LUCA PEREYRA · JEANPI; Christmas Santa surfing art; no date/start/cover on the cropped card. Date swap 19 Dec 2026: IG confirms Ale Álvarez / Eduardo Peña for 19 Dic, so this Santa bill is Sat 26 Dic 2026. Christmas primary. Hero filename bump to -v2. Existing VOYVOY pin. Same Sat as toscana-nightclub-grinch-soky-luna-2026-12-26.",
+    updatedAt: "2026-12-19T22:20:00.000Z",
   },
   {
     eventId: "toscana-nightclub-grinch-soky-luna-2026-12-26",
-    body: "Christmas Grinch party at Toscana with DJ Soky and DJ Gaby Luna — RD$300 pre-sale / RD$500 door via 849-277-9659; Puerto Plata club night, not VOYVOY’s Ale / Eduardo Saturday Session the same date.",
+    body: "Christmas Grinch party at Toscana with DJ Soky and DJ Gaby Luna — RD$300 pre-sale / RD$500 door via 849-277-9659; Puerto Plata club night, not VOYVOY’s Luca / Jeanpi Christmas Saturday Session the same date.",
     localized: {
-      es: "Fiesta navideña del Grinch en Toscana con DJ Soky y DJ Gaby Luna — RD$300 preventa / RD$500 puerta vía 849-277-9659; noche de club en Puerto Plata, no la Saturday Session de Ale / Eduardo en VOYVOY la misma fecha.",
-      fr: "Soirée Grinch de Noël à Toscana avec DJ Soky et DJ Gaby Luna — RD$300 prévente / RD$500 porte via 849-277-9659 ; soirée club à Puerto Plata, pas la Saturday Session Ale / Eduardo à VOYVOY le même jour.",
+      es: "Fiesta navideña del Grinch en Toscana con DJ Soky y DJ Gaby Luna — RD$300 preventa / RD$500 puerta vía 849-277-9659; noche de club en Puerto Plata, no la Saturday Session de Navidad de Luca / Jeanpi en VOYVOY la misma fecha.",
+      fr: "Soirée Grinch de Noël à Toscana avec DJ Soky et DJ Gaby Luna — RD$300 prévente / RD$500 porte via 849-277-9659 ; soirée club à Puerto Plata, pas la Saturday Session de Noël Luca / Jeanpi à VOYVOY le même jour.",
     },
     priceFeel: "budget",
     priceNote: "RD$300 pre-sale / RD$500 door — WhatsApp 849-277-9659",
