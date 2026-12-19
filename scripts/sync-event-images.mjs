@@ -1192,6 +1192,8 @@ const FILE_TO_EVENT_ID = {
     "chameleon-navidad-muy-r-soky-2026-12-20",
   "toscana-nightclub-jacob-henriquez-2026-12-19.jpg":
     "toscana-nightclub-jacob-henriquez-2026-12-19",
+  "toscana-nightclub-jacob-henriquez-2026-12-19-v2.jpg":
+    "toscana-nightclub-jacob-henriquez-2026-12-19",
   "tef-grooves-natura-cabana-2026-12-19.jpg":
     "tef-grooves-natura-cabana-2026-12-19",
   "voyvoy-saturday-session-2026-12-19.jpg":
@@ -1666,6 +1668,8 @@ const FILE_TO_VENUE_SLUG = {
   "chameleon-navidad-muy-r-soky-2026-12-20.jpg":
     "chameleon-navidad-muy-r-soky-2026-12-20",
   "toscana-nightclub-jacob-henriquez-2026-12-19.jpg":
+    "toscana-nightclub-jacob-henriquez-2026-12-19",
+  "toscana-nightclub-jacob-henriquez-2026-12-19-v2.jpg":
     "toscana-nightclub-jacob-henriquez-2026-12-19",
   "tef-grooves-natura-cabana-2026-12-19.jpg":
     "tef-grooves-natura-cabana-2026-12-19",

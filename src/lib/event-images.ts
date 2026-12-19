@@ -1125,7 +1125,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "chameleon-navidad-muy-r-soky-2026-12-20":
     "chameleon-navidad-muy-r-soky-2026-12-20.jpg",
   "toscana-nightclub-jacob-henriquez-2026-12-19":
-    "toscana-nightclub-jacob-henriquez-2026-12-19.jpg",
+    "toscana-nightclub-jacob-henriquez-2026-12-19-v2.jpg",
   "tef-grooves-natura-cabana-2026-12-19":
     "tef-grooves-natura-cabana-2026-12-19.jpg",
   "voyvoy-saturday-session-2026-12-19":
@@ -2394,6 +2394,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "ambar-lounge-reggaeton-la-residencia-2026-12-17-v2.jpg",
   "chameleon-navidad-muy-r-soky-2026-12-20.jpg",
   "toscana-nightclub-jacob-henriquez-2026-12-19.jpg",
+  "toscana-nightclub-jacob-henriquez-2026-12-19-v2.jpg",
   "tef-grooves-natura-cabana-2026-12-19.jpg",
   "voyvoy-saturday-session-2026-12-19.jpg",
   "voyvoy-saturday-session-2026-12-26.jpg",
