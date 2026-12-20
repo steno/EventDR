@@ -191,4 +191,13 @@ describe("getStoryFieldOverride", () => {
     assert.equal(field.from, "#9a9590");
     assert.equal(field.to, "#1c1b1b");
   });
+
+  it("forces hot-red share mat for Five Star Liquor Domingo", () => {
+    const field = getStoryFieldOverride(
+      "five-star-liquor-mambo-monarka-2026-12-20",
+    );
+    assert.ok(field);
+    assert.equal(field.from, "#e01828");
+    assert.equal(field.to, "#8a0a14");
+  });
 });

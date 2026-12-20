@@ -2079,6 +2079,12 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "vinoteca-wine-house",
     sourceUrl: "https://www.instagram.com/vinotecamarienpp/",
   },
+  "five-star-liquor-mambo-monarka-2026-12-20": {
+    callForPricing: true,
+    phone: "+18492014422",
+    venueSlug: "five-star-liquor-store",
+    sourceUrl: "https://www.instagram.com/p/DhA2ED3SaWj/",
+  },
   "green-one-xmas-pajama-brunch-2026-12-19": {
     callForPricing: true,
     phone: "+18295218298",

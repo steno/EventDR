@@ -2881,6 +2881,23 @@ export const SEED_VENUES: Venue[] = [
     googleReviewCount: 185,
     googleRatingFetchedAt: "2026-12-11T17:10:00.000Z",
   },
+  {
+    slug: "five-star-liquor-store",
+    name: "Five Star Liquor Store",
+    city: "Veragua",
+    description:
+      "Liquor store and neighborhood nightclub at Cruce de Veragua on the Cabarete–Gaspar Hernández road (Distrito Municipal Veragua / Gaspar Hernández, Espaillat) — DJ nights, VIP seating, and bottle service. Places listing hours about 6:30 PM–4 AM. Confirm doors on Instagram @fivestarliquorstore · reservations +1 849-201-4422. Not Punto Frío Life Bar a short walk west on the same Veragua strip, and not a Sosúa El Batey club.",
+    // Places pin for Five Star Liquor Store / FIVE LICOR STAR at Cruce de Veragua — 19.669352, -70.3687. Reverse-geocodes to Cabarete–Gaspar Hernández, Veragua. Distinct from Punto Frío 19.66984, -70.36949.
+    lat: 19.669352,
+    lng: -70.3687,
+    emoji: "⭐",
+    instagram: "fivestarliquorstore",
+    phone: "+18492014422",
+    website: "https://www.instagram.com/fivestarliquorstore/",
+    googleRating: 4.4,
+    googleReviewCount: 146,
+    googleRatingFetchedAt: "2026-12-20T22:00:00.000Z",
+  },
 ];
 
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */
@@ -3617,6 +3634,10 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   {
     pattern: /front\s*loop(\s*cabarete)?|frontloopcab/i,
     slug: "front-loop-cabarete",
+  },
+  {
+    pattern: /five\s*star\s*liquor|fivestarliquorstore|five\s*licor\s*star/i,
+    slug: "five-star-liquor-store",
   },
 ];
 

@@ -1745,4 +1745,12 @@ export const VENUE_TIP_COPY: Record<
       fr: "Maison du centre historique au Calle Duarte 40, à deux coins de la Calle de las Sombrillas — patio d’art recyclé et éco-boutique (Plaza 40 / Casa 40), pas la rue des parapluies ; les horaires gérés sur Tripadvisor sont 11 h 30–23 h, petit-déjeuner dès 9 h sam–dim, donc confirmez @plaza40rd / +1 849-291-1300 avant d’y aller.",
     },
   },
+  "five-star-liquor-store": {
+    body: "Cruce de Veragua liquor-store club on the Cabarete–Gaspar Hernández road — DJ nights and bottle specials inland from Cabarete, not Punto Frío a short walk west and not a Sosúa El Batey disco; reservations +1 849-201-4422 or @fivestarliquorstore before you ride out from the coast.",
+    localized: {
+      en: "Cruce de Veragua liquor-store club on the Cabarete–Gaspar Hernández road — DJ nights and bottle specials inland from Cabarete, not Punto Frío a short walk west and not a Sosúa El Batey disco; reservations +1 849-201-4422 or @fivestarliquorstore before you ride out from the coast.",
+      es: "Discoteca-licorería en el Cruce de Veragua, carretera Cabarete–Gaspar Hernández — noches de DJ y especiales de botella tierra adentro desde Cabarete, no Punto Frío a poca distancia al oeste ni un disco de El Batey en Sosúa; reservas +1 849-201-4422 o @fivestarliquorstore antes de salir de la costa.",
+      fr: "Club-cave au Cruce de Veragua, route Cabarete–Gaspar Hernández — soirées DJ et spéciaux bouteilles à l’intérieur depuis Cabarete, pas Punto Frío un peu à l’ouest ni une disco d’El Batey à Sosúa ; réservations +1 849-201-4422 ou @fivestarliquorstore avant de quitter la côte.",
+    },
+  },
 };

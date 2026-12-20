@@ -17833,5 +17833,37 @@
       "NEXO El Xpectáculo"
     ],
     "imageEmoji": "🎷"
+  },
+  {
+    "id": "five-star-liquor-mambo-monarka-2026-12-20",
+    "title": "Five Star Liquor — DJ Mambo & DJ Monarka · 20 Dec",
+    "description": "Sunday live mix with DJ Mambo and DJ Monarka, hosted by Cris Glow, at Five Star Liquor Store, Cruce de Veragua, Gaspar Hernández — Sunday 20 December 2026. Flyer drink special: 2 Old Parr for RD$4,999. Cover and start time are not printed. Reservations 849-201-4422 · Instagram @fivestarliquorstore / @jhonburgos_02b. Veragua liquor-store Sunday — not Chameleon’s Navidad Muy R!! with DJ Soky the same night in Sosúa, and not Punto Frío’s nearby Cruce de Veragua bar.",
+    "date": "2026-12-20",
+    "location": "Veragua",
+    "venue": "Five Star Liquor Store",
+    "venueSlug": "five-star-liquor-store",
+    "address": "Cruce de Veragua, Carretera Cabarete–Gaspar Hernández, Veragua, Gaspar Hernández",
+    "lat": 19.669352,
+    "lng": -70.3687,
+    "phone": "+18492014422",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/p/DhA2ED3SaWj/",
+    "instagram": "fivestarliquorstore",
+    "lineup": [
+      "DJ Mambo",
+      "DJ Monarka",
+      "Cris Glow"
+    ],
+    "photoTags": [
+      "dj_monarka"
+    ],
+    "imageEmoji": "🎧"
   }
 ]

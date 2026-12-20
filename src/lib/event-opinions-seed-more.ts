@@ -13451,4 +13451,22 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG caption @vinotecamarienpp — Sáb 26 Dic 2026 from 10 PM; Cover RD$500 p/p; NEXO El Xpectáculo (merengue típico, IG @nexomuzic); Reserva 849-451-1197. Existing Vinoteca pin 19.7768222,-70.6597699 confirmed vs Maps ~19.7768,-70.65973. photoTags nexomuzic. Distinct from vinoteca-meneo-agapito-2026-12-19 and toscana-nightclub-grinch-soky-luna-2026-12-26. Not Christmas-branded — concert primary.",
     updatedAt: "2026-12-20T12:00:00.000Z",
   },
+  {
+    eventId: "five-star-liquor-mambo-monarka-2026-12-20",
+    body: "Sunday live mix with DJ Mambo and DJ Monarka at Five Star Liquor Store in Cruce de Veragua — bottle special 2 Old Parr RD$4,999, cover and start not printed; inland Veragua night, not Chameleon’s Soky bill the same Sunday in Sosúa and not nearby Punto Frío. Reservations 849-201-4422.",
+    localized: {
+      es: "Live mix de domingo con DJ Mambo y DJ Monarka en Five Star Liquor Store, Cruce de Veragua — especial 2 Old Parr RD$4,999, cover y hora no impresos; noche tierra adentro en Veragua, no el cartel de Soky en Chameleon el mismo domingo en Sosúa ni el Punto Frío cercano. Reservas 849-201-4422.",
+      fr: "Live mix du dimanche avec DJ Mambo et DJ Monarka au Five Star Liquor Store, Cruce de Veragua — spécial 2 Old Parr RD$4,999, cover et heure non imprimés ; soirée à l’intérieur à Veragua, pas le bill Soky de Chameleon le même dimanche à Sosúa ni le Punto Frío voisin. Réservations 849-201-4422.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Cover not printed · 2 Old Parr RD$4,999 · RSVP 849-201-4422",
+    priceNoteLocalized: {
+      es: "Cover no impreso · 2 Old Parr RD$4,999 · RSVP 849-201-4422",
+      fr: "Cover non imprimé · 2 Old Parr RD$4,999 · RSVP 849-201-4422",
+    },
+    attribution: "POP research · @fivestarliquorstore Domingo DJ Mambo / DJ Monarka flyer",
+    researchNotes:
+      "Editor flyer — FIVE STAR LIQUOR STORE PRESENTA; DOMINGO; LIVE MIX DJ MAMBO · DJ MONARKA; HOSTED BY CRIS GLOW; ESPECIAL DE BEBIDAS 2 OLD PARR X RD$4,999; RESERVAS 849-201-4422 @JHONBURGOS_02B @FIVESTARLIQUORSTORE; VERAGUA GASP. HDEZ. IG post https://www.instagram.com/p/DhA2ED3SaWj/ caption Domingo 20. Places pin 19.669352,-70.3687 reverse-geocodes to Cabarete–Gaspar Hernández, Veragua; distinct from Punto Frío 19.66984,-70.36949. photoTags dj_monarka (catalog handle; flyer prints venue + jhonburgos_02b, not DJ @). Mambo handle not confirmed. Same Sunday as chameleon-navidad-muy-r-soky-2026-12-20.",
+    updatedAt: "2026-12-20T14:00:00.000Z",
+  },
 ];

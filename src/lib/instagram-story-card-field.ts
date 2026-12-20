@@ -182,6 +182,12 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#ffd85f",
     to: "#d27c0f",
   },
+  // Five Star Liquor Domingo — user pick: hot red share mat from the flyer smoke
+  // (black plate would otherwise skip sampling and fall to brand orange).
+  "five-star-liquor-mambo-monarka-2026-12-20": {
+    from: "#e01828",
+    to: "#8a0a14",
+  },
 };
 
 export function getStoryFieldOverride(

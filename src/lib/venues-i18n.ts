@@ -1591,6 +1591,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Maison victorienne avec restaurant, bar et éco-boutique dans le centre historique — Calle Duarte n° 40, angle Calle Imbert, en face de la Biblioteca Pública Renovación et à deux coins de la Calle de las Sombrillas. Le même lieu que Casa 40 : salles d’art recyclé et patio. La fiche gérée sur Tripadvisor place la cuisine de 11 h 30 à 23 h, petit-déjeuner dès 9 h le samedi et le dimanche. Tél. +1 849-291-1300 (aussi +1 809-434-0072) · casa40rd.com · Instagram @plaza40rd.",
     },
   },
+  "five-star-liquor-store": {
+    name: {
+      es: "Five Star Liquor Store",
+      fr: "Five Star Liquor Store",
+    },
+    description: {
+      es: "Licorería y discoteca de barrio en el Cruce de Veragua, carretera Cabarete–Gaspar Hernández (Distrito Municipal Veragua / Gaspar Hernández, Espaillat) — noches de DJ, zona VIP y servicio de botellas. El listado de Places indica horario aprox. 6:30 PM–4 AM. Confirma puertas en Instagram @fivestarliquorstore · reservas +1 849-201-4422. No es Punto Frío Life Bar, a poca distancia al oeste en la misma franja de Veragua, ni un club de El Batey en Sosúa.",
+      fr: "Cave à spiritueux et discothèque de quartier au Cruce de Veragua, route Cabarete–Gaspar Hernández (district municipal de Veragua / Gaspar Hernández, Espaillat) — soirées DJ, espace VIP et service bouteilles. La fiche Places indique environ 18 h 30–4 h. Confirmez les portes sur Instagram @fivestarliquorstore · réservations +1 849-201-4422. Ce n’est pas Punto Frío Life Bar, un peu à l’ouest sur la même bande de Veragua, ni un club d’El Batey à Sosúa.",
+    },
+  },
 };
 
 export function localizeVenue(venue: Venue, locale: Locale): Venue {
