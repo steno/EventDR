@@ -588,6 +588,7 @@ const FILE_TO_EVENT_ID = {
   "fortaleza-taller-ramon-francisco-2026-12-20.jpg":
     "fortaleza-taller-ramon-francisco-2026-12-20",
   "ambar-lounge-necro-2026-12-19.jpg": "ambar-lounge-necro-2026-12-19",
+  "vinoteca-nexo-2026-12-26.jpg": "vinoteca-nexo-2026-12-26",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":

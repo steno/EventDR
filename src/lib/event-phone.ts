@@ -203,6 +203,7 @@ const EVENT_PHONE_BY_ID: Record<string, string> = {
   "aura-blanco-camilo-taveras-2026-12-19": "+18492631109",
   "meclao-aniversario-9-chris-plasencia-2026-12-19": "+18293747028",
   "ambar-lounge-necro-2026-12-19": "+18097818677",
+  "vinoteca-nexo-2026-12-26": "+18494511197",
   "green-one-xmas-pajama-brunch-2026-12-19": "+18295218298",
   "natura-market-holiday-2026-12-20": "+18492147010",
   "chameleon-mananitas-kreizy-k-2026-12-05": "+18299942304",

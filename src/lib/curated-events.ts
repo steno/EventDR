@@ -2072,6 +2072,13 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "ambar-lounge-pop",
     sourceUrl: "https://www.instagram.com/ambarloungepop/",
   },
+  "vinoteca-nexo-2026-12-26": {
+    isFree: false,
+    admissionPrice: "RD$500",
+    phone: "+18494511197",
+    venueSlug: "vinoteca-wine-house",
+    sourceUrl: "https://www.instagram.com/vinotecamarienpp/",
+  },
   "green-one-xmas-pajama-brunch-2026-12-19": {
     callForPricing: true,
     phone: "+18295218298",

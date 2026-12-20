@@ -17801,5 +17801,37 @@
       "All Black Is Better"
     ],
     "imageEmoji": "🖤"
+  },
+  {
+    "id": "vinoteca-nexo-2026-12-26",
+    "title": "Vinoteca — NEXO El Xpectáculo · 26 Dec",
+    "description": "NEXO El Xpectáculo live típico at Vinoteca Wine House, Carretera Luperón, Costa Dorada / Hotel Marien, Puerto Plata — Saturday 26 December 2026 from 10:00 PM. Cover RD$500 per person. Reserve tables WhatsApp +1 849-451-1197 · Instagram @vinotecamarienpp / @nexomuzic. Wine-house típico on Costa Dorada — not Toscana’s Grinch club night the same Saturday on Luis Ginebra, and not Vinoteca’s free Meneo La Voz & Agapito Almonte Christmas bill on 19 Dec.",
+    "date": "2026-12-26",
+    "time": "10:00 PM",
+    "venue": "Vinoteca Wine House",
+    "venueSlug": "vinoteca-wine-house",
+    "address": "Carretera Luperón, Costa Dorada / Hotel Marien, Puerto Plata",
+    "lat": 19.7768222,
+    "lng": -70.6597699,
+    "phone": "+18494511197",
+    "location": "Puerto Plata",
+    "category": "concert",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$500",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/vinotecamarienpp/",
+    "instagram": "vinotecamarienpp",
+    "photoTags": [
+      "nexomuzic"
+    ],
+    "lineup": [
+      "NEXO El Xpectáculo"
+    ],
+    "imageEmoji": "🎷"
   }
 ]

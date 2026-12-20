@@ -13433,4 +13433,22 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG caption @ambarloungepop — NECRO; ALL BLACK IS BETTER; SÁB 19; DJ CORNIELE (@corniele_); DARVIN ESTRELLA (@darvinestrella); AV LUIS GINEBRA NO.45; RSVP (809) 781-8677. No start/cover on art. Existing Ambar pin 19.7894021,-70.678834. Distinct from aura-blanco-camilo-taveras-2026-12-19 and meclao-aniversario-9-chris-plasencia-2026-12-19.",
     updatedAt: "2026-12-18T19:00:00.000Z",
   },
+  {
+    eventId: "vinoteca-nexo-2026-12-26",
+    body: "RD$500 típico from 10 PM with NEXO El Xpectáculo at Vinoteca / Hotel Marien Costa Dorada — sax-and-accordion wine-house show, not Toscana’s Grinch club night the same Saturday on Luis Ginebra and not last week’s free Meneo & Agapito bill; WhatsApp +1 849-451-1197 for tables.",
+    localized: {
+      es: "Típico a RD$500 desde las 10 PM con NEXO El Xpectáculo en Vinoteca / Hotel Marien Costa Dorada — show de saxo y acordeón en vinoteca, no la noche Grinch de Toscana el mismo sábado en Luis Ginebra ni el cartel gratis de Meneo y Agapito la semana anterior; WhatsApp +1 849-451-1197 para mesas.",
+      fr: "Típico à RD$500 dès 22 h avec NEXO El Xpectáculo à Vinoteca / Hotel Marien Costa Dorada — show saxo-accordéon wine house, pas la soirée Grinch de Toscana le même samedi sur Luis Ginebra ni le bill gratuit Meneo & Agapito la semaine d’avant ; WhatsApp +1 849-451-1197 pour les tables.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Cover RD$500 p/p — WA +1 849-451-1197 · @vinotecamarienpp",
+    priceNoteLocalized: {
+      es: "Cover RD$500 p/p — WA +1 849-451-1197 · @vinotecamarienpp",
+      fr: "Cover RD$500 p/p — WA +1 849-451-1197 · @vinotecamarienpp",
+    },
+    attribution: "POP research · @vinotecamarienpp NEXO El Xpectáculo flyer",
+    researchNotes:
+      "Editor flyer + IG caption @vinotecamarienpp — Sáb 26 Dic 2026 from 10 PM; Cover RD$500 p/p; NEXO El Xpectáculo (merengue típico, IG @nexomuzic); Reserva 849-451-1197. Existing Vinoteca pin 19.7768222,-70.6597699 confirmed vs Maps ~19.7768,-70.65973. photoTags nexomuzic. Distinct from vinoteca-meneo-agapito-2026-12-19 and toscana-nightclub-grinch-soky-luna-2026-12-26. Not Christmas-branded — concert primary.",
+    updatedAt: "2026-12-20T12:00:00.000Z",
+  },
 ];

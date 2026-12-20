@@ -1026,11 +1026,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "vinoteca-wine-house": {
-    body: "Hotel Marien wine lounge on Costa Dorada — closed Mondays; Wednesday karaoke from 6 PM with a free-dinner prize; same complex as Kviar, but this is bottles and mic nights, not the casino disco; free door still means wine-bar tabs.",
+    body: "Hotel Marien wine lounge on Costa Dorada — closed Mondays; Wednesday karaoke from 6 PM with a free-dinner prize; Saturday live sets start at 10 PM and the door can be free or a printed cover (NEXO El Xpectáculo is RD$500 on 26 Dec); same complex as Kviar, but this is bottles and stage, not the casino disco.",
     localized: {
-      en: "Hotel Marien wine lounge on Costa Dorada — closed Mondays; Wednesday karaoke from 6 PM with a free-dinner prize; same complex as Kviar, but this is bottles and mic nights, not the casino disco; free door still means wine-bar tabs.",
-      es: "Vinoteca del Hotel Marien en Costa Dorada — cerrado lunes; karaoke los miércoles desde las 6 PM con premio de cena gratis; mismo complejo que Kviar, pero aquí son botellas y micrófono, no el disco-casino; entrada gratis sigue siendo cuenta de vinoteca.",
-      fr: "Lounge à vins de l'Hotel Marien à Costa Dorada — fermé lundi ; karaoké le mercredi dès 18 h avec prix dîner gratuit ; même complexe que Kviar, mais ici ce sont bouteilles et micro, pas le disco-casino ; entrée gratuite = addition bar à vins.",
+      en: "Hotel Marien wine lounge on Costa Dorada — closed Mondays; Wednesday karaoke from 6 PM with a free-dinner prize; Saturday live sets start at 10 PM and the door can be free or a printed cover (NEXO El Xpectáculo is RD$500 on 26 Dec); same complex as Kviar, but this is bottles and stage, not the casino disco.",
+      es: "Vinoteca del Hotel Marien en Costa Dorada — cerrado lunes; karaoke los miércoles desde las 6 PM con premio de cena gratis; los lives del sábado arrancan a las 10 PM y la puerta puede ser gratis o con cover impreso (NEXO El Xpectáculo es RD$500 el 26 dic); mismo complejo que Kviar, pero aquí son botellas y tarima, no el disco-casino.",
+      fr: "Lounge à vins de l'Hotel Marien à Costa Dorada — fermé lundi ; karaoké le mercredi dès 18 h avec prix dîner gratuit ; les lives du samedi commencent à 22 h et l’entrée peut être gratuite ou avec cover affiché (NEXO El Xpectáculo est à RD$500 le 26 déc.) ; même complexe que Kviar, mais ici ce sont bouteilles et scène, pas le disco-casino.",
     },
   },
   "pop-cinemas-playa-dorada": {

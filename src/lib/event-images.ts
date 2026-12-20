@@ -200,6 +200,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "fortaleza-taller-ramon-francisco-2026-12-20.jpg",
   "ambar-lounge-necro-2026-12-19":
     "ambar-lounge-necro-2026-12-19.jpg",
+  "vinoteca-nexo-2026-12-26":
+    "vinoteca-nexo-2026-12-26.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1553,6 +1555,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "meclao-aniversario-9-chris-plasencia-2026-12-19": "object-center",
   "fortaleza-taller-ramon-francisco-2026-12-20": "object-center",
   "ambar-lounge-necro-2026-12-19": "object-center",
+  "vinoteca-nexo-2026-12-26": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -2520,6 +2523,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "meclao-aniversario-9-chris-plasencia-2026-12-19.jpg",
   "fortaleza-taller-ramon-francisco-2026-12-20.jpg",
   "ambar-lounge-necro-2026-12-19.jpg",
+  "vinoteca-nexo-2026-12-26.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",
