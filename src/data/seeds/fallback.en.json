@@ -17865,5 +17865,32 @@
       "dj_monarka"
     ],
     "imageEmoji": "🎧"
+  },
+  {
+    "id": "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21",
+    "title": "D’ Monchi Disco — DJ La Nota · 21 Dec",
+    "description": "Lunes Pal Que Puede with DJ La Nota en vivo at D’ Monchi Disco Bar, Calle Pepillo Salcedo 37, Don Gregorio, Maimón — Monday 21 December 2026. Google Maps lists the club open Mondays 7:00 PM–2:00 AM; the flyer does not print a set start or cover. Maimón disco Monday — not Luxury Club’s Costa Dorada nights with the same DJ, and not Los Primos Disco Bar on Calle Principal. Call or WhatsApp 829-848-4259 · Instagram @dmonchidiscobar.",
+    "date": "2026-12-21",
+    "location": "Maimón",
+    "venue": "D’ Monchi Disco Bar",
+    "venueSlug": "d-monchi-disco-bar",
+    "address": "Calle Pepillo Salcedo 37, Don Gregorio, Maimón, Puerto Plata",
+    "lat": 19.8234634,
+    "lng": -70.7767833,
+    "phone": "+18298484259",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/dmonchidiscobar/",
+    "instagram": "dmonchidiscobar",
+    "lineup": [
+      "DJ La Nota"
+    ],
+    "imageEmoji": "🎧"
   }
 ]

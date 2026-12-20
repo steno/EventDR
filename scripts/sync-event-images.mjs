@@ -591,6 +591,8 @@ const FILE_TO_EVENT_ID = {
   "vinoteca-nexo-2026-12-26.jpg": "vinoteca-nexo-2026-12-26",
   "five-star-liquor-mambo-monarka-2026-12-20.jpg":
     "five-star-liquor-mambo-monarka-2026-12-20",
+  "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21.jpg":
+    "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":
@@ -1790,6 +1792,7 @@ const FILE_TO_VENUE_SLUG = {
   "vaca-sagrada-puerto-plata-patio.jpg": "vaca-sagrada-puerto-plata",
   "front-loop-cabarete.jpg": "front-loop-cabarete",
   "kiandy-ranch-villa-isabela.jpg": "kiandy-ranch-villa-isabela",
+  "d-monchi-disco-bar-lounge.jpg": "d-monchi-disco-bar",
   "castillo-mundo-king-facade.jpg": "castillo-mundo-king-facade",
   "037-bar-restaurant-entrance.jpg": "037-bar-restaurant",
   "goddess-la-diosa-cabarete-v2.jpg": "goddess-la-diosa-cabarete",

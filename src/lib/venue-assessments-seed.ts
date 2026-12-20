@@ -2518,6 +2518,17 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
       { key: "easy_to_find", sentiment: "mixed", audience: "visitor" },
     ],
   }),
+  editorial({
+    venueSlug: "d-monchi-disco-bar",
+    verdictKey: "local_favorite_night",
+    crowdFit: ["local", "nightlife", "mixed"],
+    axes: { recommend: 3.8, atmosphere: 4.0, value: 3.8, practical: 3.3 },
+    themes: [
+      { key: "loud_late", sentiment: "positive", audience: "nightlife" },
+      { key: "easy_to_find", sentiment: "mixed", audience: "visitor" },
+      { key: "busy_weekends", sentiment: "mixed" },
+    ],
+  }),
 ];
 
 const bySlug = new Map(

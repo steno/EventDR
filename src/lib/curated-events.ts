@@ -2085,6 +2085,12 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "five-star-liquor-store",
     sourceUrl: "https://www.instagram.com/p/DhA2ED3SaWj/",
   },
+  "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21": {
+    callForPricing: true,
+    phone: "+18298484259",
+    venueSlug: "d-monchi-disco-bar",
+    sourceUrl: "https://www.instagram.com/dmonchidiscobar/",
+  },
   "green-one-xmas-pajama-brunch-2026-12-19": {
     callForPricing: true,
     phone: "+18295218298",

@@ -1753,4 +1753,12 @@ export const VENUE_TIP_COPY: Record<
       fr: "Club-cave au Cruce de Veragua, route Cabarete–Gaspar Hernández — soirées DJ et spéciaux bouteilles à l’intérieur depuis Cabarete, pas Punto Frío un peu à l’ouest ni une disco d’El Batey à Sosúa ; réservations +1 849-201-4422 ou @fivestarliquorstore avant de quitter la côte.",
     },
   },
+  "d-monchi-disco-bar": {
+    body: "Calle Pepillo Salcedo 37 disco in Don Gregorio, Maimón — Maps hours 7 PM–2 AM and phone +1 829-848-4259; pin this Maimón club, not D’Monchi Liquor Store downtown in Puerto Plata city and not Los Primos on Calle Principal. Confirm the night on @dmonchidiscobar before you ride out from the coast.",
+    localized: {
+      en: "Calle Pepillo Salcedo 37 disco in Don Gregorio, Maimón — Maps hours 7 PM–2 AM and phone +1 829-848-4259; pin this Maimón club, not D’Monchi Liquor Store downtown in Puerto Plata city and not Los Primos on Calle Principal. Confirm the night on @dmonchidiscobar before you ride out from the coast.",
+      es: "Disco en Calle Pepillo Salcedo 37, Don Gregorio, Maimón — horario en Maps 7 PM–2 AM y teléfono +1 829-848-4259; clava este club de Maimón, no D’Monchi Liquor Store en el centro de Puerto Plata ni Los Primos en Calle Principal. Confirma la noche en @dmonchidiscobar antes de salir de la costa.",
+      fr: "Disco au Calle Pepillo Salcedo 37, Don Gregorio, Maimón — horaires Maps 19 h–2 h et téléphone +1 829-848-4259 ; épinglez ce club de Maimón, pas D’Monchi Liquor Store au centre de Puerto Plata ni Los Primos sur Calle Principal. Confirmez la soirée sur @dmonchidiscobar avant de quitter la côte.",
+    },
+  },
 };

@@ -2898,6 +2898,23 @@ export const SEED_VENUES: Venue[] = [
     googleReviewCount: 146,
     googleRatingFetchedAt: "2026-12-20T22:00:00.000Z",
   },
+  {
+    slug: "d-monchi-disco-bar",
+    name: "D’ Monchi Disco Bar",
+    city: "Puerto Plata",
+    description:
+      "Nightclub at Calle Pepillo Salcedo 37 in Don Gregorio, Maimón — DJ nights and a local dance floor on the Maimón road toward Puerto Plata. Google Maps lists daily hours 7:00 PM–2:00 AM (Christmas Friday hours may vary) and phone +1 829-848-4259. Confirm billed nights on Instagram @dmonchidiscobar. Not D’Monchi Liquor Store downtown in Puerto Plata city, and not Los Primos Disco Bar on Calle Principal in Maimón.",
+    // Google Maps place D´Monchi Disco Bar — 19.8234634, -70.7767833 (Plus Code R6FF+97). Address Calle Pepillo Salcedo 37, Maimón. Reverse-geocodes to Calle Pepillo Salcedo, Maimón. Distinct from downtown D'Monchi Liquor Store ~19.7845,-70.6813.
+    lat: 19.8234634,
+    lng: -70.7767833,
+    emoji: "🪩",
+    instagram: "dmonchidiscobar",
+    phone: "+18298484259",
+    website: "https://www.instagram.com/dmonchidiscobar/",
+    googleRating: 5.0,
+    googleReviewCount: 2,
+    googleRatingFetchedAt: "2026-12-20T23:20:00.000Z",
+  },
 ];
 
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */
@@ -3638,6 +3655,10 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   {
     pattern: /five\s*star\s*liquor|fivestarliquorstore|five\s*licor\s*star/i,
     slug: "five-star-liquor-store",
+  },
+  {
+    pattern: /d\s*['´’]?\s*monchi\s*disco|dmonchidiscobar/i,
+    slug: "d-monchi-disco-bar",
   },
 ];
 

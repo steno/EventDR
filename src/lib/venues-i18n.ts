@@ -1601,6 +1601,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Cave à spiritueux et discothèque de quartier au Cruce de Veragua, route Cabarete–Gaspar Hernández (district municipal de Veragua / Gaspar Hernández, Espaillat) — soirées DJ, espace VIP et service bouteilles. La fiche Places indique environ 18 h 30–4 h. Confirmez les portes sur Instagram @fivestarliquorstore · réservations +1 849-201-4422. Ce n’est pas Punto Frío Life Bar, un peu à l’ouest sur la même bande de Veragua, ni un club d’El Batey à Sosúa.",
     },
   },
+  "d-monchi-disco-bar": {
+    name: {
+      es: "D’ Monchi Disco Bar",
+      fr: "D’ Monchi Disco Bar",
+    },
+    description: {
+      es: "Discoteca en Calle Pepillo Salcedo 37, Don Gregorio, Maimón — noches de DJ y pista local en la carretera de Maimón hacia Puerto Plata. Google Maps indica horario diario 7:00 PM–2:00 AM (el viernes de Navidad puede variar) y teléfono +1 829-848-4259. Confirma las noches con cartel en Instagram @dmonchidiscobar. No es D’Monchi Liquor Store en el centro de Puerto Plata, ni Los Primos Disco Bar en Calle Principal de Maimón.",
+      fr: "Discothèque au Calle Pepillo Salcedo 37, Don Gregorio, Maimón — soirées DJ et piste locale sur la route de Maimón vers Puerto Plata. Google Maps indique tous les jours 19 h–2 h (le vendredi de Noël peut varier) et le téléphone +1 829-848-4259. Confirmez les soirées à l’affiche sur Instagram @dmonchidiscobar. Ce n’est pas D’Monchi Liquor Store au centre de Puerto Plata, ni Los Primos Disco Bar sur Calle Principal à Maimón.",
+    },
+  },
 };
 
 export function localizeVenue(venue: Venue, locale: Locale): Venue {

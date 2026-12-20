@@ -13469,4 +13469,22 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — FIVE STAR LIQUOR STORE PRESENTA; DOMINGO; LIVE MIX DJ MAMBO · DJ MONARKA; HOSTED BY CRIS GLOW; ESPECIAL DE BEBIDAS 2 OLD PARR X RD$4,999; RESERVAS 849-201-4422 @JHONBURGOS_02B @FIVESTARLIQUORSTORE; VERAGUA GASP. HDEZ. IG post https://www.instagram.com/p/DhA2ED3SaWj/ caption Domingo 20. Places pin 19.669352,-70.3687 reverse-geocodes to Cabarete–Gaspar Hernández, Veragua; distinct from Punto Frío 19.66984,-70.36949. photoTags dj_monarka (catalog handle; flyer prints venue + jhonburgos_02b, not DJ @). Mambo handle not confirmed. Same Sunday as chameleon-navidad-muy-r-soky-2026-12-20.",
     updatedAt: "2026-12-20T14:00:00.000Z",
   },
+  {
+    eventId: "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21",
+    body: "Monday Lunes Pal Que Puede with DJ La Nota live at D’ Monchi Disco Bar on Calle Pepillo Salcedo 37 in Maimón — Maps lists the club open Mondays 7 PM–2 AM, and the flyer does not print cover or a set start; inland Maimón disco, not Luxury Club on Costa Dorada with the same DJ and not Los Primos on Calle Principal. Call 829-848-4259.",
+    localized: {
+      es: "Lunes Pal Que Puede con DJ La Nota en vivo en D’ Monchi Disco Bar, Calle Pepillo Salcedo 37, Maimón — Maps indica el club abierto los lunes de 7 PM a 2 AM, y el flyer no imprime cover ni hora de inicio; disco tierra adentro en Maimón, no Luxury Club en Costa Dorada con el mismo DJ ni Los Primos en Calle Principal. Llama al 829-848-4259.",
+      fr: "Lunes Pal Que Puede avec DJ La Nota en vivo au D’ Monchi Disco Bar, Calle Pepillo Salcedo 37, Maimón — Maps indique le club ouvert le lundi de 19 h à 2 h, et l’affiche n’imprime ni cover ni heure de début ; disco à l’intérieur à Maimón, pas Luxury Club à Costa Dorada avec le même DJ ni Los Primos sur Calle Principal. Appelez le 829-848-4259.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Cover not printed · Maps Mon 7 PM–2 AM · 829-848-4259",
+    priceNoteLocalized: {
+      es: "Cover no impreso · Maps lun 7 PM–2 AM · 829-848-4259",
+      fr: "Cover non imprimé · Maps lun 19 h–2 h · 829-848-4259",
+    },
+    attribution: "POP research · @dmonchidiscobar Lunes Pal Que Puede / DJ La Nota flyer",
+    researchNotes:
+      "Editor flyer + profile https://www.instagram.com/dmonchidiscobar — LUNES PAL QUE PUEDE; DJ LA NOTA EN VIVO; 21 LUN; @DMONCHIDISCOBAR; 829 848 4259; CALLE PEPILLO SALCEDO #37 DON GREGORIO MAIMÓN, PUERTO PLATA. Date read as Mon 21 Dec 2026. Cover, set start, and age not printed — ageHint omitted. Google Maps place D´Monchi Disco Bar, Club nocturno, Calle Pepillo Salcedo 37, Maimón 57000, Plus Code R6FF+97, pin 19.8234634,-70.7767833, phone (829) 848-4259, hours daily 7 PM–2 AM (Christmas Friday may vary), rating 5.0 / 2 reviews. Reverse-geocode hits Calle Pepillo Salcedo, Maimón. Distinct from downtown D'Monchi Liquor Store ~19.784516,-70.681252 and from Los Primos Disco Bar, Calle Principal. DJ La Nota IG handle not confirmed — no photoTags. Same phone appears on some Luxury Club flyers; Maps lists it for this Maimón club. Venue hero is the editor-supplied lounge / bar interior photo.",
+    updatedAt: "2026-12-20T16:00:00.000Z",
+  },
 ];

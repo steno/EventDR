@@ -298,6 +298,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "vaca-sagrada-puerto-plata": "vaca-sagrada-puerto-plata-patio.jpg",
   // Google Maps pool / palapa place shot (El Carril, Villa Isabela).
   "kiandy-ranch-villa-isabela": "kiandy-ranch-villa-isabela.jpg",
+  // POP-supplied lounge / bar interior (Calle Pepillo Salcedo 37, Maimón).
+  "d-monchi-disco-bar": "d-monchi-disco-bar-lounge.jpg",
 };
 
 /** Cache-busted URL for general venue thumbnails / JSON-LD. */
@@ -337,6 +339,8 @@ const VENUE_HERO_OBJECT_POSITION: Record<string, string> = {
   "the-grounds-cafe": "object-top",
   // Keep the Vaca Sagrada sign in wide card crops.
   "vaca-sagrada-puerto-plata": "object-top",
+  // Portrait lounge — keep the bar and ceiling lights in wide card crops.
+  "d-monchi-disco-bar": "object-center",
 };
 
 export function getVenueHeroObjectPosition(slug: string): string {

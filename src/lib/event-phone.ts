@@ -205,6 +205,7 @@ const EVENT_PHONE_BY_ID: Record<string, string> = {
   "ambar-lounge-necro-2026-12-19": "+18097818677",
   "vinoteca-nexo-2026-12-26": "+18494511197",
   "five-star-liquor-mambo-monarka-2026-12-20": "+18492014422",
+  "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21": "+18298484259",
   "green-one-xmas-pajama-brunch-2026-12-19": "+18295218298",
   "natura-market-holiday-2026-12-20": "+18492147010",
   "chameleon-mananitas-kreizy-k-2026-12-05": "+18299942304",
