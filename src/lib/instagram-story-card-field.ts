@@ -182,6 +182,12 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#ffd85f",
     to: "#d27c0f",
   },
+  // Toscana Una Noche Típica — black plate skips sampling → brand orange.
+  // Match the Toscana logo gold gradient (highlight #f9c33d → deep gold #b56e04).
+  "toscana-nightclub-jacob-henriquez-2026-12-19": {
+    from: "#f9c33d",
+    to: "#b56e04",
+  },
   // Five Star Liquor Domingo — user pick: hot red share mat from the flyer smoke
   // (black plate would otherwise skip sampling and fall to brand orange).
   "five-star-liquor-mambo-monarka-2026-12-20": {

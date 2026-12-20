@@ -192,6 +192,15 @@ describe("getStoryFieldOverride", () => {
     assert.equal(field.to, "#1c1b1b");
   });
 
+  it("forces Toscana logo-gold share mat for Una Noche Típica Jacob", () => {
+    const field = getStoryFieldOverride(
+      "toscana-nightclub-jacob-henriquez-2026-12-19",
+    );
+    assert.ok(field);
+    assert.equal(field.from, "#f9c33d");
+    assert.equal(field.to, "#b56e04");
+  });
+
   it("forces hot-red share mat for Five Star Liquor Domingo", () => {
     const field = getStoryFieldOverride(
       "five-star-liquor-mambo-monarka-2026-12-20",
