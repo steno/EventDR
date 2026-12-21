@@ -206,6 +206,11 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "five-star-liquor-mambo-monarka-2026-12-20.jpg",
   "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21":
     "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21.jpg",
+  "cedaky-santa-claus-2026-12-22": "cedaky-santa-claus-2026-12-22.jpg",
+  "ibiza-lounge-full-moon-party-2026-12-23":
+    "ibiza-lounge-full-moon-party-2026-12-23.jpg",
+  "groundzero-watson-g-sey-fey-fe-2026-12-27":
+    "groundzero-watson-g-sey-fey-fe-2026-12-27.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1562,6 +1567,9 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "vinoteca-nexo-2026-12-26": "object-center",
   "five-star-liquor-mambo-monarka-2026-12-20": "object-center",
   "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21": "object-center",
+  "cedaky-santa-claus-2026-12-22": "object-center",
+  "ibiza-lounge-full-moon-party-2026-12-23": "object-center",
+  "groundzero-watson-g-sey-fey-fe-2026-12-27": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -2532,6 +2540,9 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "vinoteca-nexo-2026-12-26.jpg",
   "five-star-liquor-mambo-monarka-2026-12-20.jpg",
   "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21.jpg",
+  "cedaky-santa-claus-2026-12-22.jpg",
+  "ibiza-lounge-full-moon-party-2026-12-23.jpg",
+  "groundzero-watson-g-sey-fey-fe-2026-12-27.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",

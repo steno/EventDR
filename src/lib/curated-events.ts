@@ -2612,6 +2612,22 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "front-loop-cabarete",
     sourceUrl: "https://www.instagram.com/frontloopcab/",
   },
+  "cedaky-santa-claus-2026-12-22": {
+    isFree: true,
+    venueSlug: "cedaky-mall",
+    sourceUrl: "https://www.instagram.com/cedakymall/",
+  },
+  "ibiza-lounge-full-moon-party-2026-12-23": {
+    admissionPrice: "RD$500 · Early bird RD$300 (8–9 PM)",
+    venueSlug: "ibiza-lounge-cabarete",
+    sourceUrl: "https://www.instagram.com/ataby_dr/",
+  },
+  "groundzero-watson-g-sey-fey-fe-2026-12-27": {
+    admissionPrice: "RD$1,000",
+    phone: "+18494651313",
+    venueSlug: "ground-zero-disco",
+    sourceUrl: "https://www.instagram.com/groundzero_disco/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

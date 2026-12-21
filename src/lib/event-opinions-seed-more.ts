@@ -13487,4 +13487,58 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + profile https://www.instagram.com/dmonchidiscobar — LUNES PAL QUE PUEDE; DJ LA NOTA EN VIVO; 21 LUN; @DMONCHIDISCOBAR; 829 848 4259; CALLE PEPILLO SALCEDO #37 DON GREGORIO MAIMÓN, PUERTO PLATA. Date read as Mon 21 Dec 2026. Cover, set start, and age not printed — ageHint omitted. Google Maps place D´Monchi Disco Bar, Club nocturno, Calle Pepillo Salcedo 37, Maimón 57000, Plus Code R6FF+97, pin 19.8234634,-70.7767833, phone (829) 848-4259, hours daily 7 PM–2 AM (Christmas Friday may vary), rating 5.0 / 2 reviews. Reverse-geocode hits Calle Pepillo Salcedo, Maimón. Distinct from downtown D'Monchi Liquor Store ~19.784516,-70.681252 and from Los Primos Disco Bar, Calle Principal. DJ La Nota IG handle not confirmed — no photoTags. Same phone appears on some Luxury Club flyers; Maps lists it for this Maimón club. Venue hero is the editor-supplied lounge / bar interior photo.",
     updatedAt: "2026-12-20T16:00:00.000Z",
   },
+  {
+    eventId: "cedaky-santa-claus-2026-12-22",
+    body: "Free Santa visit at Cedāky Mall on Av. Manolo Tavárez Justo, Tuesday 22 Dec at 5 PM — bring the kids for photos, and a RD$500 shopping ticket gets the print or digital shot. Mall Christmas afternoon, not the 12 Dec Mago Gody show on the first level.",
+    localized: {
+      es: "Visita gratis de Santa en Cedāky Mall, Av. Manolo Tavárez Justo, martes 22 dic a las 5 PM — lleva a los pequeños para las fotos, y un ticket de compra de RD$500 te da la foto impresa o digital. Tarde navideña en el mall, no el show de Mago Gody del 12 dic en el primer nivel.",
+      fr: "Visite gratuite du Père Noël au Cedāky Mall, Av. Manolo Tavárez Justo, mardi 22 déc. à 17 h — amenez les enfants pour les photos, et un ticket d’achat de RD$500 donne le cliché imprimé ou numérique. Après-midi Noël au mall, pas le spectacle de Mago Gody du 12 déc. au premier niveau.",
+    },
+    priceFeel: "free",
+    priceNote: "Free entry · printed or digital photo with a RD$500+ ticket",
+    priceNoteLocalized: {
+      es: "Entrada gratis · foto impresa o digital con ticket de RD$500 o más",
+      fr: "Entrée gratuite · photo imprimée ou numérique avec un ticket de RD$500 ou plus",
+    },
+    attribution: "POP research · @cedakymall Santa Claus flyer",
+    researchNotes:
+      "Editor flyer + Instagram @cedakymall — ¡SANTA CLAUS LLEGA A CEDĀKY MALL!; MARTES 22 DE DICIEMBRE 5 P.M.; ENTRADA GRATIS PARA TODA LA FAMILIA; ticket de compra de más de RD$500 for printed or digital photo. Year not printed; dated Tue 22 Dec 2026. ageHint family from free family entry + kids copy. Venue pin 19.782269,-70.673706 confirmed for Cedāky Mall, Barrio Las Yaguitas. Primary christmas. Distinct from cedaky-show-navideno-2026-11-14 and the 12 Dec Mago Gody mall show.",
+    updatedAt: "2026-12-21T16:00:00.000Z",
+  },
+  {
+    eventId: "ibiza-lounge-full-moon-party-2026-12-23",
+    body: "Full Moon Party Navidad at Ibiza Lounge Bar at Kite Club, Kite Beach / Punta Goleta 5 — Wednesday 23 Dec, 8 PM–2 AM, Aldenkings and Gregory. Door is RD$300 until 9 PM, then RD$500; use the Maps pin for Ibiza Lounge Bar & Restaurant (QH7H+46), not Aura on Calle Principal.",
+    localized: {
+      es: "Full Moon Party Navidad en Ibiza Lounge Bar at Kite Club, Kite Beach / Punta Goleta 5 — miércoles 23 dic, 8 PM–2 AM, Aldenkings y Gregory. La puerta es RD$300 hasta las 9 PM, luego RD$500; usa el pin de Maps de Ibiza Lounge Bar & Restaurant (QH7H+46), no Aura en Calle Principal.",
+      fr: "Full Moon Party Navidad à Ibiza Lounge Bar at Kite Club, Kite Beach / Punta Goleta 5 — mercredi 23 déc., 20 h–2 h, Aldenkings et Gregory. L’entrée est RD$300 jusqu’à 21 h, puis RD$500 ; utilisez le pin Maps d’Ibiza Lounge Bar & Restaurant (QH7H+46), pas Aura sur Calle Principal.",
+    },
+    priceFeel: "moderate",
+    priceNote: "RD$300 8–9 PM · RD$500 after · Ataby Production",
+    priceNoteLocalized: {
+      es: "RD$300 8–9 PM · RD$500 después · Ataby Production",
+      fr: "RD$300 20 h–21 h · RD$500 ensuite · Ataby Production",
+    },
+    attribution: "POP research · @ataby_dr Full Moon Party Navidad flyer",
+    researchNotes:
+      "Editor flyer + Instagram @ataby_dr — Ataby presents FULL MOON PARTY; ALDENKINGS GREGORY; IBIZA LOUNGE BAR AT KITE CLUB CABARETE; 23 DICIEMBRE 2026; 8 PM–2 AM; 8–9 PM 300 PESOS / 9 PM–2 AM 500 PESOS; by Ataby Production. Caption brands FULL MOON PARTY NAVIDAD | CABARETE, so primary christmas. Maps short link from caption https://maps.app.goo.gl/Vo2nkfhF9vHjeKRk7 resolves to Ibiza Lounge Bar & Restaurant, Kite beach, Punta Goleta 5, Cabarete (QH7H+46), pin 19.7627503,-70.4219289. Venue seed and Beyond the Moon 18 Dec listing updated off the old kite-corridor pin 19.7637836,-70.4226424. photoTags ataby_dr. Age not printed — ageHint omitted. Distinct from beyond-the-moon-ibiza-lounge-2026-12-18.",
+    updatedAt: "2026-12-21T15:00:00.000Z",
+  },
+  {
+    eventId: "groundzero-watson-g-sey-fey-fe-2026-12-27",
+    body: "Sèy Fey Fé with Watson-G live at Ground Zero opposite Gregorio Luperón Airport — Sunday 27 Dec, RD$1,000, with DJ Marco Sound, animateur Sovaj, DJ Junier Lockward, and Team KLK. Start time is not printed; reserve +1 849-465-1313. Airport-road club Sunday, not Twenty Disco’s Afterglow birthday the same night.",
+    localized: {
+      es: "Sèy Fey Fé con Watson-G en vivo en Ground Zero frente al Aeropuerto Gregorio Luperón — domingo 27 dic, RD$1,000, con DJ Marco Sound, animateur Sovaj, DJ Junier Lockward y Team KLK. La hora de inicio no está impresa; reserva al +1 849-465-1313. Domingo de club en la vía del aeropuerto, no el cumpleaños Afterglow de Twenty Disco la misma noche.",
+      fr: "Sèy Fey Fé avec Watson-G en live au Ground Zero face à l’aéroport Gregorio Luperón — dimanche 27 déc., RD$1,000, avec DJ Marco Sound, animateur Sovaj, DJ Junier Lockward et Team KLK. L’heure de début n’est pas imprimée ; réservez au +1 849-465-1313. Dimanche club route aéroport, pas l’anniversaire Afterglow de Twenty Disco la même nuit.",
+    },
+    priceFeel: "moderate",
+    priceNote: "RD$1,000 · start time not printed · +1 849-465-1313",
+    priceNoteLocalized: {
+      es: "RD$1,000 · hora de inicio no impresa · +1 849-465-1313",
+      fr: "RD$1,000 · heure de début non imprimée · +1 849-465-1313",
+    },
+    attribution: "POP research · @groundzero_disco Sèy Fey Fé / Watson-G flyer",
+    researchNotes:
+      "Editor flyer + Instagram @groundzero_disco — PRESENT SÈY FEY FÉ; Performing Live WATSON-G; DJ MARCO SOUND · ANIMATEUR SOVAJ · DJ JUNIER LOCKWARD · ART INV : TEAM KLK; SUN DEC 27 2026; 1000 PESOS; GROUND ZERO – PUERTO PLATA EL FRENTE DEL AEROPUERTO. Caption: Domingo 27 de diciembre, 2026; Entrada RD$1,000; Ground Zero, Puerto Plata, frente al aeropuerto. No start time printed — time omitted. Venue pin 19.7497279,-70.5630864 (Ground Zero Discoteca, not Omega’s rounded 19.76,-70.565). photoTags jlockward (catalog handle for Junier Lockward). Watson-G IG not confirmed. Age not printed — ageHint omitted. Primary parties; not Christmas-branded. Same Sunday as twenty-disco-afterglow-birthday.",
+    updatedAt: "2026-12-21T14:00:00.000Z",
+  },
 ];

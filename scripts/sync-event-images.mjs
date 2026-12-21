@@ -593,6 +593,11 @@ const FILE_TO_EVENT_ID = {
     "five-star-liquor-mambo-monarka-2026-12-20",
   "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21.jpg":
     "d-monchi-lunes-pal-que-puede-la-nota-2026-12-21",
+  "cedaky-santa-claus-2026-12-22.jpg": "cedaky-santa-claus-2026-12-22",
+  "ibiza-lounge-full-moon-party-2026-12-23.jpg":
+    "ibiza-lounge-full-moon-party-2026-12-23",
+  "groundzero-watson-g-sey-fey-fe-2026-12-27.jpg":
+    "groundzero-watson-g-sey-fey-fe-2026-12-27",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":

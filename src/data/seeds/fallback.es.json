@@ -16271,9 +16271,9 @@
     "location": "Cabarete",
     "venue": "Ibiza Lounge Cabarete",
     "venueSlug": "ibiza-lounge-cabarete",
-    "address": "Kite Beach, Cabarete",
-    "lat": 19.7637836,
-    "lng": -70.4226424,
+    "address": "Ibiza Lounge Bar & Restaurant, Kite Beach, Punta Goleta 5, Cabarete",
+    "lat": 19.7627503,
+    "lng": -70.4219289,
     "category": "parties",
     "categories": [
       "music"
@@ -17894,5 +17894,102 @@
       "DJ La Nota"
     ],
     "imageEmoji": "🎧"
+  },
+  {
+    "id": "cedaky-santa-claus-2026-12-22",
+    "title": "Cedāky Mall — Santa Claus · 22 dic",
+    "description": "Visita de Santa Claus en Cedāky Mall, Av. Manolo Tavárez Justo, Puerto Plata — martes 22 de diciembre de 2026 a las 5:00 PM. Entrada gratis para toda la familia: conocer a Santa, tomarse fotos y llevarse un recuerdo navideño. Con ticket de compra de RD$500 o más te llevas la foto impresa o digital. Confirma en Instagram @cedakymall. Tarde familiar de Navidad en el mall — no es el Show Navideño de noviembre en Cedāky, ni la Full Moon Party de Ibiza Lounge en Cabarete la noche siguiente.",
+    "date": "2026-12-22",
+    "time": "5:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Cedāky Mall",
+    "venueSlug": "cedaky-mall",
+    "address": "Av. Manolo Tavárez Justo, Barrio Las Yaguitas, Puerto Plata",
+    "lat": 19.782269,
+    "lng": -70.673706,
+    "category": "christmas",
+    "categories": [
+      "family",
+      "culture"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "family",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/cedakymall/",
+    "instagram": "cedakymall",
+    "lineup": [
+      "Santa Claus",
+      "Fotos con Santa"
+    ],
+    "imageEmoji": "🎅"
+  },
+  {
+    "id": "ibiza-lounge-full-moon-party-2026-12-23",
+    "title": "Ibiza Lounge — Full Moon Party · 23 dic",
+    "description": "Full Moon Party Navidad en Ibiza Lounge Bar at Kite Club, Kite Beach / Punta Goleta 5, Cabarete — miércoles 23 de diciembre de 2026, 8:00 PM–2:00 AM. Aldenkings y Gregory en las tornamesas; Ataby Production. Entrada RD$300 de 8–9 PM, luego RD$500 hasta las 2 AM. Instagram @ataby_dr. Pin de Maps: Ibiza Lounge Bar & Restaurant, QH7H+46. Noche de luna llena navideña en Kite Beach — no es Beyond the Moon en el mismo lounge el 18 dic, ni la visita de Santa en Cedāky Mall la tarde anterior.",
+    "date": "2026-12-23",
+    "time": "8:00 PM – 2:00 AM",
+    "location": "Cabarete",
+    "venue": "Ibiza Lounge Cabarete",
+    "venueSlug": "ibiza-lounge-cabarete",
+    "address": "Ibiza Lounge Bar & Restaurant, Kite Beach, Punta Goleta 5, Cabarete",
+    "lat": 19.7627503,
+    "lng": -70.4219289,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$500 · Early bird RD$300 (8–9 p. m.)",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ataby_dr/",
+    "instagram": "ataby_dr",
+    "lineup": [
+      "Aldenkings",
+      "Gregory"
+    ],
+    "photoTags": [
+      "ataby_dr"
+    ],
+    "imageEmoji": "🌕"
+  },
+  {
+    "id": "groundzero-watson-g-sey-fey-fe-2026-12-27",
+    "title": "Ground Zero — Watson-G · 27 dic",
+    "description": "Sèy Fey Fé con Watson-G en vivo en Ground Zero, frente al Aeropuerto Gregorio Luperón en la carretera Puerto Plata–Sosúa — domingo 27 de diciembre de 2026. DJ Marco Sound, animateur Sovaj, DJ Junier Lockward y artista invitado Team KLK. Entrada RD$1,000. Instagram @groundzero_disco · reservas +1 849-465-1313. Domingo de club en la vía del aeropuerto — no es el cumpleaños Afterglow de Twenty Disco la misma noche, ni Música Sobre Ruedas de Ground Zero el 20 dic.",
+    "date": "2026-12-27",
+    "location": "Sosúa",
+    "venue": "Ground Zero Discoteca",
+    "venueSlug": "ground-zero-disco",
+    "address": "Km 18, Carretera Puerto Plata–Sosúa, frente al Aeropuerto Gregorio Luperón, Sosúa",
+    "lat": 19.7497279,
+    "lng": -70.5630864,
+    "phone": "+18494651313",
+    "category": "parties",
+    "categories": [
+      "music",
+      "concert"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$1,000",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/groundzero_disco/",
+    "instagram": "groundzero_disco",
+    "lineup": [
+      "Watson-G",
+      "DJ Marco Sound",
+      "Animateur Sovaj",
+      "DJ Junier Lockward",
+      "Team KLK"
+    ],
+    "photoTags": [
+      "jlockward"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

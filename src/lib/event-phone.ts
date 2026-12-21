@@ -270,6 +270,7 @@ const EVENT_PHONE_BY_ID: Record<string, string> = {
   "luxury-club-jueves-de-piranas": "+18298857986",
   "luxury-club-glam-saturday": "+18498857986",
   "luxury-club-millionaire-sunday": "+18498857986",
+  "groundzero-watson-g-sey-fey-fe-2026-12-27": "+18494651313",
 };
 
 export function formatPhoneDisplay(phone: string): string {
