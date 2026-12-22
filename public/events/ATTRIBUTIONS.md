@@ -957,9 +957,9 @@ Curated images under `public/events/` and `public/venues/`.
 | `toscana-nightclub-gran-apertura-2026-12-04-v2.jpg` | _(superseded)_ Toscana Gran Apertura Deury Luciano × DJ Choco flyer — replaced by editorial `-v3` | Kept on disk only |
 | `toscana-nightclub-gran-apertura-2026-12-04-v3.jpg` | _(superseded)_ Toscana Gran Apertura cool-violet poster — replaced by editorial `-v4` | Kept on disk only |
 | `toscana-nightclub-gran-apertura-2026-12-04-v4.jpg` | POP editorial restyle — Toscana Gran Apertura crimson poster, from the venue flyer | Fri 4 Dec 2026; filename bump; typography-heavy |
-| `voyvoy-sunday-open-mic-v3.jpg` | POP-supplied — VOYVOY Open Mic at Voyvoy / Lester Grant sunset flyer | Every Sun 5–8 PM; superseded by v4; typography-heavy |
-| `voyvoy-sunday-open-mic-v4.jpg` | POP-supplied — VOYVOY Open Mic editorial restyle (Lester Grant sunset source) | Every Sun 5–8 PM; superseded by v5; typography-heavy |
-| `voyvoy-sunday-open-mic-v5.jpg` | POP-supplied — OPEN MIC editorial restyle (VoyVoy / Lester Grant; no AT VOYVOY in giant type) | Every Sun 5–8 PM; filename bump; typography-heavy |
+| `voyvoy-sunday-open-mic-v3.jpg` | POP-supplied — VOYVOY Open Mic at Voyvoy / Lester Grant sunset flyer | Every Sun 5–8 PM; restored original flyer; typography-heavy |
+| `voyvoy-sunday-open-mic-v4.jpg` | _(superseded)_ POP-supplied — VOYVOY Open Mic editorial restyle (Lester Grant sunset source) | Kept on disk only |
+| `voyvoy-sunday-open-mic-v5.jpg` | _(superseded)_ POP-supplied — OPEN MIC editorial restyle (VoyVoy / Lester Grant; no AT VOYVOY in giant type) | Kept on disk only |
 | `los-guaos-gran-cabalgata-natural-2026-11-15.jpg` | POP-supplied — Los Guaos Gran Cabalgata Natural / DJ Monarka flyer (Team Pisacascaras) | Sun 15 Nov 2026 from 2 PM; editor-provided; typography-heavy |
 | `calentamiento-aguinaldo-veragua-2026-12-13.jpg` | POP editorial clean — Calentamiento de Aguinaldo Veragua / DJ Monarka (from SP RD flyer) | Sun 13 Dec 2026 from 2 PM; meetup Cafetería La China; typography-heavy |
 | `venues/los-guaos-veragua-field.jpg` | POP-supplied — Los Guaos Veragua pasture / field place shot (mug cropped) | New venue hero (editor-provided; scene-safe) |
@@ -1199,3 +1199,11 @@ Curated images under `public/events/` and `public/venues/`.
 | `front-loop-tyson-soul-saturdays.jpg` | POP-supplied — Front Loop *Tyson Soul Experience* Saturdays flyer ([@frontloopcab](https://www.instagram.com/frontloopcab/)) | Every Sat from 6 PM; editor-provided; typography-heavy |
 | `venues/front-loop-cabarete.jpg` | POP crop from Front Loop Saturday live flyer — lit palms on Cabarete Beach deck ([@frontloopcab](https://www.instagram.com/frontloopcab/)) | Venue place atmosphere (editor flyer crop) |
 | `venues/playa-dorada.jpg` | POP crop from Beach Soccer Cup 2027 flyer — Playa Dorada pitch / shoreline | Venue place shot (organizer flyer crop) |
+| `twenty-disco-la-fiesta-darwin-estrella-2026-12-24.jpg` | POP-supplied — Twenty Disco *La Fiesta* Darwin Estrella flyer + caption ([@twenty_disco_lounge](https://www.instagram.com/twenty_disco_lounge/)) | Thu 24 Dec 2026 Christmas Eve; reservas 809-428-5049; editor-provided; typography-heavy |
+| `voyvoy-friday-vibes-davie-b-2026-12-25.jpg` | POP-supplied — VOYVOY *Friday Vibes* DJ Davie B flyer ([@voyvoybar](https://www.instagram.com/voyvoybar/)) | Fri 25 Dec 2026 9 PM no cover; editor-provided; typography-heavy |
+| `altos-afterwork-navidad-jose-gonzalez-2026-12-25.jpg` | POP-supplied — Alto's Afterwork *Navidad en Altos* Jose Gonzalez flyer ([@altosafterwork](https://www.instagram.com/altosafterwork/)) | Fri 25 Dec 2026; Instagram chrome cropped; editor-provided; typography-heavy |
+| `twenty-disco-que-paso-ayer-2026-12-26.jpg` | POP-supplied — Twenty Disco *Qué Pasó Ayer* flyer ([@twenty_disco_lounge](https://www.instagram.com/twenty_disco_lounge/)) | Sat 26 Dec 2026 Playa Dorada Mall; editor-provided; typography-heavy |
+| `kaovanny-natura-cabana-2026-12-26.jpg` | POP-supplied — Natura Restaurant *Kaovanny Afro Soul* flyer | Sat 26 Dec 2026 7–9:30 PM; date confirmed on naturacabana.com/events/; editor-provided; typography-heavy |
+| `exploring-nights-edward-cruz-2027-01-07.jpg` | POP-supplied — Exploring Nights *Edward Cruz Music* flyer ([@centrohistoricopop](https://www.instagram.com/centrohistoricopop/)) | Thu 7 Jan 2027 7 PM Parque Juan Lockward / La Puntilla; GRATIS; editor-provided; typography-heavy |
+| `tiki-bar-catamaran-party-2027-01-23.jpg` | POP-supplied — Tiki Bar Cabarete *Catamaran Party* flyer ([@tikibarcabarete](https://www.instagram.com/tikibarcabarete/)) | Sat 23 Jan 2027 4–10 PM boat + after-party DJ Poche; status bar cropped; editor-provided; typography-heavy |
+| `serenade-nye-gala-villa-taina-2026-12-31.jpg` | POP-supplied — Serenade *New Year’s Eve* gala buffet flyer ([@hotelvillataina](https://www.instagram.com/hotelvillataina/)) | Thu 31 Dec 2026; US$72 adult / US$36 child under 12; editor-provided; typography-heavy |

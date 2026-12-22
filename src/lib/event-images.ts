@@ -211,6 +211,22 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "ibiza-lounge-full-moon-party-2026-12-23.jpg",
   "groundzero-watson-g-sey-fey-fe-2026-12-27":
     "groundzero-watson-g-sey-fey-fe-2026-12-27.jpg",
+  "twenty-disco-la-fiesta-darwin-estrella-2026-12-24":
+    "twenty-disco-la-fiesta-darwin-estrella-2026-12-24.jpg",
+  "voyvoy-friday-vibes-davie-b-2026-12-25":
+    "voyvoy-friday-vibes-davie-b-2026-12-25.jpg",
+  "altos-afterwork-navidad-jose-gonzalez-2026-12-25":
+    "altos-afterwork-navidad-jose-gonzalez-2026-12-25.jpg",
+  "twenty-disco-que-paso-ayer-2026-12-26":
+    "twenty-disco-que-paso-ayer-2026-12-26.jpg",
+  "kaovanny-natura-cabana-2026-12-26":
+    "kaovanny-natura-cabana-2026-12-26.jpg",
+  "exploring-nights-edward-cruz-2027-01-07":
+    "exploring-nights-edward-cruz-2027-01-07.jpg",
+  "tiki-bar-catamaran-party-2027-01-23":
+    "tiki-bar-catamaran-party-2027-01-23.jpg",
+  "serenade-nye-gala-villa-taina-2026-12-31":
+    "serenade-nye-gala-villa-taina-2026-12-31.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1117,8 +1133,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
 
   // Reverted to original Karaoke Monday flyer (pre–editorial restyle).
   "voyvoy-monday-live-music": "voyvoy-karaoke-monday.jpg",
-  // Filename bump — POP editorial restyle; giant type OPEN MIC only.
-  "voyvoy-sunday-open-mic": "voyvoy-sunday-open-mic-v5.jpg",
+  // Reverted to original Lester Grant sunset flyer (pre–editorial restyle).
+  "voyvoy-sunday-open-mic": "voyvoy-sunday-open-mic-v3.jpg",
   "ambar-lounge-bandoleras-2026-11-13":
     "ambar-lounge-bandoleras-2026-11-13.jpg",
   "ambar-lounge-carlos-rivera-2026-11-14":
@@ -1570,6 +1586,14 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "cedaky-santa-claus-2026-12-22": "object-center",
   "ibiza-lounge-full-moon-party-2026-12-23": "object-center",
   "groundzero-watson-g-sey-fey-fe-2026-12-27": "object-center",
+  "twenty-disco-la-fiesta-darwin-estrella-2026-12-24": "object-center",
+  "voyvoy-friday-vibes-davie-b-2026-12-25": "object-top",
+  "altos-afterwork-navidad-jose-gonzalez-2026-12-25": "object-top",
+  "twenty-disco-que-paso-ayer-2026-12-26": "object-[50%_58%]",
+  "kaovanny-natura-cabana-2026-12-26": "object-[50%_42%]",
+  "exploring-nights-edward-cruz-2027-01-07": "object-[50%_40%]",
+  "tiki-bar-catamaran-party-2027-01-23": "object-top",
+  "serenade-nye-gala-villa-taina-2026-12-31": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -2543,6 +2567,14 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "cedaky-santa-claus-2026-12-22.jpg",
   "ibiza-lounge-full-moon-party-2026-12-23.jpg",
   "groundzero-watson-g-sey-fey-fe-2026-12-27.jpg",
+  "twenty-disco-la-fiesta-darwin-estrella-2026-12-24.jpg",
+  "voyvoy-friday-vibes-davie-b-2026-12-25.jpg",
+  "altos-afterwork-navidad-jose-gonzalez-2026-12-25.jpg",
+  "twenty-disco-que-paso-ayer-2026-12-26.jpg",
+  "kaovanny-natura-cabana-2026-12-26.jpg",
+  "exploring-nights-edward-cruz-2027-01-07.jpg",
+  "tiki-bar-catamaran-party-2027-01-23.jpg",
+  "serenade-nye-gala-villa-taina-2026-12-31.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",

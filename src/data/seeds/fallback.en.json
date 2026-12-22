@@ -17989,5 +17989,251 @@
       "jlockward"
     ],
     "imageEmoji": "🎤"
+  },
+  {
+    "id": "twenty-disco-la-fiesta-darwin-estrella-2026-12-24",
+    "title": "Twenty Disco — La Fiesta · Darwin Estrella · 24 Dec",
+    "description": "La Fiesta with Darwin Estrella at Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — Thursday 24 December 2026 (Christmas Eve). Cover and start time are not printed. Reservations 809-428-5049 · Instagram @twenty_disco_lounge · @darwinestrella. Mall Christmas Eve party — not Mecla’o’s Feliz Navidad with Sebastian Crozz the same night on Luis Ginebra, and not Sambalú’s Christmas Eve Café Meclao session.",
+    "date": "2026-12-24",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "phone": "+18094285049",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "Darwin Estrella",
+      "La Fiesta"
+    ],
+    "photoTags": [
+      "darwinestrella"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "voyvoy-friday-vibes-davie-b-2026-12-25",
+    "title": "VOYVOY Christmas Friday Vibes — DJ Davie B · 25 Dic",
+    "description": "Christmas Friday Vibes with DJ Davie B at VOYVOY Cabarete Beach — Friday 25 December 2026 from 9:00 PM. No cover. 70s, 80s, 90s and more on the bay. Instagram @voyvoybar · @djdavieb_ · +1 809-571-0805. Holiday bay DJ night — not Alto’s Navidad en Altos with Jose Gonzalez the same Christmas Friday in Puerto Plata, and not VOYVOY’s Christmas Saturday Session with Luca Pereyra and Jeanpi the next night.",
+    "date": "2026-12-25",
+    "time": "9:00 PM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "phone": "+18095710805",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "DJ Davie B",
+      "Friday Vibes"
+    ],
+    "photoTags": [
+      "djdavieb_"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "altos-afterwork-navidad-jose-gonzalez-2026-12-25",
+    "title": "Alto's Afterwork — Navidad · Jose Gonzalez · 25 Dic",
+    "description": "Navidad en Altos with beats by Jose Gonzalez at Alto's Afterwork, behind Siblings Food Park on Av. Luis Ginebra, Puerto Plata — Friday 25 December 2026. The flyer does not print a set start or cover; the room usually runs Wednesday–Sunday 5:00 PM–12:00 AM. RSVP via Instagram DM @altosafterwork · @josegonzzalezz27. Christmas patio night behind the food park — not Toscana upstairs in the same plaza, and not VOYVOY’s Christmas Friday Vibes with DJ Davie B the same night in Cabarete.",
+    "date": "2026-12-25",
+    "time": "From 5:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Alto's Afterwork",
+    "venueSlug": "altos-afterwork-puerto-plata",
+    "address": "Detrás de Siblings Food Park, Av. Luis Ginebra, Puerto Plata",
+    "lat": 19.784398,
+    "lng": -70.673168,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/altosafterwork/",
+    "instagram": "altosafterwork",
+    "lineup": [
+      "Jose Gonzalez"
+    ],
+    "photoTags": [
+      "josegonzzalezz27"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "twenty-disco-que-paso-ayer-2026-12-26",
+    "title": "Twenty Disco — Qué Pasó Ayer · 26 Dec",
+    "description": "Qué Pasó Ayer party at Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — Saturday 26 December 2026. Cover and start time are not printed. Reservations +1 849-507-7676 or +1 809-330-0204 · Instagram @twenty_disco_lounge. Mall disco Saturday after Christmas — not Twenty’s La Fiesta with Darwin Estrella on Christmas Eve, not Toscana’s Grinch night the same Saturday, and not AfterGlow birthday bash on 27 Dec.",
+    "date": "2026-12-26",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "phone": "+18495077676",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "Qué Pasó Ayer"
+    ],
+    "imageEmoji": "🪩"
+  },
+  {
+    "id": "kaovanny-natura-cabana-2026-12-26",
+    "title": "Kaovanny Afro Soul at Natura — 26 Dic",
+    "description": "Live music with Kaovanny (Afro Soul) at Natura Restaurant, Natura Cabana, Paseo del Sol 5, Cabarete — Saturday 26 December 2026, 7:00–9:30 PM. Dinner-hour set on Natura’s Saturday live-music night. Book a table +1 849-214-7010 · naturacabana.com · Instagram @naturacabana. Cabarete dinner music — not TeF Grooves at Natura on 19 December, and not VOYVOY’s Christmas Saturday Session the same night on the bay.",
+    "date": "2026-12-26",
+    "time": "7:00 PM – 9:30 PM",
+    "location": "Cabarete",
+    "venue": "Natura Cabana",
+    "venueSlug": "natura-cabana",
+    "address": "Paseo del Sol 5, Cabarete",
+    "lat": 19.7833499,
+    "lng": -70.4621124,
+    "phone": "+18492147010",
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://naturacabana.com/events/",
+    "instagram": "naturacabana",
+    "lineup": [
+      "Kaovanny",
+      "Afro Soul"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "exploring-nights-edward-cruz-2027-01-07",
+    "title": "Exploring Nights — Edward Cruz · 7 Jan",
+    "description": "Exploring Nights free outdoor concert with Edward Cruz Music (“Es Así”) at Parque Juan Lockward / La Puntilla, Puerto Plata — Thursday 7 January 2027 at 7:00 PM. Free entry. Instagram @centrohistoricopop. Free January La Puntilla night — not El Grupaso’s Exploring Nights on 16 December, and not DJ Edward Louder’s 18 December set.",
+    "date": "2027-01-07",
+    "time": "7:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Anfiteatro La Puntilla",
+    "venueSlug": "anfiteatro-la-puntilla",
+    "address": "Parque Juan Lockward, La Puntilla, Puerto Plata",
+    "lat": 19.803611,
+    "lng": -70.694722,
+    "category": "music",
+    "categories": [
+      "festivals",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/centrohistoricopop/",
+    "instagram": "centrohistoricopop",
+    "lineup": [
+      "Edward Cruz Music",
+      "Es Así",
+      "Exploring Nights"
+    ],
+    "imageEmoji": "🌊"
+  },
+  {
+    "id": "tiki-bar-catamaran-party-2027-01-23",
+    "title": "Tiki Bar Cabarete — Catamaran Party · 23 Jan",
+    "description": "Catamaran Party by Tiki Bar Cabarete — Saturday 23 January 2027, 4:00–10:00 PM on the boat, then after-party at Tiki Bar with DJ Poche from 10:00 PM to 3:00 AM. DJ Flow Dance and Dr. Jake on the catamaran; open bar and BBQ food. Tickets on sale at Tiki Bar Cabarete · tikibarcabarete.com · Instagram @tikibarcabarete. Price is not printed. Sunset boat party — not the 5 December Catamaran Party, and not a beach-only set at Tiki.",
+    "date": "2027-01-23",
+    "time": "4:00 PM – 10:00 PM",
+    "location": "Cabarete",
+    "venue": "Cabarete Tiki Bar",
+    "venueSlug": "tiki-bar-cabarete",
+    "address": "Central Cabarete, near Casino #1",
+    "lat": 19.750057,
+    "lng": -70.407041,
+    "category": "parties",
+    "categories": [
+      "music",
+      "adventure"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/tikibarcabarete/",
+    "instagram": "tikibarcabarete",
+    "lineup": [
+      "DJ Flow Dance",
+      "Dr. Jake",
+      "DJ Poche",
+      "Open bar",
+      "BBQ food"
+    ],
+    "imageEmoji": "⛵"
+  },
+  {
+    "id": "serenade-nye-gala-villa-taina-2026-12-31",
+    "title": "Serenade — New Year’s Eve Gala · 31 Dec",
+    "description": "New Year’s Eve gala buffet at Serenade Restaurant, Hotel Villa Taina, Cabarete Bay — Thursday 31 December 2026. All-you-can-eat dinner, live music by DJ Batista, and a complimentary glass of Prosecco or fruit punch at midnight. US$72 per adult and US$36 per child under 12, taxes and service included. Reservations required: +1 829-259-9314 · Instagram @hotelvillataina. Beachfront Cabarete NYE dinner — not Aura’s Gatsby by the Sea or VOYVOY’s Randall countdown the same night, and not a regular Serenade Monday/Wednesday/Friday buffet.",
+    "date": "2026-12-31",
+    "location": "Cabarete",
+    "venue": "Hotel Villa Taina",
+    "venueSlug": "hotel-villa-taina",
+    "address": "Serenade Restaurant, Hotel Villa Taina, Calle Principal 1, Cabarete",
+    "lat": 19.750334,
+    "lng": -70.409692,
+    "phone": "+18292599314",
+    "category": "christmas",
+    "categories": [
+      "food-drinks",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "US$72 adult · US$36 child under 12",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/hotelvillataina/",
+    "instagram": "hotelvillataina",
+    "lineup": [
+      "DJ Batista",
+      "Gala buffet",
+      "Midnight Prosecco or fruit punch"
+    ],
+    "ageHint": "family",
+    "imageEmoji": "🎆"
   }
 ]

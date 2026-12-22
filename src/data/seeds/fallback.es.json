@@ -17991,5 +17991,251 @@
       "jlockward"
     ],
     "imageEmoji": "🎤"
+  },
+  {
+    "id": "twenty-disco-la-fiesta-darwin-estrella-2026-12-24",
+    "title": "Twenty Disco — La Fiesta · Darwin Estrella · 24 dic",
+    "description": "La Fiesta con Darwin Estrella en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — jueves 24 de diciembre 2026 (Nochebuena). Cover y hora de inicio no están impresos. Reservas 809-428-5049 · Instagram @twenty_disco_lounge · @darwinestrella. Fiesta de Nochebuena en el mall — no es Feliz Navidad de Mecla’o con Sebastian Crozz la misma noche en Luis Ginebra, ni la sesión navideña de Sambalú con Café Meclao.",
+    "date": "2026-12-24",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "phone": "+18094285049",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "Darwin Estrella",
+      "La Fiesta"
+    ],
+    "photoTags": [
+      "darwinestrella"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "voyvoy-friday-vibes-davie-b-2026-12-25",
+    "title": "VOYVOY Friday Vibes Navideño — DJ Davie B · 25 dic",
+    "description": "Friday Vibes navideño con DJ Davie B en VOYVOY Cabarete Beach — viernes 25 de diciembre 2026 desde las 9:00 PM. Sin cover. 70s, 80s, 90s y más frente a la bahía. Instagram @voyvoybar · @djdavieb_ · +1 809-571-0805. Noche DJ navideña en la bahía — no es Navidad en Altos con Jose Gonzalez el mismo viernes en Puerto Plata, ni el Saturday Session navideño de VOYVOY con Luca Pereyra y Jeanpi al día siguiente.",
+    "date": "2026-12-25",
+    "time": "9:00 PM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "phone": "+18095710805",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "DJ Davie B",
+      "Friday Vibes"
+    ],
+    "photoTags": [
+      "djdavieb_"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "altos-afterwork-navidad-jose-gonzalez-2026-12-25",
+    "title": "Alto's Afterwork — Navidad · Jose Gonzalez · 25 dic",
+    "description": "Navidad en Altos con beats de Jose Gonzalez en Alto's Afterwork, detrás de Siblings Food Park en Av. Luis Ginebra, Puerto Plata — viernes 25 de diciembre 2026. El flyer no imprime hora de set ni cover; el local suele abrir miércoles–domingo 5:00 PM–12:00 AM. RSVP por DM en Instagram @altosafterwork · @josegonzzalezz27. Noche navideña de patio detrás del food park — no es Toscana arriba en la misma plaza, ni Friday Vibes navideño de VOYVOY con DJ Davie B la misma noche en Cabarete.",
+    "date": "2026-12-25",
+    "time": "Desde 5:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Alto's Afterwork",
+    "venueSlug": "altos-afterwork-puerto-plata",
+    "address": "Detrás de Siblings Food Park, Av. Luis Ginebra, Puerto Plata",
+    "lat": 19.784398,
+    "lng": -70.673168,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/altosafterwork/",
+    "instagram": "altosafterwork",
+    "lineup": [
+      "Jose Gonzalez"
+    ],
+    "photoTags": [
+      "josegonzzalezz27"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "twenty-disco-que-paso-ayer-2026-12-26",
+    "title": "Twenty Disco — Qué Pasó Ayer · 26 dic",
+    "description": "Fiesta Qué Pasó Ayer en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — sábado 26 de diciembre 2026. Cover y hora de inicio no están impresos. Reservas +1 849-507-7676 o +1 809-330-0204 · Instagram @twenty_disco_lounge. Sábado de disco en el mall después de Navidad — no es La Fiesta de Twenty con Darwin Estrella en Nochebuena, ni la noche Grinch de Toscana el mismo sábado, ni el AfterGlow del 27 dic.",
+    "date": "2026-12-26",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "phone": "+18495077676",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "Qué Pasó Ayer"
+    ],
+    "imageEmoji": "🪩"
+  },
+  {
+    "id": "kaovanny-natura-cabana-2026-12-26",
+    "title": "Kaovanny Afro Soul en Natura — 26 dic",
+    "description": "Música en vivo con Kaovanny (Afro Soul) en Natura Restaurant, Natura Cabana, Paseo del Sol 5, Cabarete — sábado 26 de diciembre 2026, 7:00–9:30 PM. Set de cena en la noche de música en vivo de Natura. Reserva mesa +1 849-214-7010 · naturacabana.com · Instagram @naturacabana. Música de cena en Cabarete — no es TeF Grooves en Natura el 19 de diciembre, ni el Saturday Session navideño de VOYVOY la misma noche en la bahía.",
+    "date": "2026-12-26",
+    "time": "7:00 PM – 9:30 PM",
+    "location": "Cabarete",
+    "venue": "Natura Cabana",
+    "venueSlug": "natura-cabana",
+    "address": "Paseo del Sol 5, Cabarete",
+    "lat": 19.7833499,
+    "lng": -70.4621124,
+    "phone": "+18492147010",
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://naturacabana.com/events/",
+    "instagram": "naturacabana",
+    "lineup": [
+      "Kaovanny",
+      "Afro Soul"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "exploring-nights-edward-cruz-2027-01-07",
+    "title": "Exploring Nights — Edward Cruz · 7 ene",
+    "description": "Exploring Nights concierto al aire libre gratis con Edward Cruz Music (“Es Así”) en Parque Juan Lockward / La Puntilla, Puerto Plata — jueves 7 de enero 2027 a las 7:00 PM. Entrada gratis. Instagram @centrohistoricopop. Noche gratis de enero en La Puntilla — no es Exploring Nights con El Grupaso el 16 de diciembre, ni el set de DJ Edward Louder el 18 de diciembre.",
+    "date": "2027-01-07",
+    "time": "7:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Anfiteatro La Puntilla",
+    "venueSlug": "anfiteatro-la-puntilla",
+    "address": "Parque Juan Lockward, La Puntilla, Puerto Plata",
+    "lat": 19.803611,
+    "lng": -70.694722,
+    "category": "music",
+    "categories": [
+      "festivals",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/centrohistoricopop/",
+    "instagram": "centrohistoricopop",
+    "lineup": [
+      "Edward Cruz Music",
+      "Es Así",
+      "Exploring Nights"
+    ],
+    "imageEmoji": "🌊"
+  },
+  {
+    "id": "tiki-bar-catamaran-party-2027-01-23",
+    "title": "Tiki Bar Cabarete — Catamaran Party · 23 ene",
+    "description": "Catamaran Party de Tiki Bar Cabarete — sábado 23 de enero 2027, 4:00–10:00 PM en el catamarán, y after-party en Tiki Bar con DJ Poche de 10:00 PM a 3:00 AM. DJ Flow Dance y Dr. Jake en el barco; open bar y comida BBQ. Boletas a la venta en Tiki Bar Cabarete · tikibarcabarete.com · Instagram @tikibarcabarete. El precio no está impreso. Fiesta de atardecer en barco — no es el Catamaran Party del 5 de diciembre, ni un set solo en la arena de Tiki.",
+    "date": "2027-01-23",
+    "time": "4:00 PM – 10:00 PM",
+    "location": "Cabarete",
+    "venue": "Cabarete Tiki Bar",
+    "venueSlug": "tiki-bar-cabarete",
+    "address": "Central Cabarete, near Casino #1",
+    "lat": 19.750057,
+    "lng": -70.407041,
+    "category": "parties",
+    "categories": [
+      "music",
+      "adventure"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/tikibarcabarete/",
+    "instagram": "tikibarcabarete",
+    "lineup": [
+      "DJ Flow Dance",
+      "Dr. Jake",
+      "DJ Poche",
+      "Open bar",
+      "BBQ food"
+    ],
+    "imageEmoji": "⛵"
+  },
+  {
+    "id": "serenade-nye-gala-villa-taina-2026-12-31",
+    "title": "Serenade — Gala de Fin de Año · 31 dic",
+    "description": "Gala buffet de Fin de Año en Serenade Restaurant, Hotel Villa Taina, bahía de Cabarete — jueves 31 de diciembre 2026. Cena all-you-can-eat, música en vivo de DJ Batista y una copa de cortesía de Prosecco o ponche de frutas a medianoche. US$72 por adulto y US$36 por niño menor de 12, impuestos y servicio incluidos. Reserva obligatoria: +1 829-259-9314 · Instagram @hotelvillataina. Cena de Fin de Año frente al mar en Cabarete — no es Gatsby by the Sea de Aura ni la cuenta regresiva de Randall en VOYVOY la misma noche, ni un buffet regular de Serenade lunes/miércoles/viernes.",
+    "date": "2026-12-31",
+    "location": "Cabarete",
+    "venue": "Hotel Villa Taina",
+    "venueSlug": "hotel-villa-taina",
+    "address": "Serenade Restaurant, Hotel Villa Taina, Calle Principal 1, Cabarete",
+    "lat": 19.750334,
+    "lng": -70.409692,
+    "phone": "+18292599314",
+    "category": "christmas",
+    "categories": [
+      "food-drinks",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "US$72 adult · US$36 child under 12",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/hotelvillataina/",
+    "instagram": "hotelvillataina",
+    "lineup": [
+      "DJ Batista",
+      "Gala buffet",
+      "Midnight Prosecco or fruit punch"
+    ],
+    "ageHint": "family",
+    "imageEmoji": "🎆"
   }
 ]

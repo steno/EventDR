@@ -2628,6 +2628,52 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "ground-zero-disco",
     sourceUrl: "https://www.instagram.com/groundzero_disco/",
   },
+  "twenty-disco-la-fiesta-darwin-estrella-2026-12-24": {
+    callForPricing: true,
+    phone: "+18094285049",
+    venueSlug: "twenty-disco-lounge",
+    sourceUrl: "https://www.instagram.com/twenty_disco_lounge/",
+  },
+  "voyvoy-friday-vibes-davie-b-2026-12-25": {
+    isFree: true,
+    phone: "+18095710805",
+    venueSlug: "voyvoy-cabarete",
+    sourceUrl: "https://www.instagram.com/voyvoybar/",
+  },
+  "altos-afterwork-navidad-jose-gonzalez-2026-12-25": {
+    callForPricing: true,
+    venueSlug: "altos-afterwork-puerto-plata",
+    sourceUrl: "https://www.instagram.com/altosafterwork/",
+  },
+  "twenty-disco-que-paso-ayer-2026-12-26": {
+    callForPricing: true,
+    phone: "+18495077676",
+    venueSlug: "twenty-disco-lounge",
+    sourceUrl: "https://www.instagram.com/twenty_disco_lounge/",
+  },
+  "kaovanny-natura-cabana-2026-12-26": {
+    callForPricing: true,
+    phone: "+18492147010",
+    venueSlug: "natura-cabana",
+    sourceUrl: "https://naturacabana.com/events/",
+  },
+  "exploring-nights-edward-cruz-2027-01-07": {
+    isFree: true,
+    venueSlug: "anfiteatro-la-puntilla",
+    sourceUrl: "https://www.instagram.com/centrohistoricopop/",
+  },
+  "tiki-bar-catamaran-party-2027-01-23": {
+    callForPricing: true,
+    venueSlug: "tiki-bar-cabarete",
+    sourceUrl: "https://www.instagram.com/tikibarcabarete/",
+  },
+  "serenade-nye-gala-villa-taina-2026-12-31": {
+    isFree: false,
+    admissionPrice: "US$72 adult · US$36 child under 12",
+    phone: "+18292599314",
+    venueSlug: "hotel-villa-taina",
+    sourceUrl: "https://www.instagram.com/hotelvillataina/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

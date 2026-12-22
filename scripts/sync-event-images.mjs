@@ -598,6 +598,22 @@ const FILE_TO_EVENT_ID = {
     "ibiza-lounge-full-moon-party-2026-12-23",
   "groundzero-watson-g-sey-fey-fe-2026-12-27.jpg":
     "groundzero-watson-g-sey-fey-fe-2026-12-27",
+  "twenty-disco-la-fiesta-darwin-estrella-2026-12-24.jpg":
+    "twenty-disco-la-fiesta-darwin-estrella-2026-12-24",
+  "voyvoy-friday-vibes-davie-b-2026-12-25.jpg":
+    "voyvoy-friday-vibes-davie-b-2026-12-25",
+  "altos-afterwork-navidad-jose-gonzalez-2026-12-25.jpg":
+    "altos-afterwork-navidad-jose-gonzalez-2026-12-25",
+  "twenty-disco-que-paso-ayer-2026-12-26.jpg":
+    "twenty-disco-que-paso-ayer-2026-12-26",
+  "kaovanny-natura-cabana-2026-12-26.jpg":
+    "kaovanny-natura-cabana-2026-12-26",
+  "exploring-nights-edward-cruz-2027-01-07.jpg":
+    "exploring-nights-edward-cruz-2027-01-07",
+  "tiki-bar-catamaran-party-2027-01-23.jpg":
+    "tiki-bar-catamaran-party-2027-01-23",
+  "serenade-nye-gala-villa-taina-2026-12-31.jpg":
+    "serenade-nye-gala-villa-taina-2026-12-31",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":

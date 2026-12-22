@@ -13541,4 +13541,148 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + Instagram @groundzero_disco — PRESENT SÈY FEY FÉ; Performing Live WATSON-G; DJ MARCO SOUND · ANIMATEUR SOVAJ · DJ JUNIER LOCKWARD · ART INV : TEAM KLK; SUN DEC 27 2026; 1000 PESOS; GROUND ZERO – PUERTO PLATA EL FRENTE DEL AEROPUERTO. Caption: Domingo 27 de diciembre, 2026; Entrada RD$1,000; Ground Zero, Puerto Plata, frente al aeropuerto. No start time printed — time omitted. Venue pin 19.7497279,-70.5630864 (Ground Zero Discoteca, not Omega’s rounded 19.76,-70.565). photoTags jlockward (catalog handle for Junier Lockward). Watson-G IG not confirmed. Age not printed — ageHint omitted. Primary parties; not Christmas-branded. Same Sunday as twenty-disco-afterglow-birthday.",
     updatedAt: "2026-12-21T14:00:00.000Z",
   },
+  {
+    eventId: "twenty-disco-la-fiesta-darwin-estrella-2026-12-24",
+    body: "Christmas Eve La Fiesta with Darwin Estrella at Twenty in Playa Dorada Mall — reserve 809-428-5049; cover and start time are not on the art. Mall holiday party, not Mecla’o’s Feliz Navidad rooftop the same night.",
+    localized: {
+      es: "La Fiesta de Nochebuena con Darwin Estrella en Twenty, Playa Dorada Mall — reserva 809-428-5049; el arte no trae cover ni hora de inicio. Fiesta navideña del mall, no el rooftop Feliz Navidad de Mecla’o la misma noche.",
+      fr: "La Fiesta du réveillon avec Darwin Estrella au Twenty, Playa Dorada Mall — réservez au 809-428-5049 ; l’affiche n’indique ni cover ni heure de début. Soirée de fêtes au mall, pas le rooftop Feliz Navidad de Mecla’o la même nuit.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · reservas 809-428-5049 · @twenty_disco_lounge",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · reservas 809-428-5049 · @twenty_disco_lounge",
+      fr: "Cover à confirmer · réservations 809-428-5049 · @twenty_disco_lounge",
+    },
+    attribution: "POP research · @twenty_disco_lounge / @darwinestrella La Fiesta flyer + caption",
+    researchNotes:
+      "Editor flyer (Darwin Estrella logo + LA FIESTA, no date) + caption post @twenty_disco_lounge — Este 24 de diciembre; darvinestrella LA FIESTA; Reservas 809-428-5049; Playa Dorada Mall. Caption brands Navidad, so primary christmas. Venue pin 19.769476,-70.643033 is Playa Dorada Mall. photoTags darwinestrella from caption. Age not printed — ageHint omitted. Distinct from twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.",
+    updatedAt: "2026-12-22T19:00:00.000Z",
+  },
+  {
+    eventId: "voyvoy-friday-vibes-davie-b-2026-12-25",
+    body: "Christmas Day Friday Vibes with DJ Davie B at VOYVOY on Cabarete Beach — 9 PM, no cover, 70s–90s. Bay DJ night, not Alto’s Christmas patio the same Friday in Puerto Plata, and not VOYVOY’s Saturday Session the next night.",
+    localized: {
+      es: "Friday Vibes de Navidad con DJ Davie B en VOYVOY, Cabarete Beach — 9 PM, sin cover, 70s–90s. Noche DJ en la bahía, no el patio navideño de Alto’s el mismo viernes en Puerto Plata, ni el Saturday Session de VOYVOY al día siguiente.",
+      fr: "Friday Vibes de Noël avec DJ Davie B au VOYVOY, Cabarete Beach — 21 h, sans cover, années 70–90. Soirée DJ sur la baie, pas le patio de Noël d’Alto’s le même vendredi à Puerto Plata, ni le Saturday Session de VOYVOY le lendemain.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover · @voyvoybar · +1 809-571-0805",
+    priceNoteLocalized: {
+      es: "Sin cover · @voyvoybar · +1 809-571-0805",
+      fr: "Sans cover · @voyvoybar · +1 809-571-0805",
+    },
+    attribution: "POP research · @voyvoybar Friday Vibes DJ Davie B flyer",
+    researchNotes:
+      "Editor flyer — Friday Vibes at voyvoy; DJ DAVIE B; 70's · 80's · 90's & MORE; @djdavieb_; FRIDAY DEC 25TH; 9:00 PM | NO COVER; FELIZ NAVIDAD art. Year read as 2026 (Fri 25 Dec). photoTags djdavieb_ as printed on the flyer. Primary christmas from Christmas Day + Feliz Navidad. Venue pin 19.7502161,-70.4066784 matches Voy Voy Bar Restaurant, Calle Principal 67. Age not printed — ageHint omitted. Distinct from voyvoy-friday-vibes-allison-sade-2026-12-18 and weekly voyvoy-social-friday-flow-dance-weekly.",
+    updatedAt: "2026-12-22T18:00:00.000Z",
+  },
+  {
+    eventId: "altos-afterwork-navidad-jose-gonzalez-2026-12-25",
+    body: "Christmas Day patio with Jose Gonzalez at Alto's behind Siblings Food Park — flyer prints the date and DJ, not a start time or cover. Walk the rear yard, not Toscana upstairs; RSVP by Instagram DM @altosafterwork.",
+    localized: {
+      es: "Patio de Navidad con Jose Gonzalez en Alto's detrás de Siblings Food Park — el flyer trae fecha y DJ, no hora de inicio ni cover. Camina al patio trasero, no a Toscana arriba; RSVP por DM @altosafterwork.",
+      fr: "Patio de Noël avec Jose Gonzalez à Alto's derrière Siblings Food Park — l’affiche donne la date et le DJ, pas l’heure de début ni le cover. Passez par la cour arrière, pas Toscana à l’étage ; RSVP par DM @altosafterwork.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · venue hours usually 5 PM–midnight · @altosafterwork",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · horario habitual 5 PM–medianoche · @altosafterwork",
+      fr: "Cover à confirmer · horaires habituels 17 h–minuit · @altosafterwork",
+    },
+    attribution: "POP research · @altosafterwork Navidad en Altos flyer",
+    researchNotes:
+      "Editor Instagram screenshot cropped — VIERNES 25.12.2026 JOSE GONZALEZ; XMAS AT ALTOS LET'S CELEBRATE; AV. LUIS GINEBRA, DETRÁS DE SIBLINGS FOOD PARK, PUERTO PLATA. Caption: Navidad en Altos; Beats @josegonzzalezz27. Primary christmas. Pin 19.784398,-70.673168 is the rear yard behind Siblings, not the food-park entrance 19.784331,-70.673463 and not Toscana upstairs. Flyer does not print set start — time set to venue From 5:00 PM. Age not printed — ageHint omitted.",
+    updatedAt: "2026-12-22T17:00:00.000Z",
+  },
+  {
+    eventId: "twenty-disco-que-paso-ayer-2026-12-26",
+    body: "Qué Pasó Ayer Saturday at Twenty in Playa Dorada Mall — caption says the party returns 26 Dec; cover and start time are not printed. Reserve 849-507-7676. Mall disco after Christmas, not Twenty’s Christmas Eve La Fiesta and not the 27 Dec AfterGlow birthday.",
+    localized: {
+      es: "Sábado Qué Pasó Ayer en Twenty, Playa Dorada Mall — el caption dice que la fiesta vuelve el 26 dic; cover y hora de inicio no están impresos. Reserva 849-507-7676. Disco del mall después de Navidad, no La Fiesta de Nochebuena en Twenty ni el cumpleaños AfterGlow del 27 dic.",
+      fr: "Samedi Qué Pasó Ayer au Twenty, Playa Dorada Mall — la légende dit que la fête revient le 26 déc. ; cover et heure de début non imprimés. Réservez au 849-507-7676. Disco du mall après Noël, pas La Fiesta du réveillon au Twenty ni l’anniversaire AfterGlow du 27 déc.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · 849-507-7676 · +1 809-330-0204",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · 849-507-7676 · +1 809-330-0204",
+      fr: "Cover à confirmer · 849-507-7676 · +1 809-330-0204",
+    },
+    attribution: "POP research · @twenty_disco_lounge / @ruddydelossantos_ Qué Pasó Ayer flyer + caption",
+    researchNotes:
+      "Editor flyer SAT 26 DEC QUÉ PASÓ AYER + caption @ruddydelossantos_ / @twenty_disco_lounge — Este SÁBADO 26 DE DICIEMBRE; TWENTY DISCO & LOUNGE Playa Dorada Mall; RESERVAS 849-507-7676 and +1 (809) 330-0204. Year read as 2026. Not Christmas-branded on the flyer, so primary parties. Venue pin 19.769476,-70.643033. Age not printed — ageHint omitted. Distinct from twenty-disco-afterglow-birthday-2026-12-27.",
+    updatedAt: "2026-12-22T16:00:00.000Z",
+  },
+  {
+    eventId: "kaovanny-natura-cabana-2026-12-26",
+    body: "Kaovanny Afro Soul Saturday dinner set at Natura Restaurant, 7–9:30 PM — book a table; this is Cabarete beach-restaurant live music, not a late club bill. Natura’s calendar confirms the Saturday 26 Dec slot.",
+    localized: {
+      es: "Set de cena Afro Soul de Kaovanny el sábado en Natura Restaurant, 7–9:30 PM — reserva mesa; es música en vivo de restaurante de playa en Cabarete, no un club tarde. El calendario de Natura confirma el sábado 26 dic.",
+      fr: "Set dînatoire Afro Soul de Kaovanny le samedi au Natura Restaurant, 19 h–21 h 30 — réservez une table ; musique live de restaurant de plage à Cabarete, pas un club tardif. Le calendrier Natura confirme le samedi 26 déc.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Dinner + live set · book +1 849-214-7010",
+    priceNoteLocalized: {
+      es: "Cena + set en vivo · reserva +1 849-214-7010",
+      fr: "Dîner + set live · réservez +1 849-214-7010",
+    },
+    attribution: "POP research · Natura Cabana Kaovanny flyer + naturacabana.com/events",
+    researchNotes:
+      "Editor flyer — Natura Restaurant live MUSIC; Kaovanny; Afro soul; SATURDAY, DEC 26; 7 PM – 9:30 PM. Official calendar https://naturacabana.com/events/ lists Sat 26 Dec Live Music Cabarete 7:00–9:30 pm at Natura Restaurant, Paseo del Sol #5, Cabarete; performer name is on the flyer, not the generic calendar title. Year 2026. Venue pin 19.7833499,-70.4621124. Distinct from kaovanny-natura-cabana-2026-09-26 and kaovanny-agua-natura-cabana-2026-11-28. Age not printed — ageHint omitted.",
+    updatedAt: "2026-12-22T15:00:00.000Z",
+  },
+  {
+    eventId: "exploring-nights-edward-cruz-2027-01-07",
+    body: "Free Thursday 7 PM Exploring Nights with Edward Cruz Music at Parque Juan Lockward / La Puntilla — outdoor Atlantic concert, not a ticketed amphitheater festival. Same La Puntilla pin as the December Exploring Nights bills.",
+    localized: {
+      es: "Exploring Nights gratis el jueves a las 7 PM con Edward Cruz Music en Parque Juan Lockward / La Puntilla — concierto outdoor frente al Atlántico, no un festival de pago en el anfiteatro. El mismo pin de La Puntilla que los Exploring Nights de diciembre.",
+      fr: "Exploring Nights gratuit le jeudi à 19 h avec Edward Cruz Music à Parque Juan Lockward / La Puntilla — concert outdoor face à l’Atlantique, pas un festival payant à l’amphithéâtre. Même pin La Puntilla que les Exploring Nights de décembre.",
+    },
+    priceFeel: "free",
+    priceNote: "GRATIS · @centrohistoricopop",
+    priceNoteLocalized: {
+      es: "GRATIS · @centrohistoricopop",
+      fr: "GRATUIT · @centrohistoricopop",
+    },
+    attribution: "POP research · @centrohistoricopop Exploring Nights Edward Cruz flyer",
+    researchNotes:
+      "Editor flyer — CENTRO HISTÓRICO DE PUERTO PLATA; Exploring nights; EDWARD CRUZ MUSIC; Es Así; Jueves 7 DE ENERO DE 2027; 7:00 P.M.; Parque Juan Lockward, La Puntilla; GRATIS; @centrohistoricopop. Pinned to existing anfiteatro-la-puntilla 19.803611,-70.694722, same series pin as exploring-nights-el-grupaso-2026-12-16. Age not printed — ageHint omitted; free public park concert, not tagged family without a stated kids policy.",
+    updatedAt: "2026-12-22T14:00:00.000Z",
+  },
+  {
+    eventId: "tiki-bar-catamaran-party-2027-01-23",
+    body: "Tiki Bar’s 23 Jan catamaran is 4–10 PM with Flow Dance and Dr. Jake, open bar and BBQ, then DJ Poche back at Tiki until 3 AM. Tickets at the bar; this flyer does not reprint the December US$100 price. Boat outing plus after-party, not a sand-only Tiki set.",
+    localized: {
+      es: "El catamarán de Tiki Bar el 23 ene es 4–10 PM con Flow Dance y Dr. Jake, open bar y BBQ, y luego DJ Poche de vuelta en Tiki hasta las 3 AM. Boletas en el bar; este flyer no reimprime el precio de US$100 de diciembre. Salida en barco más after-party, no un set solo en la arena de Tiki.",
+      fr: "Le catamaran de Tiki Bar le 23 janv. est 16 h–22 h avec Flow Dance et Dr. Jake, open bar et BBQ, puis DJ Poche de retour au Tiki jusqu’à 3 h. Billets au bar ; cette affiche ne reprend pas le tarif US$100 de décembre. Sortie bateau plus after, pas un set uniquement sur le sable de Tiki.",
+    },
+    priceFeel: "varies",
+    priceNote: "Tickets at Tiki Bar · price not printed · tikibarcabarete.com",
+    priceNoteLocalized: {
+      es: "Boletas en Tiki Bar · precio no impreso · tikibarcabarete.com",
+      fr: "Billets au Tiki Bar · prix non imprimé · tikibarcabarete.com",
+    },
+    attribution: "POP research · @tikibarcabarete Catamaran Party flyer",
+    researchNotes:
+      "Editor Instagram story cropped — TIKI BAR CABARETE CATAMARAN PARTY; SATURDAY, JANUARY 23; DJ FLOW DANCE & DR. JAKE; OPEN BAR; BBQ FOOD; CATAMARAN 4:00 PM–10:00 PM; AFTER PARTY AT TIKI BAR DJ POCHE 10:00 PM–3:00 AM; TICKETS ON SALE AT TIKI BAR CABARETE; TIKIBARCABARETE.COM. Year read as 2027 (Sat 23 Jan). Price not printed — do not carry US$100 from tiki-bar-catamaran-party-2026-12-05. Meeting town not printed this time, so location Cabarete and pin 19.750057,-70.407041 at Tiki Bar near Casino #1. Adventure secondary because the billed outing is the boat. Age not printed — ageHint omitted.",
+    updatedAt: "2026-12-22T13:00:00.000Z",
+  },
+  {
+    eventId: "serenade-nye-gala-villa-taina-2026-12-31",
+    body: "Book the Serenade gala at Villa Taina for New Year’s Eve — US$72 adult / US$36 child under 12, taxes in, DJ Batista and a midnight Prosecco or punch. This is a reserved beach buffet, not Aura’s dressy Gatsby night or VOYVOY’s late Randall countdown.",
+    localized: {
+      es: "Reserva la gala de Serenade en Villa Taina para Fin de Año — US$72 adulto / US$36 niño menor de 12, impuestos incluidos, DJ Batista y Prosecco o ponche a medianoche. Es un buffet de playa con reserva, no la noche Gatsby de Aura ni la cuenta regresiva tarde de Randall en VOYVOY.",
+      fr: "Réservez le gala Serenade à Villa Taina pour le Nouvel An — US$72 adulte / US$36 enfant de moins de 12 ans, taxes comprises, DJ Batista et Prosecco ou punch à minuit. C’est un buffet de plage sur réservation, pas la soirée Gatsby d’Aura ni le compte à rebours tardif de Randall au VOYVOY.",
+    },
+    priceFeel: "moderate",
+    priceNote: "US$72 adult · US$36 child under 12 · taxes included · +1 829-259-9314",
+    priceNoteLocalized: {
+      es: "US$72 adulto · US$36 niño menor de 12 · impuestos incluidos · +1 829-259-9314",
+      fr: "US$72 adulte · US$36 enfant de moins de 12 ans · taxes comprises · +1 829-259-9314",
+    },
+    attribution: "POP research · @hotelvillataina Serenade New Year’s Eve flyer + caption",
+    researchNotes:
+      "Editor flyer + caption @hotelvillataina — SERENADE NEW YEAR’S EVE; GALA BUFFET ALL YOU CAN EAT; LIVE MUSIC BY DJ BATISTA; RESERVATIONS REQUIRED; USD$72 PER ADULT | USD$36 PER CHILD (UNDER 12); 28% taxes and service included. Caption: December 31st; Serenade Restaurant on Cabarete Bay; complimentary Prosecco or fruit punch at midnight; Serenade Restaurant | Hotel Villa Taina; Reservations +1 829-259-9314. Year 2026 (welcome 2027). Start time not printed — time omitted. Primary christmas from New Year’s Eve. ageHint family from child pricing. Event pin 19.750334,-70.409692 is Serenade Restaurant Bar & Lounge on the sand in front of Hotel Villa Taina; hotel seed pin remains 19.74975,-70.409551. Distinct from weekly serenade buffet nights.",
+    updatedAt: "2026-12-22T20:00:00.000Z",
+  },
 ];
