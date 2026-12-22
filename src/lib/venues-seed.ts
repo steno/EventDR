@@ -2299,9 +2299,9 @@ export const SEED_VENUES: Venue[] = [
     city: "Puerto Plata",
     description:
       "Second-level lounge on Av. Luis Ginebra #56 (same building as Cigar Town Pop, upstairs) — neon patio sofa vibes, Miércoles de Rock en Español, and guest pop-ups like El Cuervo Street Food. Not the cigar lounge downstairs.",
-    // Nudge ~20m from Cigar Town’s pin so the map shows a separate marker upstairs.
-    lat: 19.79168,
-    lng: -70.68032,
+    // Place listing for The Hideout, Av. Luis Ginebra #56 segundo nivel (same building as Cigar Town Pop). Previous 19.79168,-70.68032 sat ~430m NW, near a different Luis Ginebra event space.
+    lat: 19.78886,
+    lng: -70.677546,
     emoji: "🎸",
   },
   {

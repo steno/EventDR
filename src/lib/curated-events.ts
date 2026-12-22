@@ -2674,6 +2674,18 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "hotel-villa-taina",
     sourceUrl: "https://www.instagram.com/hotelvillataina/",
   },
+  "hideout-jangueo-xmas-roger-santana-2026-12-26": {
+    callForPricing: true,
+    phone: "+18096902559",
+    venueSlug: "the-hideout-puerto-plata",
+    sourceUrl: "https://www.instagram.com/thehideoutpop/",
+  },
+  "front-loop-christmas-dinner-allison-2026-12-25": {
+    callForPricing: true,
+    phone: "+18495911497",
+    venueSlug: "front-loop-cabarete",
+    sourceUrl: "https://www.instagram.com/frontloopcab/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

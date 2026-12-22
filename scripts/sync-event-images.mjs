@@ -614,6 +614,10 @@ const FILE_TO_EVENT_ID = {
     "tiki-bar-catamaran-party-2027-01-23",
   "serenade-nye-gala-villa-taina-2026-12-31.jpg":
     "serenade-nye-gala-villa-taina-2026-12-31",
+  "hideout-jangueo-xmas-roger-santana-2026-12-26.jpg":
+    "hideout-jangueo-xmas-roger-santana-2026-12-26",
+  "front-loop-christmas-dinner-allison-2026-12-25.jpg":
+    "front-loop-christmas-dinner-allison-2026-12-25",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":

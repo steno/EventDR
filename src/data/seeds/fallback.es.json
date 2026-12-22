@@ -5428,8 +5428,8 @@
     "venue": "The Hideout",
     "venueSlug": "the-hideout-puerto-plata",
     "address": "Av. Luis Ginebra #56, Segundo Nivel, Puerto Plata",
-    "lat": 19.79168,
-    "lng": -70.68032,
+    "lat": 19.78886,
+    "lng": -70.677546,
     "category": "food-drinks",
     "categories": [
       "festivals"
@@ -6721,8 +6721,8 @@
     "venue": "The Hideout",
     "venueSlug": "the-hideout-puerto-plata",
     "address": "Av. Luis Ginebra #56, Puerto Plata",
-    "lat": 19.79168,
-    "lng": -70.68032,
+    "lat": 19.78886,
+    "lng": -70.677546,
     "category": "halloween",
     "categories": [
       "music",
@@ -17533,8 +17533,8 @@
     "venue": "The Hideout",
     "venueSlug": "the-hideout-puerto-plata",
     "address": "Av. Luis Ginebra #56, Puerto Plata",
-    "lat": 19.79168,
-    "lng": -70.68032,
+    "lat": 19.78886,
+    "lng": -70.677546,
     "category": "christmas",
     "categories": [
       "parties",
@@ -18237,5 +18237,69 @@
     ],
     "ageHint": "family",
     "imageEmoji": "🎆"
+  },
+  {
+    "id": "hideout-jangueo-xmas-roger-santana-2026-12-26",
+    "title": "The Hideout — Jangueo Xmas · Roger Santana · 26 dic",
+    "description": "Jangueo Xmas con beats de Roger Santana en The Hideout, Av. Luis Ginebra #56, Puerto Plata — sábado 26 de diciembre 2026. Trago de bienvenida en el flyer; cover y hora de inicio se confirman en el lounge. Sube al segundo nivel — no es Cigar Town abajo, ni Qué Pasó Ayer en Twenty Disco el mismo sábado en Playa Dorada Mall. Reserva +1 809-690-2559 · Instagram @thehideoutpop · DJ @rogersantanaa.",
+    "date": "2026-12-26",
+    "location": "Puerto Plata",
+    "venue": "The Hideout",
+    "venueSlug": "the-hideout-puerto-plata",
+    "address": "Av. Luis Ginebra #56, Puerto Plata",
+    "lat": 19.78886,
+    "lng": -70.677546,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18096902559",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/thehideoutpop/",
+    "instagram": "thehideoutpop",
+    "lineup": [
+      "Roger Santana",
+      "Jangueo Xmas",
+      "Trago de bienvenida"
+    ],
+    "photoTags": [
+      "rogersantanaa"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "front-loop-christmas-dinner-allison-2026-12-25",
+    "title": "Front Loop — Cena especial de Navidad · Allison · 25 dic",
+    "description": "Cena especial de Navidad en Front Loop, Cabarete Beach (franja de Le Reef Condos) — viernes 25 de diciembre 2026. Cena desde las 6:00 PM, música en vivo con Allison desde las 7:00 PM. Precio no impreso; reserva +1 849-591-1497 · Instagram @frontloopcab · frontloopcabarete.com. Cena de Navidad en la arena — no es el set semanal de Tyson Soul del sábado, ni Friday Vibes de DJ Davie B en VOYVOY más tarde la misma noche en la bahía.",
+    "date": "2026-12-25",
+    "time": "6:00 PM",
+    "location": "Cabarete",
+    "venue": "Front Loop Cabarete",
+    "venueSlug": "front-loop-cabarete",
+    "address": "Cabarete Beach (Le Reef Condos), Cabarete",
+    "lat": 19.750301,
+    "lng": -70.40957,
+    "category": "christmas",
+    "categories": [
+      "food-drinks",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18495911497",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/frontloopcab/",
+    "instagram": "frontloopcab",
+    "lineup": [
+      "Allison",
+      "Cena especial de Navidad",
+      "Música en vivo 7 PM"
+    ],
+    "imageEmoji": "🎄"
   }
 ]

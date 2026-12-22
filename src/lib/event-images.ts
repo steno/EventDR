@@ -227,6 +227,10 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "tiki-bar-catamaran-party-2027-01-23.jpg",
   "serenade-nye-gala-villa-taina-2026-12-31":
     "serenade-nye-gala-villa-taina-2026-12-31.jpg",
+  "hideout-jangueo-xmas-roger-santana-2026-12-26":
+    "hideout-jangueo-xmas-roger-santana-2026-12-26.jpg",
+  "front-loop-christmas-dinner-allison-2026-12-25":
+    "front-loop-christmas-dinner-allison-2026-12-25.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1594,6 +1598,9 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "exploring-nights-edward-cruz-2027-01-07": "object-[50%_40%]",
   "tiki-bar-catamaran-party-2027-01-23": "object-top",
   "serenade-nye-gala-villa-taina-2026-12-31": "object-center",
+  // Portrait flyer — JANGUEO XMAS sits in the lower band; keep the headline in card crops.
+  "hideout-jangueo-xmas-roger-santana-2026-12-26": "object-[50%_62%]",
+  "front-loop-christmas-dinner-allison-2026-12-25": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -2575,6 +2582,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "exploring-nights-edward-cruz-2027-01-07.jpg",
   "tiki-bar-catamaran-party-2027-01-23.jpg",
   "serenade-nye-gala-villa-taina-2026-12-31.jpg",
+  "hideout-jangueo-xmas-roger-santana-2026-12-26.jpg",
+  "front-loop-christmas-dinner-allison-2026-12-25.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",

@@ -13685,4 +13685,40 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + caption @hotelvillataina — SERENADE NEW YEAR’S EVE; GALA BUFFET ALL YOU CAN EAT; LIVE MUSIC BY DJ BATISTA; RESERVATIONS REQUIRED; USD$72 PER ADULT | USD$36 PER CHILD (UNDER 12); 28% taxes and service included. Caption: December 31st; Serenade Restaurant on Cabarete Bay; complimentary Prosecco or fruit punch at midnight; Serenade Restaurant | Hotel Villa Taina; Reservations +1 829-259-9314. Year 2026 (welcome 2027). Start time not printed — time omitted. Primary christmas from New Year’s Eve. ageHint family from child pricing. Event pin 19.750334,-70.409692 is Serenade Restaurant Bar & Lounge on the sand in front of Hotel Villa Taina; hotel seed pin remains 19.74975,-70.409551. Distinct from weekly serenade buffet nights.",
     updatedAt: "2026-12-22T20:00:00.000Z",
   },
+  {
+    eventId: "hideout-jangueo-xmas-roger-santana-2026-12-26",
+    body: "Saturday Jangueo Xmas upstairs at The Hideout with Roger Santana — welcome drink on the flyer, cover and doors still TBA at Luis Ginebra #56. This is the segundo nivel lounge, not Cigar Town downstairs and not Twenty’s Qué Pasó Ayer at Playa Dorada Mall the same night.",
+    localized: {
+      es: "Jangueo Xmas el sábado arriba en The Hideout con Roger Santana — trago de bienvenida en el flyer, cover y puertas aún por confirmar en Luis Ginebra #56. Es el lounge del segundo nivel, no Cigar Town abajo ni Qué Pasó Ayer de Twenty en Playa Dorada Mall la misma noche.",
+      fr: "Jangueo Xmas le samedi à l’étage au The Hideout avec Roger Santana — verre de bienvenue sur le flyer, cover et portes encore à confirmer au 56 Luis Ginebra. C’est le lounge du 2e étage, pas Cigar Town en bas ni Qué Pasó Ayer de Twenty au Playa Dorada Mall le même soir.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — welcome drink · reserve +1 809-690-2559 / @thehideoutpop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — trago de bienvenida · reserva +1 809-690-2559 / @thehideoutpop",
+      fr: "Cover à confirmer — verre de bienvenue · réservez +1 809-690-2559 / @thehideoutpop",
+    },
+    attribution: "POP research · @thehideoutpop Jangueo Xmas flyer + caption",
+    researchNotes:
+      "Editor flyer + IG @thehideoutpop — JANGUEO XMAS; DEC 26TH; BEATS BY ROGER SANTANA; WELCOME DRINK; AV. LUIS GINEBRA, NO. 56, PUERTO PLATA. Caption: Christmas hits different at The Hideout; tagged @rogersantanaa. Year 2026 (Sat 26 Dec). No start time or cover on art — time omitted. Age not printed — ageHint omitted. Primary christmas from XMAS. Venue pin corrected to The Hideout place listing 19.78886,-70.677546 (same building as Cigar Town Pop 19.788819,-70.677613); previous Hideout pin 19.79168,-70.68032 was ~430m NW. photoTags rogersantanaa. Distinct from hideout-christmas-edition-jhon-parra-2026-12-19 and twenty-disco-que-paso-ayer-2026-12-26.",
+    updatedAt: "2026-12-22T21:00:00.000Z",
+  },
+  {
+    eventId: "front-loop-christmas-dinner-allison-2026-12-25",
+    body: "Book the Christmas table at Front Loop for 6 PM — Allison’s live set starts at 7, and the flyer does not print a dinner price. This is a beach dinner on the Le Reef sand, not the Saturday Tyson Soul series and not VOYVOY’s later DJ Davie B night on the same bay.",
+    localized: {
+      es: "Reserva la mesa de Navidad en Front Loop para las 6 PM — el set en vivo de Allison empieza a las 7, y el flyer no imprime precio de cena. Es una cena de playa en la arena de Le Reef, no la serie sabatina de Tyson Soul ni la noche más tarde de DJ Davie B en VOYVOY en la misma bahía.",
+      fr: "Réservez la table de Noël au Front Loop pour 18 h — le set live d’Allison commence à 19 h, et le flyer n’imprime pas le prix du dîner. C’est un dîner de plage sur le sable de Le Reef, pas la série du samedi de Tyson Soul ni la soirée plus tardive de DJ Davie B au VOYVOY sur la même baie.",
+    },
+    priceFeel: "varies",
+    priceNote: "Dinner price not printed · reserve +1 849-591-1497 / @frontloopcab",
+    priceNoteLocalized: {
+      es: "Precio de cena no impreso · reserva +1 849-591-1497 / @frontloopcab",
+      fr: "Prix du dîner non imprimé · réservez +1 849-591-1497 / @frontloopcab",
+    },
+    attribution: "POP research · Front Loop Christmas Special Dinner flyer",
+    researchNotes:
+      "Editor flyer — Christmas SPECIAL DINNER; LIVE MUSIC FEATURING Allison; DECEMBER 25, 2026; DINNER 6 PM · LIVE MUSIC 7 PM. Venue not printed on the art; editor confirmed Front Loop Cabarete. Lineup kept as Allison — flyer does not print Allison Sade, so photoTags omitted. Price not printed — callForPricing. Age not printed — ageHint omitted. Primary christmas. Venue pin matches saved Google Places Front Loop Cabarete 19.750301,-70.40957 on Cabarete Beach / Le Reef. Distinct from front-loop-tyson-soul-saturdays and voyvoy-friday-vibes-davie-b-2026-12-25.",
+    updatedAt: "2026-12-22T22:00:00.000Z",
+  },
 ];
