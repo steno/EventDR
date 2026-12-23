@@ -2662,12 +2662,13 @@ export const SEED_VENUES: Venue[] = [
     name: "Ibiza Lounge Cabarete",
     city: "Cabarete",
     description:
-      "Oceanfront lounge / bar-restaurant on Kite Beach, Cabarete (Ibiza Lounge Bar & Restaurant, Punta Goleta 5) — patio dining facing the kite line, plus electronic and deep-house nights with promoters like Ataby / Afrodita Collective. Not Aura or LAX on Calle Principal bayfront.",
+      "Oceanfront lounge / bar-restaurant on Kite Beach, Cabarete (Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club) — patio dining facing the kite line, electronic nights with promoters like Ataby / Afrodita Collective, and vinyl bills such as Noche de Vinilos with GROOVARA. Instagram @ibizacabarete. Not Aura or LAX on Calle Principal bayfront.",
     // Google Maps — Ibiza Lounge Bar & Restaurant, Kite beach, Punta Goleta 5, Cabarete (QH7H+46).
     lat: 19.7627503,
     lng: -70.4219289,
     emoji: "🍸",
-    website: "https://www.instagram.com/ataby_dr/",
+    instagram: "ibizacabarete",
+    website: "https://www.instagram.com/ibizacabarete/",
   },
   {
     slug: "punto-frio-life-bar",

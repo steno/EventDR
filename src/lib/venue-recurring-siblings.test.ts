@@ -176,10 +176,10 @@ describe("findVenueOtherNights", () => {
       date: "2026-09-12",
     });
     const neon = event({
-      id: "sosua-neon-partyrun-2026-10-24",
+      id: "sosua-neon-partyrun-2027-10-24",
       title: "Neon Partyrun",
       venueSlug: "hard-rock-sosua",
-      date: "2026-10-24",
+      date: "2027-10-24",
       category: "sports",
     });
     const past = event({
@@ -193,7 +193,7 @@ describe("findVenueOtherNights", () => {
       id: "other-venue",
       title: "Elsewhere",
       venueSlug: "lax-cabarete",
-      date: "2026-10-24",
+      date: "2027-10-24",
     });
 
     const siblings = findVenueOtherNights(
@@ -204,7 +204,7 @@ describe("findVenueOtherNights", () => {
     );
     assert.deepEqual(
       siblings.map((s) => s.id),
-      ["sosua-neon-partyrun-2026-10-24", "hard-rock-tribute-saturdays"],
+      ["sosua-neon-partyrun-2027-10-24", "hard-rock-tribute-saturdays"],
     );
   });
 });

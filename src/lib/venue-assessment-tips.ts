@@ -1690,11 +1690,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "ibiza-lounge-cabarete": {
-    body: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 (QH7H+46) — electronic nights via Ataby/Afrodita; use that Maps pin and confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
+    body: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club (QH7H+46) — Ataby/Afrodita electronic nights and vinyl bills like Noche de Vinilos on @ibizacabarete; use that Maps pin and confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
     localized: {
-      en: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 (QH7H+46) — electronic nights via Ataby/Afrodita; use that Maps pin and confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
-      es: "Lounge en Kite Beach en Ibiza Lounge Bar & Restaurant, Punta Goleta 5 (QH7H+46) — noches electrónicas vía Ataby/Afrodita; usa ese pin de Maps y confirma la entrada en el IG del evento antes de tratarlo como Aura en Calle Principal.",
-      fr: "Lounge Kite Beach à Ibiza Lounge Bar & Restaurant, Punta Goleta 5 (QH7H+46) — soirées électro via Ataby/Afrodita ; utilisez ce pin Maps et confirmez l’entrée sur l’IG de l’événement avant de le prendre pour Aura sur Calle Principal.",
+      en: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club (QH7H+46) — Ataby/Afrodita electronic nights and vinyl bills like Noche de Vinilos on @ibizacabarete; use that Maps pin and confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
+      es: "Lounge en Kite Beach en Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club (QH7H+46) — noches electrónicas Ataby/Afrodita y carteles de vinilo como Noche de Vinilos en @ibizacabarete; usa ese pin de Maps y confirma la entrada en el IG del evento antes de tratarlo como Aura en Calle Principal.",
+      fr: "Lounge Kite Beach à Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club (QH7H+46) — soirées électro Ataby/Afrodita et affiches vinyle comme Noche de Vinilos sur @ibizacabarete ; utilisez ce pin Maps et confirmez l’entrée sur l’IG de l’événement avant de le prendre pour Aura sur Calle Principal.",
     },
   },
   "steven-cafe-sosua": {

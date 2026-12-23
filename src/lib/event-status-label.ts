@@ -163,11 +163,14 @@ export function resolveLiveStatusDisplay(
 
   if (!happensOnLocalDate(event, today)) return null;
 
+  // Appointment / reservation hours are not a session window — no live chip
+  // and no "Closed for the day" after the untimed 6 PM cutoff.
+  if (isOnRequestHoursLabel(event.time)) return null;
+
   // Untimed / missing clocks: calm "Happening today" (not "Happening now").
-  // Skip on-request labels. On the Today rail/list the section already says
-  // Today — omit the chip for timed and untimed alike. Same for All day groups.
+  // On the Today rail/list the section already says Today — omit the chip
+  // for timed and untimed alike. Same for All day groups.
   if (status === "unknown") {
-    if (isOnRequestHoursLabel(event.time)) return null;
     if (options?.listTimeRange === "today" || options?.omitRelativeDayLabels) {
       return null;
     }

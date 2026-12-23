@@ -1457,8 +1457,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Ibiza Lounge Cabarete",
     },
     description: {
-      es: "Lounge / bar-restaurante frente al mar en Kite Beach, Cabarete (Ibiza Lounge Bar & Restaurant, Punta Goleta 5) — patio con vista a la línea de kite, más noches electrónicas y deep house con promotores como Ataby / Afrodita Collective. No es Aura ni LAX en Calle Principal frente a la bahía.",
-      fr: "Lounge / bar-restaurant face à la mer sur Kite Beach, Cabarete (Ibiza Lounge Bar & Restaurant, Punta Goleta 5) — patio avec vue sur la ligne de kite, plus soirées électro et deep house avec des promoteurs comme Ataby / Afrodita Collective. Ce n’est pas Aura ni LAX sur Calle Principal face à la baie.",
+      es: "Lounge / bar-restaurante frente al mar en Kite Beach, Cabarete (Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club) — patio con vista a la línea de kite, noches electrónicas con promotores como Ataby / Afrodita Collective, y carteles de vinilo como Noche de Vinilos con GROOVARA. Instagram @ibizacabarete. No es Aura ni LAX en Calle Principal frente a la bahía.",
+      fr: "Lounge / bar-restaurant face à la mer sur Kite Beach, Cabarete (Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club) — patio avec vue sur la ligne de kite, soirées électro avec des promoteurs comme Ataby / Afrodita Collective, et affiches vinyle comme Noche de Vinilos avec GROOVARA. Instagram @ibizacabarete. Ce n’est pas Aura ni LAX sur Calle Principal face à la baie.",
     },
   },
   "punto-frio-life-bar": {

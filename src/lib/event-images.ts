@@ -212,7 +212,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "groundzero-watson-g-sey-fey-fe-2026-12-27":
     "groundzero-watson-g-sey-fey-fe-2026-12-27.jpg",
   "twenty-disco-la-fiesta-darwin-estrella-2026-12-24":
-    "twenty-disco-la-fiesta-darwin-estrella-2026-12-24.jpg",
+    "twenty-disco-la-fiesta-darwin-estrella-2026-12-24-v2.jpg",
   "voyvoy-friday-vibes-davie-b-2026-12-25":
     "voyvoy-friday-vibes-davie-b-2026-12-25.jpg",
   "altos-afterwork-navidad-jose-gonzalez-2026-12-25":
@@ -231,6 +231,14 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "hideout-jangueo-xmas-roger-santana-2026-12-26.jpg",
   "front-loop-christmas-dinner-allison-2026-12-25":
     "front-loop-christmas-dinner-allison-2026-12-25.jpg",
+  "ibiza-lounge-noche-de-vinilos-2026-12-25":
+    "ibiza-lounge-noche-de-vinilos-2026-12-25.jpg",
+  "ambar-lounge-merry-christmas-jhon-parra-2026-12-24":
+    "ambar-lounge-merry-christmas-jhon-parra-2026-12-24.jpg",
+  "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26":
+    "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26.jpg",
+  "twenty-disco-after-christmas-manny-figueroa-2026-12-25":
+    "twenty-disco-after-christmas-manny-figueroa-2026-12-25.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1601,6 +1609,10 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   // Portrait flyer — JANGUEO XMAS sits in the lower band; keep the headline in card crops.
   "hideout-jangueo-xmas-roger-santana-2026-12-26": "object-[50%_62%]",
   "front-loop-christmas-dinner-allison-2026-12-25": "object-center",
+  "ibiza-lounge-noche-de-vinilos-2026-12-25": "object-center",
+  "ambar-lounge-merry-christmas-jhon-parra-2026-12-24": "object-center",
+  "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26": "object-center",
+  "twenty-disco-after-christmas-manny-figueroa-2026-12-25": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -2575,6 +2587,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "ibiza-lounge-full-moon-party-2026-12-23.jpg",
   "groundzero-watson-g-sey-fey-fe-2026-12-27.jpg",
   "twenty-disco-la-fiesta-darwin-estrella-2026-12-24.jpg",
+  "twenty-disco-la-fiesta-darwin-estrella-2026-12-24-v2.jpg",
   "voyvoy-friday-vibes-davie-b-2026-12-25.jpg",
   "altos-afterwork-navidad-jose-gonzalez-2026-12-25.jpg",
   "twenty-disco-que-paso-ayer-2026-12-26.jpg",
@@ -2584,6 +2597,10 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "serenade-nye-gala-villa-taina-2026-12-31.jpg",
   "hideout-jangueo-xmas-roger-santana-2026-12-26.jpg",
   "front-loop-christmas-dinner-allison-2026-12-25.jpg",
+  "ibiza-lounge-noche-de-vinilos-2026-12-25.jpg",
+  "ambar-lounge-merry-christmas-jhon-parra-2026-12-24.jpg",
+  "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26.jpg",
+  "twenty-disco-after-christmas-manny-figueroa-2026-12-25.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",

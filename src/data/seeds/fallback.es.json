@@ -17994,8 +17994,8 @@
   },
   {
     "id": "twenty-disco-la-fiesta-darwin-estrella-2026-12-24",
-    "title": "Twenty Disco — La Fiesta · Darwin Estrella · 24 dic",
-    "description": "La Fiesta con Darwin Estrella en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — jueves 24 de diciembre 2026 (Nochebuena). Cover y hora de inicio no están impresos. Reservas 809-428-5049 · Instagram @twenty_disco_lounge · @darwinestrella. Fiesta de Nochebuena en el mall — no es Feliz Navidad de Mecla’o con Sebastian Crozz la misma noche en Luis Ginebra, ni la sesión navideña de Sambalú con Café Meclao.",
+    "title": "Twenty Disco — La Fiesta · 24 dic",
+    "description": "La Fiesta en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — jueves 24 de diciembre 2026 (Nochebuena) con Sebastian Crozz, Darvin Estrella y Gaby Luna. Cover y hora de inicio no están impresos. Reservas 809-428-5049 · Instagram @twenty_disco_lounge · @darwinestrella. Fiesta de Nochebuena en el mall — no es Feliz Navidad de Mecla’o con Sebastian Crozz la misma noche en Luis Ginebra, ni la sesión navideña de Sambalú con Café Meclao.",
     "date": "2026-12-24",
     "location": "Playa Dorada",
     "venue": "Twenty Disco Lounge",
@@ -18016,11 +18016,14 @@
     "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
     "instagram": "twenty_disco_lounge",
     "lineup": [
-      "Darwin Estrella",
-      "La Fiesta"
+      "Sebastian Crozz",
+      "Darvin Estrella",
+      "Gaby Luna"
     ],
     "photoTags": [
-      "darwinestrella"
+      "sebastiancrozz",
+      "darwinestrella",
+      "djgabyluna"
     ],
     "imageEmoji": "🎄"
   },
@@ -18299,6 +18302,134 @@
       "Allison",
       "Cena especial de Navidad",
       "Música en vivo 7 PM"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "ibiza-lounge-noche-de-vinilos-2026-12-25",
+    "title": "Ibiza Lounge — Noche de Vinilos · 25 dic",
+    "description": "Noche de Vinilos en Ibiza Lounge Bar, Old Kite Club, Kite Beach / Punta Goleta 5, Cabarete — viernes 25 de diciembre de 2026 desde las 9:00 PM. DJs en vinilo Hyper, Valentin Rodriguez, Listen Carefully y Nissa Gomez; Ibiza Lounge × GROOVARA. Entrada RD$300. Instagram @ibizacabarete. Pin de Maps: Ibiza Lounge Bar & Restaurant, QH7H+46. Noche de vinilos navideña en Kite Beach — no es Full Moon Party en el mismo lounge el 23 dic, ni la cena de Navidad de Front Loop el mismo viernes en Cabarete Beach.",
+    "date": "2026-12-25",
+    "time": "9:00 PM",
+    "location": "Cabarete",
+    "venue": "Ibiza Lounge Cabarete",
+    "venueSlug": "ibiza-lounge-cabarete",
+    "address": "Ibiza Lounge Bar & Restaurant, Kite Beach, Punta Goleta 5, Cabarete (Old Kite Club)",
+    "lat": 19.7627503,
+    "lng": -70.4219289,
+    "category": "christmas",
+    "categories": [
+      "music",
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$300",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ibizacabarete/",
+    "instagram": "ibizacabarete",
+    "lineup": [
+      "Hyper",
+      "Valentin Rodriguez",
+      "Listen Carefully",
+      "Nissa Gomez"
+    ],
+    "photoTags": [
+      "hyper.dj"
+    ],
+    "imageEmoji": "🎶"
+  },
+  {
+    "id": "ambar-lounge-merry-christmas-jhon-parra-2026-12-24",
+    "title": "Ambar Lounge — Merry Christmas · Jhon Parra · 24 dic",
+    "description": "Merry Christmas con Jhon Parra en Ambar Lounge POP, Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata — jueves 24 de diciembre de 2026 (Nochebuena). Hora de inicio y cover no están impresos. RSVP (809) 781-8677 · Instagram @ambarloungepop. Nochebuena en Luis Ginebra — no es el reggaeton de Navidad de Ambar con Camilo B2B Yona la noche siguiente, ni Feliz Navidad de Mecla’o con Sebastian Crozz el mismo jueves en el n.º 49.",
+    "date": "2026-12-24",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "phone": "+18097818677",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "lineup": [
+      "Jhon Parra"
+    ],
+    "photoTags": [
+      "djhxnparra"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26",
+    "title": "Ambar Lounge — Hasta que se acabe · Adrián Tineo · 26 dic",
+    "description": "Hasta que se acabe con Adrián Tineo en Ambar Lounge POP, Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata — sábado 26 de diciembre de 2026. Hora de inicio y cover no están impresos. RSVP (809) 781-8677. Sábado en Luis Ginebra después de Navidad — no es el reggaeton de Navidad de Ambar con Camilo B2B Yona el 25 dic, ni Jangueo Xmas de The Hideout con Roger Santana el mismo sábado en el n.º 56.",
+    "date": "2026-12-26",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "phone": "+18097818677",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "lineup": [
+      "Adrián Tineo"
+    ],
+    "imageEmoji": "🎄"
+  },
+  {
+    "id": "twenty-disco-after-christmas-manny-figueroa-2026-12-25",
+    "title": "Twenty Disco — After Christmas · 25 dic",
+    "description": "After Christmas en Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — viernes 25 de diciembre de 2026. Beats de Manny Figueroa, opening show de DJ Yosma y birthday bash de Angel Carela. El caption dice que la noche sigue hasta el amanecer. Cover y hora de inicio no están impresos. Instagram @twenty_disco_lounge · @mannyfigueroa_ · @djyosma · @angelcarelatv03. Noche de Navidad en el mall — no es La Fiesta en el mismo disco el 24 dic, ni la cena de Navidad de Front Loop el mismo viernes en Cabarete.",
+    "date": "2026-12-25",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "phone": "+18094285049",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "Manny Figueroa",
+      "DJ Yosma",
+      "Angel Carela Birthday Bash"
+    ],
+    "photoTags": [
+      "mannyfigueroa_",
+      "djyosma",
+      "angelcarelatv03"
     ],
     "imageEmoji": "🎄"
   }

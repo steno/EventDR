@@ -13543,10 +13543,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "twenty-disco-la-fiesta-darwin-estrella-2026-12-24",
-    body: "Christmas Eve La Fiesta with Darwin Estrella at Twenty in Playa Dorada Mall — reserve 809-428-5049; cover and start time are not on the art. Mall holiday party, not Mecla’o’s Feliz Navidad rooftop the same night.",
+    body: "Christmas Eve La Fiesta at Twenty in Playa Dorada Mall with Sebastian Crozz, Darvin Estrella, and Gaby Luna — reserve 809-428-5049; cover and start time are not on the art. Mall holiday party, not Mecla’o’s Feliz Navidad rooftop the same night.",
     localized: {
-      es: "La Fiesta de Nochebuena con Darwin Estrella en Twenty, Playa Dorada Mall — reserva 809-428-5049; el arte no trae cover ni hora de inicio. Fiesta navideña del mall, no el rooftop Feliz Navidad de Mecla’o la misma noche.",
-      fr: "La Fiesta du réveillon avec Darwin Estrella au Twenty, Playa Dorada Mall — réservez au 809-428-5049 ; l’affiche n’indique ni cover ni heure de début. Soirée de fêtes au mall, pas le rooftop Feliz Navidad de Mecla’o la même nuit.",
+      es: "La Fiesta de Nochebuena en Twenty, Playa Dorada Mall, con Sebastian Crozz, Darvin Estrella y Gaby Luna — reserva 809-428-5049; el arte no trae cover ni hora de inicio. Fiesta navideña del mall, no el rooftop Feliz Navidad de Mecla’o la misma noche.",
+      fr: "La Fiesta du réveillon au Twenty, Playa Dorada Mall, avec Sebastian Crozz, Darvin Estrella et Gaby Luna — réservez au 809-428-5049 ; l’affiche n’indique ni cover ni heure de début. Soirée de fêtes au mall, pas le rooftop Feliz Navidad de Mecla’o la même nuit.",
     },
     priceFeel: "varies",
     priceNote: "Cover TBA · reservas 809-428-5049 · @twenty_disco_lounge",
@@ -13554,10 +13554,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       es: "Cover por confirmar · reservas 809-428-5049 · @twenty_disco_lounge",
       fr: "Cover à confirmer · réservations 809-428-5049 · @twenty_disco_lounge",
     },
-    attribution: "POP research · @twenty_disco_lounge / @darwinestrella La Fiesta flyer + caption",
+    attribution: "POP research · Twenty Disco La Fiesta flyer + @darwinestrella / @twenty_disco_lounge captions",
     researchNotes:
-      "Editor flyer (Darwin Estrella logo + LA FIESTA, no date) + caption post @twenty_disco_lounge — Este 24 de diciembre; darvinestrella LA FIESTA; Reservas 809-428-5049; Playa Dorada Mall. Caption brands Navidad, so primary christmas. Venue pin 19.769476,-70.643033 is Playa Dorada Mall. photoTags darwinestrella from caption. Age not printed — ageHint omitted. Distinct from twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.",
-    updatedAt: "2026-12-22T19:00:00.000Z",
+      "Replacement flyer — La Fiesta; 24 JUEVES DICIEMBRE; SEBASTIAN CROZZ, DARVIN ESTRELLA, GABY LUNA; PLAYA DORADA MALL, PUERTO PLATA, RD; Darvin Estrella logo. Caption @darwinestrella — EL 24 TIENE NOMBRE: LA FIESTA; Este 24 de diciembre; Playa Dorada Mall, Puerto Plata. Earlier caption also listed Reservas 809-428-5049. Primary christmas. Google Maps Playa Dorada Mall pin 19.7694757,-70.6430326 matches saved venue pin 19.769476,-70.643033. photoTags sebastiancrozz darwinestrella djgabyluna from prior confirmed handles. Age not printed — ageHint omitted. Image filename bump to -v2. Distinct from twenty-disco-adrian-tineo-darwin-estrella-2026-11-14.",
+    updatedAt: "2026-12-23T00:20:00.000Z",
   },
   {
     eventId: "voyvoy-friday-vibes-davie-b-2026-12-25",
@@ -13720,5 +13720,81 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — Christmas SPECIAL DINNER; LIVE MUSIC FEATURING Allison; DECEMBER 25, 2026; DINNER 6 PM · LIVE MUSIC 7 PM. Venue not printed on the art; editor confirmed Front Loop Cabarete. Lineup kept as Allison — flyer does not print Allison Sade, so photoTags omitted. Price not printed — callForPricing. Age not printed — ageHint omitted. Primary christmas. Venue pin matches saved Google Places Front Loop Cabarete 19.750301,-70.40957 on Cabarete Beach / Le Reef. Distinct from front-loop-tyson-soul-saturdays and voyvoy-friday-vibes-davie-b-2026-12-25.",
     updatedAt: "2026-12-22T22:00:00.000Z",
+  },
+  {
+    eventId: "ibiza-lounge-noche-de-vinilos-2026-12-25",
+    body: "Christmas vinyl night at Ibiza Lounge Bar at Old Kite Club — Friday 25 Dec from 9 PM, RD$300, with Hyper, Valentin Rodriguez, Listen Carefully, and Nissa Gomez. Use the Maps pin for Ibiza Lounge Bar & Restaurant (QH7H+46), not Aura on Calle Principal; this is a later, cheaper door than Wednesday’s Full Moon Party at the same lounge.",
+    localized: {
+      es: "Noche de vinilos de Navidad en Ibiza Lounge Bar at Old Kite Club — viernes 25 dic desde las 9 PM, RD$300, con Hyper, Valentin Rodriguez, Listen Carefully y Nissa Gomez. Usa el pin de Maps de Ibiza Lounge Bar & Restaurant (QH7H+46), no Aura en Calle Principal; es una puerta más tarde y más barata que el Full Moon Party del miércoles en el mismo lounge.",
+      fr: "Soirée vinyle de Noël à Ibiza Lounge Bar at Old Kite Club — vendredi 25 déc. dès 21 h, RD$300, avec Hyper, Valentin Rodriguez, Listen Carefully et Nissa Gomez. Utilisez le pin Maps d’Ibiza Lounge Bar & Restaurant (QH7H+46), pas Aura sur Calle Principal ; c’est une porte plus tardive et moins chère que le Full Moon Party du mercredi dans le même lounge.",
+    },
+    priceFeel: "moderate",
+    priceNote: "RD$300 · @ibizacabarete",
+    priceNoteLocalized: {
+      es: "RD$300 · @ibizacabarete",
+      fr: "RD$300 · @ibizacabarete",
+    },
+    attribution: "POP research · @ibizacabarete Noche de Vinilos flyer",
+    researchNotes:
+      "Editor flyer + Instagram @ibizacabarete — NOCHE DE VINILOS; DJs HYPER, VALENTIN RODRIGUEZ, LISTEN CAREFULLY, NISSA GOMEZ; FRIDAY 25.DECEMBER 9:00PM; LOCATION IBIZA Lounge Bar Old Kite Club; ENTRANCE FEE 300 PESOS. Caption: collaboration with GROOVARA; Join us this Christmas for NOCHE DE VINILOS; Friday December 25 start 9 PM; Ibiza Lounge Bar – Old Kite Club, Cabarete; Entrance 300 RD$. Primary christmas. Google Maps Ibiza Lounge Bar & Restaurant, Kite beach, Punta Goleta 5, Cabarete (QH7H+46), pin 19.7627503,-70.4219289 matches the saved venue pin. photoTags hyper.dj only — other DJ handles not confirmed. Age not printed — ageHint omitted. Distinct from ibiza-lounge-full-moon-party-2026-12-23 and front-loop-christmas-dinner-allison-2026-12-25.",
+    updatedAt: "2026-12-22T23:00:00.000Z",
+  },
+  {
+    eventId: "ambar-lounge-merry-christmas-jhon-parra-2026-12-24",
+    body: "Christmas Eve at Ambar Lounge on Luis Ginebra #45 with Jhon Parra — Thursday 24 Dec, second and third level. The flyer does not print a start time or cover, so RSVP (809) 781-8677; this is the night before Ambar’s Christmas reggaeton with Camilo B2B Yona.",
+    localized: {
+      es: "Nochebuena en Ambar Lounge en Luis Ginebra #45 con Jhon Parra — jueves 24 dic, segundo y tercer nivel. El flyer no imprime hora de inicio ni cover, así que RSVP (809) 781-8677; es la noche anterior al reggaeton de Navidad de Ambar con Camilo B2B Yona.",
+      fr: "Réveillon de Noël à Ambar Lounge au 45 Luis Ginebra avec Jhon Parra — jeudi 24 déc., 2e et 3e niveaux. Le flyer n’imprime ni heure de début ni cover, donc RSVP (809) 781-8677 ; c’est la veille du reggaeton de Noël d’Ambar avec Camilo B2B Yona.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · (809) 781-8677 / @ambarloungepop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · (809) 781-8677 / @ambarloungepop",
+      fr: "Cover à confirmer · (809) 781-8677 / @ambarloungepop",
+    },
+    attribution: "POP research · Ambar Lounge Merry Christmas / Jhon Parra flyer · Google",
+    ratingCite: "Google 4.8",
+    googleRating: 4.8,
+    researchNotes:
+      "Editor flyer — AMBAR Lounge Merry CHRISTMAS; JHON PARRA; 24 DIC.; AVENIDA LUIS GINEBRA NO 45, SEGUNDO Y TERCER NIVEL. Year not printed; dated Thu 24 Dec 2026. No start time or cover on art — callForPricing. Google Maps Ámbar lounge, Av. Luis Ginebra 45, Puerto Plata (Q8QC+QF), pin 19.7894021,-70.678834, 4.8 from 32 reviews; matches saved venue pin. Closed Tuesdays; Thursday is open. photoTags djhxnparra. Age not printed — ageHint omitted. Primary christmas. Distinct from ambar-lounge-reggaeton-la-residencia-2026-12-25 and meclao-feliz-navidad-sebastian-crozz-2026-12-24.",
+    updatedAt: "2026-12-22T23:30:00.000Z",
+  },
+  {
+    eventId: "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26",
+    body: "Saturday after Christmas at Ambar Lounge on Luis Ginebra #45 with Adrián Tineo — 26 Dec, second and third level. The flyer does not print a start time or cover, so RSVP (809) 781-8677; this is a different night from Ambar’s Friday Christmas reggaeton and from Hideout’s Jangueo Xmas the same Saturday.",
+    localized: {
+      es: "Sábado después de Navidad en Ambar Lounge en Luis Ginebra #45 con Adrián Tineo — 26 dic, segundo y tercer nivel. El flyer no imprime hora de inicio ni cover, así que RSVP (809) 781-8677; es otra noche distinta al reggaeton de Navidad del viernes en Ambar y al Jangueo Xmas de Hideout el mismo sábado.",
+      fr: "Samedi après Noël à Ambar Lounge au 45 Luis Ginebra avec Adrián Tineo — 26 déc., 2e et 3e niveaux. Le flyer n’imprime ni heure de début ni cover, donc RSVP (809) 781-8677 ; c’est une autre nuit que le reggaeton de Noël du vendredi à Ambar et que le Jangueo Xmas du Hideout le même samedi.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · (809) 781-8677 / @ambarloungepop",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · (809) 781-8677 / @ambarloungepop",
+      fr: "Cover à confirmer · (809) 781-8677 / @ambarloungepop",
+    },
+    attribution: "POP research · Ambar Lounge Hasta que se acabe / Adrián Tineo flyer · Google",
+    ratingCite: "Google 4.8",
+    googleRating: 4.8,
+    researchNotes:
+      "Editor flyer — AMBAR Lounge; Hasta que SE ACABE; ADRIÁN TINEO; SÁBADO 26; AVENIDA LUIS GINEBRA NO 45, SEGUNDO Y TERCER NIVEL; PUERTO PLATA. RSVP (809)-781-8677. Year not printed; Sábado 26 is Sat 26 Dec 2026. Santa hat and Christmas ornament on the art, so primary christmas. No start time or cover — callForPricing. Google Maps Ámbar lounge, Av. Luis Ginebra 45, Puerto Plata (Q8QC+QF), pin 19.7894021,-70.678834; matches saved venue pin. DJ Instagram handle not confirmed — photoTags omitted. Age not printed — ageHint omitted. Distinct from ambar-lounge-adrian-tineo-2026-09-19, ambar-lounge-reggaeton-la-residencia-2026-12-25, and hideout-jangueo-xmas-roger-santana-2026-12-26.",
+    updatedAt: "2026-12-23T00:15:00.000Z",
+  },
+  {
+    eventId: "twenty-disco-after-christmas-manny-figueroa-2026-12-25",
+    body: "Christmas night at Twenty in Playa Dorada Mall — Friday 25 Dec, Manny Figueroa on beats, DJ Yosma opening, and Angel Carela’s birthday bash. Cover and start time are not printed; the caption says it runs until dawn. This is the night after La Fiesta at the same disco.",
+    localized: {
+      es: "Noche de Navidad en Twenty, Playa Dorada Mall — viernes 25 dic, Manny Figueroa en los beats, DJ Yosma abre y birthday bash de Angel Carela. Cover y hora de inicio no están impresos; el caption dice que sigue hasta el amanecer. Es la noche después de La Fiesta en el mismo disco.",
+      fr: "Nuit de Noël au Twenty, Playa Dorada Mall — vendredi 25 déc., Manny Figueroa aux platines, DJ Yosma en ouverture et birthday bash d’Angel Carela. Cover et heure de début non imprimés ; la légende dit que ça dure jusqu’à l’aube. C’est la nuit après La Fiesta dans la même disco.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · @twenty_disco_lounge · 809-428-5049",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · @twenty_disco_lounge · 809-428-5049",
+      fr: "Cover à confirmer · @twenty_disco_lounge · 809-428-5049",
+    },
+    attribution: "POP research · @twenty_disco_lounge After Christmas flyer + caption",
+    researchNotes:
+      "Editor flyer + Instagram @twenty_disco_lounge — TWENTY DISCO PRESENTA AFTER CHRISTMAS; VIE 25 DIC; BEATS BY MANNY FIGUEROA; OPENING SHOW DJ YOSMA; ANGEL CARELA BIRTHDAY BASH. Caption: Este viernes 25 de diciembre llega AFTER CHRISTMAS a Twenty Disco; Beats by @mannyfigueroa_; Opening Show @djyosma; @angelcarelatv03 Birthday Bash; Twenty Disco – Playa Dorada Mall; Este 25 la Navidad se celebra hasta el amanecer. Primary christmas. No start time or cover — callForPricing. Phone 809-428-5049 from prior Twenty Disco captions. Google Maps Playa Dorada Mall pin 19.7694757,-70.6430326 matches saved venue pin 19.769476,-70.643033. photoTags mannyfigueroa_ djyosma angelcarelatv03 from caption. Age not printed — ageHint omitted. Distinct from twenty-disco-la-fiesta-darwin-estrella-2026-12-24 and front-loop-christmas-dinner-allison-2026-12-25.",
+    updatedAt: "2026-12-23T00:35:00.000Z",
   },
 ];

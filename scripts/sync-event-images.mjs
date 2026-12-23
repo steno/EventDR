@@ -600,6 +600,8 @@ const FILE_TO_EVENT_ID = {
     "groundzero-watson-g-sey-fey-fe-2026-12-27",
   "twenty-disco-la-fiesta-darwin-estrella-2026-12-24.jpg":
     "twenty-disco-la-fiesta-darwin-estrella-2026-12-24",
+  "twenty-disco-la-fiesta-darwin-estrella-2026-12-24-v2.jpg":
+    "twenty-disco-la-fiesta-darwin-estrella-2026-12-24",
   "voyvoy-friday-vibes-davie-b-2026-12-25.jpg":
     "voyvoy-friday-vibes-davie-b-2026-12-25",
   "altos-afterwork-navidad-jose-gonzalez-2026-12-25.jpg":
@@ -618,6 +620,14 @@ const FILE_TO_EVENT_ID = {
     "hideout-jangueo-xmas-roger-santana-2026-12-26",
   "front-loop-christmas-dinner-allison-2026-12-25.jpg":
     "front-loop-christmas-dinner-allison-2026-12-25",
+  "ibiza-lounge-noche-de-vinilos-2026-12-25.jpg":
+    "ibiza-lounge-noche-de-vinilos-2026-12-25",
+  "ambar-lounge-merry-christmas-jhon-parra-2026-12-24.jpg":
+    "ambar-lounge-merry-christmas-jhon-parra-2026-12-24",
+  "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26.jpg":
+    "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26",
+  "twenty-disco-after-christmas-manny-figueroa-2026-12-25.jpg":
+    "twenty-disco-after-christmas-manny-figueroa-2026-12-25",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":

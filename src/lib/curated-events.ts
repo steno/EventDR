@@ -2686,6 +2686,29 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "front-loop-cabarete",
     sourceUrl: "https://www.instagram.com/frontloopcab/",
   },
+  "ibiza-lounge-noche-de-vinilos-2026-12-25": {
+    admissionPrice: "RD$300",
+    venueSlug: "ibiza-lounge-cabarete",
+    sourceUrl: "https://www.instagram.com/ibizacabarete/",
+  },
+  "ambar-lounge-merry-christmas-jhon-parra-2026-12-24": {
+    callForPricing: true,
+    phone: "+18097818677",
+    venueSlug: "ambar-lounge-pop",
+    sourceUrl: "https://www.instagram.com/ambarloungepop/",
+  },
+  "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26": {
+    callForPricing: true,
+    phone: "+18097818677",
+    venueSlug: "ambar-lounge-pop",
+    sourceUrl: "https://www.instagram.com/ambarloungepop/",
+  },
+  "twenty-disco-after-christmas-manny-figueroa-2026-12-25": {
+    callForPricing: true,
+    phone: "+18094285049",
+    venueSlug: "twenty-disco-lounge",
+    sourceUrl: "https://www.instagram.com/twenty_disco_lounge/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {
