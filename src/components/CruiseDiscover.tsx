@@ -19,6 +19,7 @@ import {
   ALL_ABOARD_PRESETS,
   CRUISE_PORTS,
   CRUISE_PORT_SLUGS,
+  cruisePortsWithShipsToday,
   type CruiseItinerary,
   type CruiseItineraryFit,
   type CruiseItineraryId,
@@ -34,6 +35,7 @@ import {
   itinerariesForPort,
   itineraryTimeFit,
   leaveByMinutes,
+  localMinutesOfDay,
   minutesUntil,
   rankCruiseEvents,
   resolveItineraryStops,
@@ -93,6 +95,13 @@ export function CruiseDiscover({
 }: CruiseDiscoverProps) {
   const [now, setNow] = useState(() => new Date());
   const [clockReady, setClockReady] = useState(false);
+  const [customTimeOpen, setCustomTimeOpen] = useState(() => {
+    const calls = typicalCruiseCallsForPort(port);
+    return (
+      calls.length > 0 &&
+      !calls.some((call) => call.allAboardMinutes === allAboardMinutes)
+    );
+  });
   const [portThumb, setPortThumb] = useState({ left: 0, width: 0 });
   const [portFlash, setPortFlash] = useState(0);
   const portTablistRef = useRef<HTMLDivElement>(null);
@@ -112,6 +121,24 @@ export function CruiseDiscover({
     () => typicalCruiseCallsForPort(port, now),
     [port, now],
   );
+  const matchingCalls = typicalCalls.filter(
+    (call) => call.allAboardMinutes === allAboardMinutes,
+  );
+  const selectedShip = matchingCalls.length === 1 ? matchingCalls[0] : null;
+  const shipTimeMatch = matchingCalls.length > 0;
+  const showTimeSelect =
+    typicalCalls.length === 0 || customTimeOpen || !shipTimeMatch;
+  const arriveMinutes = typicalCalls
+    .map((call) => call.arriveMinutes)
+    .filter((minutes): minutes is number => minutes != null);
+  const dockMinutes =
+    selectedShip?.arriveMinutes ??
+    (arriveMinutes.length > 0 ? Math.min(...arriveMinutes) : 7 * 60);
+  const beforeDock = clockReady && localMinutesOfDay(now) < dockMinutes;
+  const otherPortWithShips = cruisePortsWithShipsToday(now).find(
+    (slug) => slug !== port,
+  );
+  const portQuiet = typicalCalls.length === 0 && Boolean(otherPortWithShips);
   /** Hide routes once head-back starts, or when none still fit the remaining window. */
   const loops = useMemo(() => itinerariesForPort(port), [port]);
   const viableLoops = useMemo(() => {
@@ -120,6 +147,7 @@ export function CruiseDiscover({
   }, [clockReady, loops, port, remaining]);
   const loopsClosed =
     clockReady && (sailed || remaining <= 15 || viableLoops.length === 0);
+  const aboardLabel = formatClockMinutes(allAboardMinutes, locale);
   const clockLine = !clockReady
     ? staticLeave
     : sailed
@@ -128,9 +156,15 @@ export function CruiseDiscover({
         ? copy.pastLeave
         : remaining <= 15
           ? copy.leaveByNow
-          : fillTemplate(copy.minutesLeft, {
-              duration: formatRemainingDuration(remaining, locale),
-            });
+          : staticLeave;
+  const clockNote =
+    !clockReady || sailed || phase !== "open" || remaining <= 15
+      ? null
+      : beforeDock
+        ? copy.shipsDockMorning
+        : fillTemplate(copy.minutesLeft, {
+            duration: formatRemainingDuration(remaining, locale),
+          });
   const ranked = useMemo(() => {
     const clock = !clockReady ? atLocalHour(now, 10) : now;
     return rankCruiseEvents(events, port, allAboardMinutes, clock);
@@ -147,6 +181,10 @@ export function CruiseDiscover({
     const id = window.setInterval(() => setNow(new Date()), 30_000);
     return () => window.clearInterval(id);
   }, []);
+
+  useEffect(() => {
+    setCustomTimeOpen(typicalCalls.length > 0 && !shipTimeMatch);
+  }, [port, typicalCalls.length, shipTimeMatch]);
 
   useLayoutEffect(() => {
     const list = portTablistRef.current;
@@ -241,33 +279,36 @@ export function CruiseDiscover({
           </p>
 
           <div key={`form-${port}`} className="cruise-port-swap relative">
-            {!sailed ? (
-              <label className="mt-4 block">
-                <span className={CRUISE_FIELD_LABEL_CLASS}>{copy.allAboard}</span>
-                <select
-                  className="mt-2 w-full rounded-2xl border-0 bg-white/95 px-4 py-3.5 text-lg font-bold text-neutral-950 outline-none ring-1 ring-orange-200/60 focus:ring-2 focus:ring-orange-400 dark:bg-white/[0.08] dark:text-white dark:ring-white/12 dark:focus:ring-orange-400/70"
-                  aria-label={copy.allAboardHelp}
-                  value={formatAllAboardParam(allAboardMinutes)}
-                  onChange={(event) => {
-                    const next = ALL_ABOARD_PRESETS.find(
-                      (preset) =>
-                        formatAllAboardParam(preset) === event.target.value,
-                    );
-                    if (next != null) onAllAboardChange(next);
-                  }}
+            {portQuiet && otherPortWithShips ? (
+              <div className="mt-4">
+                <p className="text-base font-bold text-neutral-900 dark:text-neutral-50">
+                  {fillTemplate(copy.noShipsAtPort, { port: portLabel })}
+                </p>
+                <p className="mt-1 text-sm font-medium text-neutral-600 dark:text-neutral-300">
+                  {fillTemplate(copy.shipsAtOtherPort, {
+                    port:
+                      otherPortWithShips === "taino-bay"
+                        ? copy.tainoBay
+                        : copy.amberCove,
+                  })}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => onPortChange(otherPortWithShips)}
+                  className={`mt-3 w-full ${CRUISE_PRIMARY_BTN_CLASS}`}
                 >
-                  {ALL_ABOARD_PRESETS.map((preset) => (
-                    <option
-                      key={preset}
-                      value={formatAllAboardParam(preset)}
-                      className="bg-white text-neutral-950 dark:bg-neutral-900 dark:text-white"
-                    >
-                      {formatClockMinutes(preset, locale)}
-                    </option>
-                  ))}
-                </select>
+                  {fillTemplate(copy.switchToPort, {
+                    port:
+                      otherPortWithShips === "taino-bay"
+                        ? copy.tainoBay
+                        : copy.amberCove,
+                  })}
+                </button>
+              </div>
+            ) : !sailed ? (
+              <div className="mt-4">
                 {typicalCalls.length > 0 ? (
-                  <div className="mt-3">
+                  <div>
                     <span className={CRUISE_FIELD_LABEL_CLASS}>
                       {copy.allAboardTypical}
                     </span>
@@ -279,14 +320,18 @@ export function CruiseDiscover({
                       {typicalCalls.map((call) => {
                         const selected =
                           call.allAboardMinutes === allAboardMinutes;
+                        const backBy = fillTemplate(copy.backBy, {
+                          time: formatClockMinutes(call.allAboardMinutes, locale),
+                        });
                         return (
                           <button
                             key={call.id}
                             type="button"
                             aria-pressed={selected}
-                            onClick={() =>
-                              onAllAboardChange(call.allAboardMinutes)
-                            }
+                            onClick={() => {
+                              setCustomTimeOpen(false);
+                              onAllAboardChange(call.allAboardMinutes);
+                            }}
                             className={
                               selected
                                 ? CRUISE_SHIP_CHIP_SELECTED
@@ -301,30 +346,87 @@ export function CruiseDiscover({
                                   : "mt-0.5 block text-sm font-semibold text-neutral-500 dark:text-neutral-400"
                               }
                             >
-                              {formatClockMinutes(call.allAboardMinutes, locale)}
+                              {backBy}
                             </span>
                           </button>
                         );
                       })}
                     </div>
                   </div>
+                ) : (
+                  <p className="text-sm font-medium leading-snug text-neutral-600 dark:text-neutral-300">
+                    {copy.allAboardHint}
+                  </p>
+                )}
+                {typicalCalls.length > 0 && !showTimeSelect ? (
+                  <button
+                    type="button"
+                    className="mt-3 text-sm font-bold text-orange-700 underline decoration-orange-300 underline-offset-[3px] touch-manipulation dark:text-orange-300"
+                    onClick={() => setCustomTimeOpen(true)}
+                  >
+                    {copy.cardTimeDifferent}
+                  </button>
                 ) : null}
-              </label>
+                {showTimeSelect ? (
+                  <label className="mt-3 block">
+                    <span className={CRUISE_FIELD_LABEL_CLASS}>
+                      {typicalCalls.length > 0 ? copy.otherAboard : copy.allAboard}
+                    </span>
+                    <select
+                      className="mt-2 w-full rounded-2xl border-0 bg-white/95 px-4 py-3.5 text-lg font-bold text-neutral-950 outline-none ring-1 ring-orange-200/60 focus:ring-2 focus:ring-orange-400 dark:bg-white/[0.08] dark:text-white dark:ring-white/12 dark:focus:ring-orange-400/70"
+                      aria-label={copy.allAboardHelp}
+                      value={formatAllAboardParam(allAboardMinutes)}
+                      onChange={(event) => {
+                        const next = ALL_ABOARD_PRESETS.find(
+                          (preset) =>
+                            formatAllAboardParam(preset) === event.target.value,
+                        );
+                        if (next != null) onAllAboardChange(next);
+                      }}
+                    >
+                      {ALL_ABOARD_PRESETS.map((preset) => (
+                        <option
+                          key={preset}
+                          value={formatAllAboardParam(preset)}
+                          className="bg-white text-neutral-950 dark:bg-neutral-900 dark:text-white"
+                        >
+                          {formatClockMinutes(preset, locale)}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                ) : null}
+              </div>
             ) : null}
 
-            <p className={CRUISE_CLOCK_CHIP_CLASS}>
-              <Clock
-                className="mt-0.5 h-5 w-5 shrink-0 text-orange-500 dark:text-orange-300"
-                aria-hidden
-              />
-              <span>{clockLine}</span>
-            </p>
-
-            {phase === "open" && !loopsClosed ? (
-              <p className="mt-3 text-base font-medium leading-snug text-neutral-600 dark:text-neutral-300">
-                {port === "taino-bay" ? copy.taxiTipTaino : copy.taxiTipAmber}
-              </p>
-            ) : null}
+            {portQuiet ? null : (
+              <div className="mt-4">
+                {!sailed ? (
+                  <div>
+                    {selectedShip ? (
+                      <p className="text-lg font-extrabold leading-snug text-neutral-950 dark:text-neutral-50">
+                        {selectedShip.ship}
+                      </p>
+                    ) : null}
+                    <p className="mt-0.5 text-base font-semibold text-neutral-700 dark:text-neutral-200">
+                      {fillTemplate(copy.returnBy, { time: aboardLabel })}
+                    </p>
+                  </div>
+                ) : null}
+                <p className={`${CRUISE_CLOCK_CHIP_CLASS} ${sailed ? "" : "!mt-3"}`}>
+                  <Clock
+                    className="mt-0.5 h-5 w-5 shrink-0 text-orange-500 dark:text-orange-300"
+                    aria-hidden
+                  />
+                  <span>{clockLine}</span>
+                </p>
+                {clockNote ? (
+                  <p className="mt-2 text-sm font-semibold text-neutral-600 dark:text-neutral-300">
+                    {clockNote}
+                  </p>
+                ) : null}
+              </div>
+            )}
             {sailed ? (
               <a
                 href={`/${locale}?city=puerto-plata`}
@@ -336,7 +438,7 @@ export function CruiseDiscover({
           </div>
         </section>
 
-        {loopsClosed ? (
+        {portQuiet ? null : loopsClosed ? (
           <section
             key={`loops-closed-${port}-${sailed ? "sailed" : "leave"}`}
             className="cruise-port-swap min-w-0"
@@ -398,7 +500,7 @@ export function CruiseDiscover({
       </div>
 
       <div key={`feed-${port}`} className="cruise-port-swap flex flex-col gap-6">
-        {!sailed && highlightEvents.length > 0 ? (
+        {portQuiet ? null : !sailed && highlightEvents.length > 0 ? (
           <TodayHighlights
             events={highlightEvents.map((item) => item.event)}
             locale={locale}
@@ -418,7 +520,7 @@ export function CruiseDiscover({
           />
         ) : null}
 
-        {!sailed && moreFits.length > 0 ? (
+        {!portQuiet && !sailed && moreFits.length > 0 ? (
           <section>
             <h2 className={`mb-3 ${SECTION_TITLE_CLASS}`}>
               {copy.moreFits}
@@ -440,6 +542,7 @@ export function CruiseDiscover({
           </section>
         ) : null}
 
+        {portQuiet ? null : (
         <VenueAudienceCards
           locale={locale}
           dict={dict}
@@ -451,8 +554,9 @@ export function CruiseDiscover({
           returnTo={returnTo}
           returnTitle={panelEyebrow}
         />
+        )}
 
-        {phase === "open" && !loopsClosed ? (
+        {phase === "open" && !loopsClosed && !portQuiet ? (
           <aside className="rounded-2xl border border-amber-200/80 bg-amber-50 px-4 py-4 dark:border-amber-500/30 dark:bg-amber-950/30">
             <h2 className="text-sm font-extrabold text-amber-950 dark:text-amber-100">
               {copy.skipTitle}

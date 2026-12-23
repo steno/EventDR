@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getEventById } from "@/lib/get-event";
+import { ensureCruiseSlate } from "@/lib/cruise-slate";
 import {
   getEventOpinion,
   areEventOpinionsEnabled,
@@ -42,6 +43,7 @@ export async function GET(
   const { id } = await context.params;
   const eventId = decodeURIComponent(id);
 
+  await ensureCruiseSlate();
   const event = await getEventById(eventId, "en").catch(() => null);
   if (event) {
     const seed = getEventOpinion(event);

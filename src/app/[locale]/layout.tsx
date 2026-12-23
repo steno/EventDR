@@ -17,6 +17,8 @@ import { PullToReload } from "@/components/PullToReload";
 import { SkipToContent } from "@/components/SkipToContent";
 import { SupportNudge } from "@/components/SupportNudge";
 import { GlobalSoundCloudProvider } from "@/components/GlobalSoundCloudPlayer";
+import { CruiseSlateProvider } from "@/components/CruiseSlateProvider";
+import { ensureCruiseSlate } from "@/lib/cruise-slate";
 
 export const viewport: Viewport = {
   themeColor: "#0a0a0a",
@@ -82,6 +84,7 @@ export default async function LocaleLayout({
   if (!isValidLocale(locale)) notFound();
 
   const dict = getDictionary(locale);
+  const cruiseSlate = await ensureCruiseSlate();
 
   return (
     <GlobalSoundCloudProvider>
@@ -97,7 +100,11 @@ export default async function LocaleLayout({
       </Suspense>
       <AppVersionSync />
       <PwaRegister />
-      {children}
+      <CruiseSlateProvider
+        slate={{ months: cruiseSlate.months, calls: cruiseSlate.calls }}
+      >
+        {children}
+      </CruiseSlateProvider>
       <SupportNudge locale={locale} dict={dict} />
       <AppFooter locale={locale} dict={dict} />
     </GlobalSoundCloudProvider>

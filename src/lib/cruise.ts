@@ -121,6 +121,8 @@ export type TypicalCruiseCall = {
   ship: string;
   sailMinutes: number;
   allAboardMinutes: number;
+  /** Local dock time when the dated calendar has it. */
+  arriveMinutes?: number;
 };
 
 /** Official MITUR / port calendar row for a specific local date. */
@@ -163,12 +165,12 @@ function datedCall(
 }
 
 /**
- * Official MITUR Puerto Plata calendars — Amber Cove (green) + Taino Bay (blue).
+ * Bundled MITUR Puerto Plata calendars — Amber Cove (green) + Taino Bay (blue).
  * Oct 2026: 38 ships (18 Amber / 20 Taino). Oct 8 is Caribbean Princess at
  * Amber Cove only — no Disney Dream that day; next Disney call is Destiny at
  * Taino Bay on 22 Oct. Nov 2026: 60 ships (26 Amber / 34 Taino). Dec 2026:
- * 76 ships (34 Amber / 42 Taino). Subject to change — when a later month
- * calendar ships, add another dated block and extend {@link DATED_CRUISE_MONTHS}.
+ * 76 ships (34 Amber / 42 Taino). Subject to change. Live months can replace
+ * this seed at request time — see {@link applyCruiseSlate} / `cruise-slate.ts`.
  */
 export const DATED_CRUISE_CALLS: readonly DatedCruiseCall[] = [
   // —— October 2026 ——
@@ -364,11 +366,67 @@ export const DATED_CRUISE_CALLS: readonly DatedCruiseCall[] = [
   datedCall("2026-12-31", "taino-bay", "Costa Fascinosa", 8, 0, 18),
 ];
 
-/** YYYY-MM prefixes with an official dated calendar loaded above. */
-const DATED_CRUISE_MONTHS = new Set(["2026-10", "2026-11", "2026-12"]);
+/** YYYY-MM prefixes with an official dated calendar in the bundled seed. */
+export const BUNDLED_DATED_CRUISE_MONTHS = [
+  "2026-10",
+  "2026-11",
+  "2026-12",
+] as const;
+
+const BUNDLED_DATED_CRUISE_MONTH_SET = new Set<string>(
+  BUNDLED_DATED_CRUISE_MONTHS,
+);
+
+/** Live slate applied for this process / browser tab. Null = bundled seed. */
+let runtimeDatedCruiseCalls: readonly DatedCruiseCall[] | null = null;
+let runtimeDatedCruiseMonths: ReadonlySet<string> | null = null;
+
+export type CruiseSlateSource = "bundled" | "file" | "firestore";
+
+export type CruiseSlate = {
+  months: readonly string[];
+  calls: readonly DatedCruiseCall[];
+  updatedAt: string;
+  source: CruiseSlateSource;
+};
+
+export function bundledCruiseSlate(): CruiseSlate {
+  return {
+    months: [...BUNDLED_DATED_CRUISE_MONTHS],
+    calls: DATED_CRUISE_CALLS,
+    updatedAt: "bundled",
+    source: "bundled",
+  };
+}
+
+/**
+ * Point schedule lookups at a request-time slate.
+ * Pass null to fall back to the bundled seed (tests, empty store).
+ */
+export function applyCruiseSlate(
+  slate: Pick<CruiseSlate, "months" | "calls"> | null,
+): void {
+  if (!slate) {
+    runtimeDatedCruiseCalls = null;
+    runtimeDatedCruiseMonths = null;
+    return;
+  }
+  runtimeDatedCruiseCalls = slate.calls;
+  runtimeDatedCruiseMonths = new Set(slate.months);
+}
+
+/** Active dated calls — live slate when one is applied, otherwise the seed. */
+export function getDatedCruiseCalls(): readonly DatedCruiseCall[] {
+  return runtimeDatedCruiseCalls ?? DATED_CRUISE_CALLS;
+}
+
+export function cruiseSlateRevision(slate: CruiseSlate): string {
+  return `${slate.source}:${slate.updatedAt}:${slate.calls.length}:${slate.months.join(",")}`;
+}
 
 export function hasDatedCruiseSchedule(dateISO: string): boolean {
-  return DATED_CRUISE_MONTHS.has(dateISO.slice(0, 7));
+  const months = runtimeDatedCruiseMonths ?? BUNDLED_DATED_CRUISE_MONTH_SET;
+  return months.has(dateISO.slice(0, 7));
 }
 
 export const TYPICAL_CRUISE_CALLS: readonly TypicalCruiseCall[] = [
@@ -464,6 +522,7 @@ function datedCallsAsTypical(calls: readonly DatedCruiseCall[]): TypicalCruiseCa
     ship: call.ship,
     sailMinutes: call.sailMinutes,
     allAboardMinutes: call.allAboardMinutes,
+    arriveMinutes: call.arriveMinutes,
   }));
 }
 
@@ -490,7 +549,9 @@ export function typicalCruiseCallsForPort(
   const date = localDateISO(now);
   if (hasDatedCruiseSchedule(date)) {
     return datedCallsAsTypical(
-      DATED_CRUISE_CALLS.filter((call) => call.port === port && call.date === date),
+      getDatedCruiseCalls().filter(
+        (call) => call.port === port && call.date === date,
+      ),
     );
   }
   return typicalCruiseCallsForWeekday(port, weekdayFromISO(date));
@@ -800,8 +861,12 @@ export type LoopMapStop = {
   imageUrl?: string;
   /** Street + city line under the title. */
   placeLine?: string;
-  /** CTA on the pin sheet (`View venue` / `View event`). */
-  ctaLabel?: string;
+  /** Venue or event blurb on the pin sheet. */
+  description?: string;
+  /** Venue phone when the stop has no live event. */
+  phone?: string;
+  /** Live listing at this stop — pin card shows event meta + description. */
+  event?: Event;
 };
 
 /** Closed circuit: port → stops → port. Null if no stop has coordinates. */
@@ -1322,8 +1387,11 @@ export type CruiseStopLink = {
   href: string;
   imageUrl?: string;
   placeLine?: string;
+  description?: string;
+  phone?: string;
   /** True when href points at a live event rather than the venue page. */
   isEvent?: boolean;
+  event?: Event;
 };
 
 export function resolveItineraryStops(
@@ -1351,6 +1419,9 @@ export function resolveItineraryStops(
     ]
       .filter(Boolean)
       .join(", ");
+    const description =
+      live?.description?.trim() || venue?.description?.trim() || undefined;
+    const phone = live?.phone?.trim() || venue?.phone?.trim() || undefined;
     return [
       {
         slug,
@@ -1358,7 +1429,9 @@ export function resolveItineraryStops(
         href,
         ...(imageUrl ? { imageUrl } : {}),
         ...(placeLine ? { placeLine } : {}),
-        ...(live ? { isEvent: true } : {}),
+        ...(description ? { description } : {}),
+        ...(phone ? { phone } : {}),
+        ...(live ? { isEvent: true, event: live } : {}),
       },
     ];
   });

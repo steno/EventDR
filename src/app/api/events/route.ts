@@ -42,6 +42,7 @@ import {
   isCruiseCallEvent,
   mergeCruiseCallEvents,
 } from "@/lib/cruise-call-events";
+import { ensureCruiseSlate } from "@/lib/cruise-slate";
 import { eventListingDedupeKey } from "@/lib/event-listing-dedupe";
 import { filterLiveHiddenEvents } from "@/lib/live-hidden-events";
 
@@ -162,10 +163,19 @@ export async function GET(request: NextRequest) {
     return result;
   }
 
+  function withoutCruiseCalls(list: Event[]): Event[] {
+    return list.filter((event) => !isCruiseCallEvent(event));
+  }
+
   function finalizeEvents(list: Event[]): Event[] {
-    const withShips = mergeCruiseCallEvents(list, locale, new Date(), {
-      includePast,
-    });
+    const withShips = mergeCruiseCallEvents(
+      withoutCruiseCalls(list),
+      locale,
+      new Date(),
+      {
+        includePast,
+      },
+    );
     let events = materializeEventDates(applyScopeFilters(withShips), new Date(), {
       includePastOneOffs: includePast,
       pastHorizonDays,
@@ -184,6 +194,7 @@ export async function GET(request: NextRequest) {
   }
 
   try {
+    await ensureCruiseSlate();
     if (!refresh) {
       const cached = getCachedEvents(cacheKey);
       if (cached?.length) {
@@ -238,7 +249,7 @@ export async function GET(request: NextRequest) {
     }
 
     const finalized = finalizeEvents(events);
-    setCachedEvents(cacheKey, finalized);
+    setCachedEvents(cacheKey, withoutCruiseCalls(finalized));
     const visible = await filterLiveHiddenEvents(finalized);
 
     const source =

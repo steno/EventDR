@@ -5,12 +5,14 @@ import { CruiseLoopLeaflet } from "@/components/CruiseLoopLeaflet";
 import { CruiseLoopShare } from "@/components/CruiseLoopShare";
 import { IntentLink } from "@/components/IntentLink";
 import type { Dictionary } from "@/i18n/dictionaries";
+import type { Locale } from "@/i18n/config";
 import type { CruiseStopLink, LoopMapStop } from "@/lib/cruise";
 import { PAGE_SHELL_DETAIL_CLASS, SECTION_TITLE_CLASS } from "@/lib/page-shell";
 import { fillTemplate } from "@/lib/seo";
 import type { LatLngTuple } from "@/lib/routing";
 
 export function CruiseLoopView({
+  locale,
   dict,
   portName,
   title,
@@ -25,6 +27,7 @@ export function CruiseLoopView({
   stops,
   returnTo,
 }: {
+  locale: Locale;
   dict: Dictionary;
   portName: string;
   title: string;
@@ -87,15 +90,13 @@ export function CruiseLoopView({
                   <CruiseLoopLeaflet
                     stops={mapStops}
                     route={route}
+                    locale={locale}
+                    dict={dict}
                     pinCopy={{
                       fromShip: copy.fromTheShip,
-                      viewVenue: dict.detail.viewVenue,
-                      viewEvent: dict.detail.viewEvent,
                       close: dict.detail.close,
                       stopHere: copy.stopHere,
                     }}
-                    returnTo={returnTo}
-                    returnTitle={title}
                   />
                 ) : osmEmbedUrl ? (
                   <iframe

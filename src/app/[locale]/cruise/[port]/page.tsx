@@ -11,6 +11,7 @@ import {
   type CruisePortSlug,
 } from "@/lib/cruise";
 import { slimVenuesForList } from "@/lib/list-payload";
+import { ensureCruiseSlate } from "@/lib/cruise-slate";
 import { getPublicEvents } from "@/lib/public-events";
 import {
   buildCruiseMetadata,
@@ -42,6 +43,7 @@ export default async function Page({
   const { locale, port: portParam } = await params;
   if (!isValidLocale(locale) || !isCruisePortSlug(portParam)) notFound();
   const port = portParam as CruisePortSlug;
+  await ensureCruiseSlate();
   // No MITUR calls at either pier — keep guests on normal home.
   // A quiet pier still opens when the other port has ships today.
   if (!hasCruiseShipsToday()) {

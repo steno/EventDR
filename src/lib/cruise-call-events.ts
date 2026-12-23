@@ -1,13 +1,14 @@
 import type { Locale } from "@/i18n/config";
 import {
   CRUISE_PORTS,
-  DATED_CRUISE_CALLS,
   formatAllAboardParam,
   formatClockMinutes,
+  getDatedCruiseCalls,
   type CruisePortSlug,
   type DatedCruiseCall,
 } from "@/lib/cruise";
 import { localDateISO } from "@/lib/event-dates";
+import { venueDetailPath } from "@/lib/event-navigation";
 import type { Event, EventOpinion } from "@/lib/types";
 
 export const CRUISE_CALL_ID_PREFIX = "cruise-call-";
@@ -56,7 +57,7 @@ export function datedCruiseCallByEventId(
 ): DatedCruiseCall | null {
   if (!isCruiseCallEventId(eventId)) return null;
   const callId = eventId.slice(CRUISE_CALL_ID_PREFIX.length);
-  return DATED_CRUISE_CALLS.find((call) => call.id === callId) ?? null;
+  return getDatedCruiseCalls().find((call) => call.id === callId) ?? null;
 }
 
 function shipSlug(ship: string): string {
@@ -167,7 +168,7 @@ export function cruiseCallEventsForLocale(
   options: { includePast?: boolean } = {},
 ): Event[] {
   const today = localDateISO(now);
-  return DATED_CRUISE_CALLS.filter((call) =>
+  return getDatedCruiseCalls().filter((call) =>
     options.includePast ? call.date <= today : call.date === today,
   ).map((call) => cruiseCallToEvent(call, locale));
 }
@@ -187,6 +188,18 @@ export function cruiseCallPlanHref(
   const call = datedCruiseCallByEventId(eventId);
   if (!call) return null;
   return `/${locale}/cruise/${call.port}?allAboard=${formatAllAboardParam(call.allAboardMinutes)}`;
+}
+
+/** Public watch spot — the pier villages are cruise-passenger only. */
+export function cruiseCallAshoreHref(
+  locale: Locale,
+  eventId: string,
+): string | null {
+  const call = datedCruiseCallByEventId(eventId);
+  if (!call) return null;
+  const slug =
+    call.port === "taino-bay" ? "fortaleza-san-felipe" : "playa-cofresi";
+  return venueDetailPath(locale, slug);
 }
 
 export function cruiseCallOpinion(event: Event): EventOpinion | null {

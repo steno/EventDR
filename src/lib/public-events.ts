@@ -26,6 +26,8 @@ import {
   isCruiseCallEvent,
   mergeCruiseCallEvents,
 } from "@/lib/cruise-call-events";
+import { cruiseSlateRevision } from "@/lib/cruise";
+import { ensureCruiseSlate } from "@/lib/cruise-slate";
 import type { Event, EventCategory } from "@/lib/types";
 
 export type PublicEventsFilter = {
@@ -100,6 +102,7 @@ function applyScopeFilters(events: Event[], filter: PublicEventsFilter): Event[]
 
 async function loadPublicEvents(filter: PublicEventsFilter): Promise<Event[]> {
   const { locale, category, venueSlug } = filter;
+  await ensureCruiseSlate();
 
   let events = category
     ? getFallbackForCategory(category, locale)
@@ -159,6 +162,7 @@ async function loadPublicEvents(filter: PublicEventsFilter): Promise<Event[]> {
 const getCachedPublicEvents = unstable_cache(
   async (
     _dayKey: string,
+    _slateKey: string,
     locale: Locale,
     category: string,
     city: string,
@@ -176,7 +180,7 @@ const getCachedPublicEvents = unstable_cache(
       includePast: includePast === "1",
       keepDescription: keepDescription === "1",
     }),
-  ["public-events-v24"],
+  ["public-events-v25"],
   { revalidate: LISTING_REVALIDATE_SECONDS, tags: ["events"] },
 );
 
@@ -184,10 +188,12 @@ const getCachedPublicEvents = unstable_cache(
 export async function getPublicEvents(
   filter: PublicEventsFilter,
 ): Promise<Event[]> {
+  const slate = await ensureCruiseSlate();
   const events = await getCachedPublicEvents(
     // Bust the data cache at midnight AST so weekday/daily dates can't stick
     // from yesterday while the payload is still within revalidate.
     localDateISO(),
+    cruiseSlateRevision(slate),
     filter.locale,
     filter.category ?? "",
     filter.city ?? "",
@@ -217,6 +223,7 @@ export async function getPublicEvents(
 export async function getPublicEventsUncached(
   filter: PublicEventsFilter,
 ): Promise<Event[]> {
+  await ensureCruiseSlate();
   const events = await filterLiveHiddenEvents(await loadPublicEvents(filter));
   return sortEventsForDisplay(
     attachEventImages(applyScopeFilters(events, filter), filter.locale),

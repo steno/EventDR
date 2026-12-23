@@ -4,6 +4,7 @@ import {
   cruiseCallEventById,
   cruiseCallEventId,
   cruiseCallEventsForLocale,
+  cruiseCallAshoreHref,
   cruiseCallPlanHref,
   isCruiseCallEventId,
 } from "./cruise-call-events";
@@ -34,6 +35,10 @@ describe("cruise call events", () => {
       cruiseCallPlanHref("en", event!.id),
       "/en/cruise/taino-bay?allAboard=16:30",
     );
+    assert.equal(
+      cruiseCallAshoreHref("en", event!.id),
+      "/en/venue/fortaleza-san-felipe",
+    );
     assert.equal(event?.time, "8:00 AM – 5:00 PM");
     assert.equal(
       cruiseCallEventsForLocale("es", dec23).find((row) =>
@@ -62,6 +67,14 @@ describe("cruise call events", () => {
     assert.match(
       cruiseCallEventById(cruiseCallEventId(call!), "en")?.imageUrl ?? "",
       /cruise-ship-msc-grandiosa/,
+    );
+    const amber = DATED_CRUISE_CALLS.find(
+      (row) => row.date === "2026-12-23" && row.ship === "Carnival Sunshine",
+    );
+    assert.ok(amber);
+    assert.equal(
+      cruiseCallAshoreHref("en", cruiseCallEventId(amber!)),
+      "/en/venue/playa-cofresi",
     );
     const other = DATED_CRUISE_CALLS.find((row) => row.ship === "Norwegian Aqua");
     assert.ok(other);

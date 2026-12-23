@@ -48,6 +48,7 @@ import type { ReactNode } from "react";
 import { getEventProgramImageUrl } from "@/lib/event-images";
 import { shouldShowInterestCount } from "@/lib/event-interest";
 import {
+  cruiseCallAshoreHref,
   cruiseCallPlanHref,
   isCruiseCallEvent,
 } from "@/lib/cruise-call-events";
@@ -126,6 +127,12 @@ export function EventDetailContent({
   /** Multi-venue lists are the destination — don't dump users into city-level Maps. */
   const placeIsLinked = isPhysical && Boolean(venueSlug || !hasParticipants);
   const programImageUrl = getEventProgramImageUrl(event.id);
+  const cruisePlanHref = isCruiseCallEvent(event)
+    ? cruiseCallPlanHref(locale, event.id)
+    : null;
+  const cruiseAshoreHref = isCruiseCallEvent(event)
+    ? cruiseCallAshoreHref(locale, event.id)
+    : null;
 
   return (
     <>
@@ -347,6 +354,25 @@ export function EventDetailContent({
         )}
       </div>
 
+      {cruisePlanHref ? (
+        <div className={standalone ? "mt-3 flex flex-col gap-2" : "mt-4 flex flex-col gap-2"}>
+          <IntentLink
+            href={cruisePlanHref}
+            className="inline-flex min-h-11 items-center justify-center rounded-2xl bg-sky-600 px-4 text-sm font-bold text-white touch-manipulation hover:bg-sky-700"
+          >
+            {dict.cruise.planThisShip}
+          </IntentLink>
+          {cruiseAshoreHref ? (
+            <IntentLink
+              href={cruiseAshoreHref}
+              className="inline-flex min-h-11 items-center justify-center rounded-2xl border border-neutral-300 px-4 text-sm font-bold text-neutral-800 touch-manipulation hover:border-sky-400 hover:text-sky-800 dark:border-neutral-600 dark:text-neutral-100 dark:hover:border-sky-400"
+            >
+              {dict.cruise.ashoreToday}
+            </IntentLink>
+          ) : null}
+        </div>
+      ) : null}
+
       {liveStatus === "ended" ? (
         <IntentLink
           href={`/${locale}/when/today`}
@@ -356,16 +382,18 @@ export function EventDetailContent({
         </IntentLink>
       ) : null}
 
-      <nav aria-label={dict.browse.ariaLabel}>
-        <EventCategoryLinks
-          event={event}
-          locale={locale}
-          dict={dict}
-          className={standalone ? "mt-3" : "mt-4"}
-          returnTo={returnPath}
-          returnTitle={event.title}
-        />
-      </nav>
+      {isCruiseCallEvent(event) ? null : (
+        <nav aria-label={dict.browse.ariaLabel}>
+          <EventCategoryLinks
+            event={event}
+            locale={locale}
+            dict={dict}
+            className={standalone ? "mt-3" : "mt-4"}
+            returnTo={returnPath}
+            returnTitle={event.title}
+          />
+        </nav>
+      )}
 
       {!useRestaurantWeekLogos ? (
         <p
@@ -379,31 +407,6 @@ export function EventDetailContent({
         </p>
       ) : null}
 
-      {isCruiseCallEvent(event) && cruiseCallPlanHref(locale, event.id) ? (
-        <div
-          className={
-            standalone
-              ? "mt-3 flex flex-col gap-2"
-              : "mt-5 flex flex-col gap-2"
-          }
-        >
-          <IntentLink
-            href={cruiseCallPlanHref(locale, event.id)!}
-            className="inline-flex min-h-11 items-center justify-center rounded-2xl bg-sky-600 px-4 text-sm font-bold text-white touch-manipulation hover:bg-sky-700"
-          >
-            {dict.cruise.planThisShip}
-          </IntentLink>
-          {event.venueSlug ? (
-            <IntentLink
-              href={venueDetailPath(locale, event.venueSlug)}
-              className="inline-flex min-h-11 items-center justify-center rounded-2xl border border-neutral-300 px-4 text-sm font-bold text-neutral-800 touch-manipulation hover:border-sky-400 hover:text-sky-800 dark:border-neutral-600 dark:text-neutral-100 dark:hover:border-sky-400"
-            >
-              {dict.cruise.ashoreToday}
-            </IntentLink>
-          ) : null}
-        </div>
-      ) : null}
-
       {eventOpinion ? (
         <EventOpinionBlock
           opinion={eventOpinion}
@@ -413,7 +416,7 @@ export function EventDetailContent({
         />
       ) : null}
 
-      {event.lineup && event.lineup.length > 0 && (
+      {!isCruiseCallEvent(event) && event.lineup && event.lineup.length > 0 && (
         <div className={standalone ? "mt-3" : "mt-5"}>
           <div className="flex items-center gap-2 text-neutral-500 mb-2">
             <Mic2 className="h-4 w-4 flex-shrink-0" />
@@ -442,7 +445,7 @@ export function EventDetailContent({
         <div
           className={`flex flex-wrap items-center gap-2 ${standalone ? "mt-3" : "mt-5"}`}
         >
-          {venueSlug && (
+          {venueSlug && !isCruiseCallEvent(event) && (
             <button
               type="button"
               aria-busy={venuePending || undefined}

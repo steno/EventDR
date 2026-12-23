@@ -10,9 +10,12 @@ import {
   useMapEvents,
 } from "react-leaflet";
 import L from "leaflet";
-import { MapPin, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, MapPin, Phone, X } from "lucide-react";
+import { EventCallLink } from "@/components/EventCallLink";
 import { EventImage } from "@/components/EventImage";
-import { IntentLink } from "@/components/IntentLink";
+import { MapPinSheetDetails } from "@/components/MapPinSheetDetails";
+import type { Dictionary } from "@/i18n/dictionaries";
+import type { Locale } from "@/i18n/config";
 import type { LatLngTuple } from "@/lib/routing";
 import type { LoopMapStop } from "@/lib/cruise";
 import {
@@ -24,8 +27,6 @@ import "leaflet/dist/leaflet.css";
 
 export type CruisePinCopy = {
   fromShip: string;
-  viewVenue: string;
-  viewEvent: string;
   close: string;
   /** Eyebrow for numbered stops — “Stop {n}”. */
   stopHere?: string;
@@ -184,8 +185,8 @@ interface CruiseLoopMapProps {
   route?: LatLngTuple[] | null;
   interactive?: boolean;
   pinCopy: CruisePinCopy;
-  returnTo?: string | null;
-  returnTitle?: string | null;
+  locale: Locale;
+  dict: Dictionary;
 }
 
 export function CruiseLoopMap({
@@ -193,8 +194,8 @@ export function CruiseLoopMap({
   route = null,
   interactive = true,
   pinCopy,
-  returnTo,
-  returnTitle,
+  locale,
+  dict,
 }: CruiseLoopMapProps) {
   const [selected, setSelected] = useState<LoopMapStop | null>(null);
 
@@ -214,6 +215,14 @@ export function CruiseLoopMap({
     if (stop.kind === "port" && index === stops.length - 1) return false;
     return true;
   });
+
+  function goAdjacentStop(direction: -1 | 1) {
+    if (!selected || markers.length < 2) return;
+    const index = markers.findIndex((stop) => sameStop(stop, selected));
+    if (index < 0) return;
+    const next = markers[(index + direction + markers.length) % markers.length];
+    if (next) setSelected(next);
+  }
 
   return (
     <div className="relative h-full w-full">
@@ -277,7 +286,7 @@ export function CruiseLoopMap({
 
       {selected ? (
         <aside
-          className="cruise-loop-pin-card absolute inset-x-3 bottom-3 z-[1000] max-h-[min(70%,28rem)] w-[min(100%,22rem)] overflow-y-auto overflow-x-hidden rounded-3xl border border-neutral-200 bg-white/98 p-2.5 shadow-[0_-12px_40px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/98 sm:p-3"
+          className="cruise-loop-pin-card absolute inset-x-3 bottom-3 z-[1000] max-h-[min(85%,32rem)] w-[min(100%,22rem)] overflow-y-auto overflow-x-hidden rounded-3xl border border-neutral-200 bg-white/98 p-2.5 shadow-[0_-12px_40px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/98 sm:p-3"
           aria-live="polite"
           role="dialog"
         >
@@ -285,6 +294,26 @@ export function CruiseLoopMap({
             <h2 className="min-w-0 flex-1 text-base font-extrabold leading-tight text-neutral-900 dark:text-neutral-50 sm:text-lg sm:leading-snug">
               {selected.label ?? pinCopy.fromShip}
             </h2>
+            {markers.length > 1 ? (
+              <div className="flex shrink-0 items-center gap-1">
+                <button
+                  type="button"
+                  aria-label={dict.map.prevPin}
+                  onClick={() => goAdjacentStop(-1)}
+                  className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-100 text-neutral-800 ring-1 ring-neutral-200/90 transition-colors hover:bg-neutral-200 active:scale-95 dark:bg-neutral-800 dark:text-neutral-100 dark:ring-white/12 dark:hover:bg-neutral-700 sm:h-9 sm:w-9"
+                >
+                  <ChevronLeft className="h-4 w-4" aria-hidden />
+                </button>
+                <button
+                  type="button"
+                  aria-label={dict.map.nextPin}
+                  onClick={() => goAdjacentStop(1)}
+                  className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-100 text-neutral-800 ring-1 ring-neutral-200/90 transition-colors hover:bg-neutral-200 active:scale-95 dark:bg-neutral-800 dark:text-neutral-100 dark:ring-white/12 dark:hover:bg-neutral-700 sm:h-9 sm:w-9"
+                >
+                  <ChevronRight className="h-4 w-4" aria-hidden />
+                </button>
+              </div>
+            ) : null}
             <button
               type="button"
               onClick={() => setSelected(null)}
@@ -312,22 +341,39 @@ export function CruiseLoopMap({
               />
             </div>
           ) : null}
-          {selected.placeLine ? (
-            <p className="mb-2 flex items-start gap-1.5 text-sm leading-snug text-neutral-600 dark:text-neutral-300">
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
-              <span>{selected.placeLine}</span>
-            </p>
-          ) : null}
-          {selected.href ? (
-            <IntentLink
-              href={selected.href}
-              returnTo={returnTo}
-              returnTitle={returnTitle}
-              className="flex min-h-10 w-full items-center justify-center rounded-2xl bg-orange-500 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-orange-600 active:scale-[0.99] touch-manipulation sm:min-h-11"
-            >
-              {selected.ctaLabel ?? pinCopy.viewVenue}
-            </IntentLink>
-          ) : null}
+          {selected.event ? (
+            <MapPinSheetDetails
+              event={selected.event}
+              pinEvents={[selected.event]}
+              locale={locale}
+              dict={dict}
+            />
+          ) : (
+            <>
+              {selected.placeLine ? (
+                <p className="mb-2 flex items-start gap-1.5 text-sm leading-snug text-neutral-600 dark:text-neutral-300">
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                  <span>{selected.placeLine}</span>
+                </p>
+              ) : null}
+              {selected.phone ? (
+                <div className="mb-2 flex items-center gap-2 text-sm text-neutral-800 dark:text-neutral-200">
+                  <Phone className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" aria-hidden />
+                  <EventCallLink
+                    phone={selected.phone}
+                    label={dict.detail.call}
+                    variant="row"
+                    contentType="venue"
+                  />
+                </div>
+              ) : null}
+              {selected.description ? (
+                <p className="whitespace-pre-line text-sm leading-snug text-neutral-700 dark:text-neutral-200">
+                  {selected.description}
+                </p>
+              ) : null}
+            </>
+          )}
         </aside>
       ) : null}
     </div>

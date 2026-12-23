@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { isValidLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getEventById } from "@/lib/get-event";
+import { ensureCruiseSlate } from "@/lib/cruise-slate";
 import { getNearbyTonightForEvent, getVenueOtherNightsForEvent } from "@/lib/get-nearby-tonight";
 import { getCanonicalEventShareUrl } from "@/lib/share";
 import { formatEventDateRange } from "@/lib/format-date";
@@ -41,6 +42,7 @@ export async function generateMetadata({
     return { robots: { index: false, follow: true } };
   }
 
+  await ensureCruiseSlate();
   const event = await getEventById(id, locale);
   if (!event) return {};
 
@@ -60,6 +62,7 @@ export default async function Page({
     permanentRedirect(localePath(locale, redirectPath));
   }
 
+  await ensureCruiseSlate();
   const event = await getEventById(id, locale);
   if (!event) notFound();
 

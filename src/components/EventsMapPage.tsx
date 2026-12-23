@@ -10,24 +10,11 @@ import {
   useState,
   type PointerEvent as ReactPointerEvent,
 } from "react";
-import {
-  BadgeCheck,
-  ChevronLeft,
-  ChevronRight,
-  CircleDollarSign,
-  House,
-  MapPin,
-  Mic2,
-  Phone,
-  Ticket,
-  Users,
-  X,
-} from "lucide-react";
+import { ChevronLeft, ChevronRight, House, MapPin, X } from "lucide-react";
 import { CityFilterPills } from "@/components/CityFilterPills";
 import { EventCard } from "@/components/EventCard";
-import { EventCardMeta } from "@/components/EventCardMeta";
-import { EventCallLink } from "@/components/EventCallLink";
 import { CruiseShipEntry } from "@/components/CruiseShipEntry";
+import { MapPinSheetDetails } from "@/components/MapPinSheetDetails";
 import { MapWhenFilter } from "@/components/MapWhenFilter";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
@@ -35,6 +22,7 @@ import {
   buildCruiseCallMapPins,
   buildCruiseLoopMapPins,
   buildMapPins,
+  adjacentMapPin,
   filterMapEvents,
   mapWhenForVenueDeepLink,
   withVenueDeepLinkPin,
@@ -68,17 +56,11 @@ function mapAreaFromHomeStorage(): MapAreaId | null {
   return city ?? "north-coast";
 }
 import { hasCruiseShipsToday } from "@/lib/cruise";
-import { cruiseCallPlanHref } from "@/lib/cruise-call-events";
-import { venueDetailPath } from "@/lib/event-navigation";
 import {
-  formatPaidAdmissionLabel,
-  isEventFree,
-  resolveAdmissionPrice,
-  resolveTicketUrl,
-  showsAdmissionVaries,
-  showsPaidAdmission,
-} from "@/lib/event-tickets";
-import { trackEvent } from "@/lib/analytics";
+  cruiseCallAshoreHref,
+  cruiseCallPlanHref,
+} from "@/lib/cruise-call-events";
+import { venueDetailPath } from "@/lib/event-navigation";
 import { getSeedVenue } from "@/lib/venues-seed";
 import { getVenueImageUrl } from "@/lib/venue-images";
 import { localizeVenue } from "@/lib/venues-i18n";
@@ -87,139 +69,82 @@ import type { Event } from "@/lib/types";
 import { PAGE_GUTTER_CLASS, PAGE_WIDTH_CLASS } from "@/lib/page-shell";
 import { EventImage } from "@/components/EventImage";
 
-/** Mobile pin sheets sit edge-to-edge; desktop keeps the right-hand panel. */
-const MAP_PIN_SHEET_CLASS =
-  "animate-slide-up absolute inset-x-0 bottom-0 z-20 max-h-[min(90dvh,44rem)] overflow-y-auto overflow-x-hidden rounded-t-3xl border border-b-0 border-neutral-200 bg-white/98 p-3 pb-[max(0.85rem,env(safe-area-inset-bottom))] shadow-[0_-12px_40px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/98 sm:inset-x-auto sm:bottom-4 sm:right-4 sm:max-h-[min(85dvh,40rem)] sm:w-[22rem] sm:rounded-3xl sm:border-b sm:p-3";
+const PIN_NAV_BUTTON_CLASS =
+  "flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-neutral-100 text-neutral-800 ring-1 ring-neutral-200/90 transition-colors hover:bg-neutral-200 active:scale-95 dark:bg-neutral-800 dark:text-neutral-100 dark:ring-white/12 dark:hover:bg-neutral-700 sm:h-9 sm:w-9";
 
-function MapPinSheetDetails({
-  event,
-  pinEvents,
-  locale,
-  dict,
+function PinSheetNav({
+  prevLabel,
+  nextLabel,
+  onPrev,
+  onNext,
 }: {
-  event: Event;
-  /** Sibling listings on the same pin — borrow a street if this event lacks one. */
-  pinEvents: Event[];
-  locale: Locale;
-  dict: Dictionary;
+  prevLabel: string;
+  nextLabel: string;
+  onPrev: () => void;
+  onNext: () => void;
 }) {
-  const placeEvent =
-    event.address?.trim()
-      ? event
-      : {
-          ...event,
-          address:
-            pinEvents.find((e) => e.address?.trim())?.address ?? event.address,
-        };
-  const description = event.description?.trim() ?? "";
-  const ticketUrl = resolveTicketUrl(event);
-  const admissionPrice = resolveAdmissionPrice(event);
-  const showFreeAdmission = isEventFree(event);
-  const showAdmissionVaries = showsAdmissionVaries(event);
-  const showPaidAdmission = showsPaidAdmission(event);
-  const paidAdmissionLabel = admissionPrice
-    ? formatPaidAdmissionLabel(admissionPrice, dict)
-    : dict.detail.paidAdmissionUnknown;
-  const lineup = event.lineup?.map((name) => name.trim()).filter(Boolean) ?? [];
-  const showPriceRow =
-    showAdmissionVaries ||
-    showFreeAdmission ||
-    showPaidAdmission ||
-    Boolean(event.ageHint);
-
   return (
-    <div className="mt-2 space-y-2.5 border-t border-neutral-200/80 pt-2 dark:border-neutral-800 sm:mt-3 sm:space-y-3 sm:pt-3">
-      {/* Status badge already sits on the media card above — don't repeat it. */}
-      <EventCardMeta
-        event={placeEvent}
-        locale={locale}
-        dict={dict}
-        dense
-      />
-      {showPriceRow ? (
-        <div className="flex flex-wrap items-center gap-1.5">
-          {showAdmissionVaries ? (
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200">
-              <CircleDollarSign className="h-3.5 w-3.5 shrink-0" aria-hidden />
-              {dict.detail.admissionVaries}
-            </span>
-          ) : null}
-          {showFreeAdmission ? (
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700 dark:border-emerald-900/60 dark:bg-emerald-950/40 dark:text-emerald-300">
-              <BadgeCheck className="h-3.5 w-3.5 shrink-0" aria-hidden />
-              {dict.detail.freeAdmission}
-            </span>
-          ) : null}
-          {showPaidAdmission ? (
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200">
-              <CircleDollarSign className="h-3.5 w-3.5 shrink-0" aria-hidden />
-              {paidAdmissionLabel}
-            </span>
-          ) : null}
-          {event.ageHint ? (
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-neutral-200 bg-neutral-50 px-2.5 py-1 text-xs font-bold text-neutral-700 dark:border-neutral-700 dark:bg-neutral-900/50 dark:text-neutral-200">
-              <Users className="h-3.5 w-3.5 shrink-0 text-neutral-500 dark:text-neutral-400" aria-hidden />
-              {dict.detail.ageHint[event.ageHint]}
-            </span>
-          ) : null}
-        </div>
-      ) : null}
-      {event.phone || ticketUrl ? (
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-          {event.phone ? (
-            <div className="flex items-center gap-2 text-sm text-neutral-800 dark:text-neutral-200">
-              <Phone className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" aria-hidden />
-              <EventCallLink
-                phone={event.phone}
-                label={dict.detail.call}
-                variant="row"
-              />
-            </div>
-          ) : null}
-          {ticketUrl ? (
-            <a
-              href={ticketUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() =>
-                trackEvent("click_ticket", { event_id: event.id })
-              }
-              className="inline-flex items-center gap-2 text-sm font-semibold text-rose-700 touch-manipulation dark:text-rose-400"
-            >
-              <Ticket className="h-4 w-4 shrink-0" aria-hidden />
-              {dict.detail.buyTickets}
-            </a>
-          ) : null}
-        </div>
-      ) : null}
-      {description ? (
-        <p className="whitespace-pre-line text-sm leading-snug text-neutral-700 dark:text-neutral-200">
-          {description}
-        </p>
-      ) : null}
-      {lineup.length > 0 ? (
-        <div>
-          <div className="mb-1.5 flex items-center gap-1.5 text-neutral-500 dark:text-neutral-400">
-            <Mic2 className="h-3.5 w-3.5 shrink-0" aria-hidden />
-            <span className="text-[10px] font-bold uppercase tracking-wide">
-              {dict.detail.lineup}
-            </span>
-          </div>
-          <ul className="flex flex-wrap gap-1.5">
-            {lineup.map((name) => (
-              <li
-                key={name}
-                className="rounded-full bg-neutral-100 px-2.5 py-1 text-xs font-medium text-neutral-800 dark:bg-neutral-800 dark:text-neutral-200"
-              >
-                {name}
-              </li>
-            ))}
-          </ul>
-        </div>
-      ) : null}
+    <div className="flex shrink-0 items-center gap-1">
+      <button
+        type="button"
+        data-sheet-swipe-ignore
+        aria-label={prevLabel}
+        onClick={onPrev}
+        className={PIN_NAV_BUTTON_CLASS}
+      >
+        <ChevronLeft className="h-4 w-4" aria-hidden />
+      </button>
+      <button
+        type="button"
+        data-sheet-swipe-ignore
+        aria-label={nextLabel}
+        onClick={onNext}
+        className={PIN_NAV_BUTTON_CLASS}
+      >
+        <ChevronRight className="h-4 w-4" aria-hidden />
+      </button>
     </div>
   );
 }
+
+function PinBrowseRow({
+  prevLabel,
+  nextLabel,
+  onPrev,
+  onNext,
+}: {
+  prevLabel: string;
+  nextLabel: string;
+  onPrev: () => void;
+  onNext: () => void;
+}) {
+  return (
+    <div className="mt-2 grid grid-cols-2 gap-2">
+      <button
+        type="button"
+        data-sheet-swipe-ignore
+        onClick={onPrev}
+        className="flex min-h-10 items-center justify-center gap-1.5 rounded-2xl bg-neutral-100 px-3 text-sm font-bold text-neutral-800 ring-1 ring-neutral-200/90 transition-colors hover:bg-neutral-200 active:scale-[0.99] touch-manipulation dark:bg-neutral-800 dark:text-neutral-100 dark:ring-white/12 dark:hover:bg-neutral-700"
+      >
+        <ChevronLeft className="h-4 w-4 shrink-0" aria-hidden />
+        {prevLabel}
+      </button>
+      <button
+        type="button"
+        data-sheet-swipe-ignore
+        onClick={onNext}
+        className="flex min-h-10 items-center justify-center gap-1.5 rounded-2xl bg-neutral-100 px-3 text-sm font-bold text-neutral-800 ring-1 ring-neutral-200/90 transition-colors hover:bg-neutral-200 active:scale-[0.99] touch-manipulation dark:bg-neutral-800 dark:text-neutral-100 dark:ring-white/12 dark:hover:bg-neutral-700"
+      >
+        {nextLabel}
+        <ChevronRight className="h-4 w-4 shrink-0" aria-hidden />
+      </button>
+    </div>
+  );
+}
+
+/** Mobile pin sheets sit edge-to-edge; desktop keeps the right-hand panel. */
+const MAP_PIN_SHEET_CLASS =
+  "animate-slide-up absolute inset-x-0 bottom-0 z-20 max-h-[min(90dvh,44rem)] overflow-y-auto overflow-x-hidden rounded-t-3xl border border-b-0 border-neutral-200 bg-white/98 p-3 pb-[max(0.85rem,env(safe-area-inset-bottom))] shadow-[0_-12px_40px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/98 sm:inset-x-auto sm:bottom-4 sm:right-4 sm:max-h-[min(85dvh,40rem)] sm:w-[22rem] sm:rounded-3xl sm:border-b sm:p-3";
 
 const NorthCoastMapView = dynamic(
   () =>
@@ -548,6 +473,16 @@ export function EventsMapPage({
     setOpenPinId(pinId);
   }
 
+  function goAdjacentPin(direction: -1 | 1) {
+    if (!openPinId) return;
+    const next = adjacentMapPin(pins, openPinId, direction);
+    if (!next) return;
+    setFocusedPinId(next.id);
+    setOpenPinId(next.id);
+  }
+
+  const canBrowsePins = pins.length > 1;
+
   function areaLabel(id: MapAreaId): string {
     if (id === "north-coast") return dict.cities.regionName;
     const city = CITIES.find((c) => c.slug === id);
@@ -642,6 +577,14 @@ export function EventsMapPage({
               <h2 className="min-w-0 flex-1 text-base font-extrabold leading-tight text-neutral-900 dark:text-neutral-50 sm:text-lg sm:leading-snug">
                 {openPin.loop.title}
               </h2>
+              {canBrowsePins ? (
+                <PinSheetNav
+                  prevLabel={dict.map.prevPin}
+                  nextLabel={dict.map.nextPin}
+                  onPrev={() => goAdjacentPin(-1)}
+                  onNext={() => goAdjacentPin(1)}
+                />
+              ) : null}
               <button
                 type="button"
                 onClick={closePinSheet}
@@ -821,13 +764,32 @@ export function EventsMapPage({
               />
             ) : null}
             {cruiseCallPlanHref(locale, sheetEvent.id) ? (
-              <Link
-                href={cruiseCallPlanHref(locale, sheetEvent.id)!}
-                prefetch={false}
-                className="mt-2 flex min-h-10 w-full items-center justify-center rounded-2xl bg-sky-600 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-sky-700 sm:min-h-11"
-              >
-                {dict.cruise.planThisShip}
-              </Link>
+              <div className="mt-2 flex flex-col gap-2">
+                <Link
+                  href={cruiseCallPlanHref(locale, sheetEvent.id)!}
+                  prefetch={false}
+                  className="flex min-h-10 w-full items-center justify-center rounded-2xl bg-sky-600 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-sky-700 sm:min-h-11"
+                >
+                  {dict.cruise.planThisShip}
+                </Link>
+                {cruiseCallAshoreHref(locale, sheetEvent.id) ? (
+                  <Link
+                    href={cruiseCallAshoreHref(locale, sheetEvent.id)!}
+                    prefetch={false}
+                    className="flex min-h-10 w-full items-center justify-center rounded-2xl border border-neutral-300 px-4 text-sm font-bold leading-none text-neutral-800 transition-colors hover:border-sky-400 hover:text-sky-800 dark:border-neutral-600 dark:text-neutral-100 sm:min-h-11"
+                  >
+                    {dict.cruise.ashoreToday}
+                  </Link>
+                ) : null}
+              </div>
+            ) : null}
+            {canBrowsePins ? (
+              <PinBrowseRow
+                prevLabel={dict.map.prevPin}
+                nextLabel={dict.map.nextPin}
+                onPrev={() => goAdjacentPin(-1)}
+                onNext={() => goAdjacentPin(1)}
+              />
             ) : null}
           </div>
         ) : null}
@@ -845,6 +807,14 @@ export function EventsMapPage({
               <p className="min-w-0 flex-1 truncate text-sm font-extrabold leading-tight text-neutral-900 dark:text-neutral-50">
                 {openPin.venueOnly.name}
               </p>
+              {canBrowsePins ? (
+                <PinSheetNav
+                  prevLabel={dict.map.prevPin}
+                  nextLabel={dict.map.nextPin}
+                  onPrev={() => goAdjacentPin(-1)}
+                  onNext={() => goAdjacentPin(1)}
+                />
+              ) : null}
               <button
                 type="button"
                 onClick={closePinSheet}

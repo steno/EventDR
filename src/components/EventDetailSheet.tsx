@@ -48,6 +48,7 @@ import type { VenueSiblingNight } from "@/lib/venue-recurring-siblings";
 import { getPocketForEvent } from "@/lib/walkable-pockets";
 import { areEventOpinionsEnabled, getEventOpinion, withGoogleRating, googleRatingFromAssessment } from "@/lib/event-opinions";
 import { EventDetailContent } from "@/components/event-detail/EventDetailContent";
+import { isCruiseCallEvent } from "@/lib/cruise-call-events";
 import { EventDetailActions } from "@/components/event-detail/EventDetailActions";
 import { DETAIL_HERO_PHOTO_HEIGHT_CLASS } from "@/lib/page-shell";
 import type { ReminderOffset } from "@/lib/event-reminders";
@@ -585,7 +586,7 @@ export function EventDetailSheet({
                 variant="standalone"
                 priority
                 venueHref={
-                  venueSlug
+                  venueSlug && !isCruiseCallEvent(event)
                     ? venueDetailPath(locale, venueSlug)
                     : undefined
                 }
@@ -671,7 +672,7 @@ export function EventDetailSheet({
               onClose={requestClose}
               priority
               venueHref={
-                venueSlug
+                venueSlug && !isCruiseCallEvent(event)
                   ? venueDetailPath(locale, venueSlug)
                   : undefined
               }

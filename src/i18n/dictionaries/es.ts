@@ -438,6 +438,8 @@ export const es: Dictionary = {
     pinSheetLabel: "Eventos en este lugar",
     eventHere: "{count} evento aquí",
     eventsHere: "{count} eventos aquí",
+    prevPin: "Pin anterior",
+    nextPin: "Pin siguiente",
     openCruise: "Plan crucero",
     newBadge: "MAP",
     pinsCoach:
@@ -478,13 +480,23 @@ export const es: Dictionary = {
     eyebrow: "Día de crucero",
     shipPill: "Hoy estoy en un barco",
     planThisShip: "Estoy en este barco",
-    ashoreToday: "Estoy en tierra — ver horarios",
+    ashoreToday: "Estoy en tierra — dónde mirar",
     choosePort: "¿En qué puerto atracaste?",
+    noShipsAtPort: "Hoy no hay barcos en {port}",
+    shipsAtOtherPort: "Los barcos de hoy están en {port}.",
+    switchToPort: "Ver {port}",
+    otherAboard: "Otra hora",
+    cardTimeDifferent: "Mi tarjeta tiene otra hora",
+    backBy: "De vuelta a las {time}",
+    returnBy: "De vuelta al barco a las {time}",
+    shipsDockMorning: "Los barcos atracan esta mañana.",
     portLabel: "Tu puerto",
     tainoBay: "Taino Bay",
     amberCove: "Amber Cove",
-    tainoBayHint: "Pueblo en el muelle — el Centro es a pie",
-    amberCoveHint: "Pueblo en el muelle — taxi al Centro",
+    tainoBayHint:
+      "Pueblo en el muelle. La piscina y el río lento son gratis. El Centro es a pie. Acuerda cualquier tarifa de taxi antes de subir.",
+    amberCoveHint:
+      "Pueblo en el muelle. Aqua Zone es gratis. El taxi al Centro toma unos 20–25 min. Acuerda la tarifa antes de subir.",
     tainoBayTagline:
       "Quédate en el pueblo (río lento, piscina, shows) o camina al Malecón y la Fortaleza — un día de crucero que sí cabe antes de zarpar de Taino Bay.",
     amberCoveTagline:
@@ -495,8 +507,7 @@ export const es: Dictionary = {
       "Los barcos ya zarparon de Amber Cove — no hay más rutas del día de crucero. Aquí está esta noche cerca de Cofresí, Maimón y la Costa Norte.",
     allAboard: "De vuelta al barco",
     allAboardHelp: "¿A qué hora debes estar de vuelta a bordo?",
-    allAboardHint:
-      "En el barco lo llaman all-aboard — mira la hora en tu tarjeta del crucero, o toca tu barco si aparece en la lista.",
+    allAboardHint: "Usa la hora de tu tarjeta del crucero.",
     allAboardTypical: "Barcos hoy",
     leaveBy: "Regresa al muelle a las {time}",
     leaveByNow: "Vuelve al barco ahora",

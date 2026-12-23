@@ -23,6 +23,8 @@ import { EventList } from "@/components/EventList";
 import { SearchBar } from "@/components/SearchBar";
 import { BottomNav } from "@/components/BottomNav";
 import { StickyListFilters } from "@/components/StickyListFilters";
+import { TimeFilter } from "@/components/TimeFilter";
+import { FilteredEventList } from "@/components/FilteredEventList";
 import { getHomeAlerts } from "@/lib/alerts";
 import { trackEvent } from "@/lib/analytics";
 import { LG_MEDIA_QUERY } from "@/lib/breakpoints";
@@ -41,7 +43,11 @@ import {
   HOME_SPECIALS_LIMIT,
   HOME_WEEKEND_LIMIT,
 } from "@/lib/home-layout";
-import { pickSearchVenueHits, searchEvents } from "@/lib/filters";
+import {
+  pickSearchVenueHits,
+  searchEvents,
+  type FilterTimeRange,
+} from "@/lib/filters";
 import { isLiveCatalogEvent } from "@/lib/event-dates";
 import { PAGE_SHELL_CLASS } from "@/lib/page-shell";
 import {
@@ -62,9 +68,8 @@ import {
   cruisePath,
   CRUISE_PORTS,
   defaultAllAboardForPort,
-  defaultCruisePortToday,
   hasCruiseShipsToday,
-  isCruiseHomeShipPillHours,
+  typicalCruiseCallsForPort,
   isCruisePortSlug,
   parseAllAboardMinutes,
   type CruisePortSlug,
@@ -194,10 +199,11 @@ function HomeApp({
 }: HomeProps & { cityQuery: string | null }) {
   const router = useRouter();
   const now = useLiveClockNow();
-  const showCruiseShipPill = isCruiseHomeShipPillHours(now);
   const [cityQuery, setCityQuery] = useState(cityQueryProp);
   const [tab, setTab] = useState<AppTab>("discover");
   const [searchQuery, setSearchQuery] = useState("");
+  /** Home All keeps discover rails; Today / Tomorrow / Weekend filter in place. */
+  const [homeTimeRange, setHomeTimeRange] = useState<FilterTimeRange>("all");
   const deferredSearchQuery = useDeferredValue(searchQuery);
   /** Keep the input responsive — catalog filter work runs as a transition. */
   const updateSearchQuery = useCallback((value: string) => {
@@ -468,11 +474,19 @@ function HomeApp({
 
   const setCruisePortUrl = useCallback(
     (port: CruisePortSlug) => {
+      const calls = typicalCruiseCallsForPort(port);
+      const keepsShipTime = calls.some(
+        (call) => call.allAboardMinutes === allAboardMinutes,
+      );
+      const minutes = keepsShipTime
+        ? allAboardMinutes
+        : defaultAllAboardForPort(port);
+      setAllAboardMinutes(minutes);
       setCruisePort(port);
       window.history.replaceState(
         window.history.state ?? null,
         "",
-        cruisePath(locale, port, allAboardMinutes),
+        cruisePath(locale, port, minutes),
       );
     },
     [locale, allAboardMinutes],
@@ -621,14 +635,6 @@ function HomeApp({
     cruisePort,
     onSelect: setArea,
     counts: cityCounts,
-    // Dedicated ship control is preferred; menu row only when the pill is hidden.
-    onCruiseIntent:
-      shipsToday && !showCruiseShipPill
-        ? () => {
-            const port = defaultCruisePortToday(now);
-            if (port) enterCruise(port);
-          }
-        : undefined,
   } as const;
 
   // Both ports are Puerto Plata, so back out to that area instead of bare home
@@ -739,6 +745,7 @@ function HomeApp({
                 onLogoClick={() => {
                   setTab("discover");
                   closeMobileSearch();
+                  setHomeTimeRange("all");
                   setLocalArea(null);
                   setCruisePort(null);
                   const bareHome = `/${locale}`;
@@ -831,10 +838,10 @@ function HomeApp({
                     <h1>{discoverHeading}</h1>
                     {heroTagline ? <p>{heroTagline}</p> : null}
                   </div>
-                  {/* Search mode: keep mobile area select sticky without category pills. */}
+                  {/* Search: keep the area select sticky while results scroll. */}
                   {isSearching ? (
-                    <StickyListFilters className="sm:hidden">
-                      <div className="w-full text-[1.5rem] font-extrabold leading-none">
+                    <StickyListFilters>
+                      <div className="w-full text-[1.5rem] font-extrabold leading-none sm:w-auto">
                         <CityLocationPicker
                           variant="hero"
                           photoOverlay={false}
@@ -865,6 +872,70 @@ function HomeApp({
                   aria-hidden={isSearching || undefined}
                   {...(isSearching ? { inert: true } : {})}
                 >
+                  <StickyListFilters>
+                    <div className="flex w-full items-center gap-2 pb-2.5 text-[1.5rem] font-extrabold leading-none">
+                      <div className="min-w-0 flex-1 sm:flex-initial">
+                        <CityLocationPicker
+                          variant="hero"
+                          photoOverlay={false}
+                          {...areaPickerProps}
+                        />
+                      </div>
+                      {shipsToday ? (
+                        <CruiseShipEntry
+                          variant="inline"
+                          dict={dict}
+                          locale={locale}
+                          onSelectPort={enterCruise}
+                        />
+                      ) : null}
+                    </div>
+                    <TimeFilter
+                      value={homeTimeRange}
+                      onChange={(range) => {
+                        setHomeTimeRange(range);
+                        window.scrollTo({
+                          top: 0,
+                          behavior: scrollBehaviorPreference(),
+                        });
+                      }}
+                      dict={dict}
+                      sticky={false}
+                    />
+                  </StickyListFilters>
+
+                  {homeTimeRange !== "all" ? (
+                    <FilteredEventList
+                      events={scopedEvents}
+                      loading={!eventsReady}
+                      dict={dict}
+                      locale={locale}
+                      emptyMessage={dict.search.nothingHere}
+                      returnTo={homePath}
+                      fixedTimeRange={homeTimeRange}
+                      hideTimeFilter
+                      hidePriceFilter
+                      view="cards"
+                      areaLabel={
+                        selectedCity
+                          ? heroPlaceName
+                          : dict.cities.regionName
+                      }
+                      onAddEvent={() => setSubmitOpen(true)}
+                    />
+                  ) : (
+                    <>
+                  <TodayHighlights
+                    events={discoverLayout.cruiseShipEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    title={dict.events.shipsInToday}
+                    hideSeeAll
+                    limit={null}
+                    returnTo={homePath}
+                  />
+
                   <TodayHighlights
                     events={discoverLayout.specialEvents}
                     locale={locale}
@@ -879,36 +950,6 @@ function HomeApp({
                     featurePromo
                     storyCards
                     onAddEvent={() => setSubmitOpen(true)}
-                    headerStart={
-                      <div className="flex w-full items-center gap-2 text-[1.5rem] font-extrabold leading-none sm:w-auto">
-                        <div className="min-w-0 flex-1 sm:flex-initial">
-                          <CityLocationPicker
-                            variant="hero"
-                            photoOverlay={false}
-                            {...areaPickerProps}
-                          />
-                        </div>
-                        {showCruiseShipPill ? (
-                          <CruiseShipEntry
-                            variant="inline"
-                            dict={dict}
-                            locale={locale}
-                            onSelectPort={enterCruise}
-                          />
-                        ) : null}
-                      </div>
-                    }
-                  />
-
-                  <TodayHighlights
-                    events={discoverLayout.cruiseShipEvents}
-                    locale={locale}
-                    dict={dict}
-                    prefiltered
-                    title={dict.events.shipsInToday}
-                    hideSeeAll
-                    limit={null}
-                    returnTo={homePath}
                   />
 
                   <TodayHighlights
@@ -1062,6 +1103,8 @@ function HomeApp({
                   />
 
                   <NewsletterSignup locale={locale} dict={dict} />
+                    </>
+                  )}
                 </div>
               ) : null}
             </>

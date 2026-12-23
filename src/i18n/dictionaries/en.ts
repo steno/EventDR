@@ -449,6 +449,10 @@ export type Dictionary = {
     pinSheetLabel: string;
     eventHere: string;
     eventsHere: string;
+    /** Pin card — closest pin to the west. */
+    prevPin: string;
+    /** Pin card — closest pin to the east. */
+    nextPin: string;
     openCruise: string;
     /** Tiny header caption under the map icon until first visit. */
     newBadge: string;
@@ -499,6 +503,14 @@ export type Dictionary = {
     planThisShip: string;
     ashoreToday: string;
     choosePort: string;
+    noShipsAtPort: string;
+    shipsAtOtherPort: string;
+    switchToPort: string;
+    otherAboard: string;
+    cardTimeDifferent: string;
+    backBy: string;
+    returnBy: string;
+    shipsDockMorning: string;
     portLabel: string;
     tainoBay: string;
     amberCove: string;
@@ -1227,6 +1239,8 @@ export const en: Dictionary = {
     pinSheetLabel: "Events at this place",
     eventHere: "{count} event here",
     eventsHere: "{count} events here",
+    prevPin: "Previous pin",
+    nextPin: "Next pin",
     openCruise: "Cruise plan",
     newBadge: "MAP",
     pinsCoach:
@@ -1267,13 +1281,23 @@ export const en: Dictionary = {
     eyebrow: "Cruise day",
     shipPill: "I'm on a ship today",
     planThisShip: "I'm on this ship",
-    ashoreToday: "I'm ashore — watch times",
+    ashoreToday: "I'm ashore — where to watch",
     choosePort: "Which port did you dock at?",
+    noShipsAtPort: "No ships at {port} today",
+    shipsAtOtherPort: "Today’s ships are at {port}.",
+    switchToPort: "See {port}",
+    otherAboard: "Other time",
+    cardTimeDifferent: "My card has a different time",
+    backBy: "Back by {time}",
+    returnBy: "Back on the ship by {time}",
+    shipsDockMorning: "Ships dock this morning.",
     portLabel: "Your port",
     tainoBay: "Taino Bay",
     amberCove: "Amber Cove",
-    tainoBayHint: "Village at the pier — Centro is a walk",
-    amberCoveHint: "Village at the pier — taxi for Centro",
+    tainoBayHint:
+      "Village at the pier. Pool and lazy river are free. Centro is a walk. Agree any taxi fare before you sit.",
+    amberCoveHint:
+      "Village at the pier. Aqua Zone is free. Taxi to Centro is about 20–25 min. Agree the fare before you sit.",
     tainoBayTagline:
       "Stay in the village (lazy river, pool, shows) or walk to the Malecón and Fortaleza — a cruise day that actually fits before you sail from Taino Bay.",
     amberCoveTagline:
@@ -1284,8 +1308,7 @@ export const en: Dictionary = {
       "Ships have left Amber Cove — no more ship-day loops. Here’s tonight around Cofresí, Maimón, and the North Coast.",
     allAboard: "Back on ship by",
     allAboardHelp: "When do you need to be back on the ship?",
-    allAboardHint:
-      "Ships call this all-aboard — check the time on your cruise card, or tap your ship if it’s listed.",
+    allAboardHint: "Use the time on your cruise card.",
     allAboardTypical: "Ships today",
     leaveBy: "Be back at the pier by {time}",
     leaveByNow: "Head back to the ship now",

@@ -8,6 +8,7 @@ import {
   filterMapEvents,
   loopPinId,
   mapWhenForVenueDeepLink,
+  adjacentMapPin,
   nearestMapPin,
   slimEventsForMap,
   venueOnlyPinId,
@@ -184,6 +185,36 @@ describe("map-events", () => {
     const b = pins.find((p) => p.events[0]?.id === "b")!;
     const nearest = nearestMapPin(pins, from.id, [b.id]);
     assert.equal(nearest?.events[0]?.id, "c");
+  });
+
+  it("picks the closest pin west and east of the open card", () => {
+    const pins = buildMapPins([
+      event({
+        id: "west",
+        title: "West",
+        lat: 19.8,
+        lng: -70.69,
+      }),
+      event({
+        id: "mid",
+        title: "Mid",
+        lat: 19.76,
+        lng: -70.51,
+      }),
+      event({
+        id: "east",
+        title: "East",
+        lat: 19.75,
+        lng: -70.4,
+      }),
+    ]);
+    const mid = pins.find((p) => p.events[0]?.id === "mid")!;
+    assert.equal(adjacentMapPin(pins, mid.id, -1)?.events[0]?.id, "west");
+    assert.equal(adjacentMapPin(pins, mid.id, 1)?.events[0]?.id, "east");
+    const west = pins.find((p) => p.events[0]?.id === "west")!;
+    assert.equal(adjacentMapPin(pins, west.id, -1)?.events[0]?.id, "east");
+    const east = pins.find((p) => p.events[0]?.id === "east")!;
+    assert.equal(adjacentMapPin(pins, east.id, 1)?.events[0]?.id, "west");
   });
 
   it("ignores pins beyond the swing max distance", () => {

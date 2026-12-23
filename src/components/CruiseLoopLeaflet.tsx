@@ -5,27 +5,29 @@ import { MapPin } from "lucide-react";
 import type { LoopMapStop } from "@/lib/cruise";
 import type { LatLngTuple } from "@/lib/routing";
 import type { CruisePinCopy } from "@/components/CruiseLoopMap";
+import type { Dictionary } from "@/i18n/dictionaries";
+import type { Locale } from "@/i18n/config";
 
 export function CruiseLoopLeaflet({
   stops,
   route,
   pinCopy,
-  returnTo,
-  returnTitle,
+  locale,
+  dict,
 }: {
   stops: LoopMapStop[];
   route: LatLngTuple[] | null;
   pinCopy: CruisePinCopy;
-  returnTo?: string | null;
-  returnTitle?: string | null;
+  locale: Locale;
+  dict: Dictionary;
 }) {
   const [MapEl, setMapEl] = useState<ComponentType<{
     stops: LoopMapStop[];
     route?: LatLngTuple[] | null;
     interactive?: boolean;
     pinCopy: CruisePinCopy;
-    returnTo?: string | null;
-    returnTitle?: string | null;
+    locale: Locale;
+    dict: Dictionary;
   }> | null>(null);
 
   useEffect(() => {
@@ -52,8 +54,8 @@ export function CruiseLoopLeaflet({
       route={route}
       interactive
       pinCopy={pinCopy}
-      returnTo={returnTo}
-      returnTitle={returnTitle}
+      locale={locale}
+      dict={dict}
     />
   );
 }

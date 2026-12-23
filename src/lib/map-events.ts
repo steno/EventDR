@@ -412,3 +412,26 @@ export function nearestMapPin(
 
   return pickNearest(pins.filter((pin) => pin.id !== fromId));
 }
+
+/** West → east along the North Coast; ties break south → north, then id. */
+export function compareMapPinsWestToEast(a: MapPin, b: MapPin): number {
+  return a.lng - b.lng || a.lat - b.lat || a.id.localeCompare(b.id);
+}
+
+/**
+ * Closest pin in one coastal direction from `fromId`.
+ * `1` = next pin to the east, `-1` = previous pin to the west.
+ * Wraps at the ends so prev/next can keep browsing.
+ */
+export function adjacentMapPin(
+  pins: MapPin[],
+  fromId: string,
+  direction: -1 | 1,
+): MapPin | null {
+  if (pins.length < 2) return null;
+  const ordered = [...pins].sort(compareMapPinsWestToEast);
+  const index = ordered.findIndex((pin) => pin.id === fromId);
+  if (index < 0) return null;
+  const nextIndex = (index + direction + ordered.length) % ordered.length;
+  return ordered[nextIndex] ?? null;
+}

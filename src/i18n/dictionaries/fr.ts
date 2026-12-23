@@ -438,6 +438,8 @@ export const fr: Dictionary = {
     pinSheetLabel: "Événements ici",
     eventHere: "{count} événement ici",
     eventsHere: "{count} événements ici",
+    prevPin: "Épingle précédente",
+    nextPin: "Épingle suivante",
     openCruise: "Plan croisière",
     newBadge: "MAP",
     pinsCoach:
@@ -478,13 +480,23 @@ export const fr: Dictionary = {
     eyebrow: "Journée croisière",
     shipPill: "Je suis sur un navire aujourd’hui",
     planThisShip: "Je suis sur ce navire",
-    ashoreToday: "Je suis à terre — voir les horaires",
+    ashoreToday: "Je suis à terre — où regarder",
     choosePort: "À quel port avez-vous accosté ?",
+    noShipsAtPort: "Aucun navire à {port} aujourd’hui",
+    shipsAtOtherPort: "Les navires du jour sont à {port}.",
+    switchToPort: "Voir {port}",
+    otherAboard: "Autre heure",
+    cardTimeDifferent: "Ma carte indique une autre heure",
+    backBy: "Retour à {time}",
+    returnBy: "Retour à bord à {time}",
+    shipsDockMorning: "Les navires accostent ce matin.",
     portLabel: "Votre port",
     tainoBay: "Taino Bay",
     amberCove: "Amber Cove",
-    tainoBayHint: "Village au quai — le centre est à pied",
-    amberCoveHint: "Village au quai — taxi vers le centre",
+    tainoBayHint:
+      "Village au quai. Piscine et lazy river sont gratuits. Le centre est à pied. Convenez du prix du taxi avant de monter.",
+    amberCoveHint:
+      "Village au quai. Aqua Zone est gratuit. Le taxi vers le centre prend environ 20–25 min. Convenez du prix avant de monter.",
     tainoBayTagline:
       "Restez au village (lazy river, piscine, spectacles) ou marchez jusqu’au Malecón et Fortaleza — une journée croisière qui tient avant le départ de Taino Bay.",
     amberCoveTagline:
@@ -495,8 +507,7 @@ export const fr: Dictionary = {
       "Les navires ont quitté Amber Cove — plus de boucles du jour de croisière. Voici ce soir autour de Cofresí, Maimón et de la Côte Nord.",
     allAboard: "Retour à bord",
     allAboardHelp: "À quelle heure devez-vous être de retour à bord ?",
-    allAboardHint:
-      "Le navire l’appelle all-aboard — vérifiez l’heure sur votre carte de croisière, ou touchez votre navire s’il est listé.",
+    allAboardHint: "Utilisez l’heure de votre carte de croisière.",
     allAboardTypical: "Navires aujourd’hui",
     leaveBy: "Soyez de retour au quai à {time}",
     leaveByNow: "Rentrez maintenant au navire",

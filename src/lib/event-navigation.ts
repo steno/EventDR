@@ -363,11 +363,15 @@ export function readReturnParams(
 /** Where to go after closing an event — honors stored return path, else category. */
 export function resolveEventReturnPath(
   locale: Locale,
-  event: Pick<Event, "category">,
+  event: Pick<Event, "category" | "id">,
   from?: string | null,
 ): string {
   if (from && isSafeReturnPath(from, locale)) {
     return from;
+  }
+  // Ship calls are not listed on category hubs — send people back home.
+  if (event.id?.startsWith("cruise-call-")) {
+    return `/${locale}`;
   }
   return categoryPath(locale, event.category);
 }

@@ -19,6 +19,7 @@ import {
   type CruisePortSlug,
 } from "@/lib/cruise";
 import { osmEmbedUrl } from "@/lib/maps";
+import { ensureCruiseSlate } from "@/lib/cruise-slate";
 import { getPublicEvents } from "@/lib/public-events";
 import { fetchOsrmRoute, type RouteLeg } from "@/lib/routing";
 import {
@@ -111,6 +112,7 @@ export default async function Page({
     notFound();
   }
   const port = portParam as CruisePortSlug;
+  await ensureCruiseSlate();
   if (!hasCruiseShipsToday()) {
     redirect(`/${locale}`);
   }
@@ -129,7 +131,7 @@ export default async function Page({
 
   const [venues, events] = await Promise.all([
     getVenues(locale),
-    getPublicEvents({ locale }),
+    getPublicEvents({ locale, keepDescription: true }),
   ]);
 
   const stops = resolveItineraryStops(itinerary, locale, events, venues);
@@ -159,11 +161,9 @@ export default async function Page({
       href: stop?.href,
       imageUrl: stop?.imageUrl,
       placeLine: stop?.placeLine,
-      ctaLabel: stop
-        ? stop.isEvent
-          ? dict.detail.viewEvent
-          : dict.detail.viewVenue
-        : undefined,
+      description: stop?.description,
+      phone: stop?.phone,
+      event: stop?.event,
       number: undefined as number | undefined,
     };
   });
@@ -200,6 +200,7 @@ export default async function Page({
         ]}
       />
       <CruiseLoopView
+        locale={locale}
         dict={dict}
         portName={portName}
         title={loopCopy.title}

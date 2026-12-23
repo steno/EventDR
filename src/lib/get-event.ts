@@ -15,7 +15,8 @@ import { localDateISO, materializeEventDates } from "./event-dates";
 import { withResolvedCategories } from "./categorize";
 import { EVENT_REVALIDATE_SECONDS } from "./http-cache";
 import { eventIsPubliclyVisible } from "./live-hidden-events";
-import { cruiseCallEventById } from "./cruise-call-events";
+import { cruiseCallEventById, isCruiseCallEventId } from "./cruise-call-events";
+import { ensureCruiseSlate } from "./cruise-slate";
 
 function finalizeEvent(event: Event, locale: Locale): Event | null {
   let [result] = attachVenueSlugs([event]);
@@ -45,9 +46,6 @@ async function loadEventById(
   id: string,
   locale: Locale,
 ): Promise<Event | null> {
-  const cruiseCall = cruiseCallEventById(id, locale);
-  if (cruiseCall) return finalizeEvent(cruiseCall, locale);
-
   const fallback = getFallbackEventById(id, locale);
   const seed = fallback ? finalizeEvent(fallback, locale) : null;
 
@@ -82,6 +80,11 @@ export async function getEventById(
   locale: Locale,
 ): Promise<Event | null> {
   if (!(await eventIsPubliclyVisible(id))) return null;
+  await ensureCruiseSlate();
+  if (isCruiseCallEventId(id)) {
+    const cruiseCall = cruiseCallEventById(id, locale);
+    return cruiseCall ? finalizeEvent(cruiseCall, locale) : null;
+  }
   const event = await getCachedEventById(id, locale, localDateISO());
   if (!event) return null;
   // Re-apply curated patches + heroes outside the cache so venue/copy/image
