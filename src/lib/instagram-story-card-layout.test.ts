@@ -9,6 +9,7 @@ import {
   POSTER_RATIO_H,
   POSTER_RATIO_W,
   flyerCoverAnchorFromObjectPosition,
+  flyerCoverBiasFromObjectPosition,
   posterCardSize,
 } from "./instagram-story-card-layout";
 
@@ -68,5 +69,29 @@ describe("flyerCoverAnchorFromObjectPosition", () => {
       flyerCoverAnchorFromObjectPosition("object-[50%_20%]"),
       "top",
     );
+  });
+});
+
+describe("flyerCoverBiasFromObjectPosition", () => {
+  it("keeps exact percent object-position for IG cover crops", () => {
+    assert.deepEqual(flyerCoverBiasFromObjectPosition("object-[50%_55%]"), {
+      x: 0.5,
+      y: 0.55,
+    });
+    assert.deepEqual(flyerCoverBiasFromObjectPosition("object-[50%_38%]"), {
+      x: 0.5,
+      y: 0.38,
+    });
+  });
+
+  it("maps named anchors to edge or centre bias", () => {
+    assert.deepEqual(flyerCoverBiasFromObjectPosition("object-top"), {
+      x: 0.5,
+      y: 0,
+    });
+    assert.deepEqual(flyerCoverBiasFromObjectPosition(undefined), {
+      x: 0.5,
+      y: 0,
+    });
   });
 });

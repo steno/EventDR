@@ -112,6 +112,32 @@ export type FlyerCoverAnchor =
   | "southwest"
   | "southeast";
 
+/** Cover-crop bias in 0–1, matching CSS object-position percentages. */
+export type FlyerCoverBias = { x: number; y: number };
+
+function clamp01(n: number): number {
+  if (!Number.isFinite(n)) return 0.5;
+  return Math.min(1, Math.max(0, n));
+}
+
+export function flyerCoverBiasFromAnchor(
+  anchor: FlyerCoverAnchor,
+): FlyerCoverBias {
+  const x =
+    anchor === "left" || anchor === "northwest" || anchor === "southwest"
+      ? 0
+      : anchor === "right" || anchor === "northeast" || anchor === "southeast"
+        ? 1
+        : 0.5;
+  const y =
+    anchor === "top" || anchor === "northwest" || anchor === "northeast"
+      ? 0
+      : anchor === "bottom" || anchor === "southwest" || anchor === "southeast"
+        ? 1
+        : 0.5;
+  return { x, y };
+}
+
 export function flyerCoverAnchorFromObjectPosition(
   objectPosition: string | undefined,
 ): FlyerCoverAnchor {
@@ -149,6 +175,26 @@ export function flyerCoverAnchorFromObjectPosition(
     return "centre";
   }
   return "top";
+}
+
+/**
+ * Prefer exact `%` object-position so IG cards match site card crops.
+ * Named anchors still snap to edges / centre.
+ */
+export function flyerCoverBiasFromObjectPosition(
+  objectPosition: string | undefined,
+): FlyerCoverBias {
+  const raw = objectPosition?.trim() ?? "";
+  const pct = raw.match(/^object-\[(\d+(?:\.\d+)?)%_(\d+(?:\.\d+)?)%\]/);
+  if (pct) {
+    return {
+      x: clamp01(Number(pct[1]) / 100),
+      y: clamp01(Number(pct[2]) / 100),
+    };
+  }
+  return flyerCoverBiasFromAnchor(
+    flyerCoverAnchorFromObjectPosition(objectPosition),
+  );
 }
 
 /**

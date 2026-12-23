@@ -16,10 +16,10 @@ import {
   STORY_COLORS,
   STORY_H,
   STORY_W,
-  flyerCoverAnchorFromObjectPosition,
+  flyerCoverBiasFromObjectPosition,
   posterCardSize,
   storyCardImageSrc,
-  type FlyerCoverAnchor,
+  type FlyerCoverBias,
 } from "./instagram-story-card-layout";
 
 export { storyCardImageSrc, wrapTextLines } from "./instagram-story-card-layout";
@@ -32,7 +32,7 @@ function drawImageCover(
   dy: number,
   dw: number,
   dh: number,
-  anchor: FlyerCoverAnchor = "top",
+  bias: FlyerCoverBias = { x: 0.5, y: 0 },
 ): void {
   const sw = img.naturalWidth;
   const sh = img.naturalHeight;
@@ -40,20 +40,8 @@ function drawImageCover(
   const scale = Math.max(dw / sw, dh / sh);
   const rw = sw * scale;
   const rh = sh * scale;
-  const xBias =
-    anchor === "left" || anchor === "northwest" || anchor === "southwest"
-      ? 0
-      : anchor === "right" || anchor === "northeast" || anchor === "southeast"
-        ? 1
-        : 0.5;
-  const yBias =
-    anchor === "top" || anchor === "northwest" || anchor === "northeast"
-      ? 0
-      : anchor === "bottom" || anchor === "southwest" || anchor === "southeast"
-        ? 1
-        : 0.5;
-  const ox = dx + (dw - rw) * xBias;
-  const oy = dy + (dh - rh) * yBias;
+  const ox = dx + (dw - rw) * bias.x;
+  const oy = dy + (dh - rh) * bias.y;
   ctx.drawImage(img, ox, oy, rw, rh);
 }
 
@@ -141,7 +129,7 @@ export async function buildInstagramStoryPreviewBlob(
   ctx.fill();
   ctx.restore();
 
-  const anchor = flyerCoverAnchorFromObjectPosition(
+  const bias = flyerCoverBiasFromObjectPosition(
     getEventCardObjectPosition(event.id),
   );
 
@@ -149,7 +137,7 @@ export async function buildInstagramStoryPreviewBlob(
   roundedRect(ctx, cardX, cardY, cardW, cardH, radius);
   ctx.clip();
   if (img) {
-    drawImageCover(ctx, img, cardX, cardY, cardW, cardH, anchor);
+    drawImageCover(ctx, img, cardX, cardY, cardW, cardH, bias);
   } else {
     ctx.fillStyle = STORY_COLORS.imageFallback;
     ctx.fillRect(cardX, cardY, cardW, cardH);

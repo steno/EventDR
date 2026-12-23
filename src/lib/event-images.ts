@@ -1650,7 +1650,8 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "hideout-christmas-edition-jhon-parra-2026-12-19": "object-center",
   "la-quinta-rosa-goals-girlies-2027-01-09": "object-center",
   "moa-cabrera-rancho-catalina-2026-12-20": "object-[58%_42%]",
-  "meclao-feliz-navidad-sebastian-crozz-2026-12-24": "object-[50%_38%]",
+  // 3:4 IG cover needs the JUE 24 / SEBASTIAN CROZZ band; 38% snapped to top.
+  "meclao-feliz-navidad-sebastian-crozz-2026-12-24": "object-[50%_55%]",
   "meclao-navidad-pal-pueblo-gaby-luna-2026-12-25": "object-[50%_38%]",
   "sambalu-christmas-eve-cafe-meclao-2026-12-24": "object-[50%_42%]",
   "front-loop-tyson-soul-saturdays": "object-[50%_62%]",

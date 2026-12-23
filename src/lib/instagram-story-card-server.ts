@@ -21,9 +21,9 @@ import {
   STORY_COLORS,
   STORY_H,
   STORY_W,
-  flyerCoverAnchorFromObjectPosition,
+  flyerCoverBiasFromObjectPosition,
   posterCardSize,
-  type FlyerCoverAnchor,
+  type FlyerCoverBias,
 } from "./instagram-story-card-layout";
 
 export {
@@ -109,7 +109,7 @@ async function flyerCoverBuffer(
   raw: Buffer | null,
   width: number,
   height: number,
-  anchor: FlyerCoverAnchor = "top",
+  bias: FlyerCoverBias = { x: 0.5, y: 0 },
 ): Promise<Buffer> {
   if (!raw) {
     return sharp({
@@ -124,10 +124,38 @@ async function flyerCoverBuffer(
       .toBuffer();
   }
 
-  // Cover into fixed 3:4 — equal grid silhouette (same idea as site poster tiles).
+  // Cover into fixed 3:4, then extract with the same % bias as CSS object-position.
+  const rotated = sharp(raw).rotate();
+  const meta = await rotated.metadata();
+  const sw = meta.width ?? 0;
+  const sh = meta.height ?? 0;
+  if (sw < 1 || sh < 1) {
+    return sharp({
+      create: {
+        width,
+        height,
+        channels: 3,
+        background: STORY_COLORS.card,
+      },
+    })
+      .png()
+      .toBuffer();
+  }
+  const scale = Math.max(width / sw, height / sh);
+  const rw = Math.max(width, Math.round(sw * scale));
+  const rh = Math.max(height, Math.round(sh * scale));
+  const left = Math.min(
+    rw - width,
+    Math.max(0, Math.round((rw - width) * bias.x)),
+  );
+  const top = Math.min(
+    rh - height,
+    Math.max(0, Math.round((rh - height) * bias.y)),
+  );
   return sharp(raw)
     .rotate()
-    .resize(width, height, { fit: "cover", position: anchor })
+    .resize(rw, rh)
+    .extract({ left, top, width, height })
     .png()
     .toBuffer();
 }
@@ -165,13 +193,13 @@ async function composeBrandCard(opts: {
     opts.preferCardY != null && cardH === opts.maxCardH
       ? opts.preferCardY
       : Math.round((opts.canvasH - cardH) / 2);
-  const anchor = flyerCoverAnchorFromObjectPosition(
+  const bias = flyerCoverBiasFromObjectPosition(
     getEventCardObjectPosition(opts.event.id),
   );
 
   const radius = Math.min(CARD_RADIUS, Math.floor(Math.min(cardW, cardH) / 8));
   const [hero, field] = await Promise.all([
-    flyerCoverBuffer(raw, cardW, cardH, anchor),
+    flyerCoverBuffer(raw, cardW, cardH, bias),
     fieldGradientFromFlyer(raw, opts.event.id),
   ]);
 
