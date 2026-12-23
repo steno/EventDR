@@ -15,6 +15,7 @@ import { localDateISO, materializeEventDates } from "./event-dates";
 import { withResolvedCategories } from "./categorize";
 import { EVENT_REVALIDATE_SECONDS } from "./http-cache";
 import { eventIsPubliclyVisible } from "./live-hidden-events";
+import { cruiseCallEventById } from "./cruise-call-events";
 
 function finalizeEvent(event: Event, locale: Locale): Event | null {
   let [result] = attachVenueSlugs([event]);
@@ -44,6 +45,9 @@ async function loadEventById(
   id: string,
   locale: Locale,
 ): Promise<Event | null> {
+  const cruiseCall = cruiseCallEventById(id, locale);
+  if (cruiseCall) return finalizeEvent(cruiseCall, locale);
+
   const fallback = getFallbackEventById(id, locale);
   const seed = fallback ? finalizeEvent(fallback, locale) : null;
 
@@ -69,7 +73,7 @@ async function loadEventById(
 
 const getCachedEventById = unstable_cache(
   async (id: string, locale: Locale, _dayKey: string) => loadEventById(id, locale),
-  ["event-by-id-v11"],
+  ["event-by-id-v12"],
   { revalidate: EVENT_REVALIDATE_SECONDS, tags: ["events"] },
 );
 

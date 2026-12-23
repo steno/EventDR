@@ -22,6 +22,10 @@ import { LISTING_REVALIDATE_SECONDS } from "@/lib/http-cache";
 import { slimEventsForList } from "@/lib/list-payload";
 import { eventListingDedupeKey } from "@/lib/event-listing-dedupe";
 import { filterLiveHiddenEvents } from "@/lib/live-hidden-events";
+import {
+  isCruiseCallEvent,
+  mergeCruiseCallEvents,
+} from "@/lib/cruise-call-events";
 import type { Event, EventCategory } from "@/lib/types";
 
 export type PublicEventsFilter = {
@@ -32,6 +36,11 @@ export type PublicEventsFilter = {
   when?: Exclude<TimeRange, "all">;
   /** Keep ended one-offs (venue Past tab). Default drops them. */
   includePast?: boolean;
+  /**
+   * Keep full event descriptions. List pages strip them; the map pin card
+   * needs the bill copy without a detail-page hop.
+   */
+  keepDescription?: boolean;
 };
 
 function isLiveCatalogEvent(event: Event): boolean {
@@ -72,7 +81,10 @@ function applyScopeFilters(events: Event[], filter: PublicEventsFilter): Event[]
     result = result.filter((event) => eventMatchesCity(event, filter.city!));
   }
   if (filter.category) {
-    result = result.filter((event) => eventInCategory(event, filter.category!));
+    result = result.filter(
+      (event) =>
+        !isCruiseCallEvent(event) && eventInCategory(event, filter.category!),
+    );
   }
 
   result = materializeEventDates(result, new Date(), {
@@ -94,6 +106,9 @@ async function loadPublicEvents(filter: PublicEventsFilter): Promise<Event[]> {
     : getFallbackEvents(locale);
 
   events = mergeUniqueEvents(events, getCommunityEvents());
+  events = mergeCruiseCallEvents(events, locale, new Date(), {
+    includePast: Boolean(filter.includePast),
+  });
 
   // Same as nearby-tonight: Firestore + admin SDK during SSG of ~400 pages
   // OOMs Netlify workers (SIGKILL). ISR/runtime still loads approved events.
@@ -137,7 +152,8 @@ async function loadPublicEvents(filter: PublicEventsFilter): Promise<Event[]> {
   events = events.map(withResolvedCategories);
 
   // List routes serialize into RSC/HTML — drop long descriptions.
-  return slimEventsForList(events);
+  // Map pin cards keep the bill copy (`keepDescription`).
+  return filter.keepDescription ? events : slimEventsForList(events);
 }
 
 const getCachedPublicEvents = unstable_cache(
@@ -149,6 +165,7 @@ const getCachedPublicEvents = unstable_cache(
     venueSlug: string,
     when: string,
     includePast: string,
+    keepDescription: string,
   ) =>
     loadPublicEvents({
       locale,
@@ -157,8 +174,9 @@ const getCachedPublicEvents = unstable_cache(
       venueSlug: venueSlug || undefined,
       when: (when || undefined) as Exclude<TimeRange, "all"> | undefined,
       includePast: includePast === "1",
+      keepDescription: keepDescription === "1",
     }),
-  ["public-events-v22"],
+  ["public-events-v24"],
   { revalidate: LISTING_REVALIDATE_SECONDS, tags: ["events"] },
 );
 
@@ -176,6 +194,7 @@ export async function getPublicEvents(
     filter.venueSlug ?? "",
     filter.when ?? "",
     filter.includePast ? "1" : "",
+    filter.keepDescription ? "1" : "",
   );
   // Live hide is applied outside the data cache so a hide lands ASAP.
   const visible = await filterLiveHiddenEvents(events);

@@ -13797,4 +13797,130 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + Instagram @twenty_disco_lounge — TWENTY DISCO PRESENTA AFTER CHRISTMAS; VIE 25 DIC; BEATS BY MANNY FIGUEROA; OPENING SHOW DJ YOSMA; ANGEL CARELA BIRTHDAY BASH. Caption: Este viernes 25 de diciembre llega AFTER CHRISTMAS a Twenty Disco; Beats by @mannyfigueroa_; Opening Show @djyosma; @angelcarelatv03 Birthday Bash; Twenty Disco – Playa Dorada Mall; Este 25 la Navidad se celebra hasta el amanecer. Primary christmas. No start time or cover — callForPricing. Phone 809-428-5049 from prior Twenty Disco captions. Google Maps Playa Dorada Mall pin 19.7694757,-70.6430326 matches saved venue pin 19.769476,-70.643033. photoTags mannyfigueroa_ djyosma angelcarelatv03 from caption. Age not printed — ageHint omitted. Distinct from twenty-disco-la-fiesta-darwin-estrella-2026-12-24 and front-loop-christmas-dinner-allison-2026-12-25.",
     updatedAt: "2026-12-23T00:35:00.000Z",
   },
+  {
+    eventId: "nueve-kelvin-gonzalez-2026-12-23",
+    body: "Tonight on Luis Ginebra: DJ Kelvin González at Nueve from 9:00 PM. Cover is not on the flyer, so ask at the door before you walk the strip. Same address block as Ámbar, different room.",
+    localized: {
+      es: "Esta noche en Luis Ginebra: DJ Kelvin González en Nueve desde las 9:00 PM. El cover no está en el flyer, así que pregunta en la puerta antes de caminar la franja. Mismo bloque que Ámbar, otro salón.",
+      fr: "Ce soir sur Luis Ginebra : DJ Kelvin González au Nueve dès 21 h. Le cover n’est pas sur le flyer, donc demandez à la porte avant de marcher la bande. Même bloc qu’Ámbar, autre salle.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · @nueve_rd",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · @nueve_rd",
+      fr: "Cover à confirmer · @nueve_rd",
+    },
+    attribution: "POP research · Nueve DJ Kelvin González flyer",
+    researchNotes:
+      "Editor flyer — NUEVE; DJ Kelvin González; 23 DE DICIEMBRE; 9:00 PM. No cover printed — callForPricing. Venue pin reused from nueve-puerto-plata 19.7894175,-70.6788284, Av. Luis Ginebra #45. Age not printed — ageHint omitted. No confirmed DJ handle — photoTags omitted.",
+    updatedAt: "2026-12-23T12:00:00.000Z",
+  },
+  {
+    eventId: "d-monchi-noche-stripper-2026-12-25",
+    body: "Friday 8 PM in Maimón: Noche Stripper at D’ Monchi, mixer DJ La Nota. This is an adult stripper bill, so bring ID. Cover is not printed; call 829-848-4259. Pin the Pepillo Salcedo club, not the downtown liquor store.",
+    localized: {
+      es: "Viernes 8 PM en Maimón: Noche Stripper en D’ Monchi, mixer DJ La Nota. Es un cartel de stripper para adultos, lleva ID. El cover no está impreso; llama al 829-848-4259. Clava el club de Pepillo Salcedo, no la licorería del centro.",
+      fr: "Vendredi 20 h à Maimón : Noche Stripper au D’ Monchi, mixer DJ La Nota. C’est une affiche stripper pour adultes, prenez une pièce d’identité. Le cover n’est pas imprimé ; appelez le 829-848-4259. Épinglez le club de Pepillo Salcedo, pas la cave du centre.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · 829-848-4259",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · 829-848-4259",
+      fr: "Cover à confirmer · 829-848-4259",
+    },
+    attribution: "POP research · @dmonchidiscobar Noche Stripper flyer + caption",
+    researchNotes:
+      "Editor flyer — NOCHE Stripper; MIXER BY DJ LA NOTA; HORA 8:00 PM; VIE. 25 DIC; Calle Pepillo Salcedo #37. Caption: Noche de Stripper; Viernes 25; 8:00 PM. ageHint 18-plus because the bill is a stripper show. No cover — callForPricing. Saved venue pin 19.8234634,-70.7767833 matches Calle Pepillo Salcedo 37. No confirmed DJ handle.",
+    updatedAt: "2026-12-23T12:10:00.000Z",
+  },
+  {
+    eventId: "the-last-drink-party-de-la-persona-2026-12-25",
+    body: "Friday at The Last Drink by the Guinea bridge: Party de la Persona with DJ Yosma. Cover is not printed. The useful prices are the drinks — One, Light, and Dura at RD$100, Corona RD$150 — and hookah RD$400, with the flyer’s hookah window 8–10 PM.",
+    localized: {
+      es: "Viernes en The Last Drink junto al puente de la Guinea: Party de la Persona con DJ Yosma. El cover no está impreso. Los precios útiles son los tragos — One, Light y Dura a RD$100, Corona RD$150 — y hookah RD$400, con ventana del flyer 8–10 PM.",
+      fr: "Vendredi au The Last Drink près du pont de la Guinea : Party de la Persona avec DJ Yosma. Le cover n’est pas imprimé. Les prix utiles sont les boissons — One, Light et Dura à RD$100, Corona RD$150 — et la chicha RD$400, fenêtre du flyer 20 h–22 h.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · drink specials on the flyer · @djyosma",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · especiales de trago en el flyer · @djyosma",
+      fr: "Cover à confirmer · spéciaux boissons sur le flyer · @djyosma",
+    },
+    attribution: "POP research · The Last Drink Party de la Persona flyer",
+    researchNotes:
+      "Editor flyer — The LAST DRINK; EL PARTY DE LA PERSONA?; VIERNES 25 DIC; MUSIC BY DJ YOSMA; ONE PEO / LIGHT PEO / DURA PEO $100; CORONA $150; HOOKA $400 TODA LA NOCHE; DE 8:PM A 10:PM; Los de la Vibra / You Ready. No cover or party start — callForPricing. Hookah window is not treated as the set start. Saved venue pin 19.795615,-70.695012. photoTags djyosma from prior catalog confirmation of that DJ. Age not printed — omitted.",
+    updatedAt: "2026-12-23T12:20:00.000Z",
+  },
+  {
+    eventId: "d-monchi-noche-de-soltera-2026-12-28",
+    body: "Monday 8 PM: Noche de Soltera at D’ Monchi in Maimón, mixer DJ La Nota. The caption aims the night at women going out without a partner. Cover is not printed; call 829-848-4259 before you ride inland.",
+    localized: {
+      es: "Lunes 8 PM: Noche de Soltera en D’ Monchi en Maimón, mixer DJ La Nota. El caption apunta la noche a mujeres que salen sin pareja. El cover no está impreso; llama al 829-848-4259 antes de ir tierra adentro.",
+      fr: "Lundi 20 h : Noche de Soltera au D’ Monchi à Maimón, mixer DJ La Nota. La légende vise les femmes qui sortent sans partenaire. Le cover n’est pas imprimé ; appelez le 829-848-4259 avant d’aller à l’intérieur des terres.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · 829-848-4259",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · 829-848-4259",
+      fr: "Cover à confirmer · 829-848-4259",
+    },
+    attribution: "POP research · @dmonchidiscobar Noche de Soltera flyer + caption",
+    researchNotes:
+      "Editor flyer — NOCHE DE SOLTERA; MIXER BY DJ LA NOTA; LUN 28 DIC; HORA 8PM. Caption: MUJERES, ESTA NOCHE ES DE USTEDES; NOCHE DE SOLTERA. No cover — callForPricing. Age not printed and the bill is not a stripper show — ageHint omitted. Saved venue pin 19.8234634,-70.7767833.",
+    updatedAt: "2026-12-23T12:30:00.000Z",
+  },
+  {
+    eventId: "d-monchi-sabado-de-bandidos-kitipo-2026-12-26",
+    body: "Saturday 8 PM in Maimón: Sábado de Bandidos with DJ Kitipo at D’ Monchi. Cover is not printed. The caption tags @djkitipo.01; call 829-848-4259 if you need the door. This is the dance night after Friday’s stripper bill.",
+    localized: {
+      es: "Sábado 8 PM en Maimón: Sábado de Bandidos con DJ Kitipo en D’ Monchi. El cover no está impreso. El caption etiqueta @djkitipo.01; llama al 829-848-4259 si necesitas la puerta. Es la noche de baile después del cartel de stripper del viernes.",
+      fr: "Samedi 20 h à Maimón : Sábado de Bandidos avec DJ Kitipo au D’ Monchi. Le cover n’est pas imprimé. La légende tague @djkitipo.01 ; appelez le 829-848-4259 pour la porte. C’est la soirée danse après l’affiche stripper du vendredi.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · @djkitipo.01 · 829-848-4259",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · @djkitipo.01 · 829-848-4259",
+      fr: "Cover à confirmer · @djkitipo.01 · 829-848-4259",
+    },
+    attribution: "POP research · @dmonchidiscobar Sábado de Bandidos flyer + caption",
+    researchNotes:
+      "Editor flyer — SÁBADO DE BANDIDOS; DJ KITIPO; SÁB 26 DIC; HORA 8 PM. Caption: @djkitipo.01 llega a @dmonchidiscobar; Sábado 26 de diciembre | 8:00 PM. photoTags djkitipo.01 from caption. No cover — callForPricing. Age not printed — omitted. Saved venue pin 19.8234634,-70.7767833.",
+    updatedAt: "2026-12-23T12:40:00.000Z",
+  },
+  {
+    eventId: "hard-rock-nick-ken-2026-12-26",
+    body: "Saturday 8:30 PM in El Batey: Nick & Ken live at Hard Rock Cafe, no cover. The flyer says Sosúa; the café brand is Puerto Plata. Reserve on 849-505-7778 if you want a table for the last Saturday of the year.",
+    localized: {
+      es: "Sábado 8:30 PM en El Batey: Nick & Ken en vivo en Hard Rock Cafe, sin cover. El flyer dice Sosúa; la marca del café es Puerto Plata. Reserva al 849-505-7778 si quieres mesa el último sábado del año.",
+      fr: "Samedi 20 h 30 à El Batey : Nick & Ken en live au Hard Rock Cafe, entrée libre. Le flyer dit Sosúa ; la marque du café est Puerto Plata. Réservez au 849-505-7778 si vous voulez une table pour le dernier samedi de l’année.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover · reservations 849-505-7778",
+    priceNoteLocalized: {
+      es: "Sin cover · reservas 849-505-7778",
+      fr: "Entrée libre · réservations 849-505-7778",
+    },
+    attribution: "POP research · @hardrockcafepuertoplata Nick & Ken flyer + caption",
+    researchNotes:
+      "Editor flyer — NICK & KEN NIGHT MUSIC; SAT 26 - 8:30 PM; No Cover; SOSÚA; Hard Rock Cafe Puerto Plata. Caption: Saturday December 26th; Nick & Ken at Hard Rock Cafe Puerto Plata; FREE ENTRY; Reservations 849-505-7778. isFree true. Saved venue pin 19.7634107,-70.5162309, Calle Duarte 7, El Batey, Sosúa. No confirmed performer handles. Age not printed — omitted.",
+    updatedAt: "2026-12-23T12:50:00.000Z",
+  },
+  {
+    eventId: "kibayo-tides-2026-12-26",
+    body: "Saturday 6–11 PM at Kibayo on the El Chocó lagoon: TIDES with Gino Le Noir, Taïf, and Carlos Arnaun, 600 DOP. Earlier and quieter than a Cabarete strip club, but you taxi to Tropical Goleta, not Calle Principal. Food and drinks are on the flyer; the ticket is the door price.",
+    localized: {
+      es: "Sábado 6–11 PM en Kibayo, laguna de El Chocó: TIDES con Gino Le Noir, Taïf y Carlos Arnaun, 600 DOP. Más temprano y más quieto que un club de la franja de Cabarete, pero el taxi va a Tropical Goleta, no a Calle Principal. Comida y tragos están en el flyer; el ticket es el precio de puerta.",
+      fr: "Samedi 18 h–23 h au Kibayo, lagune d’El Chocó : TIDES avec Gino Le Noir, Taïf et Carlos Arnaun, 600 DOP. Plus tôt et plus calme qu’un club de la rue de Cabarete, mais le taxi va à Tropical Goleta, pas à Calle Principal. Cuisine et boissons sont sur le flyer ; le billet est le prix d’entrée.",
+    },
+    priceFeel: "moderate",
+    priceNote: "RD$600 · @kibayocabarete · +1 829-972-6343",
+    priceNoteLocalized: {
+      es: "RD$600 · @kibayocabarete · +1 829-972-6343",
+      fr: "RD$600 · @kibayocabarete · +1 829-972-6343",
+    },
+    attribution: "POP research · Kibayo TIDES flyer + Maps",
+    researchNotes:
+      "Editor flyer — MUSIC IS OUR COLOR PRESENTS; Saturday; TIDES at Kibayo; GINO LE NOIR; TAÏF; CARLOS ARNAUN; TRIBAL · TECH · MELODIC; 26 DEC; 6PM - 11PM; 600 DOP. Google Maps Kibayo Cabarete 19.7616272,-70.4280454, Tropical Goleta SN, Plus Code QH6C+MQ, phone (829) 972-6343, rating 4.9 / 230. New venue kibayo-cabarete. Venue hero is the POP entrance / Kibayo sign photo; pavilion picnic shot is the second place photo. Event hero stays the flyer. No confirmed DJ handles. Age not printed — omitted. Food/drinks line is amenity copy, not a food-led bill.",
+    updatedAt: "2026-12-23T13:00:00.000Z",
+  },
 ];

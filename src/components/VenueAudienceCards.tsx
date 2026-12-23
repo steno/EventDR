@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ChevronRight } from "lucide-react";
 import { EventImage } from "@/components/EventImage";
-import { HorizontalScrollEdgeFades } from "@/components/HorizontalScrollEdgeFades";
+import { HorizontalRailScrollCue } from "@/components/HorizontalRailScrollCue";
 import { IntentLink } from "@/components/IntentLink";
 import {
   SNAP_RAIL_PEEK_CLASS,
@@ -283,7 +283,13 @@ function AudienceSlider({
           ) : null}
         </div>
 
-        <HorizontalScrollEdgeFades canScrollRight={canScrollRight} />
+        <HorizontalRailScrollCue
+          canScrollRight={canScrollRight}
+          nextLabel={dict.events.scrollRailNext}
+          onNext={() =>
+            scrollToIndex(Math.min(activeIndex + 1, venues.length - 1))
+          }
+        />
 
         {venues.length > 1 ? (
           <div

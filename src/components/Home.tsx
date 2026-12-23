@@ -901,6 +901,17 @@ function HomeApp({
                   />
 
                   <TodayHighlights
+                    events={discoverLayout.cruiseShipEvents}
+                    locale={locale}
+                    dict={dict}
+                    prefiltered
+                    title={dict.events.shipsInToday}
+                    hideSeeAll
+                    limit={null}
+                    returnTo={homePath}
+                  />
+
+                  <TodayHighlights
                     events={discoverLayout.todayEvents}
                     locale={locale}
                     dict={dict}

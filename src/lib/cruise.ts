@@ -166,9 +166,9 @@ function datedCall(
  * Official MITUR Puerto Plata calendars — Amber Cove (green) + Taino Bay (blue).
  * Oct 2026: 38 ships (18 Amber / 20 Taino). Oct 8 is Caribbean Princess at
  * Amber Cove only — no Disney Dream that day; next Disney call is Destiny at
- * Taino Bay on 22 Oct. Nov 2026: 60 ships (26 Amber / 34 Taino). Subject to
- * change — when a later month calendar ships, add another dated block and
- * extend {@link DATED_CRUISE_MONTHS}.
+ * Taino Bay on 22 Oct. Nov 2026: 60 ships (26 Amber / 34 Taino). Dec 2026:
+ * 76 ships (34 Amber / 42 Taino). Subject to change — when a later month
+ * calendar ships, add another dated block and extend {@link DATED_CRUISE_MONTHS}.
  */
 export const DATED_CRUISE_CALLS: readonly DatedCruiseCall[] = [
   // —— October 2026 ——
@@ -282,10 +282,90 @@ export const DATED_CRUISE_CALLS: readonly DatedCruiseCall[] = [
   datedCall("2026-11-29", "taino-bay", "Norwegian Escape", 9, 0, 16),
   datedCall("2026-11-30", "taino-bay", "Explorer of the Seas", 7, 0, 16),
   datedCall("2026-11-30", "taino-bay", "MSC World America", 9, 0, 17),
+
+  // —— December 2026 (APORDOM 42 Taino / 34 Amber; Amber times from the
+  // Amber Cove port slate; Taino times from published port calls). Subject
+  // to change. Crystal Symphony is Samaná, not Puerto Plata. ——
+  datedCall("2026-12-01", "taino-bay", "Celebrity Beyond", 7, 0, 15),
+  datedCall("2026-12-01", "taino-bay", "Norwegian Aqua", 7, 0, 15),
+  datedCall("2026-12-01", "amber-cove", "Star Princess", 8, 0, 16, 30),
+  datedCall("2026-12-01", "amber-cove", "Zuiderdam", 8, 0, 17),
+  datedCall("2026-12-02", "amber-cove", "Carnival Mardi Gras", 8, 0, 17),
+  datedCall("2026-12-02", "taino-bay", "Norwegian Bliss", 11, 0, 19),
+  datedCall("2026-12-03", "amber-cove", "Carnival Sunshine", 7, 0, 16),
+  datedCall("2026-12-03", "taino-bay", "Adventure of the Seas", 8, 0, 18),
+  datedCall("2026-12-03", "amber-cove", "Regal Princess", 9, 30, 18),
+  datedCall("2026-12-04", "amber-cove", "Sky Princess", 10, 0, 18),
+  datedCall("2026-12-04", "taino-bay", "Independence of the Seas", 11, 0, 18),
+  datedCall("2026-12-05", "taino-bay", "Norwegian Pearl", 7, 0, 15),
+  datedCall("2026-12-05", "amber-cove", "Britannia", 7, 0, 18),
+  datedCall("2026-12-06", "taino-bay", "Norwegian Escape", 9, 0, 16),
+  datedCall("2026-12-07", "taino-bay", "Celebrity Apex", 9, 30, 16),
+  datedCall("2026-12-07", "taino-bay", "Brilliant Lady", 10, 0, 19),
+  datedCall("2026-12-08", "taino-bay", "Norwegian Aqua", 7, 0, 15),
+  datedCall("2026-12-08", "taino-bay", "Oceania Marina", 10, 0, 16),
+  datedCall("2026-12-08", "amber-cove", "Carnival Vista", 10, 30, 18, 30),
+  datedCall("2026-12-09", "taino-bay", "MSC Grandiosa", 8, 0, 17),
+  datedCall("2026-12-09", "amber-cove", "Carnival Mardi Gras", 8, 0, 17),
+  datedCall("2026-12-09", "amber-cove", "Regal Princess", 9, 0, 17),
+  datedCall("2026-12-10", "amber-cove", "Carnival Celebration", 8, 0, 17),
+  datedCall("2026-12-10", "amber-cove", "Sky Princess", 10, 0, 18),
+  datedCall("2026-12-10", "taino-bay", "Resilient Lady", 10, 0, 18),
+  datedCall("2026-12-11", "amber-cove", "Sun Princess", 8, 0, 16),
+  datedCall("2026-12-11", "amber-cove", "MSC Meraviglia", 8, 0, 18),
+  datedCall("2026-12-11", "taino-bay", "Norwegian Pearl", 11, 0, 18),
+  datedCall("2026-12-11", "taino-bay", "Allure of the Seas", 11, 30, 18),
+  datedCall("2026-12-13", "taino-bay", "Norwegian Escape", 9, 0, 16),
+  datedCall("2026-12-13", "taino-bay", "Jewel of the Seas", 11, 59, 19),
+  datedCall("2026-12-14", "amber-cove", "Regal Princess", 9, 0, 17),
+  datedCall("2026-12-14", "taino-bay", "MSC World America", 9, 0, 17),
+  datedCall("2026-12-14", "amber-cove", "Carnival Vista", 10, 30, 18, 30),
+  datedCall("2026-12-14", "taino-bay", "Norwegian Bliss", 11, 0, 19),
+  datedCall("2026-12-15", "taino-bay", "Norwegian Aqua", 7, 0, 15),
+  datedCall("2026-12-15", "taino-bay", "Celebrity Beyond", 7, 0, 15),
+  datedCall("2026-12-15", "amber-cove", "Carnival Magic", 8, 0, 17),
+  datedCall("2026-12-15", "amber-cove", "Star Princess", 8, 0, 18),
+  datedCall("2026-12-16", "amber-cove", "Eurodam", 8, 0, 17),
+  datedCall("2026-12-16", "taino-bay", "Norwegian Getaway", 9, 0, 17),
+  datedCall("2026-12-17", "amber-cove", "Sky Princess", 7, 0, 15),
+  datedCall("2026-12-20", "amber-cove", "Enchanted Princess", 7, 0, 15),
+  datedCall("2026-12-21", "amber-cove", "Zuiderdam", 9, 0, 18),
+  datedCall("2026-12-21", "taino-bay", "Celebrity Apex", 9, 30, 16),
+  datedCall("2026-12-21", "taino-bay", "Resilient Lady", 10, 0, 18),
+  datedCall("2026-12-22", "taino-bay", "Norwegian Aqua", 7, 0, 15),
+  datedCall("2026-12-22", "amber-cove", "Carnival Mardi Gras", 8, 0, 17),
+  datedCall("2026-12-22", "taino-bay", "Allure of the Seas", 8, 0, 17),
+  datedCall("2026-12-23", "amber-cove", "Carnival Sunshine", 7, 0, 16),
+  datedCall("2026-12-23", "amber-cove", "Carnival Celebration", 8, 0, 17),
+  datedCall("2026-12-23", "taino-bay", "MSC Grandiosa", 8, 0, 17),
+  datedCall("2026-12-24", "amber-cove", "Nieuw Amsterdam", 8, 0, 17),
+  datedCall("2026-12-24", "amber-cove", "Sky Princess", 10, 0, 18),
+  datedCall("2026-12-24", "taino-bay", "Norwegian Getaway", 11, 0, 19),
+  datedCall("2026-12-25", "taino-bay", "Norwegian Escape", 9, 0, 16),
+  datedCall("2026-12-25", "amber-cove", "MSC Meraviglia", 8, 0, 18),
+  datedCall("2026-12-25", "taino-bay", "Celebrity Xcel", 11, 59, 18),
+  datedCall("2026-12-26", "taino-bay", "MSC Seaside", 9, 0, 17),
+  datedCall("2026-12-26", "taino-bay", "Norwegian Bliss", 11, 0, 19),
+  datedCall("2026-12-28", "taino-bay", "Mein Schiff 5", 8, 0, 18),
+  datedCall("2026-12-28", "taino-bay", "MSC World America", 9, 0, 17),
+  datedCall("2026-12-28", "amber-cove", "Regal Princess", 10, 0, 17),
+  datedCall("2026-12-29", "taino-bay", "Norwegian Aqua", 7, 0, 15),
+  datedCall("2026-12-29", "amber-cove", "Carnival Sunshine", 7, 0, 16),
+  datedCall("2026-12-29", "amber-cove", "Star Princess", 8, 0, 16, 30),
+  datedCall("2026-12-29", "taino-bay", "Explora I", 8, 0, 17),
+  datedCall("2026-12-29", "taino-bay", "Allure of the Seas", 9, 0, 16),
+  datedCall("2026-12-30", "amber-cove", "Enchanted Princess", 7, 0, 15),
+  datedCall("2026-12-30", "taino-bay", "Celebrity Reflection", 7, 0, 15),
+  datedCall("2026-12-30", "taino-bay", "MSC Seashore", 8, 0, 18),
+  datedCall("2026-12-30", "amber-cove", "Carnival Mardi Gras", 8, 0, 17),
+  datedCall("2026-12-31", "taino-bay", "Norwegian Pearl", 7, 0, 15),
+  datedCall("2026-12-31", "taino-bay", "Brilliance of the Seas", 7, 0, 16),
+  datedCall("2026-12-31", "amber-cove", "Nieuw Statendam", 8, 0, 16),
+  datedCall("2026-12-31", "taino-bay", "Costa Fascinosa", 8, 0, 18),
 ];
 
 /** YYYY-MM prefixes with an official dated calendar loaded above. */
-const DATED_CRUISE_MONTHS = new Set(["2026-10", "2026-11"]);
+const DATED_CRUISE_MONTHS = new Set(["2026-10", "2026-11", "2026-12"]);
 
 export function hasDatedCruiseSchedule(dateISO: string): boolean {
   return DATED_CRUISE_MONTHS.has(dateISO.slice(0, 7));
@@ -1135,6 +1215,7 @@ export function rankCruiseEvents(
   for (const event of events) {
     if (event.format === "digital") continue;
     if (event.temporarilyClosed) continue;
+    if (event.id.startsWith("cruise-call-")) continue;
     if (!eventMatchesCity(event, "puerto-plata")) continue;
     if (!happensOnLocalDate(event, todayIso)) continue;
     if (!isEventActiveToday(event, now)) continue;

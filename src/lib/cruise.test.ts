@@ -136,6 +136,31 @@ describe("dated October 2026 MITUR schedule", () => {
     assert.equal(nov.filter((c) => c.port === "taino-bay").length, 34);
   });
 
+  it("loads 76 official Dec calls (34 Amber / 42 Taino)", () => {
+    const dec = DATED_CRUISE_CALLS.filter((c) => c.date.startsWith("2026-12"));
+    assert.equal(dec.length, 76);
+    assert.equal(dec.filter((c) => c.port === "amber-cove").length, 34);
+    assert.equal(dec.filter((c) => c.port === "taino-bay").length, 42);
+  });
+
+  it("lists the Dec 23 ships instead of weekday guesses", () => {
+    const dec23 = new Date("2026-12-23T16:00:00.000Z");
+    assert.deepEqual(
+      typicalCruiseCallsForPort("amber-cove", dec23).map((c) => c.ship),
+      ["Carnival Sunshine", "Carnival Celebration"],
+    );
+    assert.deepEqual(
+      typicalCruiseCallsForPort("taino-bay", dec23).map((c) => c.ship),
+      ["MSC Grandiosa"],
+    );
+    assert.equal(hasCruiseShipsToday(dec23), true);
+  });
+
+  it("closes cruise mode on Dec 27 2026 (dated gap day)", () => {
+    const dec27 = new Date("2026-12-27T16:00:00.000Z");
+    assert.equal(hasCruiseShipsToday(dec27), false);
+  });
+
   it("uses MITUR ships for today instead of weekday guesses", () => {
     // Thu 1 Oct 2026 noon AST
     const oct1 = new Date("2026-10-01T16:00:00.000Z");

@@ -23,6 +23,7 @@ import {
 } from "@/lib/filters";
 import { isHomeHeroBackgroundSuitable } from "@/lib/event-images";
 import { findActiveSpecialEvent } from "@/lib/special-events";
+import { isCruiseCallEvent } from "@/lib/cruise-call-events";
 
 /** Re-export for callers that import discovery helpers from home-layout. */
 export { prioritizeOneTimeEvents } from "@/lib/event-sort";
@@ -945,6 +946,7 @@ export function getWeekendHighlightEvents(
       !exclude.has(event.id) &&
       !event.temporarilyClosed &&
       !event.permanentlyClosed &&
+      !isCruiseCallEvent(event) &&
       !isRecurringEvent(event),
   );
   if (matched.length === 0) return [];
@@ -988,7 +990,8 @@ export function getComingUpHighlightEvents(
     if (
       exclude.has(event.id) ||
       event.temporarilyClosed ||
-      event.permanentlyClosed
+      event.permanentlyClosed ||
+      isCruiseCallEvent(event)
     ) {
       return false;
     }
@@ -1024,12 +1027,31 @@ export function getComingUpHighlightEvents(
  * Drops a one-off once it is in the “ends soon” window or closed for the
  * day; Happening today may still keep that card.
  */
+/** Today’s generated cruise-call listings for the home ships rail. */
+export function getCruiseShipHighlightEvents(
+  events: Event[],
+  options: TodayHighlightOptions = {},
+): Event[] {
+  const now = options.now ?? new Date();
+  const daySeed = localDateISO(now);
+  return events
+    .filter(
+      (event) =>
+        isCruiseCallEvent(event) &&
+        happensOnLocalDate(event, daySeed) &&
+        isEventActiveToday(event, now),
+    )
+    .sort((a, b) => a.title.localeCompare(b.title));
+}
+
 export function getTodaySpecialEvents(
   events: Event[],
   options: TodayHighlightOptions = {},
 ): Event[] {
   const now = options.now ?? new Date();
-  const filtered = events.filter((e) => isListedTodaySpecial(e, now));
+  const filtered = events.filter(
+    (e) => !isCruiseCallEvent(e) && isListedTodaySpecial(e, now),
+  );
   if (filtered.length === 0) return [];
 
   return seededShuffle(
@@ -1062,6 +1084,7 @@ export function getTodayHighlightEvents(
   const daySeed = localDateISO(now);
   const filtered = events.filter((e) => {
     if (isHomeDiscoverExcluded(e)) return false;
+    if (isCruiseCallEvent(e)) return false;
     if (!happensOnLocalDate(e, daySeed) || !isEventActiveToday(e, now)) {
       return false;
     }
@@ -1131,6 +1154,7 @@ function pickHomeHeroBackgroundEvent(
 
   const suitable = events.filter(
     (event) =>
+      !isCruiseCallEvent(event) &&
       eventHasImage(event) &&
       isHomeHeroBackgroundSuitable(event.id, event.imageUrl),
   );
@@ -1180,6 +1204,8 @@ export interface HomeDiscoverLayout {
   newEvents: Event[];
   /** Future one-offs / multi-day fixtures (soonest first). */
   comingUpEvents: Event[];
+  /** Today’s cruise ship calls — own rail, kept off specials / today. */
+  cruiseShipEvents: Event[];
   /** IDs to hide from Our picks (active today carousel + hero). */
   picksExcludeIds: string[];
   /** Kept for callers; home Today no longer hides the hero listing. */
@@ -1207,11 +1233,13 @@ export function getHomeDiscoverLayout(
       weekendEvents: [],
       newEvents: [],
       comingUpEvents: [],
+      cruiseShipEvents: [],
       picksExcludeIds: EMPTY_EVENT_IDS,
       heroExcludeIds: EMPTY_EVENT_IDS,
     };
   }
 
+  const cruiseShipEvents = getCruiseShipHighlightEvents(events, options);
   const specialEvents = getTodaySpecialEvents(events, options);
   const todayEvents = getTodayHighlightEvents(events, {
     ...options,
@@ -1318,6 +1346,7 @@ export function getHomeDiscoverLayout(
     weekendEvents,
     newEvents,
     comingUpEvents,
+    cruiseShipEvents,
     picksExcludeIds,
     // Keep Tonight’s one-off in Today’s specials even when it is also the hero
     // photo — the photo plane is not a substitute for a listing card.
@@ -1396,6 +1425,7 @@ export function collectHomeBootstrapEvents(
 
   if (layout.heroEvent) byId.set(layout.heroEvent.id, layout.heroEvent);
   add(layout.specialEvents);
+  add(layout.cruiseShipEvents);
   add(layout.todayEvents.slice(0, HOME_TODAY_LIMIT));
   add(layout.halloweenEvents.slice(0, HOME_HALLOWEEN_LIMIT));
   add(layout.christmasEvents.slice(0, HOME_CHRISTMAS_LIMIT));

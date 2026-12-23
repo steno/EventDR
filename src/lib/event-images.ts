@@ -239,6 +239,17 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26.jpg",
   "twenty-disco-after-christmas-manny-figueroa-2026-12-25":
     "twenty-disco-after-christmas-manny-figueroa-2026-12-25.jpg",
+  "kibayo-tides-2026-12-26": "kibayo-tides-2026-12-26.jpg",
+  "nueve-kelvin-gonzalez-2026-12-23": "nueve-kelvin-gonzalez-2026-12-23.jpg",
+  "d-monchi-noche-stripper-2026-12-25":
+    "d-monchi-noche-stripper-2026-12-25.jpg",
+  "the-last-drink-party-de-la-persona-2026-12-25":
+    "the-last-drink-party-de-la-persona-2026-12-25.jpg",
+  "d-monchi-sabado-de-bandidos-kitipo-2026-12-26":
+    "d-monchi-sabado-de-bandidos-kitipo-2026-12-26.jpg",
+  "hard-rock-nick-ken-2026-12-26": "hard-rock-nick-ken-2026-12-26.jpg",
+  "d-monchi-noche-de-soltera-2026-12-28":
+    "d-monchi-noche-de-soltera-2026-12-28.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1613,6 +1624,13 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "ambar-lounge-merry-christmas-jhon-parra-2026-12-24": "object-center",
   "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26": "object-center",
   "twenty-disco-after-christmas-manny-figueroa-2026-12-25": "object-center",
+  "kibayo-tides-2026-12-26": "object-center",
+  "nueve-kelvin-gonzalez-2026-12-23": "object-center",
+  "d-monchi-noche-stripper-2026-12-25": "object-center",
+  "the-last-drink-party-de-la-persona-2026-12-25": "object-center",
+  "d-monchi-sabado-de-bandidos-kitipo-2026-12-26": "object-center",
+  "hard-rock-nick-ken-2026-12-26": "object-center",
+  "d-monchi-noche-de-soltera-2026-12-28": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -2275,6 +2293,18 @@ const EVENT_GALLERY_SLIDES: Record<
       label: "DJ Soky",
     },
   ],
+  "kibayo-tides-2026-12-26": [
+    {
+      file: "kibayo-tides-2026-12-26.jpg",
+      venueSlug: "kibayo-cabarete",
+      label: "TIDES",
+    },
+    {
+      file: "kibayo-cabarete-pavilion.jpg",
+      venueSlug: "kibayo-cabarete",
+      label: "Pavilion",
+    },
+  ],
 };
 
 export function getEventGallerySlides(
@@ -2601,6 +2631,13 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "ambar-lounge-merry-christmas-jhon-parra-2026-12-24.jpg",
   "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26.jpg",
   "twenty-disco-after-christmas-manny-figueroa-2026-12-25.jpg",
+  "kibayo-tides-2026-12-26.jpg",
+  "nueve-kelvin-gonzalez-2026-12-23.jpg",
+  "d-monchi-noche-stripper-2026-12-25.jpg",
+  "the-last-drink-party-de-la-persona-2026-12-25.jpg",
+  "d-monchi-sabado-de-bandidos-kitipo-2026-12-26.jpg",
+  "hard-rock-nick-ken-2026-12-26.jpg",
+  "d-monchi-noche-de-soltera-2026-12-28.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",

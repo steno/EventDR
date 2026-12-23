@@ -47,6 +47,10 @@ import type { WalkablePocket } from "@/lib/walkable-pockets";
 import type { ReactNode } from "react";
 import { getEventProgramImageUrl } from "@/lib/event-images";
 import { shouldShowInterestCount } from "@/lib/event-interest";
+import {
+  cruiseCallPlanHref,
+  isCruiseCallEvent,
+} from "@/lib/cruise-call-events";
 
 export interface EventDetailContentProps {
   event: Event;
@@ -373,6 +377,31 @@ export function EventDetailContent({
         >
           {event.description}
         </p>
+      ) : null}
+
+      {isCruiseCallEvent(event) && cruiseCallPlanHref(locale, event.id) ? (
+        <div
+          className={
+            standalone
+              ? "mt-3 flex flex-col gap-2"
+              : "mt-5 flex flex-col gap-2"
+          }
+        >
+          <IntentLink
+            href={cruiseCallPlanHref(locale, event.id)!}
+            className="inline-flex min-h-11 items-center justify-center rounded-2xl bg-sky-600 px-4 text-sm font-bold text-white touch-manipulation hover:bg-sky-700"
+          >
+            {dict.cruise.planThisShip}
+          </IntentLink>
+          {event.venueSlug ? (
+            <IntentLink
+              href={venueDetailPath(locale, event.venueSlug)}
+              className="inline-flex min-h-11 items-center justify-center rounded-2xl border border-neutral-300 px-4 text-sm font-bold text-neutral-800 touch-manipulation hover:border-sky-400 hover:text-sky-800 dark:border-neutral-600 dark:text-neutral-100 dark:hover:border-sky-400"
+            >
+              {dict.cruise.ashoreToday}
+            </IntentLink>
+          ) : null}
+        </div>
       ) : null}
 
       {eventOpinion ? (

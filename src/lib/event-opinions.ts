@@ -4,6 +4,7 @@ import {
   SEED_EVENT_OPINIONS,
   eventSeriesKey,
 } from "@/lib/event-opinions-seed";
+import { cruiseCallOpinion } from "@/lib/cruise-call-events";
 
 export function areEventOpinionsEnabled(): boolean {
   const flag = (
@@ -97,6 +98,9 @@ export function getEventOpinion(event: Event): EventOpinion | null {
 
   const byId = byEventId.get(event.id);
   if (byId) return byId;
+
+  const cruiseOpinion = cruiseCallOpinion(event);
+  if (cruiseOpinion) return cruiseOpinion;
 
   const series = eventSeriesKey({
     venueSlug: event.venueSlug,

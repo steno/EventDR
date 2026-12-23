@@ -71,7 +71,13 @@ export function useHorizontalScrollHints(
       if (!el) return;
       const slide = el.querySelector<HTMLElement>(slideSelector);
       const slideWidth = slide?.offsetWidth ?? el.clientWidth;
-      el.scrollTo({ left: index * (slideWidth + gapPx), behavior: "smooth" });
+      const reduceMotion =
+        typeof window !== "undefined" &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      el.scrollTo({
+        left: index * (slideWidth + gapPx),
+        behavior: reduceMotion ? "auto" : "smooth",
+      });
     },
     [scrollRef, slideSelector, gapPx],
   );

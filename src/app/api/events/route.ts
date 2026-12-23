@@ -38,6 +38,10 @@ import { localizeEventsForDisplay } from "@/lib/localized-text";
 import { slimEventsForList } from "@/lib/list-payload";
 import { eventsApiHeaders } from "@/lib/http-cache";
 import { attachSeedCreatedAt } from "@/lib/seed-created-at";
+import {
+  isCruiseCallEvent,
+  mergeCruiseCallEvents,
+} from "@/lib/cruise-call-events";
 import { eventListingDedupeKey } from "@/lib/event-listing-dedupe";
 import { filterLiveHiddenEvents } from "@/lib/live-hidden-events";
 
@@ -151,13 +155,18 @@ export async function GET(request: NextRequest) {
       result = result.filter((e) => eventMatchesCity(e, city));
     }
     if (category) {
-      result = result.filter((e) => eventInCategory(e, category));
+      result = result.filter(
+        (e) => !isCruiseCallEvent(e) && eventInCategory(e, category),
+      );
     }
     return result;
   }
 
   function finalizeEvents(list: Event[]): Event[] {
-    let events = materializeEventDates(applyScopeFilters(list), new Date(), {
+    const withShips = mergeCruiseCallEvents(list, locale, new Date(), {
+      includePast,
+    });
+    let events = materializeEventDates(applyScopeFilters(withShips), new Date(), {
       includePastOneOffs: includePast,
       pastHorizonDays,
     });

@@ -666,6 +666,27 @@ button, a {
   }
 }
 
+/* Home mobile rails — brief chevron nudge so the next control reads as “more”. */
+@keyframes rail-cue-nudge {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(3px);
+  }
+}
+
+.animate-rail-cue-nudge {
+  animation: rail-cue-nudge 1.15s ease-in-out 3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rail-cue-nudge {
+    animation: none;
+  }
+}
+
 /* Header SoundCloud — playing equalizer (click still pauses). */
 @keyframes sc-eq-bar {
   0%,

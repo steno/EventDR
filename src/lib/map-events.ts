@@ -16,6 +16,7 @@ import {
 } from "@/lib/cruise";
 import { getSeedVenue } from "@/lib/venues-seed";
 import { getVenueImageUrl } from "@/lib/venue-images";
+import { isCruiseCallEvent } from "@/lib/cruise-call-events";
 
 export type MapTimeFilter = Extract<TimeRange, "all" | "today" | "weekend">;
 
@@ -121,22 +122,23 @@ export function withVisualPinStacks(pins: MapPin[]): MapPin[] {
 export function eventsWithMapPins(events: Event[]): Event[] {
   return events.filter((event) => {
     if (event.format === "digital") return false;
+    if (isCruiseCallEvent(event)) return false;
     return hasMapCoords(resolveEventCoords(event));
   });
 }
 
 /**
- * Drop list-search fields the map UI never reads (pins + media-only cards).
+ * Drop list-search fields the map UI never reads (pins + pin sheet).
+ * Lineup stays so the pin card can show the bill without a page hop.
  * Keeps the RSC payload leaner on `/map`.
  */
 export function slimEventsForMap(events: Event[]): Event[] {
   return events.map((event) => {
-    if (!event.searchText && !event.lineup && !event.participants) {
+    if (!event.searchText && !event.participants) {
       return event;
     }
     const slim: Event = { ...event };
     delete slim.searchText;
-    delete slim.lineup;
     delete slim.participants;
     return slim;
   });
@@ -299,6 +301,46 @@ export function buildCruiseLoopMapPins(
         },
       });
     }
+  }
+  return pins;
+}
+
+export const SHIP_PIN_COLOR = "#0369a1";
+
+/** Stable id for a generated cruise-call pin on `/map`. */
+export function shipPinId(eventId: string): string {
+  return `ship:${eventId}`;
+}
+
+/**
+ * One pin per ship in port today, dropped on the terminal (not the village
+ * venue GPS) so pier calls stay tappable beside loop pins.
+ */
+export function buildCruiseCallMapPins(
+  events: Event[],
+  now: Date = new Date(),
+): MapPin[] {
+  const pins: MapPin[] = [];
+  for (const event of events) {
+    if (!isCruiseCallEvent(event)) continue;
+    const status = getEventLiveStatus(event, now);
+    if (status === "closedToday" || status === "ended") continue;
+    const port =
+      event.venueSlug === "amber-cove" || event.venueSlug === "taino-bay"
+        ? event.venueSlug
+        : null;
+    if (!port) continue;
+    const meta = CRUISE_PORTS[port];
+    const thumb = event.imageUrl?.trim();
+    pins.push({
+      id: shipPinId(event.id),
+      lat: meta.lat,
+      lng: meta.lng,
+      color: SHIP_PIN_COLOR,
+      category: event.category,
+      events: [event],
+      ...(thumb ? { thumbUrl: thumb } : {}),
+    });
   }
   return pins;
 }

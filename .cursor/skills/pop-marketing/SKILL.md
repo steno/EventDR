@@ -17,6 +17,7 @@ If they only said “marketing”, ask and stop. Offer the jobs that are real th
 - **Friday:** Instagram discovery is a **catalog** job (`pop-instagram-ingest`) — name Catalog if they want that. This desk: social drafts, partner digest, or both?
 - **Sunday:** check ingest, Facebook scan, moderate + pipeline? Browser for Facebook if needed. Do **not** re-run a full Instagram catalog scan (Friday already did discovery).
 - **Any day:** spotlight only if they want a post. Phrases **run today’s specials**, **run tomorrow’s specials**, or **run this post** → skill `pop-spotlight-specials` (locale per venue).
+- **Any day:** reel crew only if they want a voiced reel tryout. Phrase **reel crew** → skill `pop-reel-crew`.
 
 Do not invent posts, networks, or a daily cron.
 
@@ -30,6 +31,7 @@ Do not invent posts, networks, or a daily cron.
 | Friday partners | `pop-weekend-b2b-digest` |
 | Run today’s / tomorrow’s specials, or this post | `pop-spotlight-specials` — dry-run, assign `es`/`en` per venue, confirm, then post |
 | Spotlight (specials + happening today) | `.cursor/rules/weekly-marketing-routine.mdc` — manual only, cap 10, not Reels; still use locale table when splitting |
+| Reel crew / voiced reel | `pop-reel-crew` — producer, copy, ElevenCreative voice, review. Draft only until they confirm |
 
 New events found while scanning still go through the catalog rules (`SEED_CREATED_AT`, opinion, images). Send what you drafted and ask them to confirm. Do not post or commit until they say so. Wait.
 

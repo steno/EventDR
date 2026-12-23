@@ -4,6 +4,7 @@ import {
   collectHomeBootstrapEvents,
   collectHomeBootstrapVenues,
   getComingUpHighlightEvents,
+  getCruiseShipHighlightEvents,
   getChristmasHighlightEvents,
   getHalloweenHighlightEvents,
   getHomeDiscoverLayout,
@@ -1707,6 +1708,45 @@ describe("getHomeDiscoverLayout hero background", () => {
       shuffleSeed: "hero-sancocho",
     });
     assert.equal(layout.heroEvent, null);
+  });
+});
+
+describe("getHomeDiscoverLayout cruise ships", () => {
+  it("keeps today's ships on their own rail and off specials / today", () => {
+    const now = new Date("2026-12-23T16:00:00.000Z");
+    const ship = event({
+      id: "cruise-call-taino-bay-2026-12-23-msc-grandiosa",
+      title: "MSC Grandiosa at Taino Bay · Dec 23",
+      date: "2026-12-23",
+      time: "8:00 AM – 5:00 PM",
+      location: "Puerto Plata",
+      venueSlug: "taino-bay",
+      imageUrl: "/events/cruise-ship-msc-grandiosa.jpg",
+    });
+    const concert = event({
+      id: "tonight-concert",
+      title: "Tonight Concert",
+      date: "2026-12-23",
+      time: "8:00 PM",
+      venueSlug: "hard-rock-cafe-punta-cana",
+    });
+    const layout = getHomeDiscoverLayout([ship, concert], {
+      now,
+      shuffleSeed: "cruise-ships",
+    });
+    assert.deepEqual(
+      layout.cruiseShipEvents.map((row) => row.id),
+      [ship.id],
+    );
+    assert.ok(!layout.specialEvents.some((row) => row.id === ship.id));
+    assert.ok(!layout.todayEvents.some((row) => row.id === ship.id));
+    assert.ok(!layout.newEvents.some((row) => row.id === ship.id));
+    assert.deepEqual(
+      getCruiseShipHighlightEvents([ship, concert], { now }).map((row) => row.id),
+      [ship.id],
+    );
+    const bootstrap = collectHomeBootstrapEvents([ship, concert], { now });
+    assert.ok(bootstrap.some((row) => row.id === ship.id));
   });
 });
 

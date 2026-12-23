@@ -6,6 +6,7 @@ export type EventLiveFields = Pick<
   Event,
   "date" | "endDate" | "time" | "temporarilyClosed" | "permanentlyClosed" | "soldOut"
 > & {
+  id?: string;
   recurrence?: Event["recurrence"] | string;
   /** Optional — used to keep untimed club nights past the daytime 6 PM cutoff. */
   category?: Event["category"];
@@ -723,6 +724,8 @@ export function isListedTodaySpecial(
   // `string | EventRecurrence` (ingest/filters), which is not assignable to
   // Pick<Event, "recurrence"> without a cast.
   if (event.recurrence) return false;
+  // Generated ship-in-port listings have their own home rail.
+  if (event.id?.startsWith("cruise-call-")) return false;
   // Cancelled / closed one-offs stay off the rail (alert + detail still OK).
   if (event.temporarilyClosed || event.permanentlyClosed) return false;
   // Sports viewing / multi-night screen blocks stay off Today’s specials

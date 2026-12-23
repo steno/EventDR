@@ -1761,4 +1761,12 @@ export const VENUE_TIP_COPY: Record<
       fr: "Disco au Calle Pepillo Salcedo 37, Don Gregorio, Maimón — horaires Maps 19 h–2 h et téléphone +1 829-848-4259 ; épinglez ce club de Maimón, pas D’Monchi Liquor Store au centre de Puerto Plata ni Los Primos sur Calle Principal. Confirmez la soirée sur @dmonchidiscobar avant de quitter la côte.",
     },
   },
+  "kibayo-cabarete": {
+    body: "Lagoon group stay at Tropical Goleta (QH6C+MQ), off the Cabarete main strip — open thatch pavilion and billed nights like TIDES; pin Kibayo Cabarete, not a Kite Beach bar, and call +1 829-972-6343 or check @kibayocabarete before you taxi out.",
+    localized: {
+      en: "Lagoon group stay at Tropical Goleta (QH6C+MQ), off the Cabarete main strip — open thatch pavilion and billed nights like TIDES; pin Kibayo Cabarete, not a Kite Beach bar, and call +1 829-972-6343 or check @kibayocabarete before you taxi out.",
+      es: "Estancia de grupo en la laguna de Tropical Goleta (QH6C+MQ), fuera de la franja principal de Cabarete — pabellón de palma y noches con cartel como TIDES; clava Kibayo Cabarete, no un bar de Kite Beach, y llama al +1 829-972-6343 o mira @kibayocabarete antes del taxi.",
+      fr: "Séjour de groupe sur la lagune de Tropical Goleta (QH6C+MQ), hors de la rue principale de Cabarete — pavillon en palme et soirées à l’affiche comme TIDES ; épinglez Kibayo Cabarete, pas un bar de Kite Beach, et appelez le +1 829-972-6343 ou vérifiez @kibayocabarete avant le taxi.",
+    },
+  },
 };

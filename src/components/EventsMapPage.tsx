@@ -10,16 +10,29 @@ import {
   useState,
   type PointerEvent as ReactPointerEvent,
 } from "react";
-import { ChevronLeft, ChevronRight, House, MapPin, X } from "lucide-react";
+import {
+  BadgeCheck,
+  ChevronLeft,
+  ChevronRight,
+  CircleDollarSign,
+  House,
+  MapPin,
+  Mic2,
+  Phone,
+  Ticket,
+  Users,
+  X,
+} from "lucide-react";
 import { CityFilterPills } from "@/components/CityFilterPills";
 import { EventCard } from "@/components/EventCard";
 import { EventCardMeta } from "@/components/EventCardMeta";
+import { EventCallLink } from "@/components/EventCallLink";
 import { CruiseShipEntry } from "@/components/CruiseShipEntry";
-import { IntentLink } from "@/components/IntentLink";
 import { MapWhenFilter } from "@/components/MapWhenFilter";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import {
+  buildCruiseCallMapPins,
   buildCruiseLoopMapPins,
   buildMapPins,
   filterMapEvents,
@@ -55,11 +68,17 @@ function mapAreaFromHomeStorage(): MapAreaId | null {
   return city ?? "north-coast";
 }
 import { hasCruiseShipsToday } from "@/lib/cruise";
+import { cruiseCallPlanHref } from "@/lib/cruise-call-events";
+import { venueDetailPath } from "@/lib/event-navigation";
 import {
-  eventDetailPath,
-  rememberReturnPath,
-  venueDetailPath,
-} from "@/lib/event-navigation";
+  formatPaidAdmissionLabel,
+  isEventFree,
+  resolveAdmissionPrice,
+  resolveTicketUrl,
+  showsAdmissionVaries,
+  showsPaidAdmission,
+} from "@/lib/event-tickets";
+import { trackEvent } from "@/lib/analytics";
 import { getSeedVenue } from "@/lib/venues-seed";
 import { getVenueImageUrl } from "@/lib/venue-images";
 import { localizeVenue } from "@/lib/venues-i18n";
@@ -68,21 +87,21 @@ import type { Event } from "@/lib/types";
 import { PAGE_GUTTER_CLASS, PAGE_WIDTH_CLASS } from "@/lib/page-shell";
 import { EventImage } from "@/components/EventImage";
 
+/** Mobile pin sheets sit edge-to-edge; desktop keeps the right-hand panel. */
+const MAP_PIN_SHEET_CLASS =
+  "animate-slide-up absolute inset-x-0 bottom-0 z-20 max-h-[min(90dvh,44rem)] overflow-y-auto overflow-x-hidden rounded-t-3xl border border-b-0 border-neutral-200 bg-white/98 p-3 pb-[max(0.85rem,env(safe-area-inset-bottom))] shadow-[0_-12px_40px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/98 sm:inset-x-auto sm:bottom-4 sm:right-4 sm:max-h-[min(85dvh,40rem)] sm:w-[22rem] sm:rounded-3xl sm:border-b sm:p-3";
+
 function MapPinSheetDetails({
   event,
   pinEvents,
   locale,
   dict,
-  returnTo,
-  returnTitle,
 }: {
   event: Event;
   /** Sibling listings on the same pin — borrow a street if this event lacks one. */
   pinEvents: Event[];
   locale: Locale;
   dict: Dictionary;
-  returnTo: string;
-  returnTitle: string;
 }) {
   const placeEvent =
     event.address?.trim()
@@ -92,8 +111,24 @@ function MapPinSheetDetails({
           address:
             pinEvents.find((e) => e.address?.trim())?.address ?? event.address,
         };
+  const description = event.description?.trim() ?? "";
+  const ticketUrl = resolveTicketUrl(event);
+  const admissionPrice = resolveAdmissionPrice(event);
+  const showFreeAdmission = isEventFree(event);
+  const showAdmissionVaries = showsAdmissionVaries(event);
+  const showPaidAdmission = showsPaidAdmission(event);
+  const paidAdmissionLabel = admissionPrice
+    ? formatPaidAdmissionLabel(admissionPrice, dict)
+    : dict.detail.paidAdmissionUnknown;
+  const lineup = event.lineup?.map((name) => name.trim()).filter(Boolean) ?? [];
+  const showPriceRow =
+    showAdmissionVaries ||
+    showFreeAdmission ||
+    showPaidAdmission ||
+    Boolean(event.ageHint);
+
   return (
-    <div className="mt-2 space-y-2 border-t border-neutral-200/80 pt-2 dark:border-neutral-800 sm:mt-3 sm:space-y-3 sm:pt-3">
+    <div className="mt-2 space-y-2.5 border-t border-neutral-200/80 pt-2 dark:border-neutral-800 sm:mt-3 sm:space-y-3 sm:pt-3">
       {/* Status badge already sits on the media card above — don't repeat it. */}
       <EventCardMeta
         event={placeEvent}
@@ -101,13 +136,87 @@ function MapPinSheetDetails({
         dict={dict}
         dense
       />
-      <IntentLink
-        href={eventDetailPath(locale, event.id)}
-        onClick={() => rememberReturnPath(returnTo, returnTitle)}
-        className="flex min-h-10 w-full items-center justify-center rounded-2xl bg-orange-500 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-orange-600 active:scale-[0.99] touch-manipulation sm:min-h-11"
-      >
-        {dict.detail.viewEvent}
-      </IntentLink>
+      {showPriceRow ? (
+        <div className="flex flex-wrap items-center gap-1.5">
+          {showAdmissionVaries ? (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200">
+              <CircleDollarSign className="h-3.5 w-3.5 shrink-0" aria-hidden />
+              {dict.detail.admissionVaries}
+            </span>
+          ) : null}
+          {showFreeAdmission ? (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700 dark:border-emerald-900/60 dark:bg-emerald-950/40 dark:text-emerald-300">
+              <BadgeCheck className="h-3.5 w-3.5 shrink-0" aria-hidden />
+              {dict.detail.freeAdmission}
+            </span>
+          ) : null}
+          {showPaidAdmission ? (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200">
+              <CircleDollarSign className="h-3.5 w-3.5 shrink-0" aria-hidden />
+              {paidAdmissionLabel}
+            </span>
+          ) : null}
+          {event.ageHint ? (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-neutral-200 bg-neutral-50 px-2.5 py-1 text-xs font-bold text-neutral-700 dark:border-neutral-700 dark:bg-neutral-900/50 dark:text-neutral-200">
+              <Users className="h-3.5 w-3.5 shrink-0 text-neutral-500 dark:text-neutral-400" aria-hidden />
+              {dict.detail.ageHint[event.ageHint]}
+            </span>
+          ) : null}
+        </div>
+      ) : null}
+      {event.phone || ticketUrl ? (
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          {event.phone ? (
+            <div className="flex items-center gap-2 text-sm text-neutral-800 dark:text-neutral-200">
+              <Phone className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" aria-hidden />
+              <EventCallLink
+                phone={event.phone}
+                label={dict.detail.call}
+                variant="row"
+              />
+            </div>
+          ) : null}
+          {ticketUrl ? (
+            <a
+              href={ticketUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() =>
+                trackEvent("click_ticket", { event_id: event.id })
+              }
+              className="inline-flex items-center gap-2 text-sm font-semibold text-rose-700 touch-manipulation dark:text-rose-400"
+            >
+              <Ticket className="h-4 w-4 shrink-0" aria-hidden />
+              {dict.detail.buyTickets}
+            </a>
+          ) : null}
+        </div>
+      ) : null}
+      {description ? (
+        <p className="whitespace-pre-line text-sm leading-snug text-neutral-700 dark:text-neutral-200">
+          {description}
+        </p>
+      ) : null}
+      {lineup.length > 0 ? (
+        <div>
+          <div className="mb-1.5 flex items-center gap-1.5 text-neutral-500 dark:text-neutral-400">
+            <Mic2 className="h-3.5 w-3.5 shrink-0" aria-hidden />
+            <span className="text-[10px] font-bold uppercase tracking-wide">
+              {dict.detail.lineup}
+            </span>
+          </div>
+          <ul className="flex flex-wrap gap-1.5">
+            {lineup.map((name) => (
+              <li
+                key={name}
+                className="rounded-full bg-neutral-100 px-2.5 py-1 text-xs font-medium text-neutral-800 dark:bg-neutral-800 dark:text-neutral-200"
+              >
+                {name}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
     </div>
   );
 }
@@ -192,9 +301,10 @@ export function EventsMapPage({
     );
     if (!hasCruiseShipsToday()) return eventPins;
     const loopPins = buildCruiseLoopMapPins(locale, dict.cruise.loops);
-    if (loopPins.length === 0) return eventPins;
-    return withVisualPinStacks([...eventPins, ...loopPins]);
-  }, [filtered, deepLinkVenue, locale, dict.cruise.loops]);
+    const shipPins = buildCruiseCallMapPins(initialEvents);
+    if (loopPins.length === 0 && shipPins.length === 0) return eventPins;
+    return withVisualPinStacks([...eventPins, ...shipPins, ...loopPins]);
+  }, [filtered, deepLinkVenue, locale, dict.cruise.loops, initialEvents]);
   const openPin = pins.find((p) => p.id === openPinId) ?? null;
   const citySlug: CitySlug | null =
     area === "north-coast" ? null : area;
@@ -524,7 +634,7 @@ export function EventsMapPage({
             ref={sheetRef}
             data-map-pin-sheet
             data-pull-reload="ignore"
-            className="animate-slide-up absolute inset-x-8 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-20 max-h-[min(85dvh,40rem)] overflow-y-auto overflow-x-hidden rounded-3xl border border-neutral-200 bg-white/98 p-2.5 shadow-[0_-12px_40px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/98 sm:inset-x-auto sm:bottom-4 sm:right-4 sm:w-[22rem] sm:p-3"
+            className={MAP_PIN_SHEET_CLASS}
             role="dialog"
             aria-label={dict.map.loopPinSheetLabel}
           >
@@ -556,7 +666,7 @@ export function EventsMapPage({
                 <EventImage
                   src={openPin.thumbUrl}
                   alt=""
-                  sizes="(max-width: 640px) 85vw, 360px"
+                  sizes="(max-width: 640px) 100vw, 360px"
                   className="aspect-[16/10] w-full object-cover"
                 />
               </div>
@@ -579,7 +689,7 @@ export function EventsMapPage({
             ref={sheetRef}
             data-map-pin-sheet
             data-pull-reload="ignore"
-            className="animate-slide-up absolute inset-x-8 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-20 max-h-[min(85dvh,40rem)] overflow-y-auto overflow-x-hidden rounded-3xl border border-neutral-200 bg-white/98 p-2.5 shadow-[0_-12px_40px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/98 sm:inset-x-auto sm:bottom-4 sm:right-4 sm:w-[22rem] sm:p-3"
+            className={MAP_PIN_SHEET_CLASS}
             role="dialog"
             aria-label={dict.map.pinSheetLabel}
             aria-expanded={sheetExpanded}
@@ -708,9 +818,16 @@ export function EventsMapPage({
                 pinEvents={openPin.events}
                 locale={locale}
                 dict={dict}
-                returnTo={`/${locale}/map`}
-                returnTitle={areaLabel(area)}
               />
+            ) : null}
+            {cruiseCallPlanHref(locale, sheetEvent.id) ? (
+              <Link
+                href={cruiseCallPlanHref(locale, sheetEvent.id)!}
+                prefetch={false}
+                className="mt-2 flex min-h-10 w-full items-center justify-center rounded-2xl bg-sky-600 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-sky-700 sm:min-h-11"
+              >
+                {dict.cruise.planThisShip}
+              </Link>
             ) : null}
           </div>
         ) : null}
@@ -720,7 +837,7 @@ export function EventsMapPage({
             ref={sheetRef}
             data-map-pin-sheet
             data-pull-reload="ignore"
-            className="animate-slide-up absolute inset-x-8 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-20 overflow-hidden rounded-3xl border border-neutral-200 bg-white/98 p-2.5 shadow-[0_-12px_40px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/98 sm:inset-x-auto sm:bottom-4 sm:right-4 sm:w-[22rem] sm:p-3"
+            className={MAP_PIN_SHEET_CLASS}
             role="dialog"
             aria-label={dict.map.venuePinSheetLabel}
           >

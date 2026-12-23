@@ -2529,6 +2529,17 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
       { key: "busy_weekends", sentiment: "mixed" },
     ],
   }),
+  editorial({
+    venueSlug: "kibayo-cabarete",
+    verdictKey: "solid_visitor_activity",
+    crowdFit: ["visitor", "mixed"],
+    axes: { recommend: 4.2, atmosphere: 4.4, value: 3.6, practical: 3.4 },
+    themes: [
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+      { key: "live_music", sentiment: "positive" },
+      { key: "easy_to_find", sentiment: "mixed", audience: "visitor" },
+    ],
+  }),
 ];
 
 const bySlug = new Map(

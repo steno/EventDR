@@ -1611,6 +1611,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Discothèque au Calle Pepillo Salcedo 37, Don Gregorio, Maimón — soirées DJ et piste locale sur la route de Maimón vers Puerto Plata. Google Maps indique tous les jours 19 h–2 h (le vendredi de Noël peut varier) et le téléphone +1 829-848-4259. Confirmez les soirées à l’affiche sur Instagram @dmonchidiscobar. Ce n’est pas D’Monchi Liquor Store au centre de Puerto Plata, ni Los Primos Disco Bar sur Calle Principal à Maimón.",
     },
   },
+  "kibayo-cabarete": {
+    name: {
+      es: "Kibayo Cabarete",
+      fr: "Kibayo Cabarete",
+    },
+    description: {
+      es: "Estancia boutique de naturaleza y venue para grupos en la laguna de El Chocó, Tropical Goleta, Cabarete — ocho habitaciones, un pabellón abierto de palma y noches con cartel como TIDES. Unos 10 minutos a pie de Kite Beach y 10 minutos en carro del pueblo de Cabarete. Google Maps indica el teléfono +1 829-972-6343. Confirma las noches abiertas en Instagram @kibayocabarete · kibayo.com.",
+      fr: "Séjour nature boutique et lieu de groupe sur la lagune d’El Chocó, Tropical Goleta, Cabarete — huit chambres, un pavillon ouvert en palme et des soirées à l’affiche comme TIDES. Environ 10 minutes à pied de Kite Beach et 10 minutes en voiture du bourg de Cabarete. Google Maps indique le téléphone +1 829-972-6343. Confirmez les soirées ouvertes sur Instagram @kibayocabarete · kibayo.com.",
+    },
+  },
 };
 
 export function localizeVenue(venue: Venue, locale: Locale): Venue {

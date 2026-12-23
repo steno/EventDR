@@ -13,6 +13,9 @@
         "MCP_REV": "3",
         "PATH": "/opt/homebrew/bin:/usr/bin:/bin"
       }
+    },
+    "elevencreative": {
+      "url": "https://api.elevenlabs.io/v1/mcp-creative"
     }
   }
 }

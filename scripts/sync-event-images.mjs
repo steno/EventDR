@@ -628,6 +628,18 @@ const FILE_TO_EVENT_ID = {
     "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26",
   "twenty-disco-after-christmas-manny-figueroa-2026-12-25.jpg":
     "twenty-disco-after-christmas-manny-figueroa-2026-12-25",
+  "kibayo-tides-2026-12-26.jpg": "kibayo-tides-2026-12-26",
+  "kibayo-cabarete-pavilion.jpg": "kibayo-cabarete-pavilion",
+  "nueve-kelvin-gonzalez-2026-12-23.jpg": "nueve-kelvin-gonzalez-2026-12-23",
+  "d-monchi-noche-stripper-2026-12-25.jpg":
+    "d-monchi-noche-stripper-2026-12-25",
+  "the-last-drink-party-de-la-persona-2026-12-25.jpg":
+    "the-last-drink-party-de-la-persona-2026-12-25",
+  "d-monchi-sabado-de-bandidos-kitipo-2026-12-26.jpg":
+    "d-monchi-sabado-de-bandidos-kitipo-2026-12-26",
+  "hard-rock-nick-ken-2026-12-26.jpg": "hard-rock-nick-ken-2026-12-26",
+  "d-monchi-noche-de-soltera-2026-12-28.jpg":
+    "d-monchi-noche-de-soltera-2026-12-28",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":
@@ -1796,6 +1808,7 @@ const FILE_TO_VENUE_SLUG = {
   "estudio-crea-cabarete-lounge-v2.jpg": "estudio-crea-cabarete",
   "estudio-crea-cabarete-lounge-v3.jpg": "estudio-crea-cabarete",
   "ibiza-lounge-cabarete-patio.jpg": "ibiza-lounge-cabarete",
+  "kibayo-cabarete-entrance.jpg": "kibayo-cabarete",
   "ya-habibi-cabarete-screens.jpg": "ya-habibi-cabarete",
   "steven-cafe-sosua-sunset.jpg": "steven-cafe-sosua",
   "steven-cafe-sosua-patio.jpg": "steven-cafe-sosua",

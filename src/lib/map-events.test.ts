@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
+  buildCruiseCallMapPins,
   buildCruiseLoopMapPins,
   buildMapPins,
   eventsWithMapPins,
@@ -13,6 +14,8 @@ import {
   withVenueDeepLinkPin,
 } from "./map-events";
 import type { Event } from "./types";
+import { cruiseCallEventsForLocale } from "./cruise-call-events";
+import { CRUISE_PORTS } from "./cruise";
 
 function event(partial: Partial<Event> & Pick<Event, "id" | "title">): Event {
   return {
@@ -67,7 +70,7 @@ describe("map-events", () => {
     ]);
     assert.equal(slim[0]?.imageUrl, "/events/a.jpg");
     assert.equal(slim[0]?.searchText, undefined);
-    assert.equal(slim[0]?.lineup, undefined);
+    assert.deepEqual(slim[0]?.lineup, ["DJ"]);
     assert.equal(slim[0]?.participants, undefined);
   });
 
@@ -445,5 +448,22 @@ describe("map-events", () => {
 
     const nov7 = new Date("2026-11-07T16:00:00.000Z");
     assert.deepEqual(buildCruiseLoopMapPins("en", copy, nov7), []);
+  });
+
+  it("pins today's cruise calls on the terminal", () => {
+    const dec23 = new Date("2026-12-23T16:00:00.000Z");
+    const events = cruiseCallEventsForLocale("en", dec23).filter(
+      (event) => event.date === "2026-12-23",
+    );
+    const pins = buildCruiseCallMapPins(events, dec23);
+    assert.equal(pins.length, 3);
+    assert.ok(pins.every((pin) => pin.id.startsWith("ship:")));
+    assert.ok(
+      pins.some(
+        (pin) =>
+          pin.events[0]?.lineup?.[0] === "MSC Grandiosa" &&
+          pin.lat === CRUISE_PORTS["taino-bay"].lat,
+      ),
+    );
   });
 });

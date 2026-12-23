@@ -234,7 +234,9 @@ function buildSocialDrafts(events: PartnerDigestEvent[], locale: Locale): string
 
 export async function buildPartnerDigest(locale: Locale): Promise<PartnerDigest> {
   const raw = await getPublicEvents({ locale, when: "weekend" });
-  const events = sortEventsForWeekendDigest(raw).map((e) => toDigestEvent(e, locale));
+  const events = sortEventsForWeekendDigest(
+    raw.filter((event) => !event.id.startsWith("cruise-call-")),
+  ).map((e) => toDigestEvent(e, locale));
   const eventsByCity = groupByCity(events);
   const { markdown, whatsapp } = formatMarkdown(events, locale);
 

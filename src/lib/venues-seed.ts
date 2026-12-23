@@ -2916,6 +2916,23 @@ export const SEED_VENUES: Venue[] = [
     googleReviewCount: 2,
     googleRatingFetchedAt: "2026-12-20T23:20:00.000Z",
   },
+  {
+    slug: "kibayo-cabarete",
+    name: "Kibayo Cabarete",
+    city: "Cabarete",
+    description:
+      "Boutique nature stay and group venue on the El Chocó lagoon at Tropical Goleta, Cabarete — eight rooms, an open thatched pavilion, and billed nights such as TIDES. About a 10-minute walk from Kite Beach and 10 minutes by car from Cabarete town. Google Maps lists phone +1 829-972-6343. Confirm public nights on Instagram @kibayocabarete · kibayo.com.",
+    // Google Maps place Kibayo Cabarete — 19.7616272, -70.4280454 (Plus Code QH6C+MQ). Address Tropical Goleta SN, Cabarete 57000. Not a Calle Principal strip bar.
+    lat: 19.7616272,
+    lng: -70.4280454,
+    emoji: "🌴",
+    instagram: "kibayocabarete",
+    phone: "+18299726343",
+    website: "https://www.kibayo.com/",
+    googleRating: 4.9,
+    googleReviewCount: 230,
+    googleRatingFetchedAt: "2026-12-23T04:45:00.000Z",
+  },
 ];
 
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */
@@ -3660,6 +3677,10 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   {
     pattern: /d\s*['´’]?\s*monchi\s*disco|dmonchidiscobar/i,
     slug: "d-monchi-disco-bar",
+  },
+  {
+    pattern: /kibayo(\s*cabarete)?|kibayocabarete/i,
+    slug: "kibayo-cabarete",
   },
 ];
 

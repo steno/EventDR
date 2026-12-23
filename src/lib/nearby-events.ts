@@ -11,6 +11,7 @@ import {
   getPocketForEvent,
   type WalkablePocket,
 } from "@/lib/walkable-pockets";
+import { isCruiseCallEvent } from "@/lib/cruise-call-events";
 
 /** Soft walk radius when events are not in a curated pocket together. */
 export const NEARBY_WALK_METERS = 900;
@@ -192,6 +193,7 @@ export function findNearbyTonight(
     if (candidate.id === source.id) continue;
     if (candidate.format === "digital") continue;
     if (candidate.temporarilyClosed) continue;
+    if (isCruiseCallEvent(candidate)) continue;
     if (
       excludeSameVenue &&
       source.venueSlug &&
@@ -352,6 +354,7 @@ export function findNearbyOnStrip(
     if (candidate.id === source.id) continue;
     if (candidate.format === "digital") continue;
     if (candidate.temporarilyClosed) continue;
+    if (isCruiseCallEvent(candidate)) continue;
     if (
       source.venueSlug &&
       candidate.venueSlug === source.venueSlug

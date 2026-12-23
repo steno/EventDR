@@ -18432,5 +18432,208 @@
       "angelcarelatv03"
     ],
     "imageEmoji": "🎄"
+  },
+  {
+    "id": "nueve-kelvin-gonzalez-2026-12-23",
+    "title": "Nueve — DJ Kelvin González · 23 dic",
+    "description": "DJ Kelvin González en Nueve Restaurante & Bar, Av. Luis Ginebra #45, Puerto Plata — miércoles 23 de diciembre de 2026 a las 9:00 PM. Cover no está impreso. Instagram @nueve_rd. Noche de DJ en Luis Ginebra — no es el Very Merry Mahjong de Nueve el 16 dic, ni Ámbar Lounge al lado en la misma franja.",
+    "date": "2026-12-23",
+    "time": "9:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Nueve Restaurante & Bar",
+    "venueSlug": "nueve-puerto-plata",
+    "address": "Av. Luis Ginebra #45, Puerto Plata",
+    "lat": 19.7894175,
+    "lng": -70.6788284,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/nueve_rd/",
+    "instagram": "nueve_rd",
+    "lineup": [
+      "DJ Kelvin González"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "d-monchi-noche-stripper-2026-12-25",
+    "title": "D’ Monchi Disco — Noche Stripper · 25 dic",
+    "description": "Noche Stripper en D’ Monchi Disco Bar, Calle Pepillo Salcedo 37, Don Gregorio, Maimón — viernes 25 de diciembre de 2026 a las 8:00 PM. Mixer DJ La Nota. Cover no está impreso. Llama o WhatsApp 829-848-4259 · Instagram @dmonchidiscobar. Noche de stripper para adultos en Maimón — no es el Sábado de Bandidos del mismo disco al día siguiente, ni Los Primos Disco Bar en Calle Principal.",
+    "date": "2026-12-25",
+    "time": "8:00 PM",
+    "location": "Maimón",
+    "venue": "D’ Monchi Disco Bar",
+    "venueSlug": "d-monchi-disco-bar",
+    "address": "Calle Pepillo Salcedo 37, Don Gregorio, Maimón, Puerto Plata",
+    "lat": 19.8234634,
+    "lng": -70.7767833,
+    "phone": "+18298484259",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/dmonchidiscobar/",
+    "instagram": "dmonchidiscobar",
+    "lineup": [
+      "DJ La Nota"
+    ],
+    "imageEmoji": "🪩",
+    "ageHint": "18-plus"
+  },
+  {
+    "id": "the-last-drink-party-de-la-persona-2026-12-25",
+    "title": "The Last Drink — Party de la Persona · 25 dic",
+    "description": "Party de la Persona en The Last Drink, próximo al Puente de la Guinea al lado de Repuesto Amin Cid (antiguo Maggy Bar), Calle José del Carmen Ariza, Barrio La Rigola, Puerto Plata — viernes 25 de diciembre de 2026 con música de DJ Yosma. Cover y hora de inicio no están impresos. Especiales: One, Light y Dura a RD$100, Corona a RD$150; hookah RD$400 toda la noche, con ventana del flyer 8:00–10:00 PM. Instagram @the_last_drink_pop · @djyosma. Viernes de street bar junto al puente — no es Party Alta Gama de The Last Drink el 12 dic, ni After Christmas de Twenty Disco el mismo viernes.",
+    "date": "2026-12-25",
+    "location": "Puerto Plata",
+    "venue": "The Last Drink",
+    "venueSlug": "the-last-drink",
+    "address": "Próximo al Puente de la Guinea, al lado de Repuesto Amin Cid (antiguo Maggy Bar), Calle José del Carmen Ariza, Barrio La Rigola, Puerto Plata",
+    "lat": 19.795615,
+    "lng": -70.695012,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/the_last_drink_pop/",
+    "instagram": "the_last_drink_pop",
+    "lineup": [
+      "DJ Yosma"
+    ],
+    "photoTags": [
+      "djyosma"
+    ],
+    "imageEmoji": "🍺"
+  },
+  {
+    "id": "d-monchi-sabado-de-bandidos-kitipo-2026-12-26",
+    "title": "D’ Monchi Disco — Sábado de Bandidos · 26 dic",
+    "description": "Sábado de Bandidos en D’ Monchi Disco Bar, Calle Pepillo Salcedo 37, Don Gregorio, Maimón — sábado 26 de diciembre de 2026 a las 8:00 PM con DJ Kitipo. Cover no está impreso. Llama o WhatsApp 829-848-4259 · Instagram @dmonchidiscobar · @djkitipo.01. Sábado de baile en Maimón — no es Noche Stripper la noche anterior, ni Noche de Soltera el lunes 28 dic.",
+    "date": "2026-12-26",
+    "time": "8:00 PM",
+    "location": "Maimón",
+    "venue": "D’ Monchi Disco Bar",
+    "venueSlug": "d-monchi-disco-bar",
+    "address": "Calle Pepillo Salcedo 37, Don Gregorio, Maimón, Puerto Plata",
+    "lat": 19.8234634,
+    "lng": -70.7767833,
+    "phone": "+18298484259",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/dmonchidiscobar/",
+    "instagram": "dmonchidiscobar",
+    "lineup": [
+      "DJ Kitipo"
+    ],
+    "photoTags": [
+      "djkitipo.01"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "hard-rock-nick-ken-2026-12-26",
+    "title": "Hard Rock — Nick & Ken · 26 dic",
+    "description": "Nick & Ken Night Music en Hard Rock Cafe Puerto Plata, Calle Duarte 7, El Batey, Sosúa — sábado 26 de diciembre de 2026 a las 8:30 PM. Sin cover. Reservas +1 849-505-7778 · Instagram @hardrockcafepuertoplata. Dúo en vivo en el escenario de Hard Rock — no es el set Cavalier Son de Nick Levesque el 18 dic, ni los clubes del mismo sábado en el centro.",
+    "date": "2026-12-26",
+    "time": "8:30 PM",
+    "location": "Sosúa",
+    "venue": "Hard Rock Cafe Puerto Plata",
+    "venueSlug": "hard-rock-sosua",
+    "address": "Calle Duarte 7, El Batey, Sosúa",
+    "lat": 19.7634107,
+    "lng": -70.5162309,
+    "phone": "+18495057778",
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/hardrockcafepuertoplata/",
+    "instagram": "hardrockcafepuertoplata",
+    "lineup": [
+      "Nick & Ken"
+    ],
+    "imageEmoji": "🎸"
+  },
+  {
+    "id": "d-monchi-noche-de-soltera-2026-12-28",
+    "title": "D’ Monchi Disco — Noche de Soltera · 28 dic",
+    "description": "Noche de Soltera en D’ Monchi Disco Bar, Calle Pepillo Salcedo 37, Don Gregorio, Maimón — lunes 28 de diciembre de 2026 a las 8:00 PM. Mixer DJ La Nota. Cover no está impreso. Llama o WhatsApp 829-848-4259 · Instagram @dmonchidiscobar. Lunes de solteras en Maimón — no es el Lunes Pal Que Puede del 21 dic, ni Sábado de Bandidos el 26 dic.",
+    "date": "2026-12-28",
+    "time": "8:00 PM",
+    "location": "Maimón",
+    "venue": "D’ Monchi Disco Bar",
+    "venueSlug": "d-monchi-disco-bar",
+    "address": "Calle Pepillo Salcedo 37, Don Gregorio, Maimón, Puerto Plata",
+    "lat": 19.8234634,
+    "lng": -70.7767833,
+    "phone": "+18298484259",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/dmonchidiscobar/",
+    "instagram": "dmonchidiscobar",
+    "lineup": [
+      "DJ La Nota"
+    ],
+    "imageEmoji": "💃"
+  },
+  {
+    "id": "kibayo-tides-2026-12-26",
+    "title": "Kibayo — TIDES · 26 dic",
+    "description": "TIDES en Kibayo, Tropical Goleta, Cabarete — sábado 26 de diciembre de 2026 de 6:00 PM a 11:00 PM. Music Is Our Color presenta a Gino Le Noir, Taïf y Carlos Arnaun; tribal, tech y melodic. Entrada 600 DOP. Música, comida y tragos. Instagram @kibayocabarete · +1 829-972-6343. Pin de Maps: Kibayo Cabarete, QH6C+MQ, en la laguna de El Chocó. Tarde-noche de DJ en el pabellón de la laguna — no es un club de la franja principal de Cabarete, ni el set de Nick & Ken en Hard Rock el mismo sábado en Sosúa.",
+    "date": "2026-12-26",
+    "time": "6:00 PM",
+    "location": "Cabarete",
+    "venue": "Kibayo Cabarete",
+    "venueSlug": "kibayo-cabarete",
+    "address": "Tropical Goleta SN, Cabarete",
+    "lat": 19.7616272,
+    "lng": -70.4280454,
+    "phone": "+18299726343",
+    "category": "music",
+    "categories": [
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$600",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/kibayocabarete/",
+    "instagram": "kibayocabarete",
+    "lineup": [
+      "Gino Le Noir",
+      "Taïf",
+      "Carlos Arnaun"
+    ],
+    "imageEmoji": "🎶"
   }
 ]

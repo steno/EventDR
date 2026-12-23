@@ -474,6 +474,7 @@ export function pickTodaySpotlights(
   }
   const open = events.filter((event) => {
     if (hardExcludeIds.has(event.id)) return false;
+    if (event.id.startsWith("cruise-call-")) return false;
     const status = getEventLiveStatus(event, asOf);
     if (SKIP_STATUSES.has(status)) return false;
     if (options.onlyTodaySpecials) return isSpecial(event);

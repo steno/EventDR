@@ -508,7 +508,15 @@ export function VenuePage({
                   {venue.name}
                 </h1>
                 {glance ? (
-                  <div className="mt-3 rounded-2xl bg-neutral-100 px-3.5 py-3 dark:bg-neutral-800">
+                  <IntentLink
+                    href={eventDetailPath(locale, glance.eventId)}
+                    pendingFeedback
+                    onClick={() =>
+                      rememberReturnPath(listReturnTo, venue.name)
+                    }
+                    aria-label={`${dict.detail.viewEvent}: ${glance.headline}`}
+                    className="mt-3 block rounded-2xl bg-neutral-100 px-3.5 py-3 ring-1 ring-transparent transition-[transform,box-shadow,background-color,ring-color] duration-200 touch-manipulation [-webkit-tap-highlight-color:transparent] hover:bg-neutral-200/80 hover:ring-orange-400/40 active:scale-[0.99] dark:bg-neutral-800 dark:hover:bg-neutral-700/80 dark:hover:ring-orange-500/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                  >
                     <p className="text-sm font-bold text-neutral-900 dark:text-neutral-100">
                       {glance.headline}
                     </p>
@@ -526,16 +534,10 @@ export function VenuePage({
                         })}
                       </p>
                     ) : null}
-                    <IntentLink
-                      href={eventDetailPath(locale, glance.eventId)}
-                      onClick={() =>
-                        rememberReturnPath(listReturnTo, venue.name)
-                      }
-                      className="mt-2 inline-flex text-sm font-bold text-orange-700 dark:text-orange-300"
-                    >
+                    <span className="mt-2 inline-flex text-sm font-bold text-orange-700 dark:text-orange-300">
                       {dict.detail.viewEvent}
-                    </IntentLink>
-                  </div>
+                    </span>
+                  </IntentLink>
                 ) : null}
                 {walkablePocket ? (
                   <PocketPlaceHint

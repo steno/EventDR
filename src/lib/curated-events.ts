@@ -2709,6 +2709,47 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "twenty-disco-lounge",
     sourceUrl: "https://www.instagram.com/twenty_disco_lounge/",
   },
+  "kibayo-tides-2026-12-26": {
+    isFree: false,
+    admissionPrice: "RD$600",
+    phone: "+18299726343",
+    venueSlug: "kibayo-cabarete",
+    sourceUrl: "https://www.instagram.com/kibayocabarete/",
+  },
+  "nueve-kelvin-gonzalez-2026-12-23": {
+    callForPricing: true,
+    venueSlug: "nueve-puerto-plata",
+    sourceUrl: "https://www.instagram.com/nueve_rd/",
+  },
+  "d-monchi-noche-stripper-2026-12-25": {
+    callForPricing: true,
+    phone: "+18298484259",
+    venueSlug: "d-monchi-disco-bar",
+    sourceUrl: "https://www.instagram.com/dmonchidiscobar/",
+  },
+  "the-last-drink-party-de-la-persona-2026-12-25": {
+    callForPricing: true,
+    venueSlug: "the-last-drink",
+    sourceUrl: "https://www.instagram.com/the_last_drink_pop/",
+  },
+  "d-monchi-sabado-de-bandidos-kitipo-2026-12-26": {
+    callForPricing: true,
+    phone: "+18298484259",
+    venueSlug: "d-monchi-disco-bar",
+    sourceUrl: "https://www.instagram.com/dmonchidiscobar/",
+  },
+  "hard-rock-nick-ken-2026-12-26": {
+    isFree: true,
+    phone: "+18495057778",
+    venueSlug: "hard-rock-sosua",
+    sourceUrl: "https://www.instagram.com/hardrockcafepuertoplata/",
+  },
+  "d-monchi-noche-de-soltera-2026-12-28": {
+    callForPricing: true,
+    phone: "+18298484259",
+    venueSlug: "d-monchi-disco-bar",
+    sourceUrl: "https://www.instagram.com/dmonchidiscobar/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

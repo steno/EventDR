@@ -4,6 +4,7 @@ import { EventsMapPage } from "@/components/EventsMapPage";
 import { isValidLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { eventsWithMapPins, slimEventsForMap } from "@/lib/map-events";
+import { isCruiseCallEvent } from "@/lib/cruise-call-events";
 import { getPublicEvents } from "@/lib/public-events";
 import { buildAlternates } from "@/lib/seo";
 
@@ -46,9 +47,12 @@ export default async function Page({
         : null;
 
   const dict = getDictionary(locale);
-  const events = slimEventsForMap(
-    eventsWithMapPins(await getPublicEvents({ locale })),
-  );
+  // Pin cards show the event bill — list payloads strip descriptions.
+  const catalog = await getPublicEvents({ locale, keepDescription: true });
+  const events = slimEventsForMap([
+    ...eventsWithMapPins(catalog),
+    ...catalog.filter((event) => isCruiseCallEvent(event)),
+  ]);
 
   return (
     <>

@@ -17,7 +17,7 @@ import { FeatureSpecialModal } from "@/components/FeatureSpecialModal";
 import { ChristmasDecor } from "@/components/ChristmasDecor";
 import { HalloweenSpiders } from "@/components/HalloweenSpiders";
 import { HomeAlerts } from "@/components/HomeAlerts";
-import { HorizontalScrollEdgeFades } from "@/components/HorizontalScrollEdgeFades";
+import { HorizontalRailScrollCue } from "@/components/HorizontalRailScrollCue";
 import { IntentLink, warmRoutesIdle } from "@/components/IntentLink";
 import {
   SNAP_RAIL_PEEK_CLASS,
@@ -746,7 +746,13 @@ const TodayHighlightsComponent = ({
             ))}
           </div>
           <div className={desktopScrollRail ? undefined : "sm:hidden"}>
-            <HorizontalScrollEdgeFades canScrollRight={canScrollRight} />
+            <HorizontalRailScrollCue
+              canScrollRight={canScrollRight}
+              nextLabel={dict.events.scrollRailNext}
+              onNext={() =>
+                scrollToIndex(Math.min(activeIndex + 1, railItemCount - 1))
+              }
+            />
           </div>
         </div>
       )}

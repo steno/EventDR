@@ -300,6 +300,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "kiandy-ranch-villa-isabela": "kiandy-ranch-villa-isabela.jpg",
   // POP-supplied lounge / bar interior (Calle Pepillo Salcedo 37, Maimón).
   "d-monchi-disco-bar": "d-monchi-disco-bar-lounge.jpg",
+  // POP-supplied entrance kiosk / Kibayo sign, thatched house behind (Tropical Goleta).
+  "kibayo-cabarete": "kibayo-cabarete-entrance.jpg",
 };
 
 /** Cache-busted URL for general venue thumbnails / JSON-LD. */
@@ -341,6 +343,8 @@ const VENUE_HERO_OBJECT_POSITION: Record<string, string> = {
   "vaca-sagrada-puerto-plata": "object-top",
   // Portrait lounge — keep the bar and ceiling lights in wide card crops.
   "d-monchi-disco-bar": "object-center",
+  // Entrance sign sits low in the frame — keep the Kibayo roundel in wide crops.
+  "kibayo-cabarete": "object-bottom",
 };
 
 export function getVenueHeroObjectPosition(slug: string): string {

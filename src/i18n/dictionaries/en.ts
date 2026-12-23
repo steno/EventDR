@@ -116,9 +116,13 @@ export type Dictionary = {
     seeAllSpecials: string;
     /** Home section: dated one-offs that start today (hidden when empty). */
     todaysSpecials: string;
+    /** Home rail: cruise ships in port today. */
+    shipsInToday: string;
     /** Desktop specials rail — previous / next when more than 3 cards. */
     scrollSpecialsPrev: string;
     scrollSpecialsNext: string;
+    /** Mobile home rail — tap the trailing chevron for the next snap. */
+    scrollRailNext: string;
     /** Home seasonal Halloween rail (under Happening today while live). */
     halloween: string;
     /** Home Halloween see-all when more than the visible slides. */
@@ -492,6 +496,8 @@ export type Dictionary = {
     metaDescription: string;
     eyebrow: string;
     shipPill: string;
+    planThisShip: string;
+    ashoreToday: string;
     choosePort: string;
     portLabel: string;
     tainoBay: string;
@@ -909,8 +915,10 @@ export const en: Dictionary = {
     seeAllToday: "More today",
     seeAllSpecials: "More specials",
     todaysSpecials: "Specials",
+    shipsInToday: "Ships in today",
     scrollSpecialsPrev: "Previous specials",
     scrollSpecialsNext: "Next specials",
+    scrollRailNext: "See more in this row",
     halloween: "Halloween",
     seeAllHalloween: "See all Halloween",
     christmas: "Navidad",
@@ -1258,6 +1266,8 @@ export const en: Dictionary = {
       "What actually fits before you sail from {port}: walkable downtown loops, taxi times, and today’s events — not the ship excursion desk.",
     eyebrow: "Cruise day",
     shipPill: "I'm on a ship today",
+    planThisShip: "I'm on this ship",
+    ashoreToday: "I'm ashore — watch times",
     choosePort: "Which port did you dock at?",
     portLabel: "Your port",
     tainoBay: "Taino Bay",
