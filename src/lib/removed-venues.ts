@@ -30,6 +30,8 @@ export const REMOVED_VENUE_SLUGS = new Set([
   "cheers-bar-sosua",
   // Google Maps permanently closed (Dec 2026) — Luis Ginebra disco bar.
   "luna-lounge-lcb",
+  // Extra Casa Tuvà slug from this batch — catalog keeps casa-tuva-cabarete only.
+  "casa-tuva-playa-dorada",
 ]);
 
 /** Stub / alias slugs → canonical seed slug (301 on venue pages). */
@@ -38,6 +40,8 @@ export const VENUE_SLUG_REDIRECTS: Record<string, string> = {
   "parque-de-beisbol-jose-briceno": "parque-jose-briceno",
   // Misnamed AquaGym operator stub → club place (AquaGym is the swim program, not the venue).
   "aquagym-costambar": "los-mangos-costambar",
+  // Casa Tuvà already existed as casa-tuva-cabarete; drop the extra slug.
+  "casa-tuva-playa-dorada": "casa-tuva-cabarete",
 };
 
 /**

@@ -18632,5 +18632,245 @@
       "Carlos Arnaun"
     ],
     "imageEmoji": "🎶"
+  },
+  {
+    "id": "punto-frio-show-de-strippers-2026-12-24",
+    "date": "2026-12-24",
+    "location": "Veragua",
+    "venue": "Punto Frío Life Bar",
+    "venueSlug": "punto-frio-life-bar",
+    "address": "C/ Duarte #51, Villa Progreso, Veragua (Distrito Municipal Veragua), Gaspar Hernández",
+    "lat": 19.66984,
+    "lng": -70.36949,
+    "phone": "+18099825850",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/puntofrio_lifebar/",
+    "instagram": "puntofrio_lifebar",
+    "lineup": [
+      "DJ Monarka El Therian",
+      "DJ Mambo",
+      "Live mix"
+    ],
+    "photoTags": [
+      "dj_monarka"
+    ],
+    "imageEmoji": "🪩",
+    "ageHint": "18-plus",
+    "title": "Punto Frío — Show de Strippers · 24 déc",
+    "description": "Show de Strippers au Punto Frío Life Bar, C/ Duarte #51, Villa Progreso, Veragua — jeudi 24 décembre 2026. DJ Monarka El Therian et DJ Mambo en live mix. Offres sur le flyer : double Reserva + hookah 2 000 RD$, cubetazo Presidente 1 250 RD$, cubetazo de 10 Presidente 1 000 RD$. Cover et heure de début non imprimés. Info et RSVP WhatsApp 809-982-5850 · Instagram @puntofrio_lifebar. Soirée strippers adulte à Veragua — pas le dimanche DJ Monarka précédent au Punto Frío, ni la Noche Stripper de D’ Monchi le soir de Noël à Maimón."
+  },
+  {
+    "id": "terraza-isla-deury-2026-12-25",
+    "date": "2026-12-25",
+    "time": "9:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Terraza Isla",
+    "venueSlug": "terraza-isla-puerto-plata",
+    "address": "Calle 12 de Julio No. 88, esquina 27 de Febrero, Puerto Plata",
+    "lat": 19.79482,
+    "lng": -70.684878,
+    "category": "christmas",
+    "categories": [
+      "music",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/terrazaisla/",
+    "instagram": "terrazaisla",
+    "lineup": [
+      "Deury"
+    ],
+    "imageEmoji": "🎄",
+    "title": "Terraza Isla — Deury Navidad · 25 déc",
+    "description": "Deury en live à Terraza Isla, Calle 12 de Julio No. 88 esquina 27 de Febrero, Puerto Plata — vendredi 25 décembre 2026 à 21 h. Entrée gratuite. La légende annonce une soirée de Navidad au rythme típico. Terrasse au-dessus des pompes Shell / Bomba Isla — pas le vendredi Caballitos précédent à Terraza Isla, ni un club du Malecón. Instagram @terrazaisla."
+  },
+  {
+    "id": "037-bar-crazy-design-2026-12-27",
+    "date": "2026-12-27",
+    "time": "9:00 PM",
+    "location": "Puerto Plata",
+    "venue": "037 Bar Restaurante",
+    "venueSlug": "037-bar-restaurant",
+    "address": "Av. Gregorio Luperón #34, Malecón, Puerto Plata",
+    "lat": 19.7992,
+    "lng": -70.6904,
+    "phone": "+18497851822",
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/037barrestaurant/",
+    "instagram": "037barrestaurant",
+    "lineup": [
+      "Crazy Design"
+    ],
+    "imageEmoji": "🎤",
+    "title": "037 Bar — Crazy Design · 27 déc",
+    "description": "Crazy Design en live au 037 Bar Restaurante, Av. Gregorio Luperón #34, Malecón, Puerto Plata — dimanche 27 décembre 2026 dès 21 h. Entrée entièrement gratuite. Soirée live du bar de fruits de mer du Malecón — pas le vendredi Narciso précédent au 037, ni Victrola 037 Sports Bar sur la même avenue. Instagram @037barrestaurant · WhatsApp +1 849-785-1822."
+  },
+  {
+    "id": "casa-tuva-playa-dorada-black-white-nye-2026-12-31",
+    "date": "2026-12-31",
+    "location": "Cabarete",
+    "venue": "Casa Tuvá Cabarete",
+    "venueSlug": "casa-tuva-cabarete",
+    "address": "Calle Principal, Punta Goleta, Cabarete 57000",
+    "lat": 19.759052,
+    "lng": -70.418831,
+    "phone": "+18093501409",
+    "category": "christmas",
+    "categories": [
+      "food-drinks",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "100 $ US par personne · boissons non comprises",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/casatuvaplayadorada/",
+    "instagram": "casatuvaplayadorada",
+    "lineup": [
+      "DJ Danny Núñez",
+      "Italian buffet"
+    ],
+    "imageEmoji": "🥂",
+    "title": "Casa Tuvá — Black & White NYE · 31 déc",
+    "description": "Réveillon Black & White à Casa Tuvá, Calle Principal, Punta Goleta, Cabarete — jeudi 31 décembre 2026. Buffet italien et DJ Danny Núñez. Dress code Black & White. 100 $ US par personne, boissons non comprises. Réservations +1 809 350 1409 · Instagram @casatuvaplayadorada. L’heure de début n’est pas imprimée. Dîner du Nouvel An à Casa Tuvá — pas le buffet de gala de Serenade le même soir à Villa Taina."
+  },
+  {
+    "id": "ocean-world-terrace-nye-2027-2026-12-31",
+    "date": "2026-12-31",
+    "location": "Puerto Plata",
+    "venue": "Terraza Ocean World",
+    "venueSlug": "ocean-world",
+    "address": "Calle Principal #3, Cofresí, Puerto Plata",
+    "lat": 19.8263296,
+    "lng": -70.7320518,
+    "phone": "+18295219736",
+    "category": "christmas",
+    "categories": [
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/oceanworldterrace/",
+    "instagram": "oceanworldterrace",
+    "lineup": [
+      "Feux d’artifice",
+      "Espace photo",
+      "Vidéo 360 jusqu’à 23 h",
+      "Compte à rebours sur grand écran"
+    ],
+    "imageEmoji": "🎆",
+    "title": "Ocean World Terrace — NYE 2027 · 31 déc",
+    "description": "Soirée du Nouvel An à Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — jeudi 31 décembre 2026. Le post n’imprime pas d’heure de début, donc l’entrée suit l’horaire normal du jeudi : Google Maps indique 11 h–2 h. Entrée gratuite. Feux d’artifice, accessoires du Nouvel An pour tous les invités, espace photo, vidéos 360 jusqu’à 23 h et compte à rebours sur grand écran. Pas de mineurs après 20 h. Capacité limitée ; tables par ordre d’arrivée. Información 829-521-9736 · Instagram @oceanworldterrace. Réveillon sur la terrasse de Cofresí — pas la billetterie du parc des dauphins, ni le dîner Black & White de Casa Tuvá le même soir.",
+    "isFree": true,
+    "time": "11:00 AM"
+  },
+  {
+    "id": "rancho-catalina-sarah-graciano-2026-12-27",
+    "date": "2026-12-27",
+    "time": "2:30 PM",
+    "location": "Puerto Plata",
+    "venue": "Rancho La Catalina",
+    "venueSlug": "rancho-catalina-puerto-plata",
+    "address": "El Cupey, Puerto Plata",
+    "lat": 19.7235751,
+    "lng": -70.7050601,
+    "phone": "+18097813737",
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/rancholacatalina/",
+    "instagram": "rancholacatalina",
+    "lineup": [
+      "Sarah Graciano"
+    ],
+    "imageEmoji": "🎤",
+    "title": "Rancho La Catalina — Sarah Graciano · 27 déc",
+    "description": "Sarah Graciano en live à Rancho La Catalina, El Cupey, Puerto Plata — dimanche 27 décembre 2026 à 14 h 30. Sans cover. Après-midi de musique live et cuisine de ranch. Appelez +1 809-781-3737 · Instagram @rancholacatalina. Pin Maps : La Catalina, P7FV+CX. Set du dimanche au ranch — pas l’après-midi de Navidad avec Daniel Galán le 25 déc, ni la soirée Crazy Design au 037 Bar le même dimanche sur le Malecón."
+  },
+  {
+    "id": "tiki-bar-christmas-poche-2026-12-25",
+    "date": "2026-12-25",
+    "time": "11:00 PM",
+    "location": "Cabarete",
+    "venue": "Tiki Bar Cabarete",
+    "venueSlug": "tiki-bar-cabarete",
+    "address": "Central Cabarete, near Casino #1",
+    "lat": 19.7500571,
+    "lng": -70.4070413,
+    "category": "christmas",
+    "categories": [
+      "music",
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/tikibarcabarete/",
+    "instagram": "tikibarcabarete",
+    "lineup": [
+      "Poché Jáquez"
+    ],
+    "photoTags": [
+      "poche_is_music"
+    ],
+    "imageEmoji": "🎄",
+    "title": "Tiki Bar — Tiki Christmas · 25 déc",
+    "description": "Tiki Christmas avec les beats de Poché Jáquez au Tiki Bar Cabarete Beach Club, centre de Cabarete près du Casino #1 — vendredi 25 décembre 2026 à 23 h. Le cover n’est pas imprimé. Instagram @tikibarcabarete · @poche_is_music. Soirée tardive de Noël à Cabarete — pas le Retromix précédent de Poché le 28 nov, ni le set de Deury à Terraza Isla le même vendredi à Puerto Plata."
+  },
+  {
+    "id": "twenty-disco-new-year-madness-soky-2026-12-31",
+    "title": "Twenty Disco — New Year Madness · 31 déc",
+    "description": "New Year Madness au Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — jeudi 31 décembre 2026. DLS Events et Stylusion Events présentent DJ Soky, avec d’autres surprises annoncées. Cover et heure de début non imprimés. Instagram @stylusionevents · @djsoky · @twenty_disco_lounge. Disco du Nouvel An au mall — pas le dîner Black & White de Casa Tuvá le même soir à Cabarete, ni le compte à rebours gratuit de la Terrasse Ocean World à Cofresí.",
+    "date": "2026-12-31",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/stylusionevents/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "DJ Soky"
+    ],
+    "photoTags": [
+      "djsoky",
+      "stylusionevents"
+    ],
+    "imageEmoji": "🥂"
   }
 ]

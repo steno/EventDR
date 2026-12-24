@@ -640,6 +640,20 @@ const FILE_TO_EVENT_ID = {
   "hard-rock-nick-ken-2026-12-26.jpg": "hard-rock-nick-ken-2026-12-26",
   "d-monchi-noche-de-soltera-2026-12-28.jpg":
     "d-monchi-noche-de-soltera-2026-12-28",
+  "punto-frio-show-de-strippers-2026-12-24.jpg":
+    "punto-frio-show-de-strippers-2026-12-24",
+  "terraza-isla-deury-2026-12-25.jpg": "terraza-isla-deury-2026-12-25",
+  "037-bar-crazy-design-2026-12-27.jpg": "037-bar-crazy-design-2026-12-27",
+  "casa-tuva-playa-dorada-nye-2026-12-31.jpg":
+    "casa-tuva-playa-dorada-black-white-nye-2026-12-31",
+  "ocean-world-terrace-nye-2026-12-31.jpg":
+    "ocean-world-terrace-nye-2027-2026-12-31",
+  "rancho-catalina-sarah-graciano-2026-12-27.jpg":
+    "rancho-catalina-sarah-graciano-2026-12-27",
+  "tiki-bar-christmas-poche-2026-12-25.jpg":
+    "tiki-bar-christmas-poche-2026-12-25",
+  "twenty-disco-new-year-madness-soky-2026-12-31.jpg":
+    "twenty-disco-new-year-madness-soky-2026-12-31",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":
@@ -1325,6 +1339,7 @@ const FILE_TO_VENUE_SLUG = {
   "terraza-isla-puerto-plata.jpg": "terraza-isla-puerto-plata",
   "pregame-roof-puerto-plata.jpg": "pregame-roof-puerto-plata",
   "casa-tuva-cabarete.jpg": "casa-tuva-cabarete",
+  "casa-tuva-playa-chiquita.jpg": "casa-tuva-cabarete",
   "cedaky-mall.jpg": "cedaky-mall",
   "baseballpark.png": "parque-jose-briceno",
   "asa-surviaval.jpeg": "club-deportivo-fantastico",

@@ -1127,8 +1127,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Casa Tuvá Cabarete",
     },
     description: {
-      es: "Restaurante de influencia italiana en Calle Principal, Punta Goleta, Cabarete (también Restaurant Tuvá / Casa Tuva) — cena, terraza y noches de música en vivo frente al agua. Reserva +1 849-925-8818 · Instagram @casatuvaplayadorada · tuvacabarete.com. Preparan apertura en Playa Dorada — clava esta ubicación de Calle Principal en Cabarete para carteles de Cabarete, no Playa Dorada Mall ni Aura Beach Club.",
-      fr: "Restaurant d’influence italienne sur Calle Principal, Punta Goleta, Cabarete (aussi Restaurant Tuvá / Casa Tuva) — dîner, terrasse et soirées live face à l’eau. Réservez +1 849-925-8818 · Instagram @casatuvaplayadorada · tuvacabarete.com. Ouverture Playa Dorada en préparation — épinglez cette adresse Calle Principal à Cabarete pour les bills Cabarete, pas Playa Dorada Mall ni Aura Beach Club.",
+      es: "Restaurante de influencia italiana en Calle Principal, Punta Goleta, Cabarete (también Restaurant Tuvá / Casa Tuva) — cena, terraza y noches de música en vivo frente al agua. Reserva +1 849-925-8818 · Instagram @casatuvaplayadorada · tuvacabarete.com. Clava esta ubicación de Calle Principal en Cabarete, no Playa Dorada Mall ni Aura Beach Club.",
+      fr: "Restaurant d’influence italienne sur Calle Principal, Punta Goleta, Cabarete (aussi Restaurant Tuvá / Casa Tuva) — dîner, terrasse et soirées live face à l’eau. Réservez +1 849-925-8818 · Instagram @casatuvaplayadorada · tuvacabarete.com. Épinglez cette adresse Calle Principal à Cabarete, pas Playa Dorada Mall ni Aura Beach Club.",
     },
   },
   "cedaky-mall": {

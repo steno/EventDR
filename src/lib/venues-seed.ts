@@ -1966,8 +1966,9 @@ export const SEED_VENUES: Venue[] = [
     city: "Puerto Plata",
     description:
       "Countryside ranch dining in El Cupey — parrilla, local produce, mountain views, and a family-friendly open-air estate. Reservations recommended on Sundays.",
-    lat: 19.7371866,
-    lng: -70.7253286,
+    // Google Maps place La Catalina — 19.7235751, -70.7050601 (Plus Code P7FV+CX Cupey). Phone (809) 781-3737. Not the El Cupey hamlet centroid.
+    lat: 19.7235751,
+    lng: -70.7050601,
     emoji: "🥩",
     instagram: "rancholacatalina",
     phone: "+18097813737",
@@ -2176,7 +2177,7 @@ export const SEED_VENUES: Venue[] = [
     name: "Casa Tuvá Cabarete",
     city: "Cabarete",
     description:
-      "Italian-influenced beach restaurant on Calle Principal in Punta Goleta, Cabarete (also Restaurant Tuvá / Casa Tuva) — dinner, outdoor seating, and live-music nights facing the water. Reserve +1 849-925-8818 · Instagram @casatuvaplayadorada · tuvacabarete.com. Preparing a Playa Dorada opening — pin this Cabarete Calle Principal location for Cabarete bills, not Playa Dorada Mall or Aura Beach Club.",
+      "Italian-influenced beach restaurant on Calle Principal in Punta Goleta, Cabarete (also Restaurant Tuvá / Casa Tuva) — dinner, outdoor seating, and live-music nights facing the water. Reserve +1 849-925-8818 · Instagram @casatuvaplayadorada · tuvacabarete.com. Pin this Cabarete Calle Principal location, not Playa Dorada Mall or Aura Beach Club.",
     // Places / OpenTable — Calle Principal, Punta Goleta.
     lat: 19.759052,
     lng: -70.418831,
@@ -2938,7 +2939,7 @@ export const SEED_VENUES: Venue[] = [
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */
 const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   {
-    pattern: /casa\s*tuv[aá]|restaurant\s*tuv[aá]|tuv[aá]\s*cabarete|casatuvaplayadorada/i,
+    pattern: /casa\s*tuv[aàá]|restaurant\s*tuv[aàá]|tuv[aàá]\s*cabarete/i,
     slug: "casa-tuva-cabarete",
   },
   {

@@ -1506,11 +1506,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "casa-tuva-cabarete": {
-    body: "Beach Italian on Calle Principal in Punta Goleta — reserve +1 849-925-8818 for dinner/live nights, and don’t send guests to the upcoming Playa Dorada site or Aura Beach Club by mistake.",
+    body: "Beach Italian on Calle Principal in Punta Goleta — reserve +1 849-925-8818 for dinner and live nights, and don’t send guests to Aura Beach Club by mistake.",
     localized: {
-      en: "Beach Italian on Calle Principal in Punta Goleta — reserve +1 849-925-8818 for dinner/live nights, and don’t send guests to the upcoming Playa Dorada site or Aura Beach Club by mistake.",
-      es: "Italiano frente a la playa en Calle Principal, Punta Goleta — reserva +1 849-925-8818 para cena/live, y no mandes gente al local de Playa Dorada que viene ni a Aura Beach Club por error.",
-      fr: "Italien face à la plage sur Calle Principal, Punta Goleta — réservez +1 849-925-8818 pour dîner/live, et n’envoyez pas du monde vers le futur site Playa Dorada ni Aura Beach Club par erreur.",
+      en: "Beach Italian on Calle Principal in Punta Goleta — reserve +1 849-925-8818 for dinner and live nights, and don’t send guests to Aura Beach Club by mistake.",
+      es: "Italiano frente a la playa en Calle Principal, Punta Goleta — reserva +1 849-925-8818 para cena y noches en vivo, y no mandes gente a Aura Beach Club por error.",
+      fr: "Italien face à la plage sur Calle Principal, Punta Goleta — réservez +1 849-925-8818 pour dîner et soirées live, et n’envoyez pas du monde vers Aura Beach Club par erreur.",
     },
   },
   "cedaky-mall": {

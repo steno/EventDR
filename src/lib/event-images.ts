@@ -250,6 +250,20 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "hard-rock-nick-ken-2026-12-26": "hard-rock-nick-ken-2026-12-26.jpg",
   "d-monchi-noche-de-soltera-2026-12-28":
     "d-monchi-noche-de-soltera-2026-12-28.jpg",
+  "punto-frio-show-de-strippers-2026-12-24":
+    "punto-frio-show-de-strippers-2026-12-24.jpg",
+  "terraza-isla-deury-2026-12-25": "terraza-isla-deury-2026-12-25.jpg",
+  "037-bar-crazy-design-2026-12-27": "037-bar-crazy-design-2026-12-27.jpg",
+  "casa-tuva-playa-dorada-black-white-nye-2026-12-31":
+    "casa-tuva-playa-dorada-nye-2026-12-31.jpg",
+  "ocean-world-terrace-nye-2027-2026-12-31":
+    "ocean-world-terrace-nye-2026-12-31.jpg",
+  "rancho-catalina-sarah-graciano-2026-12-27":
+    "rancho-catalina-sarah-graciano-2026-12-27.jpg",
+  "tiki-bar-christmas-poche-2026-12-25":
+    "tiki-bar-christmas-poche-2026-12-25.jpg",
+  "twenty-disco-new-year-madness-soky-2026-12-31":
+    "twenty-disco-new-year-madness-soky-2026-12-31.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1631,6 +1645,14 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "d-monchi-sabado-de-bandidos-kitipo-2026-12-26": "object-center",
   "hard-rock-nick-ken-2026-12-26": "object-center",
   "d-monchi-noche-de-soltera-2026-12-28": "object-center",
+  "punto-frio-show-de-strippers-2026-12-24": "object-center",
+  "terraza-isla-deury-2026-12-25": "object-center",
+  "037-bar-crazy-design-2026-12-27": "object-center",
+  "casa-tuva-playa-dorada-black-white-nye-2026-12-31": "object-center",
+  "ocean-world-terrace-nye-2027-2026-12-31": "object-center",
+  "rancho-catalina-sarah-graciano-2026-12-27": "object-center",
+  "tiki-bar-christmas-poche-2026-12-25": "object-center",
+  "twenty-disco-new-year-madness-soky-2026-12-31": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -2639,6 +2661,14 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "d-monchi-sabado-de-bandidos-kitipo-2026-12-26.jpg",
   "hard-rock-nick-ken-2026-12-26.jpg",
   "d-monchi-noche-de-soltera-2026-12-28.jpg",
+  "punto-frio-show-de-strippers-2026-12-24.jpg",
+  "terraza-isla-deury-2026-12-25.jpg",
+  "037-bar-crazy-design-2026-12-27.jpg",
+  "casa-tuva-playa-dorada-nye-2026-12-31.jpg",
+  "ocean-world-terrace-nye-2026-12-31.jpg",
+  "rancho-catalina-sarah-graciano-2026-12-27.jpg",
+  "tiki-bar-christmas-poche-2026-12-25.jpg",
+  "twenty-disco-new-year-madness-soky-2026-12-31.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",

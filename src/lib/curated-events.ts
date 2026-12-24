@@ -2750,6 +2750,84 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "d-monchi-disco-bar",
     sourceUrl: "https://www.instagram.com/dmonchidiscobar/",
   },
+  "punto-frio-show-de-strippers-2026-12-24": {
+    callForPricing: true,
+    phone: "+18099825850",
+    venueSlug: "punto-frio-life-bar",
+    sourceUrl: "https://www.instagram.com/puntofrio_lifebar/",
+  },
+  "terraza-isla-deury-2026-12-25": {
+    isFree: true,
+    venueSlug: "terraza-isla-puerto-plata",
+    sourceUrl: "https://www.instagram.com/terrazaisla/",
+  },
+  "037-bar-crazy-design-2026-12-27": {
+    isFree: true,
+    phone: "+18497851822",
+    venueSlug: "037-bar-restaurant",
+    sourceUrl: "https://www.instagram.com/037barrestaurant/",
+  },
+  "casa-tuva-playa-dorada-black-white-nye-2026-12-31": {
+    isFree: false,
+    admissionPrice: "US$100 per person · drinks not included",
+    phone: "+18093501409",
+    venue: "Casa Tuvá Cabarete",
+    venueSlug: "casa-tuva-cabarete",
+    location: "Cabarete",
+    address: "Calle Principal, Punta Goleta, Cabarete 57000",
+    lat: 19.759052,
+    lng: -70.418831,
+    sourceUrl: "https://www.instagram.com/casatuvaplayadorada/",
+    title: "Casa Tuvá — Black & White NYE · 31 Dec",
+    description:
+      "Black & White New Year’s Eve at Casa Tuvá, Calle Principal, Punta Goleta, Cabarete — Thursday 31 December 2026. Italian buffet and DJ Danny Núñez. Dress code Black & White. US$100 per person, drinks not included. Reservations +1 809 350 1409 · Instagram @casatuvaplayadorada. Start time is not printed. Casa Tuvá NYE dinner — not Serenade’s gala buffet the same night at Villa Taina.",
+    localized: {
+      title: {
+        en: "Casa Tuvá — Black & White NYE · 31 Dec",
+        es: "Casa Tuvá — Black & White NYE · 31 dic",
+        fr: "Casa Tuvá — Black & White NYE · 31 déc",
+      },
+      description: {
+        en: "Black & White New Year’s Eve at Casa Tuvá, Calle Principal, Punta Goleta, Cabarete — Thursday 31 December 2026. Italian buffet and DJ Danny Núñez. Dress code Black & White. US$100 per person, drinks not included. Reservations +1 809 350 1409 · Instagram @casatuvaplayadorada. Start time is not printed. Casa Tuvá NYE dinner — not Serenade’s gala buffet the same night at Villa Taina.",
+        es: "Nochevieja Black & White en Casa Tuvá, Calle Principal, Punta Goleta, Cabarete — jueves 31 de diciembre de 2026. Buffet italiano y DJ Danny Núñez. Dress code Black & White. US$100 por persona, bebidas no incluidas. Reservas +1 809 350 1409 · Instagram @casatuvaplayadorada. La hora de inicio no está impresa. Cena de fin de año en Casa Tuvá — no es el buffet de gala de Serenade la misma noche en Villa Taina.",
+        fr: "Réveillon Black & White à Casa Tuvá, Calle Principal, Punta Goleta, Cabarete — jeudi 31 décembre 2026. Buffet italien et DJ Danny Núñez. Dress code Black & White. 100 $ US par personne, boissons non comprises. Réservations +1 809 350 1409 · Instagram @casatuvaplayadorada. L’heure de début n’est pas imprimée. Dîner du Nouvel An à Casa Tuvá — pas le buffet de gala de Serenade le même soir à Villa Taina.",
+      },
+    },
+  },
+  "ocean-world-terrace-nye-2027-2026-12-31": {
+    isFree: true,
+    callForPricing: null,
+    time: "11:00 AM",
+    phone: "+18295219736",
+    venueSlug: "ocean-world",
+    sourceUrl: "https://www.instagram.com/oceanworldterrace/",
+    lineup: [
+      "Fireworks",
+      "Photo space",
+      "360 video until 11 PM",
+      "Countdown on the big screen",
+    ],
+    description:
+      "New Year’s Eve party at Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — Thursday 31 December 2026. The post does not print a party start, so doors follow the terrace’s normal Thursday opening: Google Maps lists 11:00 AM–2:00 AM. Free entry. Fireworks, New Year accessories for every guest, a photo space, 360 videos until 11:00 PM, and a countdown on the big screen. No minors after 8:00 PM. Limited capacity; tables first come, first served. Información 829-521-9736 · Instagram @oceanworldterrace. Terrace NYE in Cofresí — not the dolphin-park ticket line, and not Casa Tuvá’s Black & White dinner the same night.",
+    localized: {
+      description: {
+        en: "New Year’s Eve party at Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — Thursday 31 December 2026. The post does not print a party start, so doors follow the terrace’s normal Thursday opening: Google Maps lists 11:00 AM–2:00 AM. Free entry. Fireworks, New Year accessories for every guest, a photo space, 360 videos until 11:00 PM, and a countdown on the big screen. No minors after 8:00 PM. Limited capacity; tables first come, first served. Información 829-521-9736 · Instagram @oceanworldterrace. Terrace NYE in Cofresí — not the dolphin-park ticket line, and not Casa Tuvá’s Black & White dinner the same night.",
+        es: "Fiesta de Nochevieja en Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — jueves 31 de diciembre de 2026. El post no imprime hora de inicio, así que la puerta sigue el horario normal del jueves: Google Maps indica 11:00 AM–2:00 AM. Entrada gratis. Fuegos artificiales, accesorios de año nuevo para todos los invitados, espacio para fotos, videos en giro 360 hasta las 11:00 PM y conteo regresivo en pantalla grande. No aceptan menores después de las 8:00 PM. Cupo limitado; mesas por orden de llegada. Información 829-521-9736 · Instagram @oceanworldterrace. Nochevieja en la terraza de Cofresí — no es la taquilla del parque de delfines, ni la cena Black & White de Casa Tuvá la misma noche.",
+        fr: "Soirée du Nouvel An à Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — jeudi 31 décembre 2026. Le post n’imprime pas d’heure de début, donc l’entrée suit l’horaire normal du jeudi : Google Maps indique 11 h–2 h. Entrée gratuite. Feux d’artifice, accessoires du Nouvel An pour tous les invités, espace photo, vidéos 360 jusqu’à 23 h et compte à rebours sur grand écran. Pas de mineurs après 20 h. Capacité limitée ; tables par ordre d’arrivée. Información 829-521-9736 · Instagram @oceanworldterrace. Réveillon sur la terrasse de Cofresí — pas la billetterie du parc des dauphins, ni le dîner Black & White de Casa Tuvá le même soir.",
+      },
+    },
+  },
+  "rancho-catalina-sarah-graciano-2026-12-27": {
+    isFree: true,
+    phone: "+18097813737",
+    venueSlug: "rancho-catalina-puerto-plata",
+    sourceUrl: "https://www.instagram.com/rancholacatalina/",
+  },
+  "tiki-bar-christmas-poche-2026-12-25": {
+    callForPricing: true,
+    venueSlug: "tiki-bar-cabarete",
+    sourceUrl: "https://www.instagram.com/tikibarcabarete/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

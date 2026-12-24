@@ -13923,4 +13923,148 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — MUSIC IS OUR COLOR PRESENTS; Saturday; TIDES at Kibayo; GINO LE NOIR; TAÏF; CARLOS ARNAUN; TRIBAL · TECH · MELODIC; 26 DEC; 6PM - 11PM; 600 DOP. Google Maps Kibayo Cabarete 19.7616272,-70.4280454, Tropical Goleta SN, Plus Code QH6C+MQ, phone (829) 972-6343, rating 4.9 / 230. New venue kibayo-cabarete. Venue hero is the POP entrance / Kibayo sign photo; pavilion picnic shot is the second place photo. Event hero stays the flyer. No confirmed DJ handles. Age not printed — omitted. Food/drinks line is amenity copy, not a food-led bill.",
     updatedAt: "2026-12-23T13:00:00.000Z",
   },
+  {
+    eventId: "punto-frio-show-de-strippers-2026-12-24",
+    body: "Tonight in Villa Progreso: Punto Frío’s stripper show with DJ Monarka El Therian and DJ Mambo. Drink specials are printed; cover and start time are not. Adult night inland from Cabarete — RSVP 809-982-5850 before you Uber to C/ Duarte #51.",
+    localized: {
+      es: "Esta noche en Villa Progreso: show de strippers de Punto Frío con DJ Monarka El Therian y DJ Mambo. Los especiales de bebida están impresos; cover y hora de inicio no. Noche adulta tierra adentro desde Cabarete — RSVP 809-982-5850 antes del Uber a C/ Duarte #51.",
+      fr: "Ce soir à Villa Progreso : show de strippers du Punto Frío avec DJ Monarka El Therian et DJ Mambo. Les offres boissons sont imprimées ; cover et heure de début non. Soirée adulte à l’intérieur depuis Cabarete — RSVP 809-982-5850 avant l’Uber vers C/ Duarte #51.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · RSVP 809-982-5850",
+    priceNoteLocalized: {
+      es: "Cover no impreso · RSVP 809-982-5850",
+      fr: "Cover non imprimé · RSVP 809-982-5850",
+    },
+    attribution: "POP research · @puntofrio_lifebar Show de Strippers flyer",
+    researchNotes:
+      "Editor flyer — PUNTO FRIO LIFE BAR PRESENTA; JUE. DIC. 24; SHOW DE Strippers; DJ MONARKA EL THERIAN; DJ MAMBO LIVE MIX; drink specials; INFO & RSVP 809-982-5850; C/DUARTE #51 VILLA PROGRESO, VERAGUA. No start time or cover. ageHint 18-plus from stripper bill. photoTags dj_monarka only. Saved venue pin 19.66984,-70.36949.",
+    updatedAt: "2026-12-24T16:00:00.000Z",
+  },
+  {
+    eventId: "terraza-isla-deury-2026-12-25",
+    body: "Friday 9 PM at Terraza Isla: Deury, free entry, Navidad típico. Easy Puerto Plata stop above the Shell pumps on 12 de Julio — confirm the name on the flyer is just Deury, and don’t treat it as a Malecón club.",
+    localized: {
+      es: "Viernes 9 PM en Terraza Isla: Deury, entrada gratis, Navidad típico. Parada fácil en Puerto Plata arriba de los surtidores Shell en 12 de Julio — el flyer dice solo Deury, y no lo trates como club del Malecón.",
+      fr: "Vendredi 21 h à Terraza Isla : Deury, entrée gratuite, Navidad típico. Stop facile à Puerto Plata au-dessus des pompes Shell sur 12 de Julio — le flyer dit seulement Deury, et ne le traitez pas comme un club du Malecón.",
+    },
+    priceFeel: "free",
+    priceNote: "Entrada gratis · @terrazaisla",
+    priceNoteLocalized: {
+      es: "Entrada gratis · @terrazaisla",
+      fr: "Entrée gratuite · @terrazaisla",
+    },
+    attribution: "POP research · @terrazaisla Deury flyer + caption",
+    researchNotes:
+      "Editor flyer — DIC. VIERNES 25; 9:00 P.M.; ENTRADA GRATIS AL PUBLICO; DEURY; CALLE 12 DE JULIO NO.88 ESQUINA CON 27 DE FEBRERO, PUERTO PLATA. Caption: La Navidad se celebra a ritmo de típico; viernes 25 de diciembre; Deury en Terraza Isla; 9:00 p.m.; Entrada totalmente gratis. Primary christmas from Navidad caption. Lineup stays Deury as printed — not upgraded to Deury Luciano. Instagram story icon removed. Saved venue pin 19.79482,-70.684878. Age not printed — omitted.",
+    updatedAt: "2026-12-24T15:00:00.000Z",
+  },
+  {
+    eventId: "037-bar-crazy-design-2026-12-27",
+    body: "Sunday from 9 PM on the Malecón: Crazy Design live at 037 Bar, totally free. Seafood-bar live night at Luperón #34 — not Victrola 037 down the avenue, and not a ticketed concert.",
+    localized: {
+      es: "Domingo desde las 9 PM en el Malecón: Crazy Design en vivo en 037 Bar, totalmente gratis. Noche en vivo del bar de mariscos en Luperón #34 — no es Victrola 037 en la avenida, ni un concierto con boleto.",
+      fr: "Dimanche dès 21 h sur le Malecón : Crazy Design en live au 037 Bar, entièrement gratuit. Soirée live du bar de fruits de mer au Luperón #34 — pas Victrola 037 sur l’avenue, ni un concert billeté.",
+    },
+    priceFeel: "free",
+    priceNote: "Totalmente gratis · WhatsApp +1 849-785-1822",
+    priceNoteLocalized: {
+      es: "Totalmente gratis · WhatsApp +1 849-785-1822",
+      fr: "Entièrement gratuit · WhatsApp +1 849-785-1822",
+    },
+    attribution: "POP research · 037 Bar Crazy Design flyer",
+    researchNotes:
+      "Editor flyer — 037 BAR RESTAURANTE; En Vivo; CRAZY DESIGN; DOMINGO 27 DE DICIEMBRE; A PARTIR DE LAS 9:00 PM; TOTALMENTE GRATIS; Avenida Gregorio Luperón #34 (Malecón), Puerto Plata RD. Flyer logo matches the catalogued neon 037 Bar, not Victrola. Kept saved venue pin 19.7992,-70.6904. Maps search also returns 037 pescados y mariscos at a different pin and phone — not substituted. No confirmed performer handle. Age not printed — omitted.",
+    updatedAt: "2026-12-24T14:00:00.000Z",
+  },
+  {
+    eventId: "casa-tuva-playa-dorada-black-white-nye-2026-12-31",
+    body: "New Year’s Eve at the existing Casa Tuvá on Calle Principal in Cabarete: Black & White dress, Italian buffet, DJ Danny Núñez, US$100, drinks extra. Reserve +1 809 350 1409. Start time is not printed.",
+    localized: {
+      es: "Nochevieja en Casa Tuvá, el local que ya está en Calle Principal, Cabarete: dress code Black & White, buffet italiano, DJ Danny Núñez, US$100, bebidas aparte. Reserva +1 809 350 1409. La hora de inicio no está impresa.",
+      fr: "Réveillon à Casa Tuvá, la salle déjà listée sur Calle Principal à Cabarete : dress code Black & White, buffet italien, DJ Danny Núñez, 100 $ US, boissons en plus. Réservez +1 809 350 1409. L’heure de début n’est pas imprimée.",
+    },
+    priceFeel: "upscale",
+    priceNote: "US$100 · drinks not included · +1 809 350 1409",
+    priceNoteLocalized: {
+      es: "US$100 · bebidas no incluidas · +1 809 350 1409",
+      fr: "100 $ US · boissons non comprises · +1 809 350 1409",
+    },
+    attribution: "POP research · @casatuvaplayadorada Black & White flyer + caption",
+    researchNotes:
+      "Editor flyer — BLACK & WHITE; FIESTA DE AÑO NUEVO; 31 DE DICIEMBRE; BUFFET ITALIANO; DJ DANNY NUÑEZ; US$ 100 POR PERSONA; RESERVAS AL +1 809 350 1409; Casa Tuvà logo. Editor: Casa Tuvà already existed — use casa-tuva-cabarete, do not add a second venue. New venue hero is the editor beach dining-room photo; Instagram carousel chrome cropped. No start time. Primary christmas. Pin stays the saved Casa Tuvá pin 19.759052,-70.418831. Age not printed — omitted.",
+    updatedAt: "2026-12-24T13:00:00.000Z",
+  },
+  {
+    eventId: "ocean-world-terrace-nye-2027-2026-12-31",
+    body: "Free New Year’s Eve on the Cofresí terrace, from the normal Thursday opening at 11:00 AM. Fireworks, a photo space, 360 videos until 11 PM, and a big-screen countdown. No minors after 8 PM, and tables are first come. This is Calle Principal #3, not the dolphin-park gate.",
+    localized: {
+      es: "Nochevieja gratis en la terraza de Cofresí, desde la apertura normal del jueves a las 11:00 AM. Fuegos artificiales, espacio para fotos, videos 360 hasta las 11 PM y conteo en pantalla grande. No aceptan menores después de las 8 PM, y las mesas son por orden de llegada. Es Calle Principal #3, no la puerta del parque de delfines.",
+      fr: "Réveillon gratuit sur la terrasse de Cofresí, dès l’ouverture normale du jeudi à 11 h. Feux d’artifice, espace photo, vidéos 360 jusqu’à 23 h et compte à rebours sur grand écran. Pas de mineurs après 20 h, et les tables sont par ordre d’arrivée. C’est le Calle Principal #3, pas la porte du parc des dauphins.",
+    },
+    priceFeel: "free",
+    priceNote: "Entrada gratis · 829-521-9736",
+    priceNoteLocalized: {
+      es: "Entrada gratis · 829-521-9736",
+      fr: "Entrée gratuite · 829-521-9736",
+    },
+    attribution: "POP research · Ocean World Terrace NYE 2027 flyer + caption",
+    researchNotes:
+      "Editor flyer — Ocean World Terrace; NEW YEAR’S EVE PARTY; NYE 2027; FUEGOS ARTIFICIALES // PHOTO BOOTH // VIDEOS EN GIRO 360; CALLE PRINCIPAL #3, COFRESI; INFORMACIÓN 829-521-9736. Caption @oceanworldterrace: jueves 31 de diciembre; fuegos artificiales; accesorios de año nuevo; espacio para fotos; videos en giro 360 hasta las 11pm; conteo regresivo en pantalla grande; entrada gratis; no menores después de las 8pm; cupo limitado, mesas por orden de llegada. Party start not printed — time set to Maps Thursday hours 11 AM–2 AM. isFree true. ageHint omitted: minors allowed until 8 PM, so not a full-night 18-plus bill. Primary christmas. Google Maps Terraza Ocean World 19.8263296,-70.7320518, Plus Code R7G9+G5. Maps phone (809) 815-9682 differs from the flyer line.",
+    updatedAt: "2026-12-24T17:00:00.000Z",
+  },
+  {
+    eventId: "rancho-catalina-sarah-graciano-2026-12-27",
+    body: "Sunday 2:30 PM at Rancho La Catalina: Sarah Graciano, no cover. Daytime ranch set in El Cupey — book if the Sunday room fills, and don’t use the old Cupey hamlet pin. Maps pin is La Catalina, P7FV+CX.",
+    localized: {
+      es: "Domingo 2:30 PM en Rancho La Catalina: Sarah Graciano, sin cover. Set de día en el rancho de El Cupey — reserva si el domingo se llena, y no uses el pin viejo del caserío de Cupey. El pin de Maps es La Catalina, P7FV+CX.",
+      fr: "Dimanche 14 h 30 à Rancho La Catalina : Sarah Graciano, sans cover. Set de jour au ranch d’El Cupey — réservez si le dimanche se remplit, et n’utilisez pas l’ancien pin du hameau de Cupey. Le pin Maps est La Catalina, P7FV+CX.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover · +1 809-781-3737",
+    priceNoteLocalized: {
+      es: "Sin cover · +1 809-781-3737",
+      fr: "Sans cover · +1 809-781-3737",
+    },
+    attribution: "POP research · @rancholacatalina Sarah Graciano flyer + caption",
+    researchNotes:
+      "Editor flyer — Música en Vivo; SARAH GRACIANO; DOM 27; 2:30PM; NO COVER; Rancho La Catalina Restaurant. Caption: Sarah Graciano llega a Rancho La Catalina; 2:30PM; música en vivo. isFree true. Google Maps La Catalina 19.7235751,-70.7050601, Plus Code P7FV+CX Cupey, phone (809) 781-3737, rating 4.7 / 1761. Saved venue pin 19.7371866,-70.7253286 was the El Cupey hamlet centroid; venue seed pin updated to the Maps place. Older Rancho event rows still carry the hamlet coordinates. Age not printed — omitted.",
+    updatedAt: "2026-12-24T18:00:00.000Z",
+  },
+  {
+    eventId: "tiki-bar-christmas-poche-2026-12-25",
+    body: "Friday 11 PM at Tiki Bar Cabarete: Tiki Christmas, beats by Poché Jáquez. Cover is not printed. Late Christmas night in central Cabarete, near Casino #1 — not an afternoon ranch set.",
+    localized: {
+      es: "Viernes 11 PM en Tiki Bar Cabarete: Tiki Christmas, beats de Poché Jáquez. El cover no está impreso. Noche tardía de Navidad en Cabarete centro, cerca de Casino #1 — no es un set de tarde en el rancho.",
+      fr: "Vendredi 23 h au Tiki Bar Cabarete : Tiki Christmas, beats de Poché Jáquez. Le cover n’est pas imprimé. Soirée tardive de Noël au centre de Cabarete, près du Casino #1 — pas un set d’après-midi au ranch.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · @tikibarcabarete",
+    priceNoteLocalized: {
+      es: "Cover no impreso · @tikibarcabarete",
+      fr: "Cover non imprimé · @tikibarcabarete",
+    },
+    attribution: "POP research · Tiki Bar Tiki Christmas flyer",
+    researchNotes:
+      "Editor flyer — TIKI BAR CABARETE BEACH CLUB; Tiki Christmas; Beats by Poché Jáquez; December 25; Friday 11pm. Primary christmas. Cover not printed. photoTags poche_is_music from the prior Tiki Retromix seed. Instagram story avatar, badge, and speaker icon removed. Google Maps Tiki Bar Cabarete 19.7500571,-70.4070413, Plus Code QH2V+25, central Cabarete near Casino #1 — matches the saved venue pin. Age not printed — omitted.",
+    updatedAt: "2026-12-24T19:00:00.000Z",
+  },
+  {
+    eventId: "twenty-disco-new-year-madness-soky-2026-12-31",
+    body: "New Year’s Eve at Twenty in Playa Dorada Mall — Thursday 31 Dec, DJ Soky on stage for DLS Events and Stylusion Events. Cover and start time are not printed, so confirm before you go. Mall disco countdown, not a sit-down dinner.",
+    localized: {
+      es: "Nochevieja en Twenty, Playa Dorada Mall — jueves 31 dic, DJ Soky en tarima para DLS Events y Stylusion Events. Cover y hora de inicio no están impresos, así que confirma antes de ir. Cuenta regresiva de disco en el mall, no una cena sentada.",
+      fr: "Réveillon au Twenty, Playa Dorada Mall — jeudi 31 déc., DJ Soky sur scène pour DLS Events et Stylusion Events. Cover et heure de début non imprimés, donc confirmez avant d’y aller. Compte à rebours disco au mall, pas un dîner assis.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · @stylusionevents · @djsoky",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · @stylusionevents · @djsoky",
+      fr: "Cover à confirmer · @stylusionevents · @djsoky",
+    },
+    attribution: "POP research · @stylusionevents New Year Madness flyer + caption",
+    researchNotes:
+      "Editor flyer + Instagram caption @stylusionevents — NEW YEAR MADNESS; DJ SOKY; DEC 31; Twenty Disco Lounge; PLAYA DORADA MALL, PUERTO PLATA. Caption: Hoy les presentamos NEW YEAR MADNESS de DLS EVENTS Y STYLUSION EVENTS con @djsoky en tarima y otras sorpresas. Primary christmas. No start time or cover — callForPricing. Existing venue pin 19.769476,-70.643033; prior Maps check of Playa Dorada Mall matched that pin. photoTags djsoky stylusionevents. Age not printed — ageHint omitted. Distinct from casa-tuva-playa-dorada-black-white-nye-2026-12-31 and ocean-world-terrace-nye-2027-2026-12-31.",
+    updatedAt: "2026-12-24T20:00:00.000Z",
+  },
 ];

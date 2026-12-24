@@ -17,7 +17,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   // Filename bump — garden patio with NOMA'S sign (replaces entrance walk-by).
   "nonas-grill-kitchen": "nonas-grill-kitchen-garden.jpg",
   "hard-rock-sosua": "hard-rock-sosua.jpg",
-  "casa-tuva-cabarete": "casa-tuva-cabarete.jpg",
+  // Filename bump — beach dining room (editor-provided).
+  "casa-tuva-cabarete": "casa-tuva-playa-chiquita.jpg",
   "international-school-sosua": "international-school-sosua-entrance.jpg",
   // Filename bump after replacing shared concert stock — next/image rejects ?v= on local paths.
   "castaways-sosua": "castaways-sosua-dining.jpg",
@@ -334,7 +335,7 @@ const VENUE_HERO_OBJECT_POSITION: Record<string, string> = {
   // Portrait thatch bar — keep the neon parrot Cabarete Tiki Bar sign in wide crops.
   "tiki-bar-cabarete": "object-top",
   // Portrait deck — keep patio tables + ocean edge in wide card crops.
-  "casa-tuva-cabarete": "object-top",
+  "casa-tuva-cabarete": "object-center",
   // Portrait facade — keep Casa de Arte wall lettering in wide card crops.
   "casa-de-arte-sosua": "object-top",
   // Facade storefront — keep the grounds sign / glass front at the top of the crop.
