@@ -21,6 +21,7 @@ describe("removed venues", () => {
         "cacique-moncion",
         "cafe-del-mar",
         "caleton-beach-club",
+        "casa-tuva-playa-dorada",
         "cheers-bar-sosua",
         "cowork-cabarete",
         "freestyle-catamaran",
@@ -40,6 +41,19 @@ describe("removed venues", () => {
   it("dumps the truncated Grecialand ingest stub (canonical is grecialandia)", () => {
     assert.equal(isRemovedVenueSlug("grecialand"), true);
     assert.equal(isRemovedVenueSlug("grecialandia"), false);
+  });
+
+  it("dumps the extra Casa Tuvà slug and keeps casa-tuva-cabarete", () => {
+    assert.equal(isRemovedVenueSlug("casa-tuva-playa-dorada"), true);
+    assert.equal(isRemovedVenueSlug("casa-tuva-cabarete"), false);
+    assert.equal(
+      resolveVenueSlugRedirect("casa-tuva-playa-dorada"),
+      "casa-tuva-cabarete",
+    );
+    assert.equal(
+      canonicalizeVenueSlug("casa-tuva-playa-dorada"),
+      "casa-tuva-cabarete",
+    );
   });
 
   it("dumps the Parque de Béisbol José Briceño ingest stub", () => {

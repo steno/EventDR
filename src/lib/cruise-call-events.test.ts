@@ -5,6 +5,7 @@ import {
   cruiseCallEventId,
   cruiseCallEventsForLocale,
   cruiseCallAshoreHref,
+  cruiseCallImageFile,
   cruiseCallPlanHref,
   isCruiseCallEventId,
 } from "./cruise-call-events";
@@ -59,7 +60,7 @@ describe("cruise call events", () => {
     assert.ok(withPast.length > todayOnly.length);
   });
 
-  it("falls back to the generic ship photo when no named hero exists", () => {
+  it("uses a named ship photo, and the generic fallback only when none exists", () => {
     const call = DATED_CRUISE_CALLS.find(
       (row) => row.date === "2026-12-23" && row.ship === "MSC Grandiosa",
     );
@@ -80,7 +81,8 @@ describe("cruise call events", () => {
     assert.ok(other);
     assert.match(
       cruiseCallEventById(cruiseCallEventId(other!), "en")?.imageUrl ?? "",
-      /cruise-ship-generic/,
+      /cruise-ship-norwegian-aqua/,
     );
+    assert.equal(cruiseCallImageFile("Unlisted Ship"), "cruise-ship-generic.jpg");
   });
 });
