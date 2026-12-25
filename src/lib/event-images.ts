@@ -247,7 +247,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "the-last-drink-party-de-la-persona-2026-12-25.jpg",
   "d-monchi-sabado-de-bandidos-kitipo-2026-12-26":
     "d-monchi-sabado-de-bandidos-kitipo-2026-12-26.jpg",
-  "hard-rock-nick-ken-2026-12-26": "hard-rock-nick-ken-2026-12-26.jpg",
+  "hard-rock-nick-ken-2026-12-26": "hard-rock-nick-ken-2026-12-26-v2.jpg",
   "d-monchi-noche-de-soltera-2026-12-28":
     "d-monchi-noche-de-soltera-2026-12-28.jpg",
   "punto-frio-show-de-strippers-2026-12-24":
@@ -267,7 +267,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
-    "green-one-mitch-lopez-2026-12-26.jpg",
+    "green-one-mitch-lopez-2026-12-26-v3.jpg",
   "alcaldia-encendido-arbol-parque-central-2026-12-06":
     "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg",
   "alcaldia-presentacion-musical-parque-central-2026-12-10":
@@ -2412,6 +2412,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "parada-choco-enrico-aperitivo-2026-11-24.jpg",
   "parada-choco-enrico-aperitivo-2026-11-24-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",
+  "green-one-mitch-lopez-2026-12-26-v2.jpg",
+  "green-one-mitch-lopez-2026-12-26-v3.jpg",
   "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg",
   "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg",
   "propeep-luces-navidad-mark-b-2026-12-10.jpg",
@@ -2660,6 +2662,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "the-last-drink-party-de-la-persona-2026-12-25.jpg",
   "d-monchi-sabado-de-bandidos-kitipo-2026-12-26.jpg",
   "hard-rock-nick-ken-2026-12-26.jpg",
+  "hard-rock-nick-ken-2026-12-26-v2.jpg",
   "d-monchi-noche-de-soltera-2026-12-28.jpg",
   "punto-frio-show-de-strippers-2026-12-24.jpg",
   "terraza-isla-deury-2026-12-25.jpg",
@@ -2672,6 +2675,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",
+  "green-one-mitch-lopez-2026-12-26-v2.jpg",
+  "green-one-mitch-lopez-2026-12-26-v3.jpg",
   "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg",
   "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg",
   "propeep-luces-navidad-mark-b-2026-12-10.jpg",

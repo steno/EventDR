@@ -638,6 +638,7 @@ const FILE_TO_EVENT_ID = {
   "d-monchi-sabado-de-bandidos-kitipo-2026-12-26.jpg":
     "d-monchi-sabado-de-bandidos-kitipo-2026-12-26",
   "hard-rock-nick-ken-2026-12-26.jpg": "hard-rock-nick-ken-2026-12-26",
+  "hard-rock-nick-ken-2026-12-26-v2.jpg": "hard-rock-nick-ken-2026-12-26",
   "d-monchi-noche-de-soltera-2026-12-28.jpg":
     "d-monchi-noche-de-soltera-2026-12-28",
   "punto-frio-show-de-strippers-2026-12-24.jpg":
@@ -659,6 +660,8 @@ const FILE_TO_EVENT_ID = {
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-mitch-lopez-2026-12-26.jpg": "green-one-mitch-lopez-2026-12-26",
+  "green-one-mitch-lopez-2026-12-26-v2.jpg": "green-one-mitch-lopez-2026-12-26",
+  "green-one-mitch-lopez-2026-12-26-v3.jpg": "green-one-mitch-lopez-2026-12-26",
   "alcaldia-encendido-arbol-parque-central-2026-12-06.jpg":
     "alcaldia-encendido-arbol-parque-central-2026-12-06",
   "alcaldia-presentacion-musical-parque-central-2026-12-10.jpg":

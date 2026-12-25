@@ -194,6 +194,17 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#e01828",
     to: "#8a0a14",
   },
+  // Hard Rock Nick & Ken — anthracite share mat (user pick). Dark stone plate
+  // would otherwise skip sampling and fall to brand orange.
+  "hard-rock-nick-ken-2026-12-26": {
+    from: "#3a3f44",
+    to: "#1c2024",
+  },
+  // Green One Mitch López — gold share mat from the MITCH lettering (user pick).
+  "green-one-mitch-lopez-2026-12-26": {
+    from: "#e0b84a",
+    to: "#a67c12",
+  },
 };
 
 export function getStoryFieldOverride(
