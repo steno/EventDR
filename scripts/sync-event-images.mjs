@@ -655,6 +655,11 @@ const FILE_TO_EVENT_ID = {
     "tiki-bar-christmas-poche-2026-12-25",
   "twenty-disco-new-year-madness-soky-2026-12-31.jpg":
     "twenty-disco-new-year-madness-soky-2026-12-31",
+  "cheers-jess-root-live-2026-12-26.jpg": "cheers-jess-root-live-2026-12-26",
+  "lokuras-pop-los-waristiky-2026-12-27.jpg":
+    "lokuras-pop-los-waristiky-2026-12-27",
+  "los-primos-new-year-2027-dj-choco-2026-12-31.jpg":
+    "los-primos-new-year-2027-dj-choco-2026-12-31",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":

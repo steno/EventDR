@@ -178,11 +178,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "cheers-bar-sosua": {
-    body: "Strip sports-pub energy — rock/blues covers, Mandarin Mondays takeout, Fire & Ice Thursdays pizza-and-beer, and screens. Come for a familiar hangout, not a destination concert.",
+    body: "Pedro Clisante sports-pub and grill with early-evening live music sets and big screens — come for an easygoing neighborhood hang, not a late-night Sosúa disco; confirm live bills on @cheers_bar__and_grill.",
     localized: {
-      en: "Strip sports-pub energy — rock/blues covers, Mandarin Mondays takeout, Fire & Ice Thursdays pizza-and-beer, and screens. Come for a familiar hangout, not a destination concert.",
-      es: "Energía de sports pub en la franja — covers rock/blues, Mandarin Mondays, Fire & Ice Thursdays (pizza y cerveza) y pantallas. Ven por un hangout familiar, no por concierto destino.",
-      fr: "Énergie sports pub sur la strip — reprises rock/blues, Mandarin Mondays, Fire & Ice Thursdays (pizza et bière) et écrans. Spot familière, pas concert destination.",
+      en: "Pedro Clisante sports-pub and grill with early-evening live music sets and big screens — come for an easygoing neighborhood hang, not a late-night Sosúa disco; confirm live bills on @cheers_bar__and_grill.",
+      es: "Sports pub y grill en Pedro Clisante con sets en vivo al caer la tarde y pantallas — ven por un hangout relajado de barrio, no por una disco tardía de Sosúa; confirma carteles en @cheers_bar__and_grill.",
+      fr: "Sports pub et grill sur Pedro Clisante avec sets live de début de soirée et écrans — spot de quartier détendu, pas une discothèque tardive de Sosúa ; confirmez les affiches sur @cheers_bar__and_grill.",
     },
   },
   "ground-zero-disco": {
@@ -1330,11 +1330,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "los-primos-disco-bar-maimon": {
-    body: "Calle Principal disco bar inland in Maimón town — not the famous Los Primos Fish Shop on Carretera Navarrete–Puerto Plata (~1 km / 2–3 min away); pin the town street, not the highway seafood patio, and confirm doors on @losprimosdiscobar_.",
+    body: "Local disco bar on Calle Principal in Don Gregorio, Maimón — right next to Pescadería Los Primos off Carretera Navarrete–Puerto Plata. Late DJ nights and bottles, not the seafood dining room next door; confirm doors on @losprimosdiscobar_.",
     localized: {
-      en: "Calle Principal disco bar inland in Maimón town — not the famous Los Primos Fish Shop on Carretera Navarrete–Puerto Plata (~1 km / 2–3 min away); pin the town street, not the highway seafood patio, and confirm doors on @losprimosdiscobar_.",
-      es: "Disco bar en Calle Principal tierra adentro en el pueblo de Maimón — no es el famoso Los Primos Fish Shop en la Carretera Navarrete–Puerto Plata (~1 km / 2–3 min); clava la calle del pueblo, no el patio de mariscos de la carretera, y confirma puertas en @losprimosdiscobar_.",
-      fr: "Disco bar sur Calle Principal à l’intérieur du bourg de Maimón — pas le célèbre Los Primos Fish Shop sur la Carretera Navarrete–Puerto Plata (~1 km / 2–3 min) ; épinglez la rue du village, pas la terrasse fruits de mer de la route, et confirmez les portes sur @losprimosdiscobar_.",
+      en: "Local disco bar on Calle Principal in Don Gregorio, Maimón — right next to Pescadería Los Primos off Carretera Navarrete–Puerto Plata. Late DJ nights and bottles, not the seafood dining room next door; confirm doors on @losprimosdiscobar_.",
+      es: "Disco bar local en la Calle Principal de Don Gregorio, Maimón — justo al lado de la Pescadería Los Primos en la Carretera Navarrete–Puerto Plata. Noches tardías de DJ y botellas, no el comedor de mariscos de al lado; confirma puertas en @losprimosdiscobar_.",
+      fr: "Disco bar local sur la Calle Principal à Don Gregorio, Maimón — juste à côté de la Pescadería Los Primos sur la Carretera Navarrete–Puerto Plata. Soirées DJ tardives et bouteilles, pas la salle fruits de mer voisine ; confirmez les portes sur @losprimosdiscobar_.",
     },
   },
   "evolution-disco-club-san-marcos": {

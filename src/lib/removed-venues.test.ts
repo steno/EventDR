@@ -22,7 +22,6 @@ describe("removed venues", () => {
         "cafe-del-mar",
         "caleton-beach-club",
         "casa-tuva-playa-dorada",
-        "cheers-bar-sosua",
         "cowork-cabarete",
         "freestyle-catamaran",
         "grecialand",

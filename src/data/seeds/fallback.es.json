@@ -18875,5 +18875,90 @@
       "stylusionevents"
     ],
     "imageEmoji": "🥂"
+  },
+  {
+    "id": "cheers-jess-root-live-2026-12-26",
+    "title": "Cheers Sosúa — Jess Root en Vivo · 26 dic",
+    "description": "Jess Root en vivo en Cheers Bar & Grill, Calle Pedro Clisante, Sosúa — sábado 26 de diciembre de 2026 a las 6:00 PM. Set de neo-soul, R&B y tropical grooves al caer la tarde. El cover no figura en el flyer; confirma en Instagram @cheers_bar__and_grill. Música en vivo temprana en Pedro Clisante — no es Nick & Ken en Hard Rock Sosúa a las 8:30 PM en la Calle Duarte, ni el rooftop tardío de Mecla’o el mismo sábado en Puerto Plata.",
+    "date": "2026-12-26",
+    "time": "6:00 PM",
+    "location": "Sosúa",
+    "venue": "Cheers Bar & Grill",
+    "venueSlug": "cheers-bar-sosua",
+    "address": "Calle Pedro Clisante, Sosúa",
+    "lat": 19.7678473,
+    "lng": -70.5103493,
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/cheers_bar__and_grill/",
+    "instagram": "cheers_bar__and_grill",
+    "lineup": [
+      "Jess Root"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "lokuras-pop-los-waristiky-2026-12-27",
+    "title": "Lokura's Pop — Los Waristiky Típico · 27 dic",
+    "description": "Los Waristiky en concierto típico en vivo en Lokura's Pop Bar Café, Calle Profesor Juan Bosch #11 cerca de la Junta Central Electoral, Puerto Plata — domingo 27 de diciembre de 2026 a partir de las 7:00 PM. Entrada GRATIS. Confirma mesas en Instagram @lokuraspop. Domingo de acordeón en el centro — no es Los Caballitos Junior en Lokura’s el 20 dic, ni la tarde de Sarah Graciano a las 2:30 PM en Rancho La Catalina, ni Crazy Design a las 9:00 PM en 037 Bar el mismo domingo en el Malecón.",
+    "date": "2026-12-27",
+    "time": "7:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Lokura's Pop Bar Café",
+    "venueSlug": "lokuras-pop",
+    "address": "Calle Profesor Juan Bosch #11, cerca de la Junta Central Electoral, Puerto Plata",
+    "lat": 19.79875,
+    "lng": -70.69395,
+    "category": "music",
+    "categories": [
+      "performances",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/lokuraspop/",
+    "instagram": "lokuraspop",
+    "lineup": [
+      "Los Waristiky"
+    ],
+    "imageEmoji": "🪗"
+  },
+  {
+    "id": "los-primos-new-year-2027-dj-choco-2026-12-31",
+    "title": "Los Primos Maimón — New Year 2027 · DJ Choco",
+    "description": "Fiesta de Año Nuevo 2027 con DJ Choco (@ch.17x) en Los Primos Disco Bar, Calle Principal al lado de la Pescadería Los Primos, Don Gregorio, Maimón, Puerto Plata — jueves 31 de diciembre de 2026. Hora de inicio y cover no están impresos; confirma puertas en Instagram @losprimosdiscobar_. Fin de año en la disco de Maimón — no es el comedor de mariscos de al lado en Pescadería Los Primos, ni New Year Madness en Twenty Disco (Playa Dorada Mall), ni la cuenta regresiva gratis en Terraza Ocean World en Cofresí.",
+    "date": "2026-12-31",
+    "location": "Puerto Plata",
+    "venue": "Los Primos Disco Bar",
+    "venueSlug": "los-primos-disco-bar-maimon",
+    "address": "Calle Principal al lado de la Pescadería Los Primos, Don Gregorio, Maimón, Puerto Plata",
+    "lat": 19.822993,
+    "lng": -70.775803,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/losprimosdiscobar_/",
+    "instagram": "losprimosdiscobar_",
+    "lineup": [
+      "DJ Choco"
+    ],
+    "photoTags": [
+      "ch.17x"
+    ],
+    "imageEmoji": "🥂"
   }
 ]

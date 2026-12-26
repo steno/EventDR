@@ -2828,6 +2828,21 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "tiki-bar-cabarete",
     sourceUrl: "https://www.instagram.com/tikibarcabarete/",
   },
+  "cheers-jess-root-live-2026-12-26": {
+    callForPricing: true,
+    venueSlug: "cheers-bar-sosua",
+    sourceUrl: "https://www.instagram.com/cheers_bar__and_grill/",
+  },
+  "lokuras-pop-los-waristiky-2026-12-27": {
+    isFree: true,
+    venueSlug: "lokuras-pop",
+    sourceUrl: "https://www.instagram.com/lokuraspop/",
+  },
+  "los-primos-new-year-2027-dj-choco-2026-12-31": {
+    callForPricing: true,
+    venueSlug: "los-primos-disco-bar-maimon",
+    sourceUrl: "https://www.instagram.com/losprimosdiscobar_/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

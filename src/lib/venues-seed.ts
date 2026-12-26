@@ -206,10 +206,12 @@ export const SEED_VENUES: Venue[] = [
     name: "Cheers Bar & Grill",
     city: "Sosúa",
     description:
-      "Expat-owned sports pub on Calle Pedro Clisante — rock and blues cover bands, big-screen sports, pub food, Mandarin Mondays Chinese takeout from 3 PM, Fire & Ice Thursdays pizza-and-beer combo, and a steady weekly live-music crowd.",
+      "Expat-owned sports pub and grill on Calle Pedro Clisante in Sosúa — live acoustic, neo-soul, rock, and blues sets, big-screen sports, pub food, and a laid-back neighborhood bar crowd. Instagram @cheers_bar__and_grill.",
     lat: 19.7678473,
     lng: -70.5103493,
     emoji: "🍻",
+    instagram: "cheers_bar__and_grill",
+    website: "https://cheersbarngrill.com/",
     phone: "+1809404822463",
   },
   {
@@ -2557,10 +2559,11 @@ export const SEED_VENUES: Venue[] = [
     name: "Los Primos Disco Bar",
     city: "Puerto Plata",
     description:
-      "Nightlife disco bar and lounge on Calle Principal in Maimón (municipal town) — DJ nights, drinks, and a local dance crowd further inland from the Carretera Navarrete–Puerto Plata. Not Los Primos Fish Shop & Restaurant on the highway (~1 km / 2–3 min drive away). Typically open daily from 4:00 PM; confirm close on Instagram @losprimosdiscobar_.",
-    // Approx pin ~1 km inland of Los Primos Fish Shop (19.8229933,-70.7758029) on Calle Principal — refine when Maps lists the disco.
-    lat: 19.8145,
-    lng: -70.774,
+      "Nightlife disco bar and lounge on Calle Principal in Don Gregorio, Maimón — right next to Pescadería Los Primos (Los Primos Fish Shop & Restaurant) off Carretera Navarrete–Puerto Plata. DJ nights, drinks, and a local dance crowd. Confirm doors and cover on Instagram @losprimosdiscobar_.",
+    // Dec 31, 2026 @losprimosdiscobar_ flyer prints: "DON GREGORIO MAIMON · CALLE PRINCIPAL AL LADO DE LA PESCADERIA LOS PRIMOS".
+    // Google Maps pin for Pescadería Los Primos (Don Gregorio, Maimón): 19.822993, -70.775803.
+    lat: 19.822993,
+    lng: -70.775803,
     emoji: "🪩",
     instagram: "losprimosdiscobar_",
     website: "https://www.instagram.com/losprimosdiscobar_/",

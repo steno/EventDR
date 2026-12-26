@@ -264,6 +264,11 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "tiki-bar-christmas-poche-2026-12-25.jpg",
   "twenty-disco-new-year-madness-soky-2026-12-31":
     "twenty-disco-new-year-madness-soky-2026-12-31.jpg",
+  "cheers-jess-root-live-2026-12-26": "cheers-jess-root-live-2026-12-26.jpg",
+  "lokuras-pop-los-waristiky-2026-12-27":
+    "lokuras-pop-los-waristiky-2026-12-27.jpg",
+  "los-primos-new-year-2027-dj-choco-2026-12-31":
+    "los-primos-new-year-2027-dj-choco-2026-12-31.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1653,6 +1658,9 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "rancho-catalina-sarah-graciano-2026-12-27": "object-center",
   "tiki-bar-christmas-poche-2026-12-25": "object-center",
   "twenty-disco-new-year-madness-soky-2026-12-31": "object-center",
+  "cheers-jess-root-live-2026-12-26": "object-top",
+  "lokuras-pop-los-waristiky-2026-12-27": "object-top",
+  "los-primos-new-year-2027-dj-choco-2026-12-31": "object-[50%_20%]",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -2672,6 +2680,9 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "rancho-catalina-sarah-graciano-2026-12-27.jpg",
   "tiki-bar-christmas-poche-2026-12-25.jpg",
   "twenty-disco-new-year-madness-soky-2026-12-31.jpg",
+  "cheers-jess-root-live-2026-12-26.jpg",
+  "lokuras-pop-los-waristiky-2026-12-27.jpg",
+  "los-primos-new-year-2027-dj-choco-2026-12-31.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",

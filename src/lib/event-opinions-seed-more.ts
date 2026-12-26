@@ -14067,4 +14067,58 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + Instagram caption @stylusionevents — NEW YEAR MADNESS; DJ SOKY; DEC 31; Twenty Disco Lounge; PLAYA DORADA MALL, PUERTO PLATA. Caption: Hoy les presentamos NEW YEAR MADNESS de DLS EVENTS Y STYLUSION EVENTS con @djsoky en tarima y otras sorpresas. Primary christmas. No start time or cover — callForPricing. Existing venue pin 19.769476,-70.643033; prior Maps check of Playa Dorada Mall matched that pin. photoTags djsoky stylusionevents. Age not printed — ageHint omitted. Distinct from casa-tuva-playa-dorada-black-white-nye-2026-12-31 and ocean-world-terrace-nye-2027-2026-12-31.",
     updatedAt: "2026-12-24T20:00:00.000Z",
   },
+  {
+    eventId: "cheers-jess-root-live-2026-12-26",
+    body: "Saturday 6 PM at Cheers on Pedro Clisante: Jess Root singing neo-soul, R&B, and tropical grooves. Early-evening pub set before Sosúa’s late-night strip picks up — cover isn’t printed, so confirm on @cheers_bar__and_grill; not Hard Rock Sosúa’s 8:30 PM Nick & Ken bill on Calle Duarte.",
+    localized: {
+      es: "Sábado 6 PM en Cheers sobre Pedro Clisante: Jess Root en vivo con neo-soul, R&B y tropical grooves. Set temprano de pub antes de que suba la noche en Sosúa — el cover no figura, confirma en @cheers_bar__and_grill; no es Nick & Ken a las 8:30 PM en Hard Rock Sosúa (Calle Duarte).",
+      fr: "Samedi 18 h au Cheers sur Pedro Clisante : Jess Root en live néo-soul, R&B et grooves tropicaux. Set pub en début de soirée avant que la strip de Sosúa ne s’anime — cover non imprimé, confirmez sur @cheers_bar__and_grill ; pas Nick & Ken à 20 h 30 au Hard Rock Sosúa (Calle Duarte).",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · @cheers_bar__and_grill",
+    priceNoteLocalized: {
+      es: "Cover no impreso · @cheers_bar__and_grill",
+      fr: "Cover non imprimé · @cheers_bar__and_grill",
+    },
+    attribution: "POP research · Cheers Bar & Grill Jess Root Live flyer",
+    researchNotes:
+      "Editor flyer — JESS ROOT LIVE AT CHEERS; Neo-Soul · R&B · Tropical Grooves; SATURDAY, DECEMBER 26; 6 PM; Sosúa, Dominican Republic. Restored cheers-bar-sosua from REMOVED_VENUE_SLUGS (keeping stale 2024 recurring seeds cheers-weekly-live / cheers-mandarin-mondays / cheers-fire-ice-thursdays parked in REMOVED_SEED_EVENT_IDS). Existing Google Maps pin 19.7678473,-70.5103493 (Cheers Sosua Bar, Calle Pedro Clisante). Mute icon removed in PhotoCraft. Cover and age not printed — callForPricing true, ageHint omitted.",
+    updatedAt: "2026-12-26T16:30:00.000Z",
+  },
+  {
+    eventId: "lokuras-pop-los-waristiky-2026-12-27",
+    body: "Sunday 7 PM at Lokura's Pop in centro Puerto Plata: Los Waristiky live típico, Entrada GRATIS. Compact neighborhood accordion room on Juan Bosch #11 near the JCE — earlier and smaller-room than 037 Bar’s 9 PM Crazy Design show on the Malecón, and drinks/picadera are on you.",
+    localized: {
+      es: "Domingo 7 PM en Lokura's Pop en el centro de Puerto Plata: Los Waristiky en concierto típico, Entrada GRATIS. Sala compacta de acordeón en Juan Bosch #11 junto a la JCE — más temprano y más cercano que Crazy Design a las 9 PM en 037 Bar en el Malecón; tragos y picadera por tu cuenta.",
+      fr: "Dimanche 19 h chez Lokura's Pop dans le centre de Puerto Plata : Los Waristiky en concert típico, entrée gratuite. Petite salle d’accordéon sur Juan Bosch n° 11 près de la JCE — plus tôt et plus intime que Crazy Design à 21 h au 037 Bar sur le Malecón ; verres et picadera à votre charge.",
+    },
+    priceFeel: "free",
+    priceNote: "Free entry · drinks/picadera on you — @lokuraspop",
+    priceNoteLocalized: {
+      es: "Entrada gratis · tragos/picadera por tu cuenta — @lokuraspop",
+      fr: "Entrée gratuite · verres/picadera à votre charge — @lokuraspop",
+    },
+    attribution: "POP research · @lokuraspop Los Waristiky flyer",
+    researchNotes:
+      "Editor flyer — Lokuras Presenta; Los Waristiky in the House en Concierto Típico; ESTE DOMINGO 27 A PARTIR DE LAS 7 PM; Entrada GRATIS. Existing verified venue pin 19.79875,-70.69395 (Calle Profesor Juan Bosch #11 near JCE). isFree true. Age not printed — ageHint omitted. Distinct from lokuras-pop-caballitos-junior-2026-12-20, 037-bar-crazy-design-2026-12-27, and rancho-catalina-sarah-graciano-2026-12-27.",
+    updatedAt: "2026-12-26T16:15:00.000Z",
+  },
+  {
+    eventId: "los-primos-new-year-2027-dj-choco-2026-12-31",
+    body: "New Year’s Eve in Don Gregorio, Maimón — Thursday 31 Dec with DJ Choco (@ch.17x) at Los Primos Disco Bar, Calle Principal right next to Pescadería Los Primos. Start time and cover aren’t printed, so confirm on @losprimosdiscobar_; local Maimón club countdown, not Twenty’s Playa Dorada Mall bill or Ocean World Terrace’s free Cofresí fireworks.",
+    localized: {
+      es: "Nochevieja en Don Gregorio, Maimón — jueves 31 dic con DJ Choco (@ch.17x) en Los Primos Disco Bar, Calle Principal al lado de la Pescadería Los Primos. Hora y cover no figuran, así que confirma en @losprimosdiscobar_; cuenta regresiva de disco local en Maimón, no el cartel de Twenty en Playa Dorada Mall ni los fuegos artificiales gratis de Terraza Ocean World en Cofresí.",
+      fr: "Réveillon à Don Gregorio, Maimón — jeudi 31 déc. avec DJ Choco (@ch.17x) au Los Primos Disco Bar, Calle Principal juste à côté de la Pescadería Los Primos. Heure et cover absents de l’affiche, confirmez sur @losprimosdiscobar_ ; compte à rebours club local à Maimón, pas le Twenty à Playa Dorada Mall ni les feux d’artifice gratuits de la Terrasse Ocean World à Cofresí.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · @losprimosdiscobar_",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · @losprimosdiscobar_",
+      fr: "Cover à confirmer · @losprimosdiscobar_",
+    },
+    attribution: "POP research · @losprimosdiscobar_ New Year 2027 DJ Choco flyer + caption",
+    researchNotes:
+      "Editor flyer + IG caption @losprimosdiscobar_ — JUE 31 DIC; DJ CHOCO (@ch.17x); New Year 2027; Los Primos DISCO BAR; DON GREGORIO MAIMON · CALLE PRINCIPAL AL LADO DE LA PESCADERIA LOS PRIMOS. Caption: El 2027 se recibe por todo lo alto! Primary christmas. Updated los-primos-disco-bar-maimon venue pin from guessed inland 19.8145,-70.774 to Pescadería Los Primos Don Gregorio Maimón Google Maps pin 19.822993,-70.775803 per flyer address. Bottom-left/right IG icons removed in PhotoCraft. photoTags ch.17x. Start/cover not printed — callForPricing true; ageHint omitted. Distinct from twenty-disco-new-year-madness-soky-2026-12-31, ocean-world-terrace-nye-2027-2026-12-31, and casa-tuva-playa-dorada-black-white-nye-2026-12-31.",
+    updatedAt: "2026-12-26T16:00:00.000Z",
+  },
 ];

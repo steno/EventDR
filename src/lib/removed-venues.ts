@@ -26,8 +26,6 @@ export const REMOVED_VENUE_SLUGS = new Set([
   "cacique-moncion",
   // Editor dump — Paella POP Green One; keep El Pueblito beach kitchen only.
   "paella-pop-green-one",
-  // Parked — SM stale since 2024; weekly nights unverified for 2026.
-  "cheers-bar-sosua",
   // Google Maps permanently closed (Dec 2026) — Luis Ginebra disco bar.
   "luna-lounge-lcb",
   // Extra Casa Tuvà slug from this batch — catalog keeps casa-tuva-cabarete only.
@@ -56,7 +54,6 @@ export const REMOVED_VENUE_PATH_REDIRECTS: Record<string, string> = {
   "caleton-beach-club": "/city/cabarete",
   "cowork-cabarete": "/city/cabarete",
   "rafaella-s-studio": "/city/cabarete",
-  "cheers-bar-sosua": "/city/sosua",
   "freestyle-catamaran": "/city/puerto-plata",
   "cacique-moncion": "/city/puerto-plata",
   "paella-pop-green-one": "/city/puerto-plata",

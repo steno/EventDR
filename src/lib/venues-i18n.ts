@@ -119,8 +119,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
   },
   "cheers-bar-sosua": {
     description: {
-      es: "Pub deportivo de expats en la Calle Pedro Clisante — bandas de rock y blues, deportes en pantalla grande, comida de pub, Mandarin Mondays (takeout chino desde las 3 PM), Fire & Ice Thursdays (pizza y cerveza) y música en vivo semanal.",
-      fr: "Pub sportif expat sur la Calle Pedro Clisante — groupes rock et blues, sports sur grand écran, cuisine de pub, Mandarin Mondays (takeout chinois dès 15 h), Fire & Ice Thursdays (pizza et bière) et musique live chaque semaine.",
+      es: "Pub deportivo y grill de expats en la Calle Pedro Clisante, Sosúa — sets en vivo de neo-soul, acústico, rock y blues, deportes en pantalla grande, comida de pub y ambiente relajado de barrio. Instagram @cheers_bar__and_grill.",
+      fr: "Pub sportif et grill expat sur la Calle Pedro Clisante à Sosúa — sets live néo-soul, acoustique, rock et blues, sports sur grand écran, cuisine de pub et ambiance de quartier détendue. Instagram @cheers_bar__and_grill.",
     },
   },
   "sosua-jewish-museum": {
@@ -1381,8 +1381,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
   },
   "los-primos-disco-bar-maimon": {
     description: {
-      es: "Disco bar y lounge nocturno en Calle Principal de Maimón (pueblo municipal) — noches de DJ, tragos y pista local tierra adentro desde la Carretera Navarrete–Puerto Plata. No es Los Primos Fish Shop & Restaurant en la carretera (~1 km / 2–3 min en carro). Suele abrir todos los días desde las 4:00 PM; confirma cierre en Instagram @losprimosdiscobar_.",
-      fr: "Disco bar et lounge nocturne sur Calle Principal à Maimón (bourg municipal) — soirées DJ, boissons et piste locale plus à l’intérieur depuis la Carretera Navarrete–Puerto Plata. Ce n’est pas Los Primos Fish Shop & Restaurant sur la route (~1 km / 2–3 min en voiture). Ouvert en général tous les jours dès 16 h ; confirmez la fermeture sur Instagram @losprimosdiscobar_.",
+      es: "Disco bar y lounge nocturno en la Calle Principal de Don Gregorio, Maimón — justo al lado de la Pescadería Los Primos en la Carretera Navarrete–Puerto Plata. Noches de DJ, tragos y pista local. Confirma horario y cover en Instagram @losprimosdiscobar_.",
+      fr: "Disco bar et lounge nocturne sur la Calle Principal à Don Gregorio, Maimón — juste à côté de la Pescadería Los Primos sur la Carretera Navarrete–Puerto Plata. Soirées DJ, verres et piste locale. Confirmez portes et cover sur Instagram @losprimosdiscobar_.",
     },
   },
   "evolution-disco-club-san-marcos": {
