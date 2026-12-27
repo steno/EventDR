@@ -185,6 +185,8 @@ const EVENT_PHONE_BY_ID: Record<string, string> = {
   "sambalu-christmas-eve-cafe-meclao-2026-12-24": "+18099594771",
   "front-loop-tyson-soul-saturdays": "+18495911497",
   "front-loop-christmas-dinner-allison-2026-12-25": "+18495911497",
+  "front-loop-yvonnes-band-beach-concert-2026-12-29": "+18495911497",
+  "ashley-bar-lounge-dj-flacome-2026-12-27": "+18095718169",
   "ambar-lounge-merry-christmas-jhon-parra-2026-12-24": "+18097818677",
   "ambar-lounge-hasta-que-se-acabe-adrian-tineo-2026-12-26": "+18097818677",
   "twenty-disco-after-christmas-manny-figueroa-2026-12-25": "+18094285049",

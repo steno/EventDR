@@ -14121,4 +14121,40 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG caption @losprimosdiscobar_ — JUE 31 DIC; DJ CHOCO (@ch.17x); New Year 2027; Los Primos DISCO BAR; DON GREGORIO MAIMON · CALLE PRINCIPAL AL LADO DE LA PESCADERIA LOS PRIMOS. Caption: El 2027 se recibe por todo lo alto! Primary christmas. Updated los-primos-disco-bar-maimon venue pin from guessed inland 19.8145,-70.774 to Pescadería Los Primos Don Gregorio Maimón Google Maps pin 19.822993,-70.775803 per flyer address. Bottom-left/right IG icons removed in PhotoCraft. photoTags ch.17x. Start/cover not printed — callForPricing true; ageHint omitted. Distinct from twenty-disco-new-year-madness-soky-2026-12-31, ocean-world-terrace-nye-2027-2026-12-31, and casa-tuva-playa-dorada-black-white-nye-2026-12-31.",
     updatedAt: "2026-12-26T16:00:00.000Z",
   },
+  {
+    eventId: "front-loop-yvonnes-band-beach-concert-2026-12-29",
+    body: "Tuesday sunset live band on Cabarete sand at Front Loop — Yvonne’s Band starts at 6 PM right on the Le Reef Condos strip. Book a beachfront table early if you want dinner service; cover isn’t printed, so expect restaurant spend, and don’t confuse this one-off Tuesday bill with Front Loop’s Saturday Tyson Soul set or Yvonne’s earlier Dec 11 night at VOYVOY.",
+    localized: {
+      es: "Banda en vivo al atardecer de martes en la arena de Cabarete en Front Loop — Yvonne’s Band arranca a las 6 PM en la franja de Le Reef Condos. Reserva mesa frente a la playa temprano si quieres cenar; el cover no figura, así que calcula consumo de restaurante, y no confundas esta fecha especial de martes con los sábados de Tyson Soul en Front Loop ni con la noche del 11 dic de Yvonne en VOYVOY.",
+      fr: "Groupe live au coucher du soleil le mardi sur le sable de Cabarete au Front Loop — Yvonne’s Band démarre à 18 h sur la bande de Le Reef Condos. Réservez tôt en bord de plage pour dîner ; le cover n’est pas imprimé, prévoyez une consommation au restaurant, et ne confondez pas cette date spéciale du mardi avec le samedi Tyson Soul au Front Loop ni avec le concert d’Yvonne au VOYVOY le 11 déc.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — restaurant spend · +1 849-591-1497 · @frontloopcab",
+    priceNoteLocalized: {
+      es: "Cover no impreso — consumo de restaurante · +1 849-591-1497 · @frontloopcab",
+      fr: "Cover non imprimé — consommation restaurant · +1 849-591-1497 · @frontloopcab",
+    },
+    attribution: "POP research · Front Loop Beach Concert Yvonne’s Band flyer",
+    researchNotes:
+      "Editor flyer + confirmed venue Front Loop Cabarete (partial Front Loop emblem visible bottom-right of flyer; editor confirmed Front Loop Cabarete) — BEACH Concert; Tuesday, Dec 29 · 6 PM; Yvonne’s Band. Restyled into POP one-poster hero with real Front Loop logo composited in PhotoCraft. Existing verified venue pin 19.750301,-70.40957 (Cabarete Beach / Le Reef Condos). Cover not printed — callForPricing true; ageHint omitted. Distinct from front-loop-tyson-soul-saturdays, front-loop-christmas-dinner-allison-2026-12-25, and voyvoy-yvonne-band-alain-auclair-2026-12-11.",
+    updatedAt: "2026-12-27T12:00:00.000Z",
+  },
+  {
+    eventId: "ashley-bar-lounge-dj-flacome-2026-12-27",
+    body: "Sunday 9 PM after-party in Luperón town with DJ Flacome at Ashley Bar and Lounge on Av. 27 de Febrero across from Parque Central. It’s a local bay-town lounge night roughly an hour west of Puerto Plata city — not Puerto Plata’s downtown Av. 27 de Febrero, not 037 Bar’s free Malecón Crazy Design night, and cover isn’t printed, so call +1 809-571-8169 or check @ashley_bar_and_lounge before heading out.",
+    localized: {
+      es: "After party de domingo desde las 9 PM en el pueblo de Luperón con DJ Flacome en Ashley Bar and Lounge, Av. 27 de Febrero frente al Parque Central. Es una noche de lounge local a cerca de una hora al oeste de la ciudad de Puerto Plata — no es la Av. 27 de Febrero del centro de Puerto Plata ni el show gratis de Crazy Design en 037 Bar en el Malecón; el cover no figura, así que llama al +1 809-571-8169 o revisa @ashley_bar_and_lounge antes de salir.",
+      fr: "After party du dimanche dès 21 h dans le bourg de Luperón avec DJ Flacome à Ashley Bar and Lounge, Av. 27 de Febrero face au Parque Central. Soirée lounge locale à environ une heure à l’ouest de Puerto Plata ville — pas l’Av. 27 de Febrero du centre de Puerto Plata ni le concert gratuit de Crazy Design au 037 Bar sur le Malecón ; le cover n’est pas imprimé, appelez le +1 809-571-8169 ou vérifiez @ashley_bar_and_lounge avant de partir.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · +1 809-571-8169 · @ashley_bar_and_lounge",
+    priceNoteLocalized: {
+      es: "Cover no impreso · +1 809-571-8169 · @ashley_bar_and_lounge",
+      fr: "Cover non imprimé · +1 809-571-8169 · @ashley_bar_and_lounge",
+    },
+    attribution: "POP research · @ashley_bar_and_lounge DJ Flacome flyer",
+    researchNotes:
+      "Editor flyer + exterior photo + IG @ashley_bar_and_lounge — ASHLEY Bar AND LOUNGE; DJ FLACOME; EL AFTER PARTY; DOMINGO 27 DE DICIEMBRE; DESDE LAS 9:00 PM; AV. 27 DE FEBRERO · FRENTE AL PARQUE DE LUPERÓN, PUERTO PLATA. New venue ashley-bar-and-lounge-luperon verified at Google Maps place pin 19.892318,-70.961228 (Plus Code V2RQ+WGC, corner facing Parque Central de Luperón, +1 809-571-8169, 4.3/31 reviews). Left-edge IG carousel arrow removed in PhotoCraft. Cover not printed — callForPricing true; ageHint omitted; photoTags omitted (DJ Flacome IG handle unconfirmed). Distinct from 037-bar-crazy-design-2026-12-27, lokuras-pop-los-waristiky-2026-12-27, and groundzero-watson-g-2026-12-27.",
+    updatedAt: "2026-12-27T13:00:00.000Z",
+  },
 ];

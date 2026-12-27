@@ -660,6 +660,10 @@ const FILE_TO_EVENT_ID = {
     "lokuras-pop-los-waristiky-2026-12-27",
   "los-primos-new-year-2027-dj-choco-2026-12-31.jpg":
     "los-primos-new-year-2027-dj-choco-2026-12-31",
+  "front-loop-yvonnes-band-beach-concert-2026-12-29.jpg":
+    "front-loop-yvonnes-band-beach-concert-2026-12-29",
+  "ashley-bar-lounge-dj-flacome-2026-12-27.jpg":
+    "ashley-bar-lounge-dj-flacome-2026-12-27",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":
@@ -1832,6 +1836,10 @@ const FILE_TO_VENUE_SLUG = {
   "estudio-crea-cabarete-lounge-v3.jpg": "estudio-crea-cabarete",
   "ibiza-lounge-cabarete-patio.jpg": "ibiza-lounge-cabarete",
   "kibayo-cabarete-entrance.jpg": "kibayo-cabarete",
+  "ashley-bar-and-lounge-luperon-interior.jpg":
+    "ashley-bar-and-lounge-luperon-interior",
+  "ashley-bar-and-lounge-luperon-exterior.jpg":
+    "ashley-bar-and-lounge-luperon-exterior",
   "ya-habibi-cabarete-screens.jpg": "ya-habibi-cabarete",
   "steven-cafe-sosua-sunset.jpg": "steven-cafe-sosua",
   "steven-cafe-sosua-patio.jpg": "steven-cafe-sosua",

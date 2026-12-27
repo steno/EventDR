@@ -1621,6 +1621,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Séjour nature boutique et lieu de groupe sur la lagune d’El Chocó, Tropical Goleta, Cabarete — huit chambres, un pavillon ouvert en palme et des soirées à l’affiche comme TIDES. Environ 10 minutes à pied de Kite Beach et 10 minutes en voiture du bourg de Cabarete. Google Maps indique le téléphone +1 829-972-6343. Confirmez les soirées ouvertes sur Instagram @kibayocabarete · kibayo.com.",
     },
   },
+  "ashley-bar-and-lounge-luperon": {
+    name: {
+      es: "Ashley Bar and Lounge",
+      fr: "Ashley Bar and Lounge",
+    },
+    description: {
+      es: "Bar y lounge de esquina en la Av. 27 de Febrero, justo frente al Parque Central de Luperón — fachada de mármol negro, cócteles y noches de DJ en el pueblo de Luperón, al oeste de la ciudad de Puerto Plata. Google Maps marca Plus Code V2RQ+WGC y teléfono +1 809-571-8169; confirma puertas y carteles en Instagram @ashley_bar_and_lounge. No es un bar de la Av. 27 de Febrero en Puerto Plata ciudad.",
+      fr: "Bar-lounge d’angle sur l’Av. 27 de Febrero, juste en face du Parque Central de Luperón — façade en marbre noir, cocktails et soirées DJ dans le bourg de Luperón, à l’ouest de la ville de Puerto Plata. Google Maps indique le Plus Code V2RQ+WGC et le téléphone +1 809-571-8169 ; confirmez l’ouverture et les affiches sur Instagram @ashley_bar_and_lounge. Ce n’est pas un bar de l’Av. 27 de Febrero dans Puerto Plata ville.",
+    },
+  },
 };
 
 export function localizeVenue(venue: Venue, locale: Locale): Venue {

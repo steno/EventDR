@@ -303,7 +303,40 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "d-monchi-disco-bar": "d-monchi-disco-bar-lounge.jpg",
   // POP-supplied entrance kiosk / Kibayo sign, thatched house behind (Tropical Goleta).
   "kibayo-cabarete": "kibayo-cabarete-entrance.jpg",
+  // POP-supplied interior club stage / ASHLEY BAR AND LOUNGE LED wall (Parque de Luperón).
+  "ashley-bar-and-lounge-luperon": "ashley-bar-and-lounge-luperon-interior.jpg",
 };
+
+/** Ordered venue gallery slides when a venue has more than one place photo. */
+const VENUE_GALLERY_SLIDES: Record<
+  string,
+  Array<{ file: string; objectPosition?: string; label?: string }>
+> = {
+  "ashley-bar-and-lounge-luperon": [
+    {
+      file: "ashley-bar-and-lounge-luperon-interior.jpg",
+      objectPosition: "object-[50%_38%]",
+      label: "Inside",
+    },
+    {
+      file: "ashley-bar-and-lounge-luperon-exterior.jpg",
+      objectPosition: "object-center",
+      label: "Exterior",
+    },
+  ],
+};
+
+export function getVenueGallerySlides(
+  slug: string,
+): Array<{ imageUrl: string; objectPosition?: string; label?: string }> {
+  const slides = VENUE_GALLERY_SLIDES[slug];
+  if (!slides?.length) return [];
+  return slides.map((slide) => ({
+    imageUrl: `/venues/${slide.file}`,
+    objectPosition: slide.objectPosition,
+    label: slide.label,
+  }));
+}
 
 /** Cache-busted URL for general venue thumbnails / JSON-LD. */
 export function getVenueImageUrl(slug: string): string | undefined {
@@ -346,6 +379,8 @@ const VENUE_HERO_OBJECT_POSITION: Record<string, string> = {
   "d-monchi-disco-bar": "object-center",
   // Entrance sign sits low in the frame — keep the Kibayo roundel in wide crops.
   "kibayo-cabarete": "object-bottom",
+  // Interior club shot — keep the glowing ASHLEY LED wall and live band stage framed in wide crops.
+  "ashley-bar-and-lounge-luperon": "object-[50%_38%]",
 };
 
 export function getVenueHeroObjectPosition(slug: string): string {

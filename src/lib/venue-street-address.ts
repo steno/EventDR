@@ -179,6 +179,8 @@ export const VENUE_STREET_ADDRESS: Readonly<Record<string, string>> = {
   "vivonte-cigar-factory": "C. Separación & Calle Prof. Juan Bosch",
   "waterfront-playa-alicia": "Playa Alicia, El Batey",
   "zona-acapella-club": "Cuarto de Milla, Av. Gral. Gregorio Luperón",
+  "ashley-bar-and-lounge-luperon":
+    "Av. 27 de Febrero, frente al Parque de Luperón, Luperón, Puerto Plata",
 };
 
 export function getVenueStreetAddress(slug?: string | null): string | undefined {

@@ -18957,5 +18957,61 @@
       "ch.17x"
     ],
     "imageEmoji": "🥂"
+  },
+  {
+    "id": "front-loop-yvonnes-band-beach-concert-2026-12-29",
+    "title": "Front Loop — Beach Concert · Yvonne’s Band · 29 déc",
+    "description": "Beach Concert avec Yvonne’s Band au Front Loop, sur Playa Cabarete (bande Le Reef Condos) — mardi 29 décembre 2026 à 18 h. Groupe live au coucher du soleil sur le sable avec service restaurant et bar en front de mer. Cover non imprimé ; réservations +1 849-591-1497 · Instagram @frontloopcab · frontloopcabarete.com. Concert de plage spécial du mardi — pas le set hebdo du samedi de Tyson Soul au Front Loop, ni la soirée précédente d’Yvonne’s Band au VOYVOY le 11 déc.",
+    "date": "2026-12-29",
+    "time": "6:00 PM",
+    "location": "Cabarete",
+    "venue": "Front Loop Cabarete",
+    "venueSlug": "front-loop-cabarete",
+    "address": "Cabarete Beach (Le Reef Condos), Cabarete",
+    "lat": 19.750301,
+    "lng": -70.40957,
+    "category": "music",
+    "categories": [
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18495911497",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/frontloopcab/",
+    "instagram": "frontloopcab",
+    "lineup": [
+      "Yvonne’s Band"
+    ],
+    "imageEmoji": "🎸"
+  },
+  {
+    "id": "ashley-bar-lounge-dj-flacome-2026-12-27",
+    "title": "Ashley Bar — El After Party · DJ Flacome · 27 déc",
+    "description": "El After Party avec DJ Flacome à Ashley Bar and Lounge, Av. 27 de Febrero face au Parque de Luperón, Puerto Plata — dimanche 27 décembre 2026 dès 21 h. Soirée DJ lounge dans le bourg de Luperón, à l’ouest de la ville de Puerto Plata. Cover non imprimé ; appelez le +1 809-571-8169 ou consultez Instagram @ashley_bar_and_lounge. Nuit lounge au coin du parc à Luperón — pas le show Crazy Design au 037 Bar sur le Malecón de Puerto Plata, ni le típico de Lokura's Pop le même dimanche.",
+    "date": "2026-12-27",
+    "time": "9:00 PM",
+    "location": "Luperón",
+    "venue": "Ashley Bar and Lounge",
+    "venueSlug": "ashley-bar-and-lounge-luperon",
+    "address": "Av. 27 de Febrero, frente al Parque de Luperón, Luperón, Puerto Plata",
+    "lat": 19.892318,
+    "lng": -70.961228,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18095718169",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ashley_bar_and_lounge/",
+    "instagram": "ashley_bar_and_lounge",
+    "lineup": [
+      "DJ Flacome"
+    ],
+    "imageEmoji": "🎧"
   }
 ]

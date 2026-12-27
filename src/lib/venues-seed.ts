@@ -2937,6 +2937,23 @@ export const SEED_VENUES: Venue[] = [
     googleReviewCount: 230,
     googleRatingFetchedAt: "2026-12-23T04:45:00.000Z",
   },
+  {
+    slug: "ashley-bar-and-lounge-luperon",
+    name: "Ashley Bar and Lounge",
+    city: "Luperón",
+    description:
+      "Corner bar and lounge on Av. 27 de Febrero directly across from Parque Central de Luperón — black-marble facade, cocktails, and late DJ nights in Luperón town, west of Puerto Plata city. Google Maps pins Plus Code V2RQ+WGC and phone +1 809-571-8169; confirm doors and billed nights on Instagram @ashley_bar_and_lounge. Not a Puerto Plata city bar on Av. 27 de Febrero.",
+    // Google Maps place Ashley Bar and Lounge — 19.892318, -70.961228 (Plus Code V2RQ+WGC, frente al Parque Central de Luperón, Av. 27 de Febrero, Luperón 57000).
+    lat: 19.892318,
+    lng: -70.961228,
+    emoji: "🍸",
+    instagram: "ashley_bar_and_lounge",
+    phone: "+18095718169",
+    website: "https://www.instagram.com/ashley_bar_and_lounge/",
+    googleRating: 4.3,
+    googleReviewCount: 31,
+    googleRatingFetchedAt: "2026-12-27T13:10:00.000Z",
+  },
 ];
 
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */
@@ -3685,6 +3702,10 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   {
     pattern: /kibayo(\s*cabarete)?|kibayocabarete/i,
     slug: "kibayo-cabarete",
+  },
+  {
+    pattern: /ashley\s*bar(\s*(and|&)\s*lounge)?|ashley_bar_and_lounge|ashley\s*disco\s*bar/i,
+    slug: "ashley-bar-and-lounge-luperon",
   },
 ];
 

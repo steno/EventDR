@@ -2843,6 +2843,18 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "los-primos-disco-bar-maimon",
     sourceUrl: "https://www.instagram.com/losprimosdiscobar_/",
   },
+  "front-loop-yvonnes-band-beach-concert-2026-12-29": {
+    callForPricing: true,
+    phone: "+18495911497",
+    venueSlug: "front-loop-cabarete",
+    sourceUrl: "https://www.instagram.com/frontloopcab/",
+  },
+  "ashley-bar-lounge-dj-flacome-2026-12-27": {
+    callForPricing: true,
+    phone: "+18095718169",
+    venueSlug: "ashley-bar-and-lounge-luperon",
+    sourceUrl: "https://www.instagram.com/ashley_bar_and_lounge/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

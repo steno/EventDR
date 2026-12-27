@@ -269,6 +269,10 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "lokuras-pop-los-waristiky-2026-12-27.jpg",
   "los-primos-new-year-2027-dj-choco-2026-12-31":
     "los-primos-new-year-2027-dj-choco-2026-12-31.jpg",
+  "front-loop-yvonnes-band-beach-concert-2026-12-29":
+    "front-loop-yvonnes-band-beach-concert-2026-12-29.jpg",
+  "ashley-bar-lounge-dj-flacome-2026-12-27":
+    "ashley-bar-lounge-dj-flacome-2026-12-27.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1661,6 +1665,8 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "cheers-jess-root-live-2026-12-26": "object-top",
   "lokuras-pop-los-waristiky-2026-12-27": "object-top",
   "los-primos-new-year-2027-dj-choco-2026-12-31": "object-[50%_20%]",
+  "front-loop-yvonnes-band-beach-concert-2026-12-29": "object-center",
+  "ashley-bar-lounge-dj-flacome-2026-12-27": "object-top",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -2683,6 +2689,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "cheers-jess-root-live-2026-12-26.jpg",
   "lokuras-pop-los-waristiky-2026-12-27.jpg",
   "los-primos-new-year-2027-dj-choco-2026-12-31.jpg",
+  "front-loop-yvonnes-band-beach-concert-2026-12-29.jpg",
+  "ashley-bar-lounge-dj-flacome-2026-12-27.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",

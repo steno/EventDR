@@ -6,6 +6,8 @@ import { useRouter } from "next/navigation";
 import {
   AtSign,
   Calendar,
+  ChevronLeft,
+  ChevronRight,
   ExternalLink,
   MapPin,
   Phone,
@@ -50,6 +52,7 @@ import { buildVenueGlance } from "@/lib/venue-glance";
 import { isDetailNavPath } from "@/lib/scope-listing";
 import { scrollBelowStickyStack } from "@/lib/list-scroll";
 import {
+  getVenueGallerySlides,
   getVenueHeroImageUrl,
   getVenueHeroObjectPosition,
 } from "@/lib/venue-images";
@@ -173,6 +176,49 @@ export function VenuePage({
   const heroImageUrl =
     getVenueHeroImageUrl(venue.slug) ?? venue.imageUrl?.split("?")[0];
   const heroObjectPosition = getVenueHeroObjectPosition(venue.slug);
+  const heroSlides = useMemo(() => {
+    const gallery = getVenueGallerySlides(venue.slug);
+    if (gallery.length > 0) return gallery;
+    return heroImageUrl
+      ? [{ imageUrl: heroImageUrl, objectPosition: heroObjectPosition }]
+      : [];
+  }, [venue.slug, heroImageUrl, heroObjectPosition]);
+  const multiHero = heroSlides.length > 1;
+  const heroScrollerRef = useRef<HTMLDivElement>(null);
+  const [heroSlideIndex, setHeroSlideIndex] = useState(0);
+  const activeHeroSlide = heroSlides[heroSlideIndex] ?? heroSlides[0];
+  const canHeroPrev = multiHero && heroSlideIndex > 0;
+  const canHeroNext = multiHero && heroSlideIndex < heroSlides.length - 1;
+
+  const syncHeroSlideFromScroll = useCallback(() => {
+    const el = heroScrollerRef.current;
+    if (!el || heroSlides.length < 2) return;
+    const width = el.clientWidth || 1;
+    const next = Math.round(el.scrollLeft / width);
+    setHeroSlideIndex(Math.max(0, Math.min(heroSlides.length - 1, next)));
+  }, [heroSlides.length]);
+
+  useEffect(() => {
+    const el = heroScrollerRef.current;
+    if (!el || !multiHero) return;
+    const onScroll = () => syncHeroSlideFromScroll();
+    el.addEventListener("scroll", onScroll, { passive: true });
+    return () => el.removeEventListener("scroll", onScroll);
+  }, [multiHero, syncHeroSlideFromScroll]);
+
+  useEffect(() => {
+    setHeroSlideIndex(0);
+    const el = heroScrollerRef.current;
+    if (el) el.scrollTo({ left: 0 });
+  }, [venue.slug]);
+
+  function goToHeroSlide(index: number) {
+    const el = heroScrollerRef.current;
+    if (!el) return;
+    const clamped = Math.max(0, Math.min(heroSlides.length - 1, index));
+    el.scrollTo({ left: clamped * el.clientWidth, behavior: "smooth" });
+    setHeroSlideIndex(clamped);
+  }
 
   useEffect(() => {
     trackEvent("view_venue", { venue_slug: venue.slug, city: venue.city });
@@ -345,8 +391,115 @@ export function VenuePage({
                     : "relative min-h-0 overflow-hidden"
                 }
               >
-                {heroImageUrl ? (
-                  eventHref ? (
+                {heroSlides.length > 0 ? (
+                  multiHero ? (
+                    <>
+                      <div
+                        ref={heroScrollerRef}
+                        className="flex h-full w-full snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                        style={{ WebkitOverflowScrolling: "touch" }}
+                        role="region"
+                        aria-roledescription="carousel"
+                        aria-label={venue.name}
+                      >
+                        {heroSlides.map((slide, index) => {
+                          const pos = slide.objectPosition ?? heroObjectPosition;
+                          const img = (
+                            <EventImage
+                              src={slide.imageUrl}
+                              alt=""
+                              priority={index === 0}
+                              sizes="(max-width: 768px) 100vw, 50vw"
+                              className={`h-full w-full object-cover ${pos} ${
+                                eventHref
+                                  ? "transition-transform duration-500 ease-out group-hover/event:scale-[1.03]"
+                                  : ""
+                              }`}
+                            />
+                          );
+                          return (
+                            <div
+                              key={`${slide.imageUrl}-${index}`}
+                              className="relative h-full min-w-full shrink-0 grow-0 basis-full snap-center snap-always"
+                              aria-hidden={
+                                index !== heroSlideIndex ? true : undefined
+                              }
+                            >
+                              {eventHref ? (
+                                <IntentLink
+                                  href={eventHref}
+                                  onClick={() =>
+                                    rememberReturnPath(listReturnTo, venue.name)
+                                  }
+                                  className="group/event absolute inset-0 z-0 block touch-manipulation focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                                  aria-label={eventLabel}
+                                  tabIndex={
+                                    index !== heroSlideIndex ? -1 : undefined
+                                  }
+                                >
+                                  {img}
+                                </IntentLink>
+                              ) : (
+                                <div className="absolute inset-0">{img}</div>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </div>
+                      {eventHref ? (
+                        <IntentLink
+                          href={eventHref}
+                          onClick={() =>
+                            rememberReturnPath(listReturnTo, venue.name)
+                          }
+                          className={`absolute left-3 z-20 inline-flex items-center gap-1.5 rounded-full bg-black/55 px-3 py-1.5 text-xs font-bold text-white backdrop-blur-sm transition-colors hover:bg-black/70 touch-manipulation ${
+                            canShowMap ? "bottom-[4.75rem]" : "bottom-3"
+                          }`}
+                          aria-label={eventLabel}
+                        >
+                          <Calendar className="h-3.5 w-3.5 shrink-0" />
+                          {dict.detail.viewEvent}
+                        </IntentLink>
+                      ) : null}
+                      {canHeroPrev ? (
+                        <button
+                          type="button"
+                          className="absolute left-2 top-1/2 z-30 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-neutral-900 shadow-lg ring-1 ring-black/10 transition-colors hover:bg-orange-50 touch-manipulation"
+                          aria-label="Previous photo"
+                          onClick={(e) => {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            goToHeroSlide(heroSlideIndex - 1);
+                          }}
+                        >
+                          <ChevronLeft className="h-5 w-5" aria-hidden />
+                        </button>
+                      ) : null}
+                      {canHeroNext ? (
+                        <button
+                          type="button"
+                          className="absolute right-2 top-1/2 z-30 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-neutral-900 shadow-lg ring-1 ring-black/10 transition-colors hover:bg-orange-50 touch-manipulation"
+                          aria-label="Next photo"
+                          onClick={(e) => {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            goToHeroSlide(heroSlideIndex + 1);
+                          }}
+                        >
+                          <ChevronRight className="h-5 w-5" aria-hidden />
+                        </button>
+                      ) : null}
+                      <div
+                        className={`absolute left-1/2 z-30 -translate-x-1/2 rounded-full bg-white px-3 py-1.5 text-xs font-bold tabular-nums text-neutral-800 shadow-lg ring-1 ring-black/10 ${
+                          canShowMap ? "bottom-[4.75rem]" : "bottom-3"
+                        }`}
+                        aria-live="polite"
+                        aria-atomic="true"
+                      >
+                        {heroSlideIndex + 1}/{heroSlides.length}
+                      </div>
+                    </>
+                  ) : eventHref ? (
                     <IntentLink
                       href={eventHref}
                       onClick={() =>
@@ -356,7 +509,7 @@ export function VenuePage({
                       aria-label={eventLabel}
                     >
                       <EventImage
-                        src={heroImageUrl}
+                        src={heroSlides[0].imageUrl}
                         alt=""
                         priority
                         sizes="(max-width: 768px) 100vw, 50vw"
@@ -374,7 +527,7 @@ export function VenuePage({
                     </IntentLink>
                   ) : (
                     <EventImage
-                      src={heroImageUrl}
+                      src={heroSlides[0].imageUrl}
                       alt=""
                       priority
                       sizes="(max-width: 768px) 100vw, 50vw"
@@ -388,10 +541,14 @@ export function VenuePage({
                     </span>
                   </div>
                 )}
-                {heroImageUrl ? (
+                {activeHeroSlide ? (
                   <ImageStoryEnlarge
-                    src={heroImageUrl}
-                    alt={venue.name}
+                    src={activeHeroSlide.imageUrl}
+                    alt={
+                      activeHeroSlide.label
+                        ? `${venue.name} — ${activeHeroSlide.label}`
+                        : venue.name
+                    }
                     enlargeLabel={dict.detail.enlargeImage}
                     closeLabel={dict.detail.close}
                     className={

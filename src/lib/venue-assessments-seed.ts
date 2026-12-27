@@ -2540,6 +2540,17 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
       { key: "easy_to_find", sentiment: "mixed", audience: "visitor" },
     ],
   }),
+  editorial({
+    venueSlug: "ashley-bar-and-lounge-luperon",
+    verdictKey: "local_favorite_night",
+    crowdFit: ["local", "nightlife", "mixed"],
+    axes: { recommend: 4.0, atmosphere: 4.1, value: 3.8, practical: 3.5 },
+    themes: [
+      { key: "cocktails", sentiment: "positive", audience: "nightlife" },
+      { key: "loud_late", sentiment: "positive", audience: "nightlife" },
+      { key: "easy_to_find", sentiment: "positive" },
+    ],
+  }),
 ];
 
 const bySlug = new Map(

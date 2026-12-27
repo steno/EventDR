@@ -1769,4 +1769,12 @@ export const VENUE_TIP_COPY: Record<
       fr: "Séjour de groupe sur la lagune de Tropical Goleta (QH6C+MQ), hors de la rue principale de Cabarete — pavillon en palme et soirées à l’affiche comme TIDES ; épinglez Kibayo Cabarete, pas un bar de Kite Beach, et appelez le +1 829-972-6343 ou vérifiez @kibayocabarete avant le taxi.",
     },
   },
+  "ashley-bar-and-lounge-luperon": {
+    body: "Corner lounge on Av. 27 de Febrero across from Parque Central in Luperón town (Plus Code V2RQ+WGC) — west of Puerto Plata city, not Puerto Plata’s downtown Av. 27 de Febrero. Call +1 809-571-8169 or check @ashley_bar_and_lounge to confirm doors and billed DJ nights before making the coastal drive.",
+    localized: {
+      en: "Corner lounge on Av. 27 de Febrero across from Parque Central in Luperón town (Plus Code V2RQ+WGC) — west of Puerto Plata city, not Puerto Plata’s downtown Av. 27 de Febrero. Call +1 809-571-8169 or check @ashley_bar_and_lounge to confirm doors and billed DJ nights before making the coastal drive.",
+      es: "Lounge de esquina en la Av. 27 de Febrero frente al Parque Central del pueblo de Luperón (Plus Code V2RQ+WGC) — al oeste de la ciudad de Puerto Plata, no la Av. 27 de Febrero del centro de Puerto Plata. Llama al +1 809-571-8169 o revisa @ashley_bar_and_lounge para confirmar puertas y noches de DJ antes de manejar hasta allá.",
+      fr: "Lounge d’angle sur l’Av. 27 de Febrero face au Parque Central du bourg de Luperón (Plus Code V2RQ+WGC) — à l’ouest de la ville de Puerto Plata, pas l’Av. 27 de Febrero du centre de Puerto Plata. Appelez le +1 809-571-8169 ou vérifiez @ashley_bar_and_lounge pour confirmer l’ouverture et les soirées DJ avant de faire la route.",
+    },
+  },
 };
