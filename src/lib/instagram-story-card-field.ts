@@ -205,6 +205,13 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#e0b84a",
     to: "#a67c12",
   },
+  // D' Monchi Noche de Soltera — sunlit yellow share mat matching the poster's
+  // gold/yellow highlights and SOLTERA lettering (auto sampling remaps warm
+  // amber hues to coral-red).
+  "d-monchi-noche-de-soltera-2026-12-28": {
+    from: "#f7dc52",
+    to: "#d19d16",
+  },
 };
 
 export function getStoryFieldOverride(
