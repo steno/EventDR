@@ -27,24 +27,15 @@ export async function generateMetadata({
   };
 }
 
+// Venue deep-links (?venue=) are 301-stripped in middleware and passed via
+// sessionStorage (`takeMapVenueFocus`), so this page stays ISR-cacheable.
 export default async function Page({
   params,
-  searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ venue?: string | string[] }>;
 }) {
   const { locale } = await params;
   if (!isValidLocale(locale)) notFound();
-
-  const query = await searchParams;
-  const venueRaw = query.venue;
-  const initialVenueSlug =
-    typeof venueRaw === "string"
-      ? venueRaw
-      : Array.isArray(venueRaw)
-        ? venueRaw[0]
-        : null;
 
   const dict = getDictionary(locale);
   // Pin cards show the event bill — list payloads strip descriptions.
@@ -66,7 +57,6 @@ export default async function Page({
         locale={locale}
         dict={dict}
         initialEvents={events}
-        initialVenueSlug={initialVenueSlug}
       />
     </>
   );

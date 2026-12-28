@@ -211,15 +211,15 @@ export function StickyListHeader({
     return () => window.removeEventListener(NAV_DONE_EVENT, onDone);
   }, []);
 
-  // Detail chrome: idle-warm home + back so house/back are not cold RSC hits.
+  // Idle-warm home + back on listing/detail chrome so exits are instant
+  // (with loading.tsx present, prefetch only grabs the tiny shell).
   useEffect(() => {
-    if (!isDetail) return;
     return warmRoutesIdle(
       router,
       [homeHref, typeof backHref === "string" ? backHref : ""],
       2,
     );
-  }, [backHref, homeHref, isDetail, router]);
+  }, [backHref, homeHref, router]);
 
   useLayoutEffect(() => {
     const el = rootRef.current;

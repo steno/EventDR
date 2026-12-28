@@ -13,7 +13,8 @@ import { revalidatePublicEvents } from "@/lib/revalidate-public-events";
 
 const CRUISE_SLATE_COLLECTION = "ops";
 const CRUISE_SLATE_DOC = "cruiseSlate";
-const CRUISE_SLATE_CACHE_TTL_MS = 15_000;
+/** Aligned with ISR revalidate; writeCruiseSlate invalidates immediately. */
+const CRUISE_SLATE_CACHE_TTL_MS = 120_000;
 const LOCAL_SLATE_PATH = path.join(process.cwd(), ".data", "cruise-slate.json");
 const MAX_CALLS = 500;
 const DATE_ISO = /^\d{4}-\d{2}-\d{2}$/;

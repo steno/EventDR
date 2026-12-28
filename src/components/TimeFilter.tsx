@@ -63,13 +63,19 @@ export function TimeFilter({
       className={`
         ${
           sticky
-            ? `sticky top-[calc(var(--sticky-list-header-height,3.5rem)-4px)] z-10 mb-4 md:mb-3 ${PAGE_GUTTER_BLEED_CLASS} ${STICKY_CHROME_SURFACE_CLASS} pb-2 pt-px md:pb-1.5 ${SCROLL_CHROME_TRANSITION_CLASS}`
+            ? `sticky top-[calc(var(--sticky-list-header-height,3.5rem)-4px)] z-10 mb-4 md:mb-3 ${PAGE_GUTTER_BLEED_CLASS} ${STICKY_CHROME_SURFACE_CLASS} pt-px ${SCROLL_CHROME_TRANSITION_CLASS}`
             : ""
         }
         ${className}
       `}
     >
-      <div className="flex items-center gap-2 border-b border-neutral-200 dark:border-neutral-800">
+      <div
+        className={`flex items-center gap-2 ${
+          showPrice && priceOpen
+            ? "border-b border-neutral-200 dark:border-neutral-800"
+            : ""
+        }`}
+      >
         {leading ? (
           <div className="min-w-0 shrink-0">{leading}</div>
         ) : null}
@@ -158,7 +164,7 @@ export function TimeFilter({
           inert={priceOpen ? undefined : true}
         >
           <div className="min-h-0 overflow-hidden">
-            <div className="flex min-w-0 items-center gap-2 pt-2 md:pt-1.5">
+            <div className="flex min-w-0 items-center gap-2 py-2 md:py-1.5">
               <PriceFilterChips
                 value={price}
                 onChange={(next) => {

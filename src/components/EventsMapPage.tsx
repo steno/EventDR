@@ -13,6 +13,7 @@ import {
 import { ChevronLeft, ChevronRight, House, MapPin, X } from "lucide-react";
 import { CityFilterPills } from "@/components/CityFilterPills";
 import { EventCard } from "@/components/EventCard";
+import { IntentLink } from "@/components/IntentLink";
 import { CruiseShipEntry } from "@/components/CruiseShipEntry";
 import { MapPinSheetDetails } from "@/components/MapPinSheetDetails";
 import { MapWhenFilter } from "@/components/MapWhenFilter";
@@ -77,14 +78,16 @@ function PinSheetNav({
   nextLabel,
   onPrev,
   onNext,
+  className = "",
 }: {
   prevLabel: string;
   nextLabel: string;
   onPrev: () => void;
   onNext: () => void;
+  className?: string;
 }) {
   return (
-    <div className="flex shrink-0 items-center gap-1">
+    <div className={`flex shrink-0 items-center gap-1 ${className}`.trim()}>
       <button
         type="button"
         data-sheet-swipe-ignore
@@ -112,14 +115,16 @@ function PinBrowseRow({
   nextLabel,
   onPrev,
   onNext,
+  className = "mt-2",
 }: {
   prevLabel: string;
   nextLabel: string;
   onPrev: () => void;
   onNext: () => void;
+  className?: string;
 }) {
   return (
-    <div className="mt-2 grid grid-cols-2 gap-2">
+    <div className={`grid grid-cols-2 gap-2 ${className}`.trim()}>
       <button
         type="button"
         data-sheet-swipe-ignore
@@ -142,9 +147,22 @@ function PinBrowseRow({
   );
 }
 
-/** Mobile pin sheets sit edge-to-edge; desktop keeps the right-hand panel. */
+/**
+ * Mobile: edge-to-edge bottom sheet over the map.
+ * Desktop (`sm+`): full-height right-hand column with scrollable body and
+ * fixed Previous/Next footer.
+ */
 const MAP_PIN_SHEET_CLASS =
-  "animate-slide-up absolute inset-x-0 bottom-0 z-20 max-h-[min(90dvh,44rem)] overflow-y-auto overflow-x-hidden rounded-t-3xl border border-b-0 border-neutral-200 bg-white/98 p-3 pb-[max(0.85rem,env(safe-area-inset-bottom))] shadow-[0_-12px_40px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/98 sm:inset-x-auto sm:bottom-4 sm:right-4 sm:max-h-[min(85dvh,40rem)] sm:w-[22rem] sm:rounded-3xl sm:border-b sm:p-3";
+  "animate-slide-up absolute inset-x-0 bottom-0 z-20 max-h-[min(90dvh,44rem)] overflow-y-auto overflow-x-hidden rounded-t-3xl border border-b-0 border-neutral-200 bg-white/98 p-3 pb-[max(0.85rem,env(safe-area-inset-bottom))] shadow-[0_-12px_40px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/98 sm:static sm:inset-auto sm:flex sm:h-full sm:max-h-none sm:w-[22rem] lg:w-[24rem] xl:w-[26rem] sm:shrink-0 sm:flex-col sm:overflow-hidden sm:rounded-none sm:border-0 sm:border-l sm:bg-white sm:p-0 sm:shadow-[-8px_0_24px_-12px_rgba(0,0,0,0.14)] sm:backdrop-blur-none sm:animate-none dark:sm:bg-neutral-950";
+
+const MAP_PIN_SHEET_HEADER_CLASS =
+  "mb-1 flex items-center gap-2 sm:mb-0 sm:shrink-0 sm:border-b sm:border-neutral-200/80 sm:px-4 sm:py-3 dark:sm:border-neutral-800";
+
+const MAP_PIN_SHEET_BODY_CLASS =
+  "sm:min-h-0 sm:flex-1 sm:overflow-y-auto sm:px-4 sm:py-3";
+
+const MAP_PIN_SHEET_FOOTER_CLASS =
+  "mt-2 sm:mt-0 sm:shrink-0 sm:border-t sm:border-neutral-200/80 sm:bg-white sm:px-4 sm:py-3 dark:sm:border-neutral-800 dark:sm:bg-neutral-950";
 
 const NorthCoastMapView = dynamic(
   () =>
@@ -329,6 +347,14 @@ export function EventsMapPage({
     let raf = 0;
     let lastH = 0;
     const update = () => {
+      // Desktop uses a side column beside the map — no bottom-sheet inset.
+      if (typeof window !== "undefined" && window.innerWidth >= 640) {
+        if (lastH !== 0) {
+          lastH = 0;
+          setSheetInsetPx(0);
+        }
+        return;
+      }
       const h = Math.round(el.getBoundingClientRect().height);
       // Ignore sub-pixel / font RO noise that was re-triggering map easeTo.
       if (Math.abs(h - lastH) < 8) return;
@@ -490,19 +516,18 @@ export function EventsMapPage({
   }
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-neutral-100 dark:bg-neutral-950">
+    <div className="flex min-h-[100dvh] flex-col bg-neutral-100 dark:bg-neutral-950 sm:h-[100dvh] sm:overflow-hidden">
       <header
         className={`${PAGE_WIDTH_CLASS} ${PAGE_GUTTER_CLASS} relative z-40 shrink-0 border-b border-neutral-200/80 bg-white/95 pt-3 pb-3 backdrop-blur-xl dark:border-neutral-800 dark:bg-neutral-950/95`}
       >
         <div className="flex items-center gap-2.5 sm:gap-3">
-          <Link
+          <IntentLink
             href={`/${locale}`}
-            prefetch={false}
             aria-label={dict.nav.home}
             className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-neutral-600 ring-1 ring-neutral-200/80 transition-colors hover:text-orange-600 dark:text-neutral-300 dark:ring-white/12 dark:hover:text-orange-300"
           >
             <House className="h-4 w-4" aria-hidden />
-          </Link>
+          </IntentLink>
 
           <div className="min-w-0 flex-1">
             <CityFilterPills
@@ -522,46 +547,48 @@ export function EventsMapPage({
         </div>
       </header>
 
-      <div className="relative z-0 min-h-0 flex-1">
-        <div className="north-coast-map absolute inset-0 z-0" data-pull-reload="ignore">
-          <NorthCoastMapView
-            pins={pins}
-            focusedPinId={focusedPinId}
-            openPinId={openPinId}
-            onPinTap={handlePinTap}
-            focus={cameraFocus}
-            sheetInsetPx={sheetInsetPx}
-          />
-        </div>
+      <div className="relative z-0 flex min-h-0 flex-1 flex-col sm:flex-row sm:overflow-hidden">
+        <div className="relative min-h-0 flex-1">
+          <div className="north-coast-map absolute inset-0 z-0" data-pull-reload="ignore">
+            <NorthCoastMapView
+              pins={pins}
+              focusedPinId={focusedPinId}
+              openPinId={openPinId}
+              onPinTap={handlePinTap}
+              focus={cameraFocus}
+              sheetInsetPx={sheetInsetPx}
+            />
+          </div>
 
-        <div className="pointer-events-none absolute inset-x-0 top-3 z-10 flex flex-col items-center gap-2 px-4">
-          <MapWhenFilter
-            value={when}
-            onChange={handleWhenChange}
-            dict={dict}
-            className="pointer-events-auto"
-          />
-          {pins.length === 0 ? (
-            <p className="rounded-2xl bg-white/95 px-4 py-2.5 text-sm font-semibold text-neutral-700 shadow-lg ring-1 ring-neutral-200/80 dark:bg-neutral-900/95 dark:text-neutral-200 dark:ring-white/10">
-              {dict.map.empty}
-            </p>
-          ) : null}
-          {showPinsCoach && pins.length > 0 ? (
-            <div
-              role="status"
-              className="pointer-events-auto flex max-w-md items-start gap-2 rounded-2xl bg-white/95 px-3.5 py-2.5 text-sm font-semibold text-neutral-700 shadow-lg ring-1 ring-neutral-200/80 dark:bg-neutral-900/95 dark:text-neutral-200 dark:ring-white/10"
-            >
-              <p className="min-w-0 flex-1 leading-snug">{dict.map.pinsCoach}</p>
-              <button
-                type="button"
-                onClick={dismissPinsCoach}
-                aria-label={dict.map.pinsCoachDismiss}
-                className="shrink-0 rounded-full px-2.5 py-1 text-xs font-bold text-orange-600 ring-1 ring-orange-200/80 transition-colors hover:bg-orange-50 active:scale-95 dark:text-orange-300 dark:ring-orange-400/30 dark:hover:bg-orange-950/50"
+          <div className="pointer-events-none absolute inset-x-0 top-3 z-10 flex flex-col items-center gap-2 px-4">
+            <MapWhenFilter
+              value={when}
+              onChange={handleWhenChange}
+              dict={dict}
+              className="pointer-events-auto"
+            />
+            {pins.length === 0 ? (
+              <p className="rounded-2xl bg-white/95 px-4 py-2.5 text-sm font-semibold text-neutral-700 shadow-lg ring-1 ring-neutral-200/80 dark:bg-neutral-900/95 dark:text-neutral-200 dark:ring-white/10">
+                {dict.map.empty}
+              </p>
+            ) : null}
+            {showPinsCoach && pins.length > 0 ? (
+              <div
+                role="status"
+                className="pointer-events-auto flex max-w-md items-start gap-2 rounded-2xl bg-white/95 px-3.5 py-2.5 text-sm font-semibold text-neutral-700 shadow-lg ring-1 ring-neutral-200/80 dark:bg-neutral-900/95 dark:text-neutral-200 dark:ring-white/10"
               >
-                {dict.map.pinsCoachDismiss}
-              </button>
-            </div>
-          ) : null}
+                <p className="min-w-0 flex-1 leading-snug">{dict.map.pinsCoach}</p>
+                <button
+                  type="button"
+                  onClick={dismissPinsCoach}
+                  aria-label={dict.map.pinsCoachDismiss}
+                  className="shrink-0 rounded-full px-2.5 py-1 text-xs font-bold text-orange-600 ring-1 ring-orange-200/80 transition-colors hover:bg-orange-50 active:scale-95 dark:text-orange-300 dark:ring-orange-400/30 dark:hover:bg-orange-950/50"
+                >
+                  {dict.map.pinsCoachDismiss}
+                </button>
+              </div>
+            ) : null}
+          </div>
         </div>
 
         {loopOpen && openPin?.loop ? (
@@ -573,7 +600,7 @@ export function EventsMapPage({
             role="dialog"
             aria-label={dict.map.loopPinSheetLabel}
           >
-            <div className="mb-1 flex items-center gap-2 sm:mb-1.5">
+            <div className={MAP_PIN_SHEET_HEADER_CLASS}>
               <h2 className="min-w-0 flex-1 text-base font-extrabold leading-tight text-neutral-900 dark:text-neutral-50 sm:text-lg sm:leading-snug">
                 {openPin.loop.title}
               </h2>
@@ -583,6 +610,7 @@ export function EventsMapPage({
                   nextLabel={dict.map.nextPin}
                   onPrev={() => goAdjacentPin(-1)}
                   onNext={() => goAdjacentPin(1)}
+                  className="sm:hidden"
                 />
               ) : null}
               <button
@@ -594,36 +622,49 @@ export function EventsMapPage({
                 <X className="h-4 w-4" strokeWidth={2.5} aria-hidden />
               </button>
             </div>
-            <p className="mb-1.5 text-[10px] font-bold uppercase leading-none tracking-wide text-sky-600 sm:mb-2 sm:text-[11px] dark:text-sky-300">
-              {fillTemplate(dict.map.loopHere, {
-                count: String(openPin.loop.stopCount),
-              })}
-              <span className="ml-1.5 tabular-nums text-sky-500/80 dark:text-sky-400/80">
-                {fillTemplate(dict.cruise.itineraryMinutes, {
-                  minutes: String(openPin.loop.minutes),
+            <div className={MAP_PIN_SHEET_BODY_CLASS}>
+              <p className="mb-1.5 text-[10px] font-bold uppercase leading-none tracking-wide text-sky-600 sm:mb-2 sm:text-[11px] dark:text-sky-300">
+                {fillTemplate(dict.map.loopHere, {
+                  count: String(openPin.loop.stopCount),
                 })}
-              </span>
-            </p>
-            {openPin.thumbUrl ? (
-              <div className="relative mb-2 overflow-hidden rounded-2xl bg-neutral-100 dark:bg-neutral-800">
-                <EventImage
-                  src={openPin.thumbUrl}
-                  alt=""
-                  sizes="(max-width: 640px) 100vw, 360px"
-                  className="aspect-[16/10] w-full object-cover"
+                <span className="ml-1.5 tabular-nums text-sky-500/80 dark:text-sky-400/80">
+                  {fillTemplate(dict.cruise.itineraryMinutes, {
+                    minutes: String(openPin.loop.minutes),
+                  })}
+                </span>
+              </p>
+              {openPin.thumbUrl ? (
+                <div className="relative mb-2 overflow-hidden rounded-2xl bg-neutral-100 dark:bg-neutral-800">
+                  <EventImage
+                    src={openPin.thumbUrl}
+                    alt=""
+                    sizes="(max-width: 640px) 100vw, 400px"
+                    className="aspect-[16/10] w-full object-cover"
+                  />
+                </div>
+              ) : null}
+              <p className="mb-2 text-sm leading-snug text-neutral-600 dark:text-neutral-300 sm:mb-3">
+                {openPin.loop.body}
+              </p>
+              <Link
+                href={openPin.loop.href}
+                prefetch={false}
+                className="flex min-h-10 w-full items-center justify-center rounded-2xl bg-orange-500 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-orange-600 sm:min-h-11"
+              >
+                {dict.map.openLoop}
+              </Link>
+            </div>
+            {canBrowsePins ? (
+              <div className={`hidden sm:block ${MAP_PIN_SHEET_FOOTER_CLASS}`}>
+                <PinBrowseRow
+                  prevLabel={dict.map.prevPin}
+                  nextLabel={dict.map.nextPin}
+                  onPrev={() => goAdjacentPin(-1)}
+                  onNext={() => goAdjacentPin(1)}
+                  className="mt-0"
                 />
               </div>
             ) : null}
-            <p className="mb-2 text-sm leading-snug text-neutral-600 dark:text-neutral-300 sm:mb-3">
-              {openPin.loop.body}
-            </p>
-            <Link
-              href={openPin.loop.href}
-              prefetch={false}
-              className="flex min-h-10 w-full items-center justify-center rounded-2xl bg-orange-500 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-orange-600 sm:min-h-11"
-            >
-              {dict.map.openLoop}
-            </Link>
           </div>
         ) : null}
 
@@ -637,16 +678,21 @@ export function EventsMapPage({
             aria-label={dict.map.pinSheetLabel}
             aria-expanded={sheetExpanded}
           >
-            <div className="mb-1 flex items-center gap-2 sm:mb-1.5">
+            <div className={MAP_PIN_SHEET_HEADER_CLASS}>
               <h2 className="min-w-0 flex-1 text-base font-extrabold leading-tight text-neutral-900 dark:text-neutral-50 sm:text-lg sm:leading-snug">
-                <button
-                  type="button"
-                  onClick={() => setSheetExpanded((open) => !open)}
-                  aria-expanded={sheetExpanded}
-                  className="line-clamp-2 w-full text-left touch-manipulation active:opacity-80"
-                >
-                  {sheetEvent.title}
-                </button>
+                <span className="block sm:hidden">
+                  <button
+                    type="button"
+                    onClick={() => setSheetExpanded((open) => !open)}
+                    aria-expanded={sheetExpanded}
+                    className="line-clamp-2 w-full text-left touch-manipulation active:opacity-80"
+                  >
+                    {sheetEvent.title}
+                  </button>
+                </span>
+                <span className="hidden sm:block">
+                  <span className="line-clamp-2">{sheetEvent.title}</span>
+                </span>
               </h2>
               <button
                 type="button"
@@ -659,137 +705,143 @@ export function EventsMapPage({
               </button>
             </div>
 
-            <div className="mb-1.5 flex items-center gap-2 sm:mb-2">
-              <p className="min-w-0 flex-1 text-[10px] font-bold uppercase leading-none tracking-wide text-orange-500 sm:text-[11px]">
-                {(sheetEventCount === 1
-                  ? dict.map.eventHere
-                  : dict.map.eventsHere
-                ).replace("{count}", String(sheetEventCount))}
-                <span className="ml-1.5 tabular-nums text-orange-400">
-                  {sheetEventIndex + 1}/{sheetEventCount}
-                </span>
-              </p>
-              {sheetMulti ? (
-                <div className="flex shrink-0 items-center gap-1.5">
-                  <div className="flex items-center gap-1">
-                    <button
-                      type="button"
-                      data-sheet-swipe-ignore
-                      aria-label="Previous event"
-                      disabled={sheetEventIndex <= 0}
-                      onClick={() => goSheetEvent(sheetEventIndex - 1)}
-                      className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-100 text-neutral-800 ring-1 ring-neutral-200/90 transition-colors enabled:hover:bg-neutral-200 disabled:opacity-35 dark:bg-neutral-800 dark:text-neutral-100 dark:ring-white/12 dark:enabled:hover:bg-neutral-700"
-                    >
-                      <ChevronLeft className="h-4 w-4" aria-hidden />
-                    </button>
-                    <button
-                      type="button"
-                      data-sheet-swipe-ignore
-                      aria-label="Next event"
-                      disabled={sheetEventIndex >= sheetEventCount - 1}
-                      onClick={() => goSheetEvent(sheetEventIndex + 1)}
-                      className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-100 text-neutral-800 ring-1 ring-neutral-200/90 transition-colors enabled:hover:bg-neutral-200 disabled:opacity-35 dark:bg-neutral-800 dark:text-neutral-100 dark:ring-white/12 dark:enabled:hover:bg-neutral-700"
-                    >
-                      <ChevronRight className="h-4 w-4" aria-hidden />
-                    </button>
-                  </div>
-                  <div className="flex items-center gap-1">
-                    {openPin.events.map((event, i) => (
+            <div className={MAP_PIN_SHEET_BODY_CLASS}>
+              <div className="mb-1.5 flex items-center gap-2 sm:mb-2">
+                <p className="min-w-0 flex-1 text-[10px] font-bold uppercase leading-none tracking-wide text-orange-500 sm:text-[11px]">
+                  {(sheetEventCount === 1
+                    ? dict.map.eventHere
+                    : dict.map.eventsHere
+                  ).replace("{count}", String(sheetEventCount))}
+                  <span className="ml-1.5 tabular-nums text-orange-400">
+                    {sheetEventIndex + 1}/{sheetEventCount}
+                  </span>
+                </p>
+                {sheetMulti ? (
+                  <div className="flex shrink-0 items-center gap-1.5">
+                    <div className="flex items-center gap-1">
                       <button
-                        key={event.id}
                         type="button"
-                        aria-label={`${i + 1}/${sheetEventCount}`}
-                        onClick={() => goSheetEvent(i)}
-                        className={`h-1.5 rounded-full transition-all ${
-                          i === sheetEventIndex
-                            ? "w-4 bg-orange-500"
-                            : "w-1.5 bg-neutral-300 dark:bg-neutral-600"
-                        }`}
-                      />
-                    ))}
+                        data-sheet-swipe-ignore
+                        aria-label="Previous event"
+                        disabled={sheetEventIndex <= 0}
+                        onClick={() => goSheetEvent(sheetEventIndex - 1)}
+                        className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-100 text-neutral-800 ring-1 ring-neutral-200/90 transition-colors enabled:hover:bg-neutral-200 disabled:opacity-35 dark:bg-neutral-800 dark:text-neutral-100 dark:ring-white/12 dark:enabled:hover:bg-neutral-700"
+                      >
+                        <ChevronLeft className="h-4 w-4" aria-hidden />
+                      </button>
+                      <button
+                        type="button"
+                        data-sheet-swipe-ignore
+                        aria-label="Next event"
+                        disabled={sheetEventIndex >= sheetEventCount - 1}
+                        onClick={() => goSheetEvent(sheetEventIndex + 1)}
+                        className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-100 text-neutral-800 ring-1 ring-neutral-200/90 transition-colors enabled:hover:bg-neutral-200 disabled:opacity-35 dark:bg-neutral-800 dark:text-neutral-100 dark:ring-white/12 dark:enabled:hover:bg-neutral-700"
+                      >
+                        <ChevronRight className="h-4 w-4" aria-hidden />
+                      </button>
+                    </div>
+                    <div className="flex items-center gap-1">
+                      {openPin.events.map((event, i) => (
+                        <button
+                          key={event.id}
+                          type="button"
+                          aria-label={`${i + 1}/${sheetEventCount}`}
+                          onClick={() => goSheetEvent(i)}
+                          className={`h-1.5 rounded-full transition-all ${
+                            i === sheetEventIndex
+                              ? "w-4 bg-orange-500"
+                              : "w-1.5 bg-neutral-300 dark:bg-neutral-600"
+                          }`}
+                        />
+                      ))}
+                    </div>
                   </div>
+                ) : null}
+              </div>
+
+              <div
+                className={`overflow-hidden touch-none ${
+                  sheetMulti
+                    ? "cursor-grab active:cursor-grabbing select-none"
+                    : "cursor-grab active:cursor-grabbing"
+                }`}
+                onPointerDown={onSheetPointerDown}
+                onPointerMove={onSheetPointerMove}
+                onPointerUp={onSheetPointerEnd}
+                onPointerCancel={onSheetPointerEnd}
+                onClickCapture={(e) => {
+                  if (!suppressSlideClickRef.current) return;
+                  suppressSlideClickRef.current = false;
+                  e.preventDefault();
+                  e.stopPropagation();
+                }}
+              >
+                <div
+                  className="flex transition-transform duration-300 ease-out will-change-transform"
+                  style={{
+                    transform: `translate3d(-${sheetEventIndex * 100}%, 0, 0)`,
+                  }}
+                >
+                  {openPin.events.map((event) => (
+                    <div key={event.id} className="w-full shrink-0">
+                      <EventCard
+                        event={event}
+                        dict={dict}
+                        locale={locale}
+                        view="cards"
+                        compact
+                        mediaOnly
+                        mediaExpanded={sheetExpanded}
+                        onMediaActivate={() => setSheetExpanded(true)}
+                        showEnlarge
+                        returnTo={`/${locale}/map`}
+                        returnTitle={areaLabel(area)}
+                      />
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className={sheetExpanded ? "block" : "hidden sm:block"}>
+                <MapPinSheetDetails
+                  event={sheetEvent}
+                  pinEvents={openPin.events}
+                  locale={locale}
+                  dict={dict}
+                />
+              </div>
+              {cruiseCallPlanHref(locale, sheetEvent.id) ? (
+                <div className="mt-2 flex flex-col gap-2">
+                  <Link
+                    href={cruiseCallPlanHref(locale, sheetEvent.id)!}
+                    prefetch={false}
+                    className="flex min-h-10 w-full items-center justify-center rounded-2xl bg-sky-600 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-sky-700 sm:min-h-11"
+                  >
+                    {dict.cruise.planThisShip}
+                  </Link>
+                  {cruiseCallAshoreHref(locale, sheetEvent.id) ? (
+                    <Link
+                      href={cruiseCallAshoreHref(locale, sheetEvent.id)!}
+                      prefetch={false}
+                      className="flex min-h-10 w-full items-center justify-center rounded-2xl border border-neutral-300 px-4 text-sm font-bold leading-none text-neutral-800 transition-colors hover:border-sky-400 hover:text-sky-800 dark:border-neutral-600 dark:text-neutral-100 sm:min-h-11"
+                    >
+                      {dict.cruise.ashoreToday}
+                    </Link>
+                  ) : null}
                 </div>
               ) : null}
             </div>
 
-            <div
-              className={`overflow-hidden touch-none ${
-                sheetMulti
-                  ? "cursor-grab active:cursor-grabbing select-none"
-                  : "cursor-grab active:cursor-grabbing"
-              }`}
-              onPointerDown={onSheetPointerDown}
-              onPointerMove={onSheetPointerMove}
-              onPointerUp={onSheetPointerEnd}
-              onPointerCancel={onSheetPointerEnd}
-              onClickCapture={(e) => {
-                if (!suppressSlideClickRef.current) return;
-                suppressSlideClickRef.current = false;
-                e.preventDefault();
-                e.stopPropagation();
-              }}
-            >
-              <div
-                className="flex transition-transform duration-300 ease-out will-change-transform"
-                style={{
-                  transform: `translate3d(-${sheetEventIndex * 100}%, 0, 0)`,
-                }}
-              >
-                {openPin.events.map((event) => (
-                  <div key={event.id} className="w-full shrink-0">
-                    <EventCard
-                      event={event}
-                      dict={dict}
-                      locale={locale}
-                      view="cards"
-                      compact
-                      mediaOnly
-                      mediaExpanded={sheetExpanded}
-                      onMediaActivate={() => setSheetExpanded(true)}
-                      showEnlarge
-                      returnTo={`/${locale}/map`}
-                      returnTitle={areaLabel(area)}
-                    />
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {sheetExpanded ? (
-              <MapPinSheetDetails
-                event={sheetEvent}
-                pinEvents={openPin.events}
-                locale={locale}
-                dict={dict}
-              />
-            ) : null}
-            {cruiseCallPlanHref(locale, sheetEvent.id) ? (
-              <div className="mt-2 flex flex-col gap-2">
-                <Link
-                  href={cruiseCallPlanHref(locale, sheetEvent.id)!}
-                  prefetch={false}
-                  className="flex min-h-10 w-full items-center justify-center rounded-2xl bg-sky-600 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-sky-700 sm:min-h-11"
-                >
-                  {dict.cruise.planThisShip}
-                </Link>
-                {cruiseCallAshoreHref(locale, sheetEvent.id) ? (
-                  <Link
-                    href={cruiseCallAshoreHref(locale, sheetEvent.id)!}
-                    prefetch={false}
-                    className="flex min-h-10 w-full items-center justify-center rounded-2xl border border-neutral-300 px-4 text-sm font-bold leading-none text-neutral-800 transition-colors hover:border-sky-400 hover:text-sky-800 dark:border-neutral-600 dark:text-neutral-100 sm:min-h-11"
-                  >
-                    {dict.cruise.ashoreToday}
-                  </Link>
-                ) : null}
-              </div>
-            ) : null}
             {canBrowsePins ? (
-              <PinBrowseRow
-                prevLabel={dict.map.prevPin}
-                nextLabel={dict.map.nextPin}
-                onPrev={() => goAdjacentPin(-1)}
-                onNext={() => goAdjacentPin(1)}
-              />
+              <div className={MAP_PIN_SHEET_FOOTER_CLASS}>
+                <PinBrowseRow
+                  prevLabel={dict.map.prevPin}
+                  nextLabel={dict.map.nextPin}
+                  onPrev={() => goAdjacentPin(-1)}
+                  onNext={() => goAdjacentPin(1)}
+                  className="mt-0"
+                />
+              </div>
             ) : null}
           </div>
         ) : null}
@@ -803,8 +855,8 @@ export function EventsMapPage({
             role="dialog"
             aria-label={dict.map.venuePinSheetLabel}
           >
-            <div className="mb-1.5 flex items-center gap-2 sm:mb-2">
-              <p className="min-w-0 flex-1 truncate text-sm font-extrabold leading-tight text-neutral-900 dark:text-neutral-50">
+            <div className={`${MAP_PIN_SHEET_HEADER_CLASS} mb-1.5`}>
+              <p className="min-w-0 flex-1 truncate text-sm font-extrabold leading-tight text-neutral-900 dark:text-neutral-50 sm:text-base">
                 {openPin.venueOnly.name}
               </p>
               {canBrowsePins ? (
@@ -813,6 +865,7 @@ export function EventsMapPage({
                   nextLabel={dict.map.nextPin}
                   onPrev={() => goAdjacentPin(-1)}
                   onNext={() => goAdjacentPin(1)}
+                  className="sm:hidden"
                 />
               ) : null}
               <button
@@ -824,22 +877,35 @@ export function EventsMapPage({
                 <X className="h-4 w-4" strokeWidth={2.5} aria-hidden />
               </button>
             </div>
-            {venueOnlyPlace ? (
-              <p className="mb-1.5 flex items-start gap-1.5 text-sm leading-tight text-neutral-600 dark:text-neutral-300 sm:mb-2 sm:leading-snug">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
-                <span>{venueOnlyPlace}</span>
+            <div className={MAP_PIN_SHEET_BODY_CLASS}>
+              {venueOnlyPlace ? (
+                <p className="mb-1.5 flex items-start gap-1.5 text-sm leading-tight text-neutral-600 dark:text-neutral-300 sm:mb-2 sm:leading-snug">
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                  <span>{venueOnlyPlace}</span>
+                </p>
+              ) : null}
+              <p className="mb-2 text-sm leading-tight text-neutral-600 dark:text-neutral-300 sm:mb-3 sm:leading-snug">
+                {dict.map.venueNoEvents}
               </p>
+              <Link
+                href={venueDetailPath(locale, openPin.venueOnly.slug)}
+                prefetch={false}
+                className="flex min-h-10 w-full items-center justify-center rounded-2xl bg-orange-500 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-orange-600 sm:min-h-11"
+              >
+                {dict.map.openVenue}
+              </Link>
+            </div>
+            {canBrowsePins ? (
+              <div className={`hidden sm:block ${MAP_PIN_SHEET_FOOTER_CLASS}`}>
+                <PinBrowseRow
+                  prevLabel={dict.map.prevPin}
+                  nextLabel={dict.map.nextPin}
+                  onPrev={() => goAdjacentPin(-1)}
+                  onNext={() => goAdjacentPin(1)}
+                  className="mt-0"
+                />
+              </div>
             ) : null}
-            <p className="mb-2 text-sm leading-tight text-neutral-600 dark:text-neutral-300 sm:mb-3 sm:leading-snug">
-              {dict.map.venueNoEvents}
-            </p>
-            <Link
-              href={venueDetailPath(locale, openPin.venueOnly.slug)}
-              prefetch={false}
-              className="flex min-h-10 w-full items-center justify-center rounded-2xl bg-orange-500 px-4 text-sm font-bold leading-none text-white transition-colors hover:bg-orange-600 sm:min-h-11"
-            >
-              {dict.map.openVenue}
-            </Link>
           </div>
         ) : null}
       </div>

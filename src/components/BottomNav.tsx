@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { IntentLink } from "@/components/IntentLink";
 import { Heart, Map as MapIcon, Plus } from "lucide-react";
 import { useEffect, useLayoutEffect, useState } from "react";
 import { usePathname } from "next/navigation";
@@ -80,9 +80,8 @@ export function BottomNav({
       <div
         className={`${PAGE_WIDTH_CLASS} grid grid-cols-3 items-center px-4 py-1.5`}
       >
-        <Link
+        <IntentLink
           href={mapHref}
-          prefetch={false}
           aria-label={
             showMapNew
               ? `${dict.nav.map} — ${dict.map.newBadge}`
@@ -114,7 +113,7 @@ export function BottomNav({
               </span>
             ) : null}
           </span>
-        </Link>
+        </IntentLink>
 
         {items.map(({ id, label, badge }) => {
           const isActive = active === id;

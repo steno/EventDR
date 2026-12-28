@@ -1,4 +1,4 @@
-const CACHE_NAME = "eventdr-v23";
+const CACHE_NAME = "eventdr-v24";
 const STATIC_ASSETS = [
   "/manifest.webmanifest",
   "/pop-home-logo.webp",
@@ -37,11 +37,6 @@ function mustRevalidate(request, url) {
   if (request.mode === "navigate") return true;
   const accept = request.headers.get("accept") || "";
   if (accept.includes("text/html")) return true;
-  if (url.searchParams.has("_rsc")) return true;
-  const rsc = request.headers.get("rsc");
-  if (rsc === "1") return true;
-  if (request.headers.get("next-router-prefetch")) return true;
-  if (request.headers.get("next-router-segment-prefetch")) return true;
   if (url.pathname.startsWith("/_next/data/")) return true;
   return false;
 }

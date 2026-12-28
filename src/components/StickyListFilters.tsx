@@ -22,6 +22,11 @@ type StickyListFiltersProps = {
    * the shell. Set false on venue schedules so tabs match event card width.
    */
   bleed?: boolean;
+  /**
+   * Drop bottom padding when `TimeFilter` sits at the bottom of the bar so the
+   * active tab underline rests directly on the single bottom hairline.
+   */
+  flushBottom?: boolean;
 };
 
 /**
@@ -37,6 +42,7 @@ export function StickyListFilters({
   className = "",
   belowListHeader = true,
   bleed = true,
+  flushBottom = false,
 }: StickyListFiltersProps) {
   const rootRef = useRef<HTMLDivElement>(null);
 
@@ -86,8 +92,7 @@ export function StickyListFilters({
         }
         ${bleed ? PAGE_GUTTER_BLEED_CLASS : ""}
         ${STICKY_CHROME_SURFACE_CLASS}
-        pb-2 pt-1.5
-        md:pb-1.5 md:pt-1.5
+        ${flushBottom ? "pt-1.5" : "pb-2 pt-1.5 md:pb-1.5 md:pt-1.5"}
         ${SCROLL_CHROME_TRANSITION_CLASS}
         ${className}
       `}

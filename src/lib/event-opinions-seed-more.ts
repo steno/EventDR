@@ -11411,21 +11411,21 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "hard-rock-nye-hits-2026-12-31",
-    body: "Thursday 8 PM New Year 2027 Hits at Hard Rock Sosúa on Calle Duarte — countdown on the downtown stage, not Santa Fe’s Ocean Village NYE or Aura’s Gatsby night in Cabarete; cover isn’t on the art, so WhatsApp +1 849-505-7778 for a table.",
+    body: "Thursday 8 PM Rock & Roll New Year Party at Hard Rock Sosúa on Calle Duarte — US$15 cover includes a glass of Prosecco for the midnight toast, live rock & roll, full restaurant and bar menus, and free table reservations via +1 849-505-7778. Much cheaper entry than Santa Fe’s Ocean Village buffet NYE, and distinct from Ambar Lounge’s two-floor New Year On Top in Puerto Plata.",
     localized: {
-      es: "Jueves 8 PM New Year 2027 Hits en Hard Rock Sosúa en Calle Duarte — conteo en el escenario del centro, no el NYE de Santa Fe en Ocean Village ni la noche Gatsby de Aura en Cabarete; el cover no está en el arte, así que WhatsApp +1 849-505-7778 para mesa.",
-      fr: "Jeudi 20 h New Year 2027 Hits au Hard Rock Sosúa, Calle Duarte — compte à rebours sur la scène du centre, pas le réveillon Santa Fe à Ocean Village ni la nuit Gatsby d’Aura à Cabarete ; le cover n’est pas sur l’affiche, donc WhatsApp +1 849-505-7778 pour une table.",
+      es: "Jueves 8 PM Rock & Roll New Year Party en Hard Rock Sosúa en Calle Duarte — cover de US$15 que incluye copa de Prosecco para el brindis de medianoche, rock & roll en vivo, menú completo de restaurante y bar, y reserva de mesa sin costo al +1 849-505-7778. Entrada mucho más accesible que el buffet NYE de Santa Fe en Ocean Village, y distinta al New Year On Top de dos pisos en Ambar Lounge en Puerto Plata.",
+      fr: "Jeudi 20 h Rock & Roll New Year Party au Hard Rock Sosúa, Calle Duarte — cover de US$15 incluant une coupe de Prosecco pour le toast de minuit, rock & roll live, carte complète restaurant et bar, et réservation de table gratuite au +1 849-505-7778. Entrée bien plus abordable que le buffet NYE de Santa Fe à Ocean Village, et distincte du New Year On Top sur deux étages d’Ambar Lounge à Puerto Plata.",
     },
-    priceFeel: "varies",
-    priceNote: "Cover TBA — @hardrockcafepuertoplata · WA +1 849-505-7778",
+    priceFeel: "moderate",
+    priceNote: "US$15 cover (includes Prosecco midnight toast; free table reservation) · +1 849-505-7778",
     priceNoteLocalized: {
-      es: "Cover por confirmar — @hardrockcafepuertoplata · WA +1 849-505-7778",
-      fr: "Cover à confirmer — @hardrockcafepuertoplata · WA +1 849-505-7778",
+      es: "Cover US$15 (incluye brindis de Prosecco a medianoche; reserva de mesa sin costo) · +1 849-505-7778",
+      fr: "Cover US$15 (toast de Prosecco à minuit inclus ; réservation de table gratuite) · +1 849-505-7778",
     },
-    attribution: "POP research · @hardrockcafepuertoplata New Year 2027 Hits flyer",
+    attribution: "POP research · @hardrockcafepuertoplata / @downtownsosua7 Rock & Roll New Year Party flyer",
     researchNotes:
-      "Editor flyer — DECEMBER 31 8 PM; CELEBRATE THE NEW YEAR 2027 HITS; Hard Rock Cafe Puerto Plata. No cover/age on art. Distinct from santa-fe-nye-2026-12-31 and aura-gatsby-by-the-sea-nye-2026-12-31.",
-    updatedAt: "2026-11-30T18:00:00.000Z",
+      "Updated from editor flyer + @downtownsosua7 caption — DEC 31 8:00 PM; Rock & Roll New Year Party; ROCK & ROLL LIVE MUSIC; COVER US$15 per person; includes glass of Prosecco for midnight toast; RESERVA TU MESA SIN COSTO; full restaurant & bar menus; +1 849-505-7778. Hero bumped to hard-rock-nye-hits-2026-12-31-v2.jpg. Distinct from santa-fe-nye-2026-12-31 and ambar-lounge-new-year-on-top-2026-12-31.",
+    updatedAt: "2026-12-27T15:00:00.000Z",
   },
   {
     eventId: "ivano-rancho-catalina-2026-12-06",
@@ -14156,5 +14156,41 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer + exterior photo + IG @ashley_bar_and_lounge — ASHLEY Bar AND LOUNGE; DJ FLACOME; EL AFTER PARTY; DOMINGO 27 DE DICIEMBRE; DESDE LAS 9:00 PM; AV. 27 DE FEBRERO · FRENTE AL PARQUE DE LUPERÓN, PUERTO PLATA. New venue ashley-bar-and-lounge-luperon verified at Google Maps place pin 19.892318,-70.961228 (Plus Code V2RQ+WGC, corner facing Parque Central de Luperón, +1 809-571-8169, 4.3/31 reviews). Left-edge IG carousel arrow removed in PhotoCraft. Cover not printed — callForPricing true; ageHint omitted; photoTags omitted (DJ Flacome IG handle unconfirmed). Distinct from 037-bar-crazy-design-2026-12-27, lokuras-pop-los-waristiky-2026-12-27, and groundzero-watson-g-2026-12-27.",
     updatedAt: "2026-12-27T13:00:00.000Z",
+  },
+  {
+    eventId: "ambar-lounge-new-year-on-top-2026-12-31",
+    body: "Two-level downtown NYE at Ambar Lounge on Av. Luis Ginebra #45: Side A pairs Sebastián Crozz and Darvin Estrella on the second floor, while Side B Rooftop puts Yona Ramz alongside live merengue típico from El Caballito de Mao. Cover and table minimums aren’t printed on the floor plans — call or WhatsApp +1 809-781-8677 early to lock a Side A or rooftop table instead of walking up blind.",
+    localized: {
+      es: "Fin de año en dos niveles en Ambar Lounge, Av. Luis Ginebra #45: Side A junta a Sebastián Crozz y Darvin Estrella en el segundo nivel, mientras Side B Rooftop sube a Yona Ramz junto al merengue típico en vivo de El Caballito de Mao. El cover y los mínimos de mesa no salen en los planos — llama o escribe al +1 809-781-8677 con tiempo para asegurar mesa en Side A o en el rooftop.",
+      fr: "Réveillon sur deux niveaux à Ambar Lounge, Av. Luis Ginebra #45 : Side A réunit Sebastián Crozz et Darvin Estrella au deuxième niveau, tandis que Side B Rooftop associe Yona Ramz au merengue típico live d’El Caballito de Mao. Le cover et les minimums de table ne sont pas imprimés sur les plans — appelez ou WhatsApp +1 809-781-8677 tôt pour réserver votre table Side A ou rooftop.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover / table RSVP TBA · +1 809-781-8677 · @ambarloungepop",
+    priceNoteLocalized: {
+      es: "Cover / mesas por confirmar · +1 809-781-8677 · @ambarloungepop",
+      fr: "Cover / tables à confirmer · +1 809-781-8677 · @ambarloungepop",
+    },
+    attribution: "POP research · @ambarloungepop New Year On Top 3-slide carousel",
+    researchNotes:
+      "Editor 3-slide carousel — AMBAR Lounge NEW YEAR ON TOP; JUEVES 31 DICIEMBRE; SIDE A Sebastián Crozz & Darvin Estrella (2nd floor map tables 1–18, A1–A3); SIDE B ROOFTOP Yona Ramz & El Caballito de Mao (Típico) (3rd floor map tables 1–15, A1–A4); Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata; RSVP (809) 781-8677. All 3 slides wired in EVENT_GALLERY_SLIDES. Existing verified pin 19.7894021,-70.678834. photoTags sebastiancrozz darvinestrella yonaramzmusic. Cover/start not printed — callForPricing true; ageHint omitted.",
+    updatedAt: "2026-12-27T16:00:00.000Z",
+  },
+  {
+    eventId: "chameleon-welcome-2027-yoan-retro-2027-01-02",
+    body: "First Saturday of 2027 in El Batey: Yoan Retro performs live at Chameleon Sport Bar beside Casino Coral Reef with RD$500 tickets — an affordable late-night Sosúa live bill compared to NYE bottle-minimum clubs. Exact stage time isn’t printed (Chameleon runs 7 PM–5 AM), so message +1 829-994-2304 or +1 829-566-7071 for tickets and VIP tables.",
+    localized: {
+      es: "Primer sábado de 2027 en El Batey: Yoan Retro se presenta en vivo en Chameleon Sport Bar junto al Casino Coral Reef con boletas a RD$500 — una salida nocturna en Sosúa mucho más accesible que los clubes con mínimo de botella en fin de año. La hora exacta del show no está impresa (Chameleon abre de 7 PM a 5 AM), así que escribe al +1 829-994-2304 o +1 829-566-7071 para boletas y mesas VIP.",
+      fr: "Premier samedi de 2027 à El Batey : Yoan Retro en live au Chameleon Sport Bar près du Casino Coral Reef avec billets à RD$500 — une soirée live abordable à Sosúa loin des minimums bouteille du réveillon. L’heure exacte du show n’est pas imprimée (Chameleon ouvre 19 h–5 h), donc contactez le +1 829-994-2304 ou +1 829-566-7071 pour billets et tables VIP.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$500 tickets · +1 829-994-2304 / +1 829-566-7071 · @chameleonsportbar",
+    priceNoteLocalized: {
+      es: "Boletas RD$500 · +1 829-994-2304 / +1 829-566-7071 · @chameleonsportbar",
+      fr: "Billets RD$500 · +1 829-994-2304 / +1 829-566-7071 · @chameleonsportbar",
+    },
+    attribution: "POP research · @chameleonsportbar Welcome 2027 Yoan Retro flyer + caption",
+    researchNotes:
+      "Editor flyer + IG caption @chameleonsportbar — Welcome 2027; YOAN RETRO EN VIVO; Sábado 02 de enero de 2027; @pcentertaiments × @yoanretroo; Chameleón Sport Bar, Casino Coral Reef, Sosúa; BOLETAS RD$500; RSVP 829-566-7071 | 829-994-2304. Existing verified pin 19.762438,-70.516813. photoTags yoanretroo pcentertaiments. Primary christmas (New Year welcome 2027). Age not stated — ageHint omitted.",
+    updatedAt: "2026-12-27T15:30:00.000Z",
   },
 ];

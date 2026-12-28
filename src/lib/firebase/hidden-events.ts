@@ -9,7 +9,8 @@ export type HiddenEventRecord = {
 };
 
 const HIDDEN_EVENTS_COLLECTION = "hiddenEvents";
-const HIDDEN_IDS_CACHE_TTL_MS = 15_000;
+/** Writes invalidate immediately; 60s avoids repeat Firestore reads on bursts. */
+const HIDDEN_IDS_CACHE_TTL_MS = 60_000;
 
 let hiddenIdsCache: { ids: Set<string>; fetchedAt: number } | null = null;
 let hiddenIdsInflight: Promise<Set<string>> | null = null;

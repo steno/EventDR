@@ -1,10 +1,10 @@
 import { showBootSplashForReload } from "@/lib/boot-splash";
 
 /**
- * Must match the suffix of CACHE_NAME in public/sw.js (`eventdr-v23` → `23`).
+ * Must match the suffix of CACHE_NAME in public/sw.js (`eventdr-v24` → `24`).
  * Bump both together so installed PWAs fetch a new script URL, not a cached worker.
  */
-export const PWA_VERSION = "23";
+export const PWA_VERSION = "24";
 
 export const PWA_CACHE_NAME = `eventdr-v${PWA_VERSION}`;
 

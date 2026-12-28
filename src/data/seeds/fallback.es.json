@@ -14612,8 +14612,8 @@
   },
   {
     "id": "hard-rock-nye-hits-2026-12-31",
-    "title": "Hard Rock Sosúa — New Year 2027 Hits · 31 dic",
-    "description": "New Year 2027 Hits en Hard Rock Cafe Puerto Plata, Calle Duarte 7, Plaza Downtown, Sosúa — jueves 31 de diciembre 2026 a las 8:00 PM. Noche de hits para el conteo en el escenario de Hard Rock en el centro. El cover no está impreso — confirma @hardrockcafepuertoplata · WhatsApp +1 849-505-7778. NYE en Sosúa — no es Happy New Year de Santa Fe Club en Ocean Village, ni Gatsby by the Sea de Aura en Cabarete.",
+    "title": "Hard Rock Sosúa — Rock & Roll New Year Party · 31 dic",
+    "description": "Rock & Roll New Year Party en Hard Rock Cafe Puerto Plata, Calle Duarte 7, Plaza Downtown, Sosúa — jueves 31 de diciembre de 2026, puertas desde las 8:00 PM. Música Rock & Roll en vivo, menú completo de restaurante y bar, y reserva de mesa sin costo. Cover US$15 por persona, incluye copa de Prosecco para el brindis de Año Nuevo a medianoche. Reservaciones +1 849-505-7778 · Instagram @hardrockcafepuertoplata / @downtownsosua7. Fin de año en el centro de Sosúa — no es Happy New Year de Santa Fe Club en Ocean Village, ni New Year On Top de dos pisos en Ambar Lounge en Puerto Plata.",
     "date": "2026-12-31",
     "time": "8:00 PM",
     "location": "Sosúa",
@@ -14630,12 +14630,12 @@
     ],
     "format": "physical",
     "trending": true,
-    "callForPricing": true,
+    "admissionPrice": "US$15",
     "sourceType": "flyer",
     "sourceUrl": "https://www.instagram.com/hardrockcafepuertoplata/",
     "instagram": "hardrockcafepuertoplata",
     "lineup": [
-      "New Year 2027 Hits"
+      "Rock & Roll Live Music"
     ],
     "imageEmoji": "🎸"
   },
@@ -19016,5 +19016,74 @@
       "DJ Flacome"
     ],
     "imageEmoji": "🎧"
+  },
+  {
+    "id": "ambar-lounge-new-year-on-top-2026-12-31",
+    "title": "Ambar Lounge — New Year On Top · 31 dic",
+    "description": "New Year On Top, fiesta de Fin de Año en dos niveles en Ambar Lounge POP, Av. Luis Ginebra No. 45 (segundo y tercer nivel), Puerto Plata — jueves 31 de diciembre de 2026. Side A con Sebastián Crozz y Darvin Estrella; Side B en el rooftop con Yona Ramz y merengue típico en vivo de El Caballito de Mao, con mapa de mesas para ambos pisos. Cover y hora de inicio no impresos — RSVP +1 809-781-8677 · Instagram @ambarloungepop. Fin de año de dos pisos en el centro — no es New Year Madness de Twenty Disco en Playa Dorada Mall, ni la fiesta de Año Nuevo de Los Primos en Maimón.",
+    "date": "2026-12-31",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "phone": "+18097818677",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "lineup": [
+      "Sebastián Crozz",
+      "Darvin Estrella",
+      "Yona Ramz",
+      "El Caballito de Mao (Típico)"
+    ],
+    "photoTags": [
+      "sebastiancrozz",
+      "darvinestrella",
+      "yonaramzmusic"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "chameleon-welcome-2027-yoan-retro-2027-01-02",
+    "title": "Chameleon Sosúa — Welcome 2027 · Yoan Retro · 2 ene",
+    "description": "Welcome 2027 con presentación en vivo de Yoan Retro traído por PC Entertainments en Chameleon Sport Bar, Sosúa Bay Center (junto a Casino Coral Reef), El Batey, Sosúa — sábado 2 de enero de 2027. Boletas RD$500. Hora de puertas no impresa (Chameleon abre a diario desde las 7:00 PM). Información y reservas +1 829-566-7071 / +1 829-994-2304 · Instagram @chameleonsportbar · @yoanretroo · @pcentertaiments. Primer sábado de 2027 en El Batey — no es la fiesta de fin de año de Hard Rock Sosúa el 31 dic, ni la noche de DJ Monarka del 27 dic en Chameleon.",
+    "date": "2027-01-02",
+    "location": "Sosúa",
+    "venue": "Chameleon Sport Bar",
+    "venueSlug": "chameleon-sport-bar",
+    "address": "Sosúa Bay Center, Calle Alejo Martínez #1, El Batey, Sosúa",
+    "lat": 19.762438,
+    "lng": -70.516813,
+    "phone": "+18299942304",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$500",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/chameleonsportbar/",
+    "instagram": "chameleonsportbar",
+    "lineup": [
+      "Yoan Retro",
+      "PC Entertainments"
+    ],
+    "photoTags": [
+      "yoanretroo",
+      "pcentertaiments"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

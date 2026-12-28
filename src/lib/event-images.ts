@@ -40,7 +40,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "037-lizandro-diaz-banda-tipica-2026-12-06":
     "037-lizandro-diaz-banda-tipica-2026-12-06-v3.jpg",
   "hard-rock-nye-hits-2026-12-31":
-    "hard-rock-nye-hits-2026-12-31.jpg",
+    "hard-rock-nye-hits-2026-12-31-v2.jpg",
   "latin-disco-welcome-christmas-2026-12-04":
     "latin-disco-welcome-christmas-2026-12-04-v3.jpg",
   "renovacion-navidad-libros-colores-2026-12-05":
@@ -273,6 +273,10 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "front-loop-yvonnes-band-beach-concert-2026-12-29.jpg",
   "ashley-bar-lounge-dj-flacome-2026-12-27":
     "ashley-bar-lounge-dj-flacome-2026-12-27.jpg",
+  "ambar-lounge-new-year-on-top-2026-12-31":
+    "ambar-lounge-new-year-on-top-2026-12-31.jpg",
+  "chameleon-welcome-2027-yoan-retro-2027-01-02":
+    "chameleon-welcome-2027-yoan-retro-2027-01-02.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -1667,6 +1671,9 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "los-primos-new-year-2027-dj-choco-2026-12-31": "object-[50%_20%]",
   "front-loop-yvonnes-band-beach-concert-2026-12-29": "object-center",
   "ashley-bar-lounge-dj-flacome-2026-12-27": "object-top",
+  "ambar-lounge-new-year-on-top-2026-12-31": "object-top",
+  "chameleon-welcome-2027-yoan-retro-2027-01-02": "object-top",
+  "hard-rock-nye-hits-2026-12-31": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
   "el-parq-latin-friday": "object-center",
@@ -1973,6 +1980,23 @@ const EVENT_GALLERY_SLIDES: Record<
   string,
   Array<{ file: string; venueSlug?: string; label?: string }>
 > = {
+  "ambar-lounge-new-year-on-top-2026-12-31": [
+    {
+      file: "ambar-lounge-new-year-on-top-2026-12-31.jpg",
+      venueSlug: "ambar-lounge-pop",
+      label: "New Year On Top",
+    },
+    {
+      file: "ambar-lounge-new-year-on-top-side-a-2026-12-31.jpg",
+      venueSlug: "ambar-lounge-pop",
+      label: "Side A — Sebastián Crozz · Darvin Estrella",
+    },
+    {
+      file: "ambar-lounge-new-year-on-top-side-b-2026-12-31.jpg",
+      venueSlug: "ambar-lounge-pop",
+      label: "Side B Rooftop — Yona Ramz · El Caballito de Mao",
+    },
+  ],
   "twenty-disco-bellakeo-roger-santana-2026-12-19": [
     {
       file: "twenty-disco-bellakeo-roger-santana-2026-12-19.jpg",
@@ -2691,6 +2715,11 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "los-primos-new-year-2027-dj-choco-2026-12-31.jpg",
   "front-loop-yvonnes-band-beach-concert-2026-12-29.jpg",
   "ashley-bar-lounge-dj-flacome-2026-12-27.jpg",
+  "ambar-lounge-new-year-on-top-2026-12-31.jpg",
+  "ambar-lounge-new-year-on-top-side-a-2026-12-31.jpg",
+  "ambar-lounge-new-year-on-top-side-b-2026-12-31.jpg",
+  "chameleon-welcome-2027-yoan-retro-2027-01-02.jpg",
+  "hard-rock-nye-hits-2026-12-31-v2.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26.jpg",

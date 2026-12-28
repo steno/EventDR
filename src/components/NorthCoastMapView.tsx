@@ -50,15 +50,19 @@ interface NorthCoastMapViewProps {
   className?: string;
 }
 
-/** Keep the pin in the visible map band above a bottom sheet / beside a side card. */
+/** Keep the pin in the visible map band above a bottom sheet on phones. */
 function pinCardOffset(
   map: MapLibreMap,
   sheetInsetPx: number,
 ): [number, number] {
-  const w = map.getContainer().clientWidth;
   const h = map.getContainer().clientHeight;
-  const narrow = w < 640;
-  if (narrow) {
+  const viewportW =
+    typeof window !== "undefined"
+      ? window.innerWidth
+      : map.getContainer().clientWidth;
+  // Matches Tailwind `sm:` (640px) — on desktop the detail column sits beside
+  // the map canvas as a flex sibling, so container center is already clear.
+  if (viewportW < 640) {
     const sheet =
       sheetInsetPx > 0
         ? sheetInsetPx
@@ -67,8 +71,7 @@ function pinCardOffset(
     // Keep the pin near the middle of the clear band (not under the header).
     return [0, -Math.round(sheet * 0.42)];
   }
-  // Desktop card docks bottom-right — nudge pin up-left of center.
-  return [-120, -40];
+  return [0, 0];
 }
 
 const PIN_THUMB_PX = MAP_PIN_THUMB_DISPLAY_PX;
@@ -457,8 +460,22 @@ export function NorthCoastMapView({
     };
     document.addEventListener("visibilitychange", onVisibility);
 
+    // Resize canvas whenever the flex sibling detail column opens or closes.
+    let lastW = el.clientWidth;
+    let lastH = el.clientHeight;
+    const ro = new ResizeObserver(() => {
+      const nextW = el.clientWidth;
+      const nextH = el.clientHeight;
+      if (nextW === lastW && nextH === lastH) return;
+      lastW = nextW;
+      lastH = nextH;
+      map.resize();
+    });
+    ro.observe(el);
+
     mapRef.current = map;
     return () => {
+      ro.disconnect();
       cancelAnimationFrame(thumbSyncRaf);
       window.clearTimeout(thumbDrainTimerRef.current);
       document.removeEventListener("visibilitychange", onVisibility);
@@ -643,6 +660,8 @@ export function NorthCoastMapView({
     if (!pin) return;
     const fromOverview = isOverviewZoom(map.getZoom());
     const duration = fromOverview ? 900 : 550;
+    // Sync container size immediately if the desktop detail column just mounted.
+    map.resize();
     const w = map.getContainer().clientWidth;
     suppressDismiss(duration + 400);
     map.stop();

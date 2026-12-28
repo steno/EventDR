@@ -587,15 +587,21 @@ function HomeApp({
     ? `/${locale}/city/${selectedCity}/when/weekend`
     : `/${locale}/when/weekend`;
 
-  // Warm Discover All / Today + weekend hub after first paint so the next
-  // "See all" tap does not wait on a cold RSC payload (mobile has no hover).
+  // Warm primary home destinations after first paint so the next tap swaps
+  // immediately (with loading.tsx, prefetch only downloads lightweight shells).
   useEffect(() => {
     return warmRoutesIdle(
       router,
-      [seeAllDiscoverHref, seeAllTodayHref, seeAllWeekendHref],
-      2,
+      [
+        seeAllDiscoverHref,
+        seeAllTodayHref,
+        seeAllWeekendHref,
+        `/${locale}/map`,
+        `/${locale}/venues`,
+      ],
+      5,
     );
-  }, [router, seeAllDiscoverHref, seeAllTodayHref, seeAllWeekendHref]);
+  }, [locale, router, seeAllDiscoverHref, seeAllTodayHref, seeAllWeekendHref]);
 
   const heroPlaceName = (() => {
     if (cruisePort) {
@@ -738,7 +744,7 @@ function HomeApp({
               flushBottom
             />
           ) : (
-            <StickyPageChrome className="mb-4 md:mb-5">
+            <StickyPageChrome>
               <AppHeader
                 locale={locale}
                 dict={dict}
@@ -872,8 +878,8 @@ function HomeApp({
                   aria-hidden={isSearching || undefined}
                   {...(isSearching ? { inert: true } : {})}
                 >
-                  <StickyListFilters>
-                    <div className="flex w-full items-center gap-2 pb-2.5 text-[1.5rem] font-extrabold leading-none">
+                  <StickyListFilters flushBottom>
+                    <div className="flex w-full items-center gap-2 pt-1 pb-2 text-[1.5rem] font-extrabold leading-none">
                       <div className="min-w-0 flex-1 sm:flex-initial">
                         <CityLocationPicker
                           variant="hero"
@@ -924,7 +930,7 @@ function HomeApp({
                       onAddEvent={() => setSubmitOpen(true)}
                     />
                   ) : (
-                    <>
+                    <div className="pt-5">
                   <TodayHighlights
                     events={discoverLayout.cruiseShipEvents}
                     locale={locale}
@@ -1103,7 +1109,7 @@ function HomeApp({
                   />
 
                   <NewsletterSignup locale={locale} dict={dict} />
-                    </>
+                    </div>
                   )}
                 </div>
               ) : null}
@@ -1111,7 +1117,7 @@ function HomeApp({
           )}
 
           {tab === "saved" && (
-            <div className="pt-1">
+            <div className="pt-4">
                 <button
                   type="button"
                   aria-label={fillTemplate(dict.browse.backTo, {

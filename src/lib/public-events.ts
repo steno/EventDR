@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { unstable_cache } from "next/cache";
 import type { Locale } from "@/i18n/config";
 import { attachEventImages } from "@/lib/event-images";
@@ -184,16 +185,62 @@ const getCachedPublicEvents = unstable_cache(
   { revalidate: LISTING_REVALIDATE_SECONDS, tags: ["events"] },
 );
 
+const getPublicEventsForRequest = cache(
+  async (
+    locale: Locale,
+    category: string,
+    city: string,
+    venueSlug: string,
+    when: string,
+    includePast: string,
+    keepDescription: string,
+  ): Promise<Event[]> => {
+    const filter: PublicEventsFilter = {
+      locale,
+      category: (category || undefined) as EventCategory | undefined,
+      city: (city || undefined) as CitySlug | undefined,
+      venueSlug: venueSlug || undefined,
+      when: (when || undefined) as Exclude<TimeRange, "all"> | undefined,
+      includePast: includePast === "1",
+      keepDescription: keepDescription === "1",
+    };
+    const slate = await ensureCruiseSlate();
+    const events = await getCachedPublicEvents(
+      // Bust the data cache at midnight AST so weekday/daily dates can't stick
+      // from yesterday while the payload is still within revalidate.
+      localDateISO(),
+      cruiseSlateRevision(slate),
+      locale,
+      category,
+      city,
+      venueSlug,
+      when,
+      includePast,
+      keepDescription,
+    );
+    // Live hide is applied outside the data cache so a hide lands ASAP.
+    const visible = await filterLiveHiddenEvents(events);
+    // Re-apply scope + rematerialize outside the cache. Venue/city/category
+    // must not leak if a cache entry was stored under the wrong key, and
+    // occurrence dates can change without waiting for revalidate.
+    return sortEventsForDisplay(
+      attachEventImages(applyScopeFilters(visible, filter), locale),
+      {
+        recurringLast: true,
+        oneTimeFirst: true,
+        pinTodayOneOffs: Boolean(filter.category),
+        discoveryMode: Boolean(filter.category),
+        preferPrimaryCategory: filter.category,
+      },
+    );
+  },
+);
+
 /** Server-side event list for SEO pages — fallbacks, community, and Firebase (no crawl). */
 export async function getPublicEvents(
   filter: PublicEventsFilter,
 ): Promise<Event[]> {
-  const slate = await ensureCruiseSlate();
-  const events = await getCachedPublicEvents(
-    // Bust the data cache at midnight AST so weekday/daily dates can't stick
-    // from yesterday while the payload is still within revalidate.
-    localDateISO(),
-    cruiseSlateRevision(slate),
+  return getPublicEventsForRequest(
     filter.locale,
     filter.category ?? "",
     filter.city ?? "",
@@ -201,21 +248,6 @@ export async function getPublicEvents(
     filter.when ?? "",
     filter.includePast ? "1" : "",
     filter.keepDescription ? "1" : "",
-  );
-  // Live hide is applied outside the data cache so a hide lands ASAP.
-  const visible = await filterLiveHiddenEvents(events);
-  // Re-apply scope + rematerialize outside the cache. Venue/city/category
-  // must not leak if a cache entry was stored under the wrong key, and
-  // occurrence dates can change without waiting for revalidate.
-  return sortEventsForDisplay(
-    attachEventImages(applyScopeFilters(visible, filter), filter.locale),
-    {
-      recurringLast: true,
-      oneTimeFirst: true,
-      pinTodayOneOffs: Boolean(filter.category),
-      discoveryMode: Boolean(filter.category),
-      preferPrimaryCategory: filter.category,
-    },
   );
 }
 

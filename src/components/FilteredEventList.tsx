@@ -620,7 +620,10 @@ export function FilteredEventList({
             anchorRef={scrollAnchorRef}
             className={stickyLead ? "mt-2 md:mt-1" : "mt-4 md:mt-2"}
           />
-          <StickyListFilters bleed={!stickySectionTitle}>
+          <StickyListFilters
+            bleed={!stickySectionTitle}
+            flushBottom={showTimeFilter}
+          >
             {/*
               Area select left + category pills (desktop). Mobile area select
               stays above the time tabs via stickyLead.

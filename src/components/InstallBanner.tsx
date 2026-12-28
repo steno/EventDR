@@ -35,7 +35,7 @@ export function InstallBanner({ dict }: InstallBannerProps) {
 
   return (
     <>
-      <div className="mb-4 flex items-start gap-3 rounded-2xl bg-neutral-900 p-4 text-white shadow-lg sm:hidden">
+      <div className="mt-3 mb-4 flex items-start gap-3 rounded-2xl bg-neutral-900 p-4 text-white shadow-lg sm:hidden">
         <div className="flex-1 min-w-0">
           <p className="font-bold text-sm">
             {isIOS ? dict.install.iosTitle : dict.install.title}

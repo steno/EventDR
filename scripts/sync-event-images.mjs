@@ -664,6 +664,15 @@ const FILE_TO_EVENT_ID = {
     "front-loop-yvonnes-band-beach-concert-2026-12-29",
   "ashley-bar-lounge-dj-flacome-2026-12-27.jpg":
     "ashley-bar-lounge-dj-flacome-2026-12-27",
+  "ambar-lounge-new-year-on-top-2026-12-31.jpg":
+    "ambar-lounge-new-year-on-top-2026-12-31",
+  "ambar-lounge-new-year-on-top-side-a-2026-12-31.jpg":
+    "ambar-lounge-new-year-on-top-side-a-2026-12-31",
+  "ambar-lounge-new-year-on-top-side-b-2026-12-31.jpg":
+    "ambar-lounge-new-year-on-top-side-b-2026-12-31",
+  "chameleon-welcome-2027-yoan-retro-2027-01-02.jpg":
+    "chameleon-welcome-2027-yoan-retro-2027-01-02",
+  "hard-rock-nye-hits-2026-12-31-v2.jpg": "hard-rock-nye-hits-2026-12-31-v2",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg":

@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { unstable_cache } from "next/cache";
 import type { Locale } from "@/i18n/config";
 import type { Event } from "./types";
@@ -75,29 +76,35 @@ const getCachedEventById = unstable_cache(
   { revalidate: EVENT_REVALIDATE_SECONDS, tags: ["events"] },
 );
 
+const getEventByIdForRequest = cache(
+  async (id: string, locale: Locale): Promise<Event | null> => {
+    if (!(await eventIsPubliclyVisible(id))) return null;
+    await ensureCruiseSlate();
+    if (isCruiseCallEventId(id)) {
+      const cruiseCall = cruiseCallEventById(id, locale);
+      return cruiseCall ? finalizeEvent(cruiseCall, locale) : null;
+    }
+    const event = await getCachedEventById(id, locale, localDateISO());
+    if (!event) return null;
+    // Re-apply curated patches + heroes outside the cache so venue/copy/image
+    // bumps show without waiting for EVENT_REVALIDATE_SECONDS.
+    const [patched] = applyCuratedEventPatches([event]);
+    const [localized] = localizeEventsForDisplay([patched], locale);
+    const [withPhone] = attachEventPhones([localized]);
+    const withAdmission = withAdmissionMetadata(withPhone);
+    const [withImage] = attachEventImages([withAdmission], locale);
+    if (!withImage.recurrence) return withImage;
+    // Refresh occurrence date outside the data cache (same day-boundary issue as lists).
+    const [materialized] = materializeEventDates([withImage]);
+    return materialized ?? null;
+  },
+);
+
 export async function getEventById(
   id: string,
   locale: Locale,
 ): Promise<Event | null> {
-  if (!(await eventIsPubliclyVisible(id))) return null;
-  await ensureCruiseSlate();
-  if (isCruiseCallEventId(id)) {
-    const cruiseCall = cruiseCallEventById(id, locale);
-    return cruiseCall ? finalizeEvent(cruiseCall, locale) : null;
-  }
-  const event = await getCachedEventById(id, locale, localDateISO());
-  if (!event) return null;
-  // Re-apply curated patches + heroes outside the cache so venue/copy/image
-  // bumps show without waiting for EVENT_REVALIDATE_SECONDS.
-  const [patched] = applyCuratedEventPatches([event]);
-  const [localized] = localizeEventsForDisplay([patched], locale);
-  const [withPhone] = attachEventPhones([localized]);
-  const withAdmission = withAdmissionMetadata(withPhone);
-  const [withImage] = attachEventImages([withAdmission], locale);
-  if (!withImage.recurrence) return withImage;
-  // Refresh occurrence date outside the data cache (same day-boundary issue as lists).
-  const [materialized] = materializeEventDates([withImage]);
-  return materialized ?? null;
+  return getEventByIdForRequest(id, locale);
 }
 
 /**

@@ -14,9 +14,10 @@ import {
 } from "react";
 import { rememberReturnPath } from "@/lib/event-navigation";
 
-/** Session-scoped; avoids repeat prefetch work for the same href. */
-const warmed = new Set<string>();
+/** Session-scoped with TTL matching client staleTimes so routes can re-warm. */
+const warmedAt = new Map<string, number>();
 const WARMED_CAP = 80;
+const WARMED_TTL_MS = 120_000;
 
 /**
  * Same push as home rail cards: scale + orange ring on the way down,
@@ -52,9 +53,11 @@ function hrefToString(href: ComponentProps<typeof Link>["href"]): string {
 }
 
 function markWarmed(href: string) {
-  if (warmed.has(href)) return false;
-  if (warmed.size >= WARMED_CAP) warmed.clear();
-  warmed.add(href);
+  const now = Date.now();
+  const prev = warmedAt.get(href);
+  if (prev !== undefined && now - prev < WARMED_TTL_MS) return false;
+  if (warmedAt.size >= WARMED_CAP) warmedAt.clear();
+  warmedAt.set(href, now);
   return true;
 }
 

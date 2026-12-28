@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { Map as MapIcon, Search, X } from "lucide-react";
 import { HeaderPrefsMenu } from "@/components/HeaderPrefsMenu";
+import { IntentLink } from "@/components/IntentLink";
 import { getBrandAssets } from "@/lib/brand-assets";
 import { clearHomeArea } from "@/lib/cities";
 import {
@@ -103,9 +104,8 @@ export function AppHeader({
           </div>
         ) : null}
         {/* Desktop only — mobile Map lives in BottomNav. */}
-        <Link
+        <IntentLink
           href={mapHref}
-          prefetch={false}
           aria-label={
             showMapNew
               ? `${dict.nav.map} — ${dict.map.newBadge}`
@@ -129,7 +129,7 @@ export function AppHeader({
               MAP
             </span>
           ) : null}
-        </Link>
+        </IntentLink>
         {/* SoundCloudHeaderToggle — hidden for now */}
         <HeaderPrefsMenu locale={locale} dict={dict} />
         {searchToggle ? (

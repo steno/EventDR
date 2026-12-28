@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { unstable_cache } from "next/cache";
 import type { Locale } from "@/i18n/config";
 import { applyActiveEditorialClosureToVenue } from "@/lib/alerts";
@@ -93,15 +94,21 @@ const getCachedVenueBySlug = unstable_cache(
   { revalidate: VENUES_REVALIDATE_SECONDS, tags: ["venues"] },
 );
 
+const getVenueBySlugForRequest = cache(
+  async (slug: string, locale: string): Promise<Venue | undefined> => {
+    if (isRemovedVenueSlug(slug)) return undefined;
+    const venue = await getCachedVenueBySlug(slug, locale);
+    return venue ? attachVenueImage(venue) : undefined;
+  },
+);
+
 /** Single venue lookup — seed coords win over stale Firestore copies.
  * Re-attach curated heroes outside cache so filename bumps aren't frozen. */
 export async function getVenueBySlug(
   slug: string,
   locale?: Locale,
 ): Promise<Venue | undefined> {
-  if (isRemovedVenueSlug(slug)) return undefined;
-  const venue = await getCachedVenueBySlug(slug, locale ?? "");
-  return venue ? attachVenueImage(venue) : undefined;
+  return getVenueBySlugForRequest(slug, locale ?? "");
 }
 
 async function loadVenues(locale: string): Promise<Venue[]> {
@@ -135,10 +142,14 @@ const getCachedVenues = unstable_cache(
   { revalidate: VENUES_REVALIDATE_SECONDS, tags: ["venues"] },
 );
 
+const getVenuesForRequest = cache(async (locale: string): Promise<Venue[]> => {
+  return attachVenueImages(await getCachedVenues(locale));
+});
+
 /** Venues for SSR and API — full seed list plus any Firebase-only venues.
  * Re-attach curated heroes outside cache so filename bumps aren't frozen. */
 export async function getVenues(locale?: Locale): Promise<Venue[]> {
-  return attachVenueImages(await getCachedVenues(locale ?? ""));
+  return getVenuesForRequest(locale ?? "");
 }
 
 /** Same as getVenues but skips Next data cache (CLI / scripts). */

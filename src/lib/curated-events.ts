@@ -1602,7 +1602,7 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     sourceUrl: "https://www.instagram.com/037barrestaurant/",
   },
   "hard-rock-nye-hits-2026-12-31": {
-    callForPricing: true,
+    admissionPrice: "US$15",
     phone: "+18495057778",
     venueSlug: "hard-rock-sosua",
     sourceUrl: "https://www.instagram.com/hardrockcafepuertoplata/",
@@ -2854,6 +2854,18 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     phone: "+18095718169",
     venueSlug: "ashley-bar-and-lounge-luperon",
     sourceUrl: "https://www.instagram.com/ashley_bar_and_lounge/",
+  },
+  "ambar-lounge-new-year-on-top-2026-12-31": {
+    callForPricing: true,
+    phone: "+18097818677",
+    venueSlug: "ambar-lounge-pop",
+    sourceUrl: "https://www.instagram.com/ambarloungepop/",
+  },
+  "chameleon-welcome-2027-yoan-retro-2027-01-02": {
+    admissionPrice: "RD$500",
+    phone: "+18299942304",
+    venueSlug: "chameleon-sport-bar",
+    sourceUrl: "https://www.instagram.com/chameleonsportbar/",
   },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {

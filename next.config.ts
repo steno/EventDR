@@ -39,6 +39,12 @@ const isProdBuild = process.env.NODE_ENV === "production";
 const nextConfig: NextConfig = {
   allowedDevOrigins: [...getLocalIPv4Addresses(), ...extraDevOrigins, ...tunnelDomains],
   experimental: {
+    // Client router cache: keep recently visited pages instant on back/revisit
+    // (Next 16 defaults dynamic to 0s) and reuse loading.tsx shells cleanly.
+    staleTimes: {
+      dynamic: 30,
+      static: 180,
+    },
     // 16.3+: reclaim Turbopack compile cache from RAM after disk snapshots so
     // long catalog/HMR sessions (big fallback.*.json + opinions edits) don't
     // balloon next-server to multi‑GB and crawl localhost. 'full' = every save.
