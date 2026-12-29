@@ -672,6 +672,26 @@ const FILE_TO_EVENT_ID = {
     "ambar-lounge-new-year-on-top-side-b-2026-12-31",
   "chameleon-welcome-2027-yoan-retro-2027-01-02.jpg":
     "chameleon-welcome-2027-yoan-retro-2027-01-02",
+  "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30.jpg":
+    "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30",
+  "toscana-party-de-despedida-nye-2026-12-31.jpg":
+    "toscana-nightclub-party-de-despedida-nye-2026-12-31",
+  "disco-club-gogo-angel-carela-2026-12-30.jpg":
+    "disco-club-gogo-angel-carela-2026-12-30",
+  "voyvoy-dominican-party-folklore-2026-12-29.jpg":
+    "voyvoy-dominican-party-folklore-2026-12-29",
+  "tiki-bar-nye-dr-jake-ronald-2026-12-31.jpg":
+    "tiki-bar-nye-dr-jake-ronald-2026-12-31",
+  "brasero-ray-junior-nye-dinner-2026-12-31.jpg":
+    "brasero-ray-junior-nye-dinner-2026-12-31",
+  "aura-eduardo-abi-harb-violin-2026-12-31.jpg":
+    "aura-eduardo-abi-harb-violin-2026-12-31",
+  "petit-francois-new-years-eve-2026-12-31.jpg":
+    "petit-francois-new-years-eve-2026-12-31",
+  "petit-francois-new-years-eve-incluye-2026-12-31.jpg":
+    "petit-francois-new-years-eve-incluye-2026-12-31",
+  "la-lola-new-years-eve-gala-2026-12-31.jpg":
+    "la-lola-new-years-eve-gala-2026-12-31",
   "hard-rock-nye-hits-2026-12-31-v2.jpg": "hard-rock-nye-hits-2026-12-31-v2",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg":
     "green-one-xmas-pajama-brunch-2026-12-19",
@@ -1112,6 +1132,7 @@ const FILE_TO_EVENT_ID = {
   "taino-bay-village-daily-lazy-river.jpg": "taino-bay-village-daily",
   "natura-market-2026-10-04.jpg": "natura-market-2026-10-04",
   "natura-market-2026-11-01.jpg": "natura-market-2026-11-01",
+  "natura-market-2027-01-03.jpg": "natura-market-2027-01-03",
   "disco-club-domingo-de-calle.jpg": "disco-club-domingo-de-calle",
   "licor-lab-car-show-2026-10-10.jpg": "licor-lab-car-show-2026-10-10",
   "nueve-bingo-friday.jpg": "nueve-bingo-friday",
@@ -1725,7 +1746,7 @@ const FILE_TO_VENUE_SLUG = {
   "beyond-the-moon-ibiza-lounge-2026-12-18.jpg":
     "beyond-the-moon-ibiza-lounge-2026-12-18",
   "aura-cigar-night-2026-12-12.jpg": "aura-cigar-night-2026-12-12",
-  "aura-younjosh-marley-nye-2026-12-31.jpg":
+  "aura-younjosh-marley-nye-2026-12-31-v2.jpg":
     "aura-younjosh-marley-nye-2026-12-31",
   "steven-cafe-tj-johnson-2026-12-24.jpg":
     "steven-cafe-tj-johnson-2026-12-24",

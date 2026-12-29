@@ -1631,6 +1631,12 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Bar-lounge d’angle sur l’Av. 27 de Febrero, juste en face du Parque Central de Luperón — façade en marbre noir, cocktails et soirées DJ dans le bourg de Luperón, à l’ouest de la ville de Puerto Plata. Google Maps indique le Plus Code V2RQ+WGC et le téléphone +1 809-571-8169 ; confirmez l’ouverture et les affiches sur Instagram @ashley_bar_and_lounge. Ce n’est pas un bar de l’Av. 27 de Febrero dans Puerto Plata ville.",
     },
   },
+  "brasero-brazilian-steakhouse": {
+    description: {
+      es: "Steakhouse brasileño ahora dentro de Green One Playa Dorada / Playa Dorada Golf Club — picanha, parrilla y cenas con cartel. Pin de Google Maps 19.7673844,-70.642938; teléfono +1 829-775-2602 · Instagram @brasero.do. Fichas viejas aún citan el salón de playa anterior en Q9C2+QWR.",
+      fr: "Steakhouse brésilien désormais dans Green One Playa Dorada / Playa Dorada Golf Club — picanha, grillades et dîners à l’affiche. Pin Google Maps 19.7673844,-70.642938 ; téléphone +1 829-775-2602 · Instagram @brasero.do. D’anciennes fiches citent encore l’ancienne salle face à la plage au Q9C2+QWR.",
+    },
+  },
 };
 
 export function localizeVenue(venue: Venue, locale: Locale): Venue {

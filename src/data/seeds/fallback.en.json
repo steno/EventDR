@@ -19083,5 +19083,302 @@
       "pcentertaiments"
     ],
     "imageEmoji": "🎤"
+  },
+  {
+    "id": "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30",
+    "title": "Twenty Disco — Antes que se acabe · Marbel Solis · 30 Dec",
+    "description": "Antes que se acabe — close-the-year DJ night with Marbel Solis from Canada at Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — Wednesday 30 December 2026. Cover and start time are not printed. Instagram @twenty_disco_lounge. Midweek mall disco before New Year’s Eve — not Twenty’s New Year Madness with DJ Soky the next night, and not Latin Disco Club’s Gogo Dancers Night the same Wednesday by the Brugal depots.",
+    "date": "2026-12-30",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "Marbel Solis"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "toscana-nightclub-party-de-despedida-nye-2026-12-31",
+    "title": "Toscana — Party de Despedida · Fin de Año · 31 Dec",
+    "description": "Party de Despedida / Fin de Año 2026 at Toscana Bar and Lounge (Toscana Nightclub), Plaza Siblings Food Park, segundo nivel, Av. Luis Ginebra, Puerto Plata (next to Palacio de Justicia) — Thursday 31 December 2026 from 9:00 PM. Two live DJs billed under the Luz Verde theme. Cover is not printed. Instagram @toscana_nightclub. Downtown NYE mixology club — not Twenty Disco’s New Year Madness the same night at Playa Dorada Mall, and not Ambar Lounge’s New Year On Top on Luis Ginebra #45.",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Toscana Nightclub",
+    "venueSlug": "toscana-nightclub",
+    "address": "Plaza Siblings Food Park, segundo nivel, Av. Luis Ginebra, Puerto Plata (al lado del Palacio de Justicia)",
+    "lat": 19.784313,
+    "lng": -70.673503,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/toscana_nightclub/",
+    "instagram": "toscana_nightclub",
+    "lineup": [
+      "2 live DJs",
+      "Party de Despedida",
+      "Luz Verde"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "disco-club-gogo-angel-carela-2026-12-30",
+    "title": "Latin Disco Club — Gogo Dancers Night · Ángel Carela · 30 Dec",
+    "description": "Gogo Dancers Night with host Ángel Carela at Latin Disco Club, Av. Manolo Tavárez Justo across from the Brugal depots, Puerto Plata — Wednesday 30 December 2026. Cover and start time are not printed. Reservations 829-563-9469 · Instagram @latindiscoclubpp. Adult gogo-show night by Brugal — not Latin Disco’s usual Thursday gogo bill, and not Twenty Disco’s Marbel Solis night the same Wednesday at Playa Dorada Mall.",
+    "date": "2026-12-30",
+    "location": "Puerto Plata",
+    "venue": "Latin Disco Club",
+    "venueSlug": "disco-club-brugal",
+    "address": "Av. Manolo Tavarez Justo, frente a los depósitos de Brugal, Puerto Plata",
+    "lat": 19.7792778,
+    "lng": -70.6690061,
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "ageHint": "18-plus",
+    "phone": "+18295639469",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/latindiscoclubpp/",
+    "instagram": "latindiscoclubpp",
+    "lineup": [
+      "Ángel Carela",
+      "GOGO Dancers Night"
+    ],
+    "imageEmoji": "🔥"
+  },
+  {
+    "id": "voyvoy-dominican-party-folklore-2026-12-29",
+    "title": "VOYVOY — Dominican Party · Folklore Dancers · 29 Dec",
+    "description": "Dominican Party at VOYVOY Cabarete with professional folklore dancers and an animation team, plus Dominican food and beer specials — Tuesday 29 December 2026 at 7:00 PM. Cover is not printed. Instagram @voyvoybar · +1 809-571-0805. Special Tuesday folklore night on the bay — not VOYVOY’s usual 8:00 PM Flow Dance Dominican Night, and not Front Loop’s Yvonne’s Band beach concert the same Tuesday at 6:00 PM.",
+    "date": "2026-12-29",
+    "time": "7:00 PM",
+    "location": "Cabarete",
+    "venue": "VOYVOY Cabarete",
+    "venueSlug": "voyvoy-cabarete",
+    "lat": 19.7502161,
+    "lng": -70.4066784,
+    "category": "parties",
+    "categories": [
+      "dance",
+      "culture"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18095710805",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/voyvoybar/",
+    "instagram": "voyvoybar",
+    "lineup": [
+      "Professional folklore dancers",
+      "Animation team"
+    ],
+    "imageEmoji": "🇩🇴"
+  },
+  {
+    "id": "tiki-bar-nye-dr-jake-ronald-2026-12-31",
+    "title": "Tiki Bar — Año Nuevo · DJ Dr Jake & DJ Ronald · 31 Dec",
+    "description": "Año Nuevo / New Year’s Party at Tiki Bar Cabarete, central Cabarete near Casino #1 — Thursday 31 December 2026 from 10:00 PM until 6:00 AM. Music by DJ Dr Jake and DJ Ronald. Cover is not printed. Instagram @tikibarcabarete. Late Cabarete NYE party — not Tiki Christmas with Poché on 25 Dec, and not VOYVOY’s Randall countdown the same night on the bay.",
+    "date": "2026-12-31",
+    "time": "10:00 PM – 6:00 AM",
+    "location": "Cabarete",
+    "venue": "Tiki Bar Cabarete",
+    "venueSlug": "tiki-bar-cabarete",
+    "address": "Central Cabarete, near Casino #1",
+    "lat": 19.7500571,
+    "lng": -70.4070413,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/tikibarcabarete/",
+    "instagram": "tikibarcabarete",
+    "lineup": [
+      "DJ Dr Jake",
+      "DJ Ronald"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "brasero-ray-junior-nye-dinner-2026-12-31",
+    "title": "Brasero — Ray Junior Dinner NYE · 31 Dec",
+    "description": "Ray Junior Dinner NYE at Brasero Brazilian Steakhouse, Green One Playa Dorada / Playa Dorada Golf Club, Puerto Plata — Thursday 31 December 2026 at 6:00 PM. Cover and dinner price are not printed. Reservations +1 829-775-2602 · Instagram @brasero.do. Sit-down NYE dinner at the golf-club steakhouse — not Twenty Disco’s New Year Madness the same night at Playa Dorada Mall, and not Rancho La Catalina’s Ray Polanco countdown in El Cupey.",
+    "date": "2026-12-31",
+    "time": "6:00 PM",
+    "location": "Playa Dorada",
+    "venue": "Brasero Brazilian Steakhouse",
+    "venueSlug": "brasero-brazilian-steakhouse",
+    "address": "Green One Playa Dorada / Playa Dorada Golf Club, Puerto Plata",
+    "lat": 19.7673844,
+    "lng": -70.642938,
+    "category": "christmas",
+    "categories": [
+      "food-drinks",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18297752602",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/brasero.do/",
+    "instagram": "brasero.do",
+    "lineup": [
+      "Ray Junior"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "aura-eduardo-abi-harb-violin-2026-12-31",
+    "title": "Aura — Eduardo Abi Harb, Violin",
+    "description": "Violinist Eduardo Abi Harb plays Aura Beach Club, Calle Principal, Cabarete — Thursday 31 December 2026, 6:00 PM to 8:00 PM. An early-evening set on New Year’s Eve; YounJosh Marley and Gatsby by the Sea are listed at the same club that date. Cover is not printed, so ask whether the violin hours need a table or an NYE package: Instagram @auracabarete · WhatsApp +1 829-787-0140.",
+    "date": "2026-12-31",
+    "time": "6:00 PM – 8:00 PM",
+    "location": "Cabarete",
+    "venue": "Aura Beach Club Cabarete",
+    "venueSlug": "aura-beach-club-cabarete",
+    "address": "Calle Principal, Cabarete 57000",
+    "lat": 19.7500769,
+    "lng": -70.4070417,
+    "category": "christmas",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18297870140",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/auracabarete/",
+    "instagram": "auracabarete",
+    "lineup": [
+      "Eduardo Abi Harb (violin)"
+    ],
+    "imageEmoji": "🎻"
+  },
+  {
+    "id": "petit-francois-new-years-eve-2026-12-31",
+    "title": "Le Petit François — New Year’s Eve",
+    "description": "New Year’s Eve by the sea at Le Petit François, El Pueblito, Playa Dorada, Puerto Plata — Thursday 31 December 2026 at 8:00 PM. RD$4,000 per person includes a buffet, New Year’s toast, hora loca, live DJ, fireworks and a dance floor on the beach. Reservations by WhatsApp +1 829-492-2910 · Instagram @lepetitfrancois.rd.",
+    "date": "2026-12-31",
+    "time": "8:00 PM",
+    "location": "Playa Dorada",
+    "venue": "Le Petit François",
+    "venueSlug": "le-petit-francois",
+    "address": "El Pueblito, Playa Dorada, Puerto Plata",
+    "lat": 19.7734212,
+    "lng": -70.6517978,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": false,
+    "admissionPrice": "RD$4,000 per person",
+    "phone": "+18294922910",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/lepetitfrancois.rd/",
+    "instagram": "lepetitfrancois.rd",
+    "lineup": [
+      "Live DJ",
+      "Hora loca",
+      "Fireworks"
+    ],
+    "imageEmoji": "🎆"
+  },
+  {
+    "id": "la-lola-new-years-eve-gala-2026-12-31",
+    "title": "La Lola — New Year’s Eve Noche de Gala",
+    "description": "New Year’s Eve gala night at La Lola Beach Club on the Malecón, Puerto Plata — Thursday 31 December 2026. Welcome glass of cava, special New Year’s dinner menu, live DJ, fireworks, the twelve-grapes countdown and surprise shows. Start time and dinner price are not printed. RSVP +1 849-517-5705 · Instagram @lalolabeachclub.",
+    "date": "2026-12-31",
+    "location": "Puerto Plata",
+    "venue": "La Lola Beach Club",
+    "venueSlug": "la-lola-malecon",
+    "address": "Avenida Gregorio Luperón (Malecón), Puerto Plata",
+    "lat": 19.789103,
+    "lng": -70.669808,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "food-drinks"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18495175705",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/lalolabeachclub/",
+    "instagram": "lalolabeachclub",
+    "lineup": [
+      "Live DJ",
+      "Fireworks",
+      "Surprise shows"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "natura-market-2027-01-03",
+    "title": "Natura Market — 3 Jan at Natura Cabana",
+    "description": "Natura Market, a market by the sea at Natura Cabana Boutique Hotel & Spa, Paseo del Sol 5, Cabarete — Sunday 3 January 2027, 10:30 AM–3:00 PM. The first market of the new year brings local goods, food, art, community and a DJ set. Free entry; dogs welcome on a leash. Info +1 849-214-7010 · naturacabana.com · Instagram @naturacabana.",
+    "date": "2027-01-03",
+    "time": "10:30 AM – 3:00 PM",
+    "location": "Cabarete",
+    "venue": "Natura Cabana",
+    "venueSlug": "natura-cabana",
+    "address": "Paseo del Sol 5, Cabarete",
+    "lat": 19.7833499,
+    "lng": -70.4621124,
+    "category": "festivals",
+    "categories": [
+      "food-drinks",
+      "culture"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18492147010",
+    "sourceType": "flyer",
+    "sourceUrl": "https://naturacabana.com/events/",
+    "lineup": [
+      "DJ set",
+      "Local goods",
+      "Food",
+      "Art",
+      "Community"
+    ],
+    "imageEmoji": "🛍️",
+    "instagram": "naturacabana"
   }
 ]

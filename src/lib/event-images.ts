@@ -277,6 +277,24 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "ambar-lounge-new-year-on-top-2026-12-31.jpg",
   "chameleon-welcome-2027-yoan-retro-2027-01-02":
     "chameleon-welcome-2027-yoan-retro-2027-01-02.jpg",
+  "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30":
+    "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30.jpg",
+  "toscana-nightclub-party-de-despedida-nye-2026-12-31":
+    "toscana-party-de-despedida-nye-2026-12-31.jpg",
+  "disco-club-gogo-angel-carela-2026-12-30":
+    "disco-club-gogo-angel-carela-2026-12-30.jpg",
+  "voyvoy-dominican-party-folklore-2026-12-29":
+    "voyvoy-dominican-party-folklore-2026-12-29.jpg",
+  "tiki-bar-nye-dr-jake-ronald-2026-12-31":
+    "tiki-bar-nye-dr-jake-ronald-2026-12-31.jpg",
+  "brasero-ray-junior-nye-dinner-2026-12-31":
+    "brasero-ray-junior-nye-dinner-2026-12-31.jpg",
+  "aura-eduardo-abi-harb-violin-2026-12-31":
+    "aura-eduardo-abi-harb-violin-2026-12-31.jpg",
+  "petit-francois-new-years-eve-2026-12-31":
+    "petit-francois-new-years-eve-2026-12-31.jpg",
+  "la-lola-new-years-eve-gala-2026-12-31":
+    "la-lola-new-years-eve-gala-2026-12-31.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19":
     "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
   "green-one-mitch-lopez-2026-12-26":
@@ -928,6 +946,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "natura-market-moto-2026-09-19": "natura-market-moto-2026-09-19.jpg",
   "natura-market-2026-10-04": "natura-market-2026-10-04.jpg",
   "natura-market-2026-11-01": "natura-market-2026-11-01.jpg",
+  "natura-market-2027-01-03": "natura-market-2027-01-03.jpg",
   // Filename bump — Domingo de Desacato flyer (replaces Domingo de Calle art).
   "disco-club-domingo-de-calle": "disco-club-domingo-de-desacato.jpg",
   "licor-lab-car-show-2026-10-10": "licor-lab-car-show-2026-10-10.jpg",
@@ -1388,7 +1407,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "beyond-the-moon-ibiza-lounge-2026-12-18.jpg",
   "aura-cigar-night-2026-12-12": "aura-cigar-night-2026-12-12.jpg",
   "aura-younjosh-marley-nye-2026-12-31":
-    "aura-younjosh-marley-nye-2026-12-31.jpg",
+    "aura-younjosh-marley-nye-2026-12-31-v2.jpg",
   "steven-cafe-tj-johnson-2026-12-24":
     "steven-cafe-tj-johnson-2026-12-24.jpg",
   "altos-afterwork-roger-santana-2026-12-11":
@@ -1673,6 +1692,15 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "ashley-bar-lounge-dj-flacome-2026-12-27": "object-top",
   "ambar-lounge-new-year-on-top-2026-12-31": "object-top",
   "chameleon-welcome-2027-yoan-retro-2027-01-02": "object-top",
+  "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30": "object-top",
+  "toscana-nightclub-party-de-despedida-nye-2026-12-31": "object-top",
+  "disco-club-gogo-angel-carela-2026-12-30": "object-center",
+  "voyvoy-dominican-party-folklore-2026-12-29": "object-center",
+  "tiki-bar-nye-dr-jake-ronald-2026-12-31": "object-center",
+  "brasero-ray-junior-nye-dinner-2026-12-31": "object-top",
+  "aura-eduardo-abi-harb-violin-2026-12-31": "object-center",
+  "petit-francois-new-years-eve-2026-12-31": "object-center",
+  "la-lola-new-years-eve-gala-2026-12-31": "object-center",
   "hard-rock-nye-hits-2026-12-31": "object-center",
   "green-one-xmas-pajama-brunch-2026-12-19": "object-center",
   "green-one-mitch-lopez-2026-12-26": "object-center",
@@ -1811,6 +1839,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "disco-club-halloween-2026-10-30": "object-center",
   "disco-club-domingo-de-calle": "object-center",
   "natura-market-2026-11-01": "object-center",
+  "natura-market-2027-01-03": "object-center",
   "natura-cabana-halloween-2026-10-31": "object-center",
   "blue-ice-halloween-chimbala-2026-10-31": "object-center",
   "amarea-one-last-escape-2026-11-07": "object-center",
@@ -1980,6 +2009,18 @@ const EVENT_GALLERY_SLIDES: Record<
   string,
   Array<{ file: string; venueSlug?: string; label?: string }>
 > = {
+  "petit-francois-new-years-eve-2026-12-31": [
+    {
+      file: "petit-francois-new-years-eve-2026-12-31.jpg",
+      venueSlug: "le-petit-francois",
+      label: "New Year’s Eve 2027",
+    },
+    {
+      file: "petit-francois-new-years-eve-incluye-2026-12-31.jpg",
+      venueSlug: "le-petit-francois",
+      label: "¿Qué incluye?",
+    },
+  ],
   "ambar-lounge-new-year-on-top-2026-12-31": [
     {
       file: "ambar-lounge-new-year-on-top-2026-12-31.jpg",
@@ -2519,7 +2560,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "isabela-food-fest-dj-dobstim-2026-12-19.jpg",
   "beyond-the-moon-ibiza-lounge-2026-12-18.jpg",
   "aura-cigar-night-2026-12-12.jpg",
-  "aura-younjosh-marley-nye-2026-12-31.jpg",
+  "aura-younjosh-marley-nye-2026-12-31-v2.jpg",
   "steven-cafe-tj-johnson-2026-12-24.jpg",
   "altos-afterwork-roger-santana-2026-12-11.jpg",
   "meclao-dembow-reggaeton-junier-lockward-2026-12-11.jpg",
@@ -2719,6 +2760,16 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "ambar-lounge-new-year-on-top-side-a-2026-12-31.jpg",
   "ambar-lounge-new-year-on-top-side-b-2026-12-31.jpg",
   "chameleon-welcome-2027-yoan-retro-2027-01-02.jpg",
+  "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30.jpg",
+  "toscana-party-de-despedida-nye-2026-12-31.jpg",
+  "disco-club-gogo-angel-carela-2026-12-30.jpg",
+  "voyvoy-dominican-party-folklore-2026-12-29.jpg",
+  "tiki-bar-nye-dr-jake-ronald-2026-12-31.jpg",
+  "brasero-ray-junior-nye-dinner-2026-12-31.jpg",
+  "aura-eduardo-abi-harb-violin-2026-12-31.jpg",
+  "petit-francois-new-years-eve-2026-12-31.jpg",
+  "petit-francois-new-years-eve-incluye-2026-12-31.jpg",
+  "la-lola-new-years-eve-gala-2026-12-31.jpg",
   "hard-rock-nye-hits-2026-12-31-v2.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19.jpg",
   "green-one-xmas-pajama-brunch-2026-12-19-v2.jpg",
@@ -3291,6 +3342,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "natura-market-moto-2026-09-19.jpg",
   "natura-market-2026-10-04.jpg",
   "natura-market-2026-11-01.jpg",
+  "natura-market-2027-01-03.jpg",
   "disco-club-domingo-de-calle.jpg",
   "licor-lab-car-show-2026-10-10.jpg",
   "petit-francois-friday-karaoke.jpg",

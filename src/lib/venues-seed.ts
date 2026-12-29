@@ -2954,6 +2954,23 @@ export const SEED_VENUES: Venue[] = [
     googleReviewCount: 31,
     googleRatingFetchedAt: "2026-12-27T13:10:00.000Z",
   },
+  {
+    slug: "brasero-brazilian-steakhouse",
+    name: "Brasero Brazilian Steakhouse",
+    city: "Playa Dorada",
+    description:
+      "Brazilian steakhouse now inside Green One Playa Dorada / Playa Dorada Golf Club — picanha, grill plates, and billed dinner nights. Google Maps pin 19.7673844,-70.642938; phone +1 829-775-2602 · Instagram @brasero.do. Older listings still cite the former beach room at Q9C2+QWR.",
+    // Live Google Maps place pin for Brasero Brazilian Steakhouse (checked 2026-12-28). Address text still shows former Q9C2+QWR Green One; current pin sits inland at the Playa Dorada golf / Green One complex, not the old beach-view room at 19.772025,-70.647697.
+    lat: 19.7673844,
+    lng: -70.642938,
+    emoji: "🥩",
+    instagram: "brasero.do",
+    phone: "+18297752602",
+    website: "https://instagram.com/brasero.do/",
+    googleRating: 4.3,
+    googleReviewCount: 89,
+    googleRatingFetchedAt: "2026-12-28T22:50:00.000Z",
+  },
 ];
 
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */
@@ -3706,6 +3723,11 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   {
     pattern: /ashley\s*bar(\s*(and|&)\s*lounge)?|ashley_bar_and_lounge|ashley\s*disco\s*bar/i,
     slug: "ashley-bar-and-lounge-luperon",
+  },
+  {
+    pattern:
+      /brasero(\s*(brazilian)?\s*steak\s*house)?|brasero\.do|brazilian\s*steak\s*house/i,
+    slug: "brasero-brazilian-steakhouse",
   },
 ];
 

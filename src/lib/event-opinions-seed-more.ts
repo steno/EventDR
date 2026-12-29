@@ -14193,4 +14193,184 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG caption @chameleonsportbar — Welcome 2027; YOAN RETRO EN VIVO; Sábado 02 de enero de 2027; @pcentertaiments × @yoanretroo; Chameleón Sport Bar, Casino Coral Reef, Sosúa; BOLETAS RD$500; RSVP 829-566-7071 | 829-994-2304. Existing verified pin 19.762438,-70.516813. photoTags yoanretroo pcentertaiments. Primary christmas (New Year welcome 2027). Age not stated — ageHint omitted.",
     updatedAt: "2026-12-27T15:30:00.000Z",
   },
+  {
+    eventId: "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30",
+    body: "Wednesday 30 Dec at Twenty in Playa Dorada Mall: Marbel Solis in from Canada for Antes que se acabe, a close-the-year DJ night the evening before Twenty’s own New Year Madness. Cover and start time aren’t printed — confirm on @twenty_disco_lounge before you treat it as the NYE bill.",
+    localized: {
+      es: "Miércoles 30 dic en Twenty, Playa Dorada Mall: Marbel Solis llega desde Canadá para Antes que se acabe, noche de DJ para cerrar el año, la víspera del New Year Madness del mismo club. Cover y hora de inicio no están impresos — confirma en @twenty_disco_lounge antes de tratarlo como el cartel de Nochevieja.",
+      fr: "Mercredi 30 déc. au Twenty, Playa Dorada Mall : Marbel Solis arrive du Canada pour Antes que se acabe, soirée DJ de fin d’année la veille du New Year Madness du même club. Cover et heure de début non imprimés — confirmez sur @twenty_disco_lounge avant de le prendre pour le bill du réveillon.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · @twenty_disco_lounge",
+    priceNoteLocalized: {
+      es: "Cover no impreso · @twenty_disco_lounge",
+      fr: "Cover non imprimé · @twenty_disco_lounge",
+    },
+    attribution: "POP research · @twenty_disco_lounge Antes que se acabe Marbel Solis flyer + caption",
+    researchNotes:
+      "Editor flyer + IG caption @twenty_disco_lounge — ANTES QUE SE ACABE; MIE 30 DIC; BEATS BY MARBEL SOLIS; DESDE CANADA; Twenty Disco & Lounge; PLAYA DORADA MALL, PUERTO PLATA. Caption: Cerramos el año al ritmo de Marbel Solis. Primary christmas (year-end close before NYE). Cover/start not printed — callForPricing true; ageHint omitted; photoTags omitted (handle unconfirmed). Existing Playa Dorada Mall pin 19.769476,-70.643033 matches Maps. Distinct from twenty-disco-new-year-madness-soky-2026-12-31 and disco-club-gogo-angel-carela-2026-12-30. Held twenty-disco Lil Nay 1 Jan flyer: caption ends FELIZ DÍA DE LOS INOCENTES.",
+    updatedAt: "2026-12-28T16:00:00.000Z",
+  },
+  {
+    eventId: "toscana-nightclub-party-de-despedida-nye-2026-12-31",
+    body: "NYE upstairs at Toscana on Luis Ginebra — Party de Despedida from 9 PM on 31 Dec with two live DJs and a Luz Verde theme. It’s a downtown mixology-club countdown, not Twenty’s Playa Dorada Mall New Year Madness; cover isn’t printed, so check @toscana_nightclub before climbing Plaza Siblings without a table plan.",
+    localized: {
+      es: "Nochevieja arriba en Toscana, Luis Ginebra — Party de Despedida desde las 9 PM el 31 dic con dos DJs en vivo y tema Luz Verde. Es una cuenta regresiva de club de mixología en el centro, no el New Year Madness de Twenty en Playa Dorada Mall; el cover no figura, así que revisa @toscana_nightclub antes de subir a Plaza Siblings sin plan de mesa.",
+      fr: "Réveillon à l’étage chez Toscana sur Luis Ginebra — Party de Despedida dès 21 h le 31 déc. avec deux DJ live et le thème Luz Verde. Compte à rebours club mixologie en centre-ville, pas le New Year Madness de Twenty à Playa Dorada Mall ; le cover n’est pas imprimé, vérifiez @toscana_nightclub avant de monter à Plaza Siblings sans plan de table.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · from 9:00 PM · @toscana_nightclub",
+    priceNoteLocalized: {
+      es: "Cover no impreso · desde las 9:00 PM · @toscana_nightclub",
+      fr: "Cover non imprimé · dès 21 h · @toscana_nightclub",
+    },
+    attribution: "POP research · @toscana_nightclub Party de Despedida NYE flyer",
+    researchNotes:
+      "Editor flyer — TOSCANA BAR AND LOUNGE MIXOLOGY EXPERIENCE; PARTY DE DESPEDIDA; FIN DE AÑO 2026; 31 de Diciembre 9:00p.m; 2 DJs en vivo; LUZ VERDE. Primary christmas. Existing Toscana pin 19.784313,-70.673503 sits on Plaza Siblings Food Park (Maps ~19.784331,-70.673463). DJ names, cover, and age not printed — callForPricing true; ageHint omitted. Distinct from twenty-disco-new-year-madness-soky-2026-12-31 and ambar-lounge-new-year-on-top-2026-12-31.",
+    updatedAt: "2026-12-28T15:00:00.000Z",
+  },
+  {
+    eventId: "disco-club-gogo-angel-carela-2026-12-30",
+    body: "Wednesday 30 Dec gogo night at Latin Disco by the Brugal depots, with host Ángel Carela — a midweek adult show rather than the club’s usual Thursday gogo slot. Cover and start time aren’t printed; reserve on 829-563-9469 and expect an 18+ dance-floor bill, not a mixed mall disco like Twenty’s Marbel Solis night the same Wednesday.",
+    localized: {
+      es: "Noche gogo de miércoles 30 dic en Latin Disco junto a los depósitos de Brugal, con animación de Ángel Carela — show adulto de entre semana, no el cupo gogo habitual de los jueves. Cover y hora de inicio no están impresos; reserva al 829-563-9469 y espera un bill 18+ de pista, no un disco mixto de mall como la noche de Marbel Solis en Twenty el mismo miércoles.",
+      fr: "Soirée gogo du mercredi 30 déc. au Latin Disco près des dépôts Brugal, avec animation d’Ángel Carela — show adulte en milieu de semaine, pas le créneau gogo habituel du jeudi. Cover et heure de début non imprimés ; réservez au 829-563-9469 et attendez-vous à un bill 18+ de piste, pas à un disco mixte de mall comme la soirée Marbel Solis au Twenty le même mercredi.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — 829-563-9469 · @latindiscoclubpp · 18+",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — 829-563-9469 · @latindiscoclubpp · 18+",
+      fr: "Cover à confirmer — 829-563-9469 · @latindiscoclubpp · 18+",
+    },
+    attribution: "POP research · @latindiscoclubpp Gogo Dancers Night Ángel Carela flyer + caption",
+    researchNotes:
+      "Editor flyer + IG caption @latindiscoclubpp — LATIN DISCO CLUB PRESENTA; ANIMACIÓN ÁNGEL CARELA; MIÉRCOLES 30 DE DICIEMBRE; GOGO DANCERS NIGHT; AV. MANOLO TAVAREZ JUSTO FRENTE A LOS DEPOSITOS DE BRUGAL; RESERVACIONES 829-563-9469. ageHint 18-plus (gogo bill). Existing LATIN DISCO CLUB Maps pin 19.7792778,-70.6690061 matches listing 19.779278,-70.669006. Cover/start not printed — callForPricing true. Distinct from disco-club-hot-night-gogo-2026-12-10 and twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30.",
+    updatedAt: "2026-12-28T14:00:00.000Z",
+  },
+  {
+    eventId: "voyvoy-dominican-party-folklore-2026-12-29",
+    body: "Tuesday 7 PM Dominican Party on VOYVOY’s bay with folklore dancers, animation, and Dominican food/beer specials — earlier and more show-led than the usual 8 PM Flow Dance Tuesday. Cover isn’t printed; confirm on @voyvoybar, and don’t mix it with Front Loop’s 6 PM Yvonne’s Band concert the same evening.",
+    localized: {
+      es: "Martes 7 PM Dominican Party en la bahía de VOYVOY con bailarines folclóricos, animación y especiales de comida dominicana y cerveza — más temprano y más de show que el martes habitual de Flow Dance a las 8 PM. El cover no figura; confirma en @voyvoybar, y no lo mezcles con el concierto de Yvonne’s Band a las 6 PM en Front Loop esa misma tarde.",
+      fr: "Mardi 19 h Dominican Party sur la baie du VOYVOY avec danseurs folkloriques, animation et spéciaux cuisine dominicaine/bière — plus tôt et plus spectacle que le mardi Flow Dance habituel à 20 h. Le cover n’est pas imprimé ; confirmez sur @voyvoybar, et ne le confondez pas avec le concert d’Yvonne’s Band à 18 h au Front Loop le même soir.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · food/beer specials · @voyvoybar",
+    priceNoteLocalized: {
+      es: "Cover no impreso · especiales de comida/cerveza · @voyvoybar",
+      fr: "Cover non imprimé · spéciaux cuisine/bière · @voyvoybar",
+    },
+    attribution: "POP research · VOYVOY Dominican Party folklore flyer",
+    researchNotes:
+      "Editor flyer — DOMINICAN PARTY At VoyVoy; PROFESSIONAL FOLKLORE DANCERS & ANIMATION TEAM; DOMINICAN FOOD AND BEER SPECIALS; TUESDAY DECEMBER 29TH 7:00PM. Existing VOYVOY pin 19.7502161,-70.4066784. Distinct from weekly voyvoy-dominican-night-flow-dance-weekly (Tuesdays 8 PM) and front-loop-yvonnes-band-beach-concert-2026-12-29. Cover/age not printed — callForPricing true; ageHint omitted.",
+    updatedAt: "2026-12-28T16:30:00.000Z",
+  },
+  {
+    eventId: "tiki-bar-nye-dr-jake-ronald-2026-12-31",
+    body: "Late Cabarete NYE at Tiki Bar — DJ Dr Jake and DJ Ronald from 10 PM on 31 Dec through 6 AM. Cover isn’t printed, so check @tikibarcabarete before you treat it as walk-in; this is a tiki dance floor until dawn, not VOYVOY’s 11 PM Randall countdown a few doors along the bay.",
+    localized: {
+      es: "Año Nuevo tardío en Tiki Bar Cabarete — DJ Dr Jake y DJ Ronald desde las 10 PM del 31 dic hasta las 6 AM. El cover no figura, así que revisa @tikibarcabarete antes de asumir walk-in; es pista tiki hasta el amanecer, no la cuenta regresiva de Randall a las 11 PM en VOYVOY unas puertas más allá en la bahía.",
+      fr: "Réveillon tardif au Tiki Bar Cabarete — DJ Dr Jake et DJ Ronald de 22 h le 31 déc. jusqu’à 6 h. Le cover n’est pas imprimé, vérifiez @tikibarcabarete avant de venir sans prévenir ; piste tiki jusqu’à l’aube, pas le compte à rebours Randall à 23 h au VOYVOY quelques portes plus loin sur la baie.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · 10 PM–6 AM · @tikibarcabarete",
+    priceNoteLocalized: {
+      es: "Cover no impreso · 10 PM–6 AM · @tikibarcabarete",
+      fr: "Cover non imprimé · 22 h–6 h · @tikibarcabarete",
+    },
+    attribution: "POP research · Tiki Bar Cabarete Año Nuevo flyer",
+    researchNotes:
+      "Editor flyer — TIKI BAR CABARETE; Año Nuevo NEW YEAR’S PARTY; MUSIC BY DJ DR JAKE · DJ RONALD; 31 DE DICIEMBRE; DESDE LAS 10:00 PM HASTA LAS 6:00 AM. Primary christmas. Existing Tiki pin 19.7500571,-70.4070413. DJ handles unconfirmed — photoTags omitted. Cover/age not printed — callForPricing true; ageHint omitted. Distinct from tiki-bar-christmas-poche-2026-12-25 and voyvoy-nye-randall-2026-12-31.",
+    updatedAt: "2026-12-28T17:00:00.000Z",
+  },
+  {
+    eventId: "brasero-ray-junior-nye-dinner-2026-12-31",
+    body: "Sit-down NYE dinner at 6 PM with Ray Junior at Brasero, the Brazilian steakhouse now inside Green One / Playa Dorada Golf Club. Book +1 829-775-2602; dinner price isn’t printed, and this is an early restaurant send-off rather than Twenty’s later mall countdown. Use the current Maps pin — older listings still point at the former beach room.",
+    localized: {
+      es: "Cena de fin de año sentada a las 6 PM con Ray Junior en Brasero, el steakhouse brasileño ahora dentro de Green One / Playa Dorada Golf Club. Reserva al +1 829-775-2602; el precio de la cena no figura, y es una despedida temprana de restaurante, no la cuenta regresiva más tarde de Twenty en el mall. Usa el pin actual de Maps — fichas viejas aún apuntan al salón de playa anterior.",
+      fr: "Dîner assis du réveillon à 18 h avec Ray Junior au Brasero, le steakhouse brésilien désormais dans Green One / Playa Dorada Golf Club. Réservez au +1 829-775-2602 ; le prix du dîner n’est pas imprimé, et c’est un au revoir tôt au restaurant, pas le compte à rebours plus tardif de Twenty au mall. Utilisez le pin Maps actuel — d’anciennes fiches pointent encore vers l’ancienne salle plage.",
+    },
+    priceFeel: "varies",
+    priceNote: "Dinner price TBA · +1 829-775-2602 · @brasero.do",
+    priceNoteLocalized: {
+      es: "Precio de cena por confirmar · +1 829-775-2602 · @brasero.do",
+      fr: "Prix du dîner à confirmer · +1 829-775-2602 · @brasero.do",
+    },
+    attribution: "POP research · Brasero Ray Junior Dinner NYE flyer",
+    researchNotes:
+      "Editor flyer — BRASILIAN STEAK HOUSE logo; Ray Junior; DINNER NYE; JUEVES 31 DIC 6:00 PM. Editor confirmed venue: Ray Junior is at Brasero. New venue brasero-brazilian-steakhouse. Live Google Maps pin 19.7673844,-70.642938 (place URL 2026-12-28); Maps address text still shows former Q9C2+QWR Green One / old coords 19.772025,-70.647697. Maps gallery photos are the old beach dining room (2024) — not used as venue hero. Phone +1 829-775-2602 · @brasero.do. Primary christmas. Dinner price/age not printed — callForPricing true; ageHint omitted. Distinct from twenty-disco-new-year-madness-soky-2026-12-31 and rancho-catalina-nye-2026-12-31.",
+    updatedAt: "2026-12-28T18:00:00.000Z",
+  },
+  {
+    eventId: "aura-eduardo-abi-harb-violin-2026-12-31",
+    body: "Two hours of violin as the light goes on the last day of the year is the gentle way into Aura’s New Year’s Eve. Come at six and decide later whether you are staying for the loud part; ask first if the violin set needs a table or one of the NYE packages.",
+    localized: {
+      es: "Dos horas de violín mientras cae la luz del último día del año: la entrada tranquila al fin de año de Aura. Llega a las seis y decide después si te quedas para la parte ruidosa; pregunta antes si el set de violín pide mesa o uno de los paquetes de Año Nuevo.",
+      fr: "Deux heures de violon à la tombée du dernier jour de l’année : l’entrée en douceur dans le réveillon d’Aura. Venez à 18 h et décidez ensuite si vous restez pour la partie bruyante ; demandez d’abord si le set exige une table ou un forfait réveillon.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — ask +1 829-787-0140 · @auracabarete",
+    priceNoteLocalized: {
+      es: "Cover no impreso — pregunta al +1 829-787-0140 · @auracabarete",
+      fr: "Cover non imprimé — demandez au +1 829-787-0140 · @auracabarete",
+    },
+    attribution: "POP research · Eduardo Abi Harb flyer, Aura Cabarete",
+    researchNotes:
+      "Editor flyer — EDUARDO ABI HARB VIOLINISTA; JUEVES 31; 6:00PM a 8:00PM. Venue not printed; editor confirmed Aura Cabarete. 31 December 2026 is a Thursday. Same date as the YounJosh Marley and Gatsby by the Sea bills.",
+    updatedAt: "2026-12-28T18:30:00.000Z",
+  },
+  {
+    eventId: "petit-francois-new-years-eve-2026-12-31",
+    body: "One price and very little to work out: RD$4,000 covers the buffet, the toast, the DJ, the fireworks and dancing on the sand. If you want to know the bill before midnight, this is the straightforward one. Ask on WhatsApp whether drinks beyond the toast are extra.",
+    localized: {
+      es: "Un solo precio y poco que calcular: RD$4,000 cubre buffet, brindis, DJ, fuegos artificiales y baile en la arena. Si quieres saber la cuenta antes de medianoche, esta es la opción clara. Pregunta por WhatsApp si las bebidas aparte del brindis se pagan.",
+      fr: "Un seul prix et peu de calculs : RD$4,000 couvre le buffet, le toast, le DJ, les feux d’artifice et la danse sur le sable. Pour connaître l’addition avant minuit, c’est l’option claire. Demandez par WhatsApp si les boissons hors toast sont en supplément.",
+    },
+    priceFeel: "moderate",
+    priceNote: "RD$4,000 per person — reserve on WhatsApp +1 829-492-2910",
+    priceNoteLocalized: {
+      es: "RD$4,000 por persona — reserva por WhatsApp +1 829-492-2910",
+      fr: "RD$4,000 par personne — réservez par WhatsApp +1 829-492-2910",
+    },
+    attribution: "POP research · @lepetitfrancois.rd NYE flyer",
+    researchNotes:
+      "Editor flyers and caption — NEW YEAR'S EVE 2027; 31 DIC; 8:00 PM; DOP$4,000 por persona; buffet, brindis, hora loca, DJ en vivo, fuegos artificiales, pista de baile en la playa. Drinks policy not printed.",
+    updatedAt: "2026-12-28T19:30:00.000Z",
+  },
+  {
+    eventId: "la-lola-new-years-eve-gala-2026-12-31",
+    body: "La Lola is the dressed-up Malecón choice: cava at the door, a set dinner and twelve grapes at midnight. The flyer leaves out both the start time and the dinner price, so get those from the RSVP line before you promise anyone a table.",
+    localized: {
+      es: "La Lola es la opción elegante del Malecón: cava al llegar, cena especial y doce uvas a medianoche. El flyer no trae ni la hora de inicio ni el precio de la cena, así que pídelos en la línea de RSVP antes de prometerle mesa a nadie.",
+      fr: "La Lola est le choix habillé du Malecón : cava à l’arrivée, dîner spécial et douze raisins à minuit. Le flyer n’indique ni l’heure de début ni le prix du dîner ; demandez-les à la ligne RSVP avant de promettre une table.",
+    },
+    priceFeel: "varies",
+    priceNote: "Dinner price not printed — RSVP +1 849-517-5705",
+    priceNoteLocalized: {
+      es: "Precio de la cena no impreso — RSVP +1 849-517-5705",
+      fr: "Prix du dîner non imprimé — RSVP +1 849-517-5705",
+    },
+    attribution: "POP research · @lalolabeachclub NYE flyer",
+    researchNotes:
+      "Editor flyer and caption — New Year's Eve NOCHE DE GALA; copa de bienvenida (cava), fuegos artificiales, DJ en vivo, shows sorpresa, menú especial cena de Año Nuevo, conteo de las doce uvas; RSVP 849-517-5705. No time or price; caption screenshot is cut off.",
+    updatedAt: "2026-12-28T19:00:00.000Z",
+  },
+  {
+    eventId: "natura-market-2027-01-03",
+    body: "A soft landing after New Year’s: free to walk in, done by three, and the dog can come. Go near the 10:30 opening if you want to talk to the makers before lunch, and bring small bills in case a stall doesn’t take cards.",
+    localized: {
+      es: "Un aterrizaje suave después de Año Nuevo: entrada gratis, termina a las tres y el perro puede venir. Llega cerca de la apertura a las 10:30 si quieres hablar con los artesanos antes del almuerzo, y lleva efectivo menudo por si algún puesto no acepta tarjeta.",
+      fr: "Un atterrissage en douceur après le Nouvel An : entrée gratuite, fin à 15 h et le chien est le bienvenu. Venez vers l’ouverture de 10 h 30 pour parler aux artisans avant le déjeuner, avec de la petite monnaie au cas où un stand ne prendrait pas la carte.",
+    },
+    priceFeel: "free",
+    priceNote: "Free entry — goods and food sold separately; +1 849-214-7010",
+    priceNoteLocalized: {
+      es: "Entrada gratis — productos y comida se pagan aparte; +1 849-214-7010",
+      fr: "Entrée gratuite — produits et nourriture en supplément ; +1 849-214-7010",
+    },
+    attribution: "POP research · Natura Market Jan 3 flyer + naturacabana.com",
+    researchNotes:
+      "Editor flyer — SUNDAY, JAN 3; 10:30 AM–3 PM; local goods, food, art, community, DJ set; free entry; dogs welcome on a leash. Same date and hours on naturacabana.com/events, checked 28 Dec 2026. DJ not named; card acceptance not stated.",
+    updatedAt: "2026-12-28T20:00:00.000Z",
+  },
 ];
