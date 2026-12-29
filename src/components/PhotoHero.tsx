@@ -25,6 +25,11 @@ interface PhotoHeroProps {
   locationPicker?: ReactNode;
   /** Optional block under the tagline (unused on home — cruise lives with categories). */
   afterTagline?: ReactNode;
+  /**
+   * Copy only — the cruise stage owns the full-bleed photo so cards can
+   * sit on the same image.
+   */
+  bare?: boolean;
 }
 
 export function PhotoHero({
@@ -37,6 +42,7 @@ export function PhotoHero({
   imageSrc = null,
   locationPicker,
   afterTagline,
+  bare = false,
 }: PhotoHeroProps) {
   const imageUrl =
     imageSrc?.trim() || featuredEvent?.imageUrl?.trim() || null;
@@ -50,58 +56,74 @@ export function PhotoHero({
   const eventsPrefix = isRegion ? dict.hero.events : dict.cities.eventsIn;
 
   return (
-    <header className="relative mb-5 sm:-mx-6 lg:mx-0">
-      {/* Photo plane — sm+ only; mobile keeps a full-width area select. */}
-      <div className="absolute inset-0 hidden overflow-hidden sm:block sm:rounded-2xl">
-        {imageUrl ? (
-          <div className="absolute inset-0">
-            <EventImage
-              key={imageUrl}
-              src={imageUrl}
-              alt=""
-              // Hidden on mobile (display:none) but still in the DOM — do not
-              // compete with first paint / logo LCP. Desktop fills in after text.
-              priority={false}
-              sizes="100vw"
-              className={
-                imageSrc
-                  ? "object-cover object-[center_40%]"
-                  : "object-cover"
-              }
+    <header className={bare ? "relative" : "relative mb-5 sm:-mx-6 lg:mx-0"}>
+      {bare ? null : (
+        <>
+          {/* Photo plane — sm+ only; mobile keeps a full-width area select. */}
+          <div className="absolute inset-0 hidden overflow-hidden sm:block sm:rounded-2xl">
+            {imageUrl ? (
+              <div className="absolute inset-0">
+                <EventImage
+                  key={imageUrl}
+                  src={imageUrl}
+                  alt=""
+                  // Hidden on mobile (display:none) but still in the DOM — do not
+                  // compete with first paint / logo LCP. Desktop fills in after text.
+                  priority={false}
+                  sizes="100vw"
+                  className={
+                    imageSrc
+                      ? "object-cover object-[center_40%]"
+                      : "object-cover"
+                  }
+                />
+              </div>
+            ) : (
+              <div
+                className="absolute inset-0 bg-gradient-to-br from-orange-500 via-rose-500 to-fuchsia-600"
+                aria-hidden
+              />
+            )}
+
+            {/* Light: bottom-heavy scrim — photo stays open at the top */}
+            <div
+              className="absolute inset-0 bg-gradient-to-t from-neutral-950/78 via-neutral-950/40 via-40% to-neutral-950/10 dark:hidden"
+              aria-hidden
+            />
+            {/* Light: soft brand tip under copy */}
+            <div
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-[42%] bg-gradient-to-t from-rose-800/30 to-transparent dark:hidden"
+              aria-hidden
+            />
+
+            {/* Dark: fuller wash for large white type */}
+            <div
+              className="absolute inset-0 hidden bg-gradient-to-t from-black/80 via-black/45 to-black/25 dark:block"
+              aria-hidden
             />
           </div>
-        ) : (
-          <div
-            className="absolute inset-0 bg-gradient-to-br from-orange-500 via-rose-500 to-fuchsia-600"
-            aria-hidden
-          />
-        )}
+        </>
+      )}
 
-        {/* Light: bottom-heavy scrim — photo stays open at the top */}
-        <div
-          className="absolute inset-0 bg-gradient-to-t from-neutral-950/78 via-neutral-950/40 via-40% to-neutral-950/10 dark:hidden"
-          aria-hidden
-        />
-        {/* Light: soft brand tip under copy */}
-        <div
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-[42%] bg-gradient-to-t from-rose-800/30 to-transparent dark:hidden"
-          aria-hidden
-        />
-
-        {/* Dark: fuller wash for large white type */}
-        <div
-          className="absolute inset-0 hidden bg-gradient-to-t from-black/80 via-black/45 to-black/25 dark:block"
-          aria-hidden
-        />
-      </div>
-
-      <div className="relative z-10 flex flex-col justify-end gap-3 pb-1 pt-0.5 sm:min-h-[12.5rem] sm:px-6 sm:pb-5 sm:pt-8">
+      <div
+        className={
+          bare
+            ? "relative z-10 flex flex-col justify-start gap-3 pb-4 pt-5 sm:pb-5 sm:pt-8"
+            : "relative z-10 flex flex-col justify-end gap-3 pb-1 pt-0.5 sm:min-h-[12.5rem] sm:px-6 sm:pb-5 sm:pt-8"
+        }
+      >
         <div className="@container min-w-0">
-          <p className="hidden text-xs font-bold uppercase tracking-[0.18em] text-white/80 [text-shadow:0_1px_2px_rgba(0,0,0,0.45)] sm:block">
+          <p
+            className={`${bare ? "block" : "hidden sm:block"} text-xs font-bold uppercase tracking-[0.18em] text-white/80 [text-shadow:0_1px_2px_rgba(0,0,0,0.45)]`}
+          >
             {dict.seo.siteName}
           </p>
-          <h1 className="mt-0 flex w-full max-w-full flex-nowrap items-baseline gap-x-1.5 whitespace-nowrap text-[1.5rem] font-extrabold leading-none sm:mt-1 sm:w-auto sm:gap-x-2 sm:text-[clamp(1.625rem,4.5vw,2.75rem)] sm:leading-[1.05]">
-            <span className="hidden shrink-0 text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.4)] sm:inline">
+          <h1
+            className={`mt-0 flex w-full max-w-full flex-nowrap items-baseline gap-x-1.5 whitespace-nowrap text-[1.5rem] font-extrabold leading-none sm:mt-1 sm:w-auto sm:gap-x-2 sm:text-[clamp(1.625rem,4.5vw,2.75rem)] sm:leading-[1.05]`}
+          >
+            <span
+              className={`${bare ? "inline" : "hidden sm:inline"} shrink-0 text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.4)]`}
+            >
               {eventsPrefix}{" "}
             </span>
             <span className="min-w-0 flex-1 sm:flex-none sm:shrink-0">
@@ -114,12 +136,12 @@ export function PhotoHero({
           </h1>
           <h2
             key={tagline}
-            className="cruise-port-swap mt-2 hidden max-w-xl text-copy font-medium text-white/90 [text-shadow:0_1px_2px_rgba(0,0,0,0.4)] sm:block"
+            className={`cruise-port-swap mt-2 max-w-xl text-copy font-medium text-white/90 [text-shadow:0_1px_2px_rgba(0,0,0,0.4)] ${bare ? "block" : "hidden sm:block"}`}
           >
             {tagline}
           </h2>
           {afterTagline ? (
-            <div className="hidden sm:block">{afterTagline}</div>
+            <div className={bare ? "block" : "hidden sm:block"}>{afterTagline}</div>
           ) : null}
         </div>
       </div>

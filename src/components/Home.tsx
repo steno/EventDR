@@ -15,6 +15,7 @@ import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { AppHeader } from "@/components/AppHeader";
+import { EventImage } from "@/components/EventImage";
 import { PhotoHero } from "@/components/PhotoHero";
 import { CruiseShipEntry } from "@/components/CruiseShipEntry";
 import { CategoryGrid } from "@/components/CategoryGrid";
@@ -50,7 +51,7 @@ import {
   type FilterTimeRange,
 } from "@/lib/filters";
 import { isLiveCatalogEvent } from "@/lib/event-dates";
-import { PAGE_SHELL_CLASS } from "@/lib/page-shell";
+import { PAGE_GUTTER_BLEED_CLASS, PAGE_SHELL_CLASS } from "@/lib/page-shell";
 import {
   countEventsByCity,
   eventMatchesCity,
@@ -123,9 +124,7 @@ const RestaurantWeekPromo = dynamic(() =>
   import("@/components/RestaurantWeekPromo").then((m) => m.RestaurantWeekPromo),
 );
 
-const CruiseDiscover = dynamic(() =>
-  import("@/components/CruiseDiscover").then((m) => m.CruiseDiscover),
-);
+import { CruiseDiscover } from "@/components/CruiseDiscover";
 
 const EventCard = dynamic(() =>
   import("@/components/EventCard").then((m) => m.EventCard),
@@ -822,24 +821,7 @@ function HomeApp({
               {cruisePort ? null : !cityPrimingOpen ? (
                 <InstallBanner dict={dict} />
               ) : null}
-              {cruisePort ? (
-                <PhotoHero
-                  key={cruisePort}
-                  dict={dict}
-                  locale={locale}
-                  featuredEvent={null}
-                  placeName={heroPlaceName}
-                  citySlug={null}
-                  tagline={heroTagline}
-                  imageSrc={heroImageSrc}
-                  locationPicker={
-                    <CityLocationPicker
-                      variant="hero"
-                      {...areaPickerProps}
-                    />
-                  }
-                />
-              ) : (
+              {cruisePort ? null : (
                 <>
                   <div className="sr-only">
                     <h1>{discoverHeading}</h1>
@@ -871,7 +853,58 @@ function HomeApp({
                   returnTo={homePath}
                   onPortChange={setCruisePortUrl}
                   onAllAboardChange={setCruiseAllAboard}
-                />
+                >
+                  {({ controls, feed }) => (
+                    <div className="flex flex-col gap-6">
+                      <section
+                        className={`relative isolate mb-0 min-h-[18rem] overflow-hidden sm:rounded-2xl ${PAGE_GUTTER_BLEED_CLASS} pb-5 pt-1 sm:min-h-[22rem] sm:pb-6`}
+                      >
+                        <div className="absolute inset-0">
+                          {heroImageSrc ? (
+                            <EventImage
+                              key={heroImageSrc}
+                              src={heroImageSrc}
+                              alt=""
+                              priority
+                              sizes="100vw"
+                              className="object-cover object-[center_40%]"
+                            />
+                          ) : (
+                            <div
+                              className="absolute inset-0 bg-gradient-to-br from-orange-500 via-rose-500 to-fuchsia-600"
+                              aria-hidden
+                            />
+                          )}
+                          <div
+                            className="absolute inset-0 bg-gradient-to-t from-neutral-950/55 via-neutral-950/32 to-neutral-950/18 dark:from-black/58 dark:via-black/36 dark:to-black/22"
+                            aria-hidden
+                          />
+                        </div>
+                        <div className="relative z-10">
+                          <PhotoHero
+                            key={cruisePort}
+                            dict={dict}
+                            locale={locale}
+                            featuredEvent={null}
+                            placeName={heroPlaceName}
+                            citySlug={null}
+                            tagline={heroTagline}
+                            imageSrc={heroImageSrc}
+                            bare
+                            locationPicker={
+                              <CityLocationPicker
+                                variant="hero"
+                                {...areaPickerProps}
+                              />
+                            }
+                          />
+                          {controls}
+                        </div>
+                      </section>
+                      {feed}
+                    </div>
+                  )}
+                </CruiseDiscover>
               ) : null}
               {!cruisePort ? (
                 <div
