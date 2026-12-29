@@ -1684,8 +1684,8 @@
     "venue": "Lokura's Pop Bar Café",
     "venueSlug": "lokuras-pop",
     "address": "Calle Profesor Juan Bosch #11, near Junta Central Electoral, Puerto Plata 57000",
-    "lat": 19.79875,
-    "lng": -70.69395,
+    "lat": 19.7993952,
+    "lng": -70.6946618,
     "category": "music",
     "categories": [
       "performances",
@@ -7594,8 +7594,8 @@
     "venue": "Lokura's Pop Bar Café",
     "venueSlug": "lokuras-pop",
     "address": "Calle Profesor Juan Bosch #11, near Junta Central Electoral, Puerto Plata 57000",
-    "lat": 19.79875,
-    "lng": -70.69395,
+    "lat": 19.7993952,
+    "lng": -70.6946618,
     "category": "music",
     "categories": [
       "performances",
@@ -13703,8 +13703,8 @@
     "venue": "Lokura's Pop Bar Café",
     "venueSlug": "lokuras-pop",
     "address": "Calle Profesor Juan Bosch #11, near Junta Central Electoral, Puerto Plata 57000",
-    "lat": 19.79875,
-    "lng": -70.69395,
+    "lat": 19.7993952,
+    "lng": -70.6946618,
     "category": "music",
     "categories": [
       "performances",
@@ -13800,8 +13800,8 @@
     "venue": "Lokura's Pop Bar Café",
     "venueSlug": "lokuras-pop",
     "address": "Calle Profesor Juan Bosch #11, next to Nuevo Color, Puerto Plata",
-    "lat": 19.79875,
-    "lng": -70.69395,
+    "lat": 19.7993952,
+    "lng": -70.6946618,
     "phone": "+18095868052",
     "category": "music",
     "categories": [
@@ -17462,8 +17462,8 @@
     "venue": "Lokura's Pop Bar Café",
     "venueSlug": "lokuras-pop",
     "address": "Calle Profesor Juan Bosch #11, next to Nuevo Color, Puerto Plata",
-    "lat": 19.79875,
-    "lng": -70.69395,
+    "lat": 19.7993952,
+    "lng": -70.6946618,
     "phone": "+18095868052",
     "category": "music",
     "categories": [
@@ -18911,8 +18911,8 @@
     "venue": "Lokura's Pop Bar Café",
     "venueSlug": "lokuras-pop",
     "address": "Calle Profesor Juan Bosch #11, near Junta Central Electoral, Puerto Plata",
-    "lat": 19.79875,
-    "lng": -70.69395,
+    "lat": 19.7993952,
+    "lng": -70.6946618,
     "category": "music",
     "categories": [
       "performances",
@@ -19113,10 +19113,9 @@
   },
   {
     "id": "toscana-nightclub-party-de-despedida-nye-2026-12-31",
-    "title": "Toscana — Party de Despedida · Fin de Año · 31 Dec",
-    "description": "Party de Despedida / Fin de Año 2026 at Toscana Bar and Lounge (Toscana Nightclub), Plaza Siblings Food Park, segundo nivel, Av. Luis Ginebra, Puerto Plata (next to Palacio de Justicia) — Thursday 31 December 2026 from 9:00 PM. Two live DJs billed under the Luz Verde theme. Cover is not printed. Instagram @toscana_nightclub. Downtown NYE mixology club — not Twenty Disco’s New Year Madness the same night at Playa Dorada Mall, and not Ambar Lounge’s New Year On Top on Luis Ginebra #45.",
+    "title": "Toscana — Welcome 2027 · DJ Yosma · 31 Dec",
+    "description": "Welcome 2027 / Bienvenidos al Futuro New Year’s Eve at Toscana Bar and Lounge, Plaza Siblings, 2do nivel, Av. Luis Ginebra, Puerto Plata — Thursday 31 December 2026 with DJ Yosma. Cover and start time are not printed. Instagram @toscana_bar_and_lounge · @djyosma. Downtown mixology-club countdown — not Twenty Disco’s New Year Madness the same night at Playa Dorada Mall, and not Ambar Lounge’s New Year On Top on Luis Ginebra.",
     "date": "2026-12-31",
-    "time": "9:00 PM",
     "location": "Puerto Plata",
     "venue": "Toscana Nightclub",
     "venueSlug": "toscana-nightclub",
@@ -19132,12 +19131,14 @@
     "trending": true,
     "callForPricing": true,
     "sourceType": "flyer",
-    "sourceUrl": "https://www.instagram.com/toscana_nightclub/",
-    "instagram": "toscana_nightclub",
+    "sourceUrl": "https://www.instagram.com/toscana_bar_and_lounge/",
+    "instagram": "toscana_bar_and_lounge",
+    "photoTags": [
+      "djyosma"
+    ],
     "lineup": [
-      "2 live DJs",
-      "Party de Despedida",
-      "Luz Verde"
+      "DJ Yosma",
+      "Welcome 2027"
     ],
     "imageEmoji": "🥂"
   },
@@ -19695,5 +19696,35 @@
       "Running For Love 2.0"
     ],
     "imageEmoji": "🏃"
+  },
+  {
+    "id": "lokuras-pop-chiche-almonte-2027-01-03",
+    "title": "Lokura's Pop — Chiche Almonte Típico · 3 Jan",
+    "description": "Chiche Almonte live in a Domingo de Típico concert at Lokura's Pop Bar Café, Calle Profesor Juan Bosch #11 next to Nuevo Color, Puerto Plata — Sunday 3 January 2027 from 7:00 PM. Totally free live concert. Reservations 809-586-8052 · 809-753-7221 · Instagram @lokuraspop. First Sunday típico of 2027 in centro — not Natura Market the same morning in Cabarete, and not Lokura’s Los Waristiky Sunday on 27 Dec.",
+    "date": "2027-01-03",
+    "time": "7:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Lokura's Pop Bar Café",
+    "venueSlug": "lokuras-pop",
+    "address": "Calle Profesor Juan Bosch #11, next to Nuevo Color, Puerto Plata",
+    "lat": 19.7993952,
+    "lng": -70.6946618,
+    "phone": "+18095868052",
+    "category": "christmas",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/lokuraspop/",
+    "instagram": "lokuraspop",
+    "lineup": [
+      "Chiche Almonte",
+      "Domingo de Típico"
+    ],
+    "imageEmoji": "🪗"
   }
 ]

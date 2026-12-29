@@ -810,6 +810,7 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "kerubanda-bomba-texaco-imbert-2026-12-30": "2026-12-29T16:00:00.000Z",
   "vinoteca-banda-modelo-2027-01-16": "2026-12-29T17:00:00.000Z",
   "darustin-dj-flow-nye-2026-12-31": "2026-12-29T17:30:00.000Z",
+  "lokuras-pop-chiche-almonte-2027-01-03": "2026-12-29T18:00:00.000Z",
   "tiki-bar-nye-dr-jake-ronald-2026-12-31": "2026-12-28T17:00:00.000Z",
   "voyvoy-dominican-party-folklore-2026-12-29": "2026-12-28T16:30:00.000Z",
 };

@@ -676,6 +676,10 @@ const FILE_TO_EVENT_ID = {
     "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30",
   "toscana-party-de-despedida-nye-2026-12-31.jpg":
     "toscana-nightclub-party-de-despedida-nye-2026-12-31",
+  "toscana-welcome-2027-dj-yosma-2026-12-31.jpg":
+    "toscana-nightclub-party-de-despedida-nye-2026-12-31",
+  "lokuras-pop-chiche-almonte-2027-01-03.jpg":
+    "lokuras-pop-chiche-almonte-2027-01-03",
   "disco-club-gogo-angel-carela-2026-12-30.jpg":
     "disco-club-gogo-angel-carela-2026-12-30",
   "voyvoy-dominican-party-folklore-2026-12-29.jpg":

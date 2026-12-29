@@ -2037,8 +2037,8 @@ export const SEED_VENUES: Venue[] = [
     city: "Puerto Plata",
     description:
       "Centro café-bar on Calle Profesor Juan Bosch #11, near the Junta Central Electoral and Calle 30 de Marzo — Friday karaoke, live salsa, picadera, cocktails, and downtown hangouts. Instagram @lokuraspop.",
-    lat: 19.79875,
-    lng: -70.69395,
+    lat: 19.7993952,
+    lng: -70.6946618,
     emoji: "🥁",
     instagram: "lokuraspop",
     website: "https://lokuras-bar-caffe.negocio.site/",
@@ -2457,12 +2457,12 @@ export const SEED_VENUES: Venue[] = [
     name: "Toscana Nightclub",
     city: "Puerto Plata",
     description:
-      "New mixology nightclub on the segundo nivel of Plaza Siblings Food Park, Av. Luis Ginebra, Puerto Plata (next to Palacio de Justicia) — cocktails, lounge energy, and billed opening nights. Soft launch / gran apertura Friday 4 December 2026 from 6:00 PM. Instagram @toscana_nightclub.",
+      "Mixology nightclub on the segundo nivel of Plaza Siblings Food Park, Av. Luis Ginebra, Puerto Plata (next to Palacio de Justicia) — cocktails, lounge energy, and billed nights. Soft launch / gran apertura Friday 4 December 2026 from 6:00 PM. Current posts: Instagram @toscana_bar_and_lounge.",
     lat: 19.784313,
     lng: -70.673503,
     emoji: "🍸",
-    instagram: "toscana_nightclub",
-    website: "https://www.instagram.com/toscana_nightclub/",
+    instagram: "toscana_bar_and_lounge",
+    website: "https://www.instagram.com/toscana_bar_and_lounge/",
   },
   {
     slug: "goddess-la-diosa-cabarete",
@@ -3288,7 +3288,7 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   },
   {
     pattern:
-      /toscana\s*(nightclub|bar|lounge)|toscana_nightclub/i,
+      /toscana\s*(nightclub|bar|lounge)|toscana_nightclub|toscana_bar_and_lounge/i,
     slug: "toscana-nightclub",
   },
   {

@@ -280,7 +280,9 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30":
     "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30.jpg",
   "toscana-nightclub-party-de-despedida-nye-2026-12-31":
-    "toscana-party-de-despedida-nye-2026-12-31.jpg",
+    "toscana-welcome-2027-dj-yosma-2026-12-31.jpg",
+  "lokuras-pop-chiche-almonte-2027-01-03":
+    "lokuras-pop-chiche-almonte-2027-01-03.jpg",
   "disco-club-gogo-angel-carela-2026-12-30":
     "disco-club-gogo-angel-carela-2026-12-30.jpg",
   "voyvoy-dominican-party-folklore-2026-12-29":
@@ -1713,6 +1715,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "chameleon-welcome-2027-yoan-retro-2027-01-02": "object-top",
   "twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30": "object-top",
   "toscana-nightclub-party-de-despedida-nye-2026-12-31": "object-top",
+  "lokuras-pop-chiche-almonte-2027-01-03": "object-top",
   "disco-club-gogo-angel-carela-2026-12-30": "object-center",
   "voyvoy-dominican-party-folklore-2026-12-29": "object-center",
   "tiki-bar-nye-dr-jake-ronald-2026-12-31": "object-center",
@@ -3400,6 +3403,8 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "vinoteca-banda-modelo-2027-01-16.jpg",
   "gyfitness-coffee-party-run-2027-01-24.jpg",
   "hard-rock-running-for-love-2027-03-06.jpg",
+  "lokuras-pop-chiche-almonte-2027-01-03.jpg",
+  "toscana-welcome-2027-dj-yosma-2026-12-31.jpg",
   "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg",
   "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg",
   "disco-club-domingo-de-calle.jpg",

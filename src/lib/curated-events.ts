@@ -2867,6 +2867,17 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "chameleon-sport-bar",
     sourceUrl: "https://www.instagram.com/chameleonsportbar/",
   },
+  "lokuras-pop-chiche-almonte-2027-01-03": {
+    isFree: true,
+    phone: "+18095868052",
+    venueSlug: "lokuras-pop",
+    sourceUrl: "https://www.instagram.com/lokuraspop/",
+  },
+  "toscana-nightclub-party-de-despedida-nye-2026-12-31": {
+    callForPricing: true,
+    venueSlug: "toscana-nightclub",
+    sourceUrl: "https://www.instagram.com/toscana_bar_and_lounge/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

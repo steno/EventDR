@@ -1634,11 +1634,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "toscana-nightclub": {
-    body: "Segundo-nivel mixology club inside Plaza Siblings Food Park on Luis Ginebra (by Palacio de Justicia) — not Ambar at No. 45 or Mecla'o at No. 49; confirm the night’s doors on @toscana_nightclub before you climb, especially for the 31 Dec Party de Despedida from 9 PM.",
+    body: "Segundo-nivel mixology club inside Plaza Siblings Food Park on Luis Ginebra (by Palacio de Justicia) — not Ambar at No. 45 or Mecla'o at No. 49; confirm doors and cover on @toscana_bar_and_lounge before you climb, especially for the 31 Dec Welcome 2027 night with DJ Yosma.",
     localized: {
-      en: "Segundo-nivel mixology club inside Plaza Siblings Food Park on Luis Ginebra (by Palacio de Justicia) — not Ambar at No. 45 or Mecla'o at No. 49; confirm the night’s doors on @toscana_nightclub before you climb, especially for the 31 Dec Party de Despedida from 9 PM.",
-      es: "Club de mixología en el segundo nivel de Plaza Siblings Food Park en Luis Ginebra (junto al Palacio de Justicia) — no es Ambar en el No. 45 ni Mecla'o en el No. 49; confirma las puertas de esa noche en @toscana_nightclub antes de subir, sobre todo para el Party de Despedida del 31 dic desde las 9 PM.",
-      fr: "Club mixologie au 2e niveau de Plaza Siblings Food Park sur Luis Ginebra (près du Palacio de Justicia) — pas Ambar au n° 45 ni Mecla'o au n° 49 ; confirmez les portes du soir sur @toscana_nightclub avant de monter, surtout pour le Party de Despedida du 31 déc. dès 21 h.",
+      en: "Segundo-nivel mixology club inside Plaza Siblings Food Park on Luis Ginebra (by Palacio de Justicia) — not Ambar at No. 45 or Mecla'o at No. 49; confirm doors and cover on @toscana_bar_and_lounge before you climb, especially for the 31 Dec Welcome 2027 night with DJ Yosma.",
+      es: "Club de mixología en el segundo nivel de Plaza Siblings Food Park en Luis Ginebra (junto al Palacio de Justicia) — no es Ambar en el No. 45 ni Mecla'o en el No. 49; confirma puertas y cover en @toscana_bar_and_lounge antes de subir, sobre todo para Welcome 2027 con DJ Yosma el 31 dic.",
+      fr: "Club mixologie au 2e niveau de Plaza Siblings Food Park sur Luis Ginebra (près du Palacio de Justicia) — pas Ambar au n° 45 ni Mecla'o au n° 49 ; confirmez portes et cover sur @toscana_bar_and_lounge avant de monter, surtout pour Welcome 2027 avec DJ Yosma le 31 déc.",
     },
   },
   "goddess-la-diosa-cabarete": {

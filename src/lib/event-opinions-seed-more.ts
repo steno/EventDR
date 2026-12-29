@@ -14100,7 +14100,7 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · @lokuraspop Los Waristiky flyer",
     researchNotes:
-      "Editor flyer — Lokuras Presenta; Los Waristiky in the House en Concierto Típico; ESTE DOMINGO 27 A PARTIR DE LAS 7 PM; Entrada GRATIS. Existing verified venue pin 19.79875,-70.69395 (Calle Profesor Juan Bosch #11 near JCE). isFree true. Age not printed — ageHint omitted. Distinct from lokuras-pop-caballitos-junior-2026-12-20, 037-bar-crazy-design-2026-12-27, and rancho-catalina-sarah-graciano-2026-12-27.",
+      "Editor flyer — Lokuras Presenta; Los Waristiky in the House en Concierto Típico; ESTE DOMINGO 27 A PARTIR DE LAS 7 PM; Entrada GRATIS. Google Maps Lokura's PoP pin 19.7993952,-70.6946618 (Prof. Juan Bosch casi esq. C. 30 de Marzo). isFree true. Age not printed — ageHint omitted. Distinct from lokuras-pop-caballitos-junior-2026-12-20, 037-bar-crazy-design-2026-12-27, and rancho-catalina-sarah-graciano-2026-12-27.",
     updatedAt: "2026-12-26T16:15:00.000Z",
   },
   {
@@ -14213,21 +14213,21 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "toscana-nightclub-party-de-despedida-nye-2026-12-31",
-    body: "NYE upstairs at Toscana on Luis Ginebra — Party de Despedida from 9 PM on 31 Dec with two live DJs and a Luz Verde theme. It’s a downtown mixology-club countdown, not Twenty’s Playa Dorada Mall New Year Madness; cover isn’t printed, so check @toscana_nightclub before climbing Plaza Siblings without a table plan.",
+    body: "NYE upstairs at Toscana on Luis Ginebra — Welcome 2027 on 31 Dec with DJ Yosma. It’s a downtown mixology-club countdown, not Twenty’s Playa Dorada Mall New Year Madness; cover and start time aren’t printed, so check @toscana_bar_and_lounge before climbing Plaza Siblings without a table plan.",
     localized: {
-      es: "Nochevieja arriba en Toscana, Luis Ginebra — Party de Despedida desde las 9 PM el 31 dic con dos DJs en vivo y tema Luz Verde. Es una cuenta regresiva de club de mixología en el centro, no el New Year Madness de Twenty en Playa Dorada Mall; el cover no figura, así que revisa @toscana_nightclub antes de subir a Plaza Siblings sin plan de mesa.",
-      fr: "Réveillon à l’étage chez Toscana sur Luis Ginebra — Party de Despedida dès 21 h le 31 déc. avec deux DJ live et le thème Luz Verde. Compte à rebours club mixologie en centre-ville, pas le New Year Madness de Twenty à Playa Dorada Mall ; le cover n’est pas imprimé, vérifiez @toscana_nightclub avant de monter à Plaza Siblings sans plan de table.",
+      es: "Nochevieja arriba en Toscana, Luis Ginebra — Welcome 2027 el 31 dic con DJ Yosma. Es una cuenta regresiva de club de mixología en el centro, no el New Year Madness de Twenty en Playa Dorada Mall; cover y hora de inicio no figuran, así que revisa @toscana_bar_and_lounge antes de subir a Plaza Siblings sin plan de mesa.",
+      fr: "Réveillon à l’étage chez Toscana sur Luis Ginebra — Welcome 2027 le 31 déc. avec DJ Yosma. Compte à rebours club mixologie en centre-ville, pas le New Year Madness de Twenty à Playa Dorada Mall ; cover et heure de début non imprimés, vérifiez @toscana_bar_and_lounge avant de monter à Plaza Siblings sans plan de table.",
     },
     priceFeel: "varies",
-    priceNote: "Cover not printed · from 9:00 PM · @toscana_nightclub",
+    priceNote: "Cover not printed · @toscana_bar_and_lounge · @djyosma",
     priceNoteLocalized: {
-      es: "Cover no impreso · desde las 9:00 PM · @toscana_nightclub",
-      fr: "Cover non imprimé · dès 21 h · @toscana_nightclub",
+      es: "Cover no impreso · @toscana_bar_and_lounge · @djyosma",
+      fr: "Cover non imprimé · @toscana_bar_and_lounge · @djyosma",
     },
-    attribution: "POP research · @toscana_nightclub Party de Despedida NYE flyer",
+    attribution: "POP research · @toscana_bar_and_lounge Welcome 2027 DJ Yosma flyer + caption",
     researchNotes:
-      "Editor flyer — TOSCANA BAR AND LOUNGE MIXOLOGY EXPERIENCE; PARTY DE DESPEDIDA; FIN DE AÑO 2026; 31 de Diciembre 9:00p.m; 2 DJs en vivo; LUZ VERDE. Primary christmas. Existing Toscana pin 19.784313,-70.673503 sits on Plaza Siblings Food Park (Maps ~19.784331,-70.673463). DJ names, cover, and age not printed — callForPricing true; ageHint omitted. Distinct from twenty-disco-new-year-madness-soky-2026-12-31 and ambar-lounge-new-year-on-top-2026-12-31.",
-    updatedAt: "2026-12-28T15:00:00.000Z",
+      "Editor flyer + IG caption — TOSCANA BAR AND LOUNGE MIXOLOGY EXPERIENCE; BIENVENIDOS AL FUTURO; DJ YOSMA; WELCOME 2027; 31 DE DICIEMBRE; Avenida Luis Ginebra, Plaza Siblings, 2do Nivel. Caption posted by @toscana_bar_and_lounge; liked by djyosma. Replaces earlier Party de Despedida / Luz Verde / 9 PM bill on the same id. Primary christmas. Saved Toscana pin 19.784313,-70.673503 is ~5 m from Google Maps Siblings Food Park 19.7843309,-70.6734633. Cover, start time, and age not printed — callForPricing true; ageHint omitted. photoTags djyosma. Distinct from twenty-disco-new-year-madness-soky-2026-12-31 and ambar-lounge-new-year-on-top-2026-12-31.",
+    updatedAt: "2026-12-29T18:30:00.000Z",
   },
   {
     eventId: "disco-club-gogo-angel-carela-2026-12-30",
@@ -14570,5 +14570,23 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Flyer — DARUSTIN BAR; EL ULTIMO PARTY DEL AÑO; DJ FLOW; Jueves 31 de diciembre; Sosúa frente al Casino Coral; ENTRADA GRATIS PARA TODO PUBLICO; brindis gratis 12:00 AM; rifa de una botella. No doors time. Maps Darustin club bar +1 829-212-3467 · @djflow05. Pin 19.7624241,-70.5167164. No venue seed. ageHint all-ages from flyer. Primary christmas.",
     updatedAt: "2026-12-29T17:30:00.000Z",
+  },
+  {
+    eventId: "lokuras-pop-chiche-almonte-2027-01-03",
+    body: "Sunday 7 PM at Lokura's Pop in centro Puerto Plata: Chiche Almonte live típico, totally free, RSVP 809-586-8052 or 809-753-7221. Compact neighborhood accordion room on Juan Bosch #11 next to Nuevo Color — earlier and smaller-room than a Malecón concert, and drinks/picadera are on you.",
+    localized: {
+      es: "Domingo 7 PM en Lokura's Pop en el centro de Puerto Plata: Chiche Almonte en típico en vivo, totalmente gratis, RSVP 809-586-8052 o 809-753-7221. Sala compacta de acordeón en Juan Bosch #11 al lado de Nuevo Color — más temprano y más cercano que un concierto en el Malecón; tragos y picadera por tu cuenta.",
+      fr: "Dimanche 19 h chez Lokura's Pop dans le centre de Puerto Plata : Chiche Almonte en típico live, entièrement gratuit, RSVP 809-586-8052 ou 809-753-7221. Petite salle d’accordéon sur Juan Bosch n° 11 à côté de Nuevo Color — plus tôt et plus intime qu’un concert sur le Malecón ; verres et picadera à votre charge.",
+    },
+    priceFeel: "free",
+    priceNote: "Free entry · RSVP 809-586-8052 · 809-753-7221 — @lokuraspop",
+    priceNoteLocalized: {
+      es: "Entrada gratis · RSVP 809-586-8052 · 809-753-7221 — @lokuraspop",
+      fr: "Entrée gratuite · RSVP 809-586-8052 · 809-753-7221 — @lokuraspop",
+    },
+    attribution: "POP research · @lokuraspop Chiche Almonte flyer + caption · Google Maps",
+    researchNotes:
+      "Editor flyer + IG caption @lokuraspop — CHICHE ALMONTE; BIENVENIDA DEL 2027; DOMINGO DE TIPICO; DOMINGO 03 DE ENERO 2027 DESDE LAS 7PM; CONCIERTO EN VIVO TOTALMENTE GRATIS; PARA RSV 809-586-8052 - 809-753-7221; Calle prof. Juan Bosch #11 (Al lado de nuevo color). Caption: primer domingo del 2027. Primary christmas (New Year welcome through Reyes). Google Maps Lokura's PoP pin 19.7993952,-70.6946618 (Prof. Juan Bosch casi esq. C. 30 de Marzo); previous catalog pin 19.79875,-70.69395 sat on Banco BHD ~103 m away and was corrected on venue + Lokura's seeds. isFree true. Age not printed — ageHint omitted. Chiche Instagram handle unconfirmed — photoTags omitted. Distinct from natura-market-2027-01-03 and lokuras-pop-los-waristiky-2026-12-27.",
+    updatedAt: "2026-12-29T18:00:00.000Z",
   },
 ];

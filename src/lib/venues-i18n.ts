@@ -1243,8 +1243,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Toscana Nightclub",
     },
     description: {
-      es: "Nuevo nightclub de mixología en el segundo nivel de Plaza Siblings Food Park, Av. Luis Ginebra, Puerto Plata (al lado del Palacio de Justicia) — cócteles, energía de lounge y noches de apertura. Soft launch / gran apertura viernes 4 de diciembre 2026 desde las 6:00 PM. Instagram @toscana_nightclub.",
-      fr: "Nouveau nightclub mixologie au 2e niveau de Plaza Siblings Food Park, Av. Luis Ginebra, Puerto Plata (à côté du Palacio de Justicia) — cocktails, énergie lounge et soirées d’ouverture. Soft launch / gran apertura vendredi 4 décembre 2026 dès 18 h. Instagram @toscana_nightclub.",
+      es: "Nightclub de mixología en el segundo nivel de Plaza Siblings Food Park, Av. Luis Ginebra, Puerto Plata (al lado del Palacio de Justicia) — cócteles, energía de lounge y noches con cartel. Soft launch / gran apertura viernes 4 de diciembre 2026 desde las 6:00 PM. Publicaciones actuales: Instagram @toscana_bar_and_lounge.",
+      fr: "Nightclub mixologie au 2e niveau de Plaza Siblings Food Park, Av. Luis Ginebra, Puerto Plata (à côté du Palacio de Justicia) — cocktails, énergie lounge et soirées affichées. Soft launch / gran apertura vendredi 4 décembre 2026 dès 18 h. Publications actuelles : Instagram @toscana_bar_and_lounge.",
     },
   },
   "goddess-la-diosa-cabarete": {
