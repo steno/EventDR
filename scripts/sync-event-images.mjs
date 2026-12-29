@@ -692,6 +692,17 @@ const FILE_TO_EVENT_ID = {
     "twenty-disco-lil-nay-2027-01-01",
   "hideout-save-the-date-2027-01-02.jpg":
     "hideout-save-the-date-2027-01-02",
+  "kerubanda-bomba-texaco-imbert-2026-12-30.jpg":
+    "kerubanda-bomba-texaco-imbert-2026-12-30",
+  "neutro-teeva-nye-2026-12-31.jpg": "neutro-teeva-nye-2026-12-31",
+  "darustin-dj-flow-nye-2026-12-31.jpg": "darustin-dj-flow-nye-2026-12-31",
+  "rehabilitahumor-carlos-sanchez-ocean-world-2027-01-10.jpg":
+    "rehabilitahumor-carlos-sanchez-ocean-world-2027-01-10",
+  "vinoteca-banda-modelo-2027-01-16.jpg": "vinoteca-banda-modelo-2027-01-16",
+  "gyfitness-coffee-party-run-2027-01-24.jpg":
+    "gyfitness-coffee-party-run-2027-01-24",
+  "hard-rock-running-for-love-2027-03-06.jpg":
+    "hard-rock-running-for-love-2027-03-06",
   "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg":
     "natura-new-years-eve-dinner-menu-en-2026-12-31",
   "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg":
@@ -1886,6 +1897,8 @@ const FILE_TO_VENUE_SLUG = {
     "brasero-brazilian-steakhouse-exterior",
   "brasero-brazilian-steakhouse-interior.jpg":
     "brasero-brazilian-steakhouse-interior",
+  "teeva-golf-eatery-lounge.jpg": "teeva-golf-eatery-lounge",
+  "bomba-texaco-imbert.jpg": "bomba-texaco-imbert",
   "ya-habibi-cabarete-screens.jpg": "ya-habibi-cabarete",
   "steven-cafe-sosua-sunset.jpg": "steven-cafe-sosua",
   "steven-cafe-sosua-patio.jpg": "steven-cafe-sosua",

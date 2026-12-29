@@ -8,14 +8,10 @@ import {
   facebookGroupSearchQueries,
 } from "@/lib/facebook-groups";
 import { filterSeededAttractionClones } from "@/lib/ingest-attraction-dedupe";
-import {
-  INSTAGRAM_ACCOUNTS,
-  instagramProfileUrls,
-  instagramSearchQueries,
-} from "@/lib/instagram-sources";
 import { attachIngestImages } from "@/lib/ingest-images";
 import { rotatingSlice } from "@/lib/ingest-rotation";
 import { resolveEventVenues } from "@/lib/ingest-venue";
+import { crawlQueHayListings } from "@/lib/quehay";
 import { scrapeUrl, webSearch } from "@/lib/scrape";
 import type { Event, EventCategory } from "@/lib/types";
 import type { Locale } from "@/i18n/config";
@@ -36,7 +32,6 @@ function ingestEventId(event: Event): string {
 }
 
 const SOCIAL_QUERIES = [
-  ...instagramSearchQueries(),
   "WhatsApp group events Cabarete Puerto Plata expat",
   "eventos WhatsApp Costa Norte República Dominicana merengue bachata",
   "site:facebook.com events Puerto Plata Costa Norte",
@@ -85,10 +80,13 @@ export async function ingestSocialEvents(
   options: IngestSocialOptions = {},
 ): Promise<Event[]> {
   const fast = Boolean(options.fast);
-  const results = await crawlEventListings(undefined, {
-    fast,
-    categories: options.categories,
-  });
+  const [results, queHayReads] = await Promise.all([
+    crawlEventListings(undefined, {
+      fast,
+      categories: options.categories,
+    }),
+    crawlQueHayListings(),
+  ]);
   const facebookUrls = [
     ...FACEBOOK_GROUPS.map((group) => group.url),
     ...facebookGroupEventUrls(),
@@ -104,17 +102,8 @@ export async function ingestSocialEvents(
     }),
   );
 
-  const instagramUrls = instagramProfileUrls();
-  const cappedInstagram = fast ? rotatingSlice(instagramUrls, 6) : instagramUrls;
-  const instagramReads = await Promise.all(
-    cappedInstagram.map(async (url) => {
-      const handle = url.replace(/\/$/, "").split("/").pop() ?? url;
-      const account = INSTAGRAM_ACCOUNTS.find((a) => a.handle === handle);
-      return readPublicSocialUrl(url, account?.label ?? `Instagram @${handle}`);
-    }),
-  );
-
-  // Prefer Instagram + Facebook searches; keep volume bounded for cron time.
+  // Instagram profile reads and IG search are out of the weekly crawl —
+  // login walls made them unreliable. Manual scout stays on request.
   const socialQueries = fast
     ? rotatingSlice(SOCIAL_QUERIES, FAST_SOCIAL_QUERY_LIMIT)
     : SOCIAL_QUERIES.slice(0, 14);
@@ -137,8 +126,8 @@ export async function ingestSocialEvents(
 
   const combined = [
     ...results,
+    ...queHayReads,
     ...groupReads.filter(Boolean),
-    ...instagramReads.filter(Boolean),
     ...socialResults.filter(Boolean),
   ];
 

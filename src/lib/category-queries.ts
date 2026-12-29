@@ -1,5 +1,4 @@
 import type { EventCategory } from "./types";
-import { instagramProfileUrls } from "./instagram-sources";
 
 const REGION = "Puerto Plata Sosúa Cabarete Cofresí Maimón Costa Norte";
 
@@ -74,8 +73,6 @@ export const REGION_DIRECT_URLS = [
   BANDSINTOWN_SOSUA,
   BANDSINTOWN_CABARETE,
   BANDSINTOWN_PP,
-  // Instagram profiles — best-effort; many hits login walls (see ingest-social).
-  ...instagramProfileUrls(),
 ];
 
 export interface CategoryQuerySet {

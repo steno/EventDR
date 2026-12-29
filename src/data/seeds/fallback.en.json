@@ -19494,5 +19494,206 @@
       "Surprise, to be announced"
     ],
     "imageEmoji": "🪩"
+  },
+  {
+    "id": "kerubanda-bomba-texaco-imbert-2026-12-30",
+    "title": "Kerubanda — Christmas Típico at Bomba Texaco Imbert",
+    "description": "Kerubanda live merengue típico at Bomba Texaco, Carretera Navarrete–Puerto Plata, Imbert — Wednesday 30 December 2026 at 10:00 PM. The flyer bills it as La Fiesta Oficial de la Navidad, with tables and bottle service and limited capacity. Presale RD$700 plus RD$70 fee (RD$770) on ExpressTix / BoletosExpress. Info and reservations 829-752-2516. Inland Imbert station-lot típico — not Plaza Sánchez patronales, and not a Puerto Plata Malecón concert.",
+    "date": "2026-12-30",
+    "time": "10:00 PM",
+    "location": "Imbert",
+    "venue": "Bomba Texaco Imbert",
+    "venueSlug": "bomba-texaco-imbert",
+    "address": "Carr. Navarrete–Puerto Plata, Imbert, Puerto Plata",
+    "lat": 19.7583449,
+    "lng": -70.8339452,
+    "category": "christmas",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$700",
+    "ticketUrl": "https://www.expresstix.com/keru-banda-wd/91324/",
+    "phone": "+18297522516",
+    "sourceType": "website",
+    "sourceUrl": "https://www.expresstix.com/keru-banda-wd/91324/",
+    "lineup": [
+      "Kerubanda"
+    ],
+    "imageEmoji": "🪗"
+  },
+  {
+    "id": "neutro-teeva-nye-2026-12-31",
+    "title": "NEUTRO NYE 2027 — Teeva Golf, Playa Dorada",
+    "description": "New Year’s Eve 2027 with NEUTRO at Teeva Golf Eatery & Lounge, Playa Dorada Golf Club, Puerto Plata — Thursday 31 December 2026 from 11:00 PM. First-release tickets from RD$1,000 plus fees on Boletu; entry is by request and subject to producer approval. Boletu currently shows the date as sold out — confirm before you travel. Same NEUTRO night also has a Santiago seat at Don Mocho Lounge; this listing is the Puerto Plata room, not Twenty Disco’s mall countdown and not Brasero’s Ray Junior dinner earlier the same evening.",
+    "date": "2026-12-31",
+    "time": "11:00 PM",
+    "location": "Playa Dorada",
+    "venue": "Teeva Golf Eatery & Lounge",
+    "venueSlug": "teeva-golf-eatery-lounge",
+    "address": "C. Principal Playa Dorada, Puerto Plata",
+    "lat": 19.7678832,
+    "lng": -70.6425903,
+    "category": "christmas",
+    "categories": [
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "ticketUrl": "https://boletu.com/event/new-years-eve-2027",
+    "phone": "+18495703663",
+    "sourceType": "website",
+    "sourceUrl": "https://boletu.com/event/new-years-eve-2027",
+    "lineup": [
+      "NEUTRO"
+    ],
+    "imageEmoji": "✨"
+  },
+  {
+    "id": "darustin-dj-flow-nye-2026-12-31",
+    "title": "Darustin Bar — DJ Flow NYE · 31 Dec",
+    "description": "Last party of the year with DJ Flow at Darustin Bar, across from Coral Reef Casino in El Batey, Sosúa — Thursday 31 December 2026. Free entry, a free midnight toast, and a bottle raffle. Doors time is not printed. Maps lists the room as Darustin club bar, +1 829-212-3467 · Instagram @djflow05. El Batey New Year’s Eve bar night — not Chameleon next to the same casino, and not Leo’s Banana on Calle Coral.",
+    "date": "2026-12-31",
+    "location": "Sosúa",
+    "venue": "Darustin Bar",
+    "address": "Across from Coral Reef Casino, El Batey, Sosúa",
+    "lat": 19.7624241,
+    "lng": -70.5167164,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "all-ages",
+    "phone": "+18292123467",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/djflow05/",
+    "instagram": "djflow05",
+    "photoTags": [
+      "djflow05"
+    ],
+    "lineup": [
+      "DJ Flow"
+    ],
+    "imageEmoji": "🎆"
+  },
+  {
+    "id": "rehabilitahumor-carlos-sanchez-ocean-world-2027-01-10",
+    "title": "RehabilitaHumor — Carlos Sánchez at Ocean World",
+    "description": "Stand-up benefit with Carlos Sánchez at Ocean World Adventure Park, Cofresí, Puerto Plata — Sunday 10 January 2027 at 8:00 PM. RehabilitaHumor raises funds for Asociación Dominicana de Rehabilitación, including X-ray modernization and services in Puerto Plata, Guerra, and San Pedro de Macorís. General RD$1,000 and VIP RD$2,000 on TIX.do. Indoor park comedy night — not Ocean World Terrace karaoke, and not the postponed October 2026 date.",
+    "date": "2027-01-10",
+    "time": "8:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Ocean World Adventure Park",
+    "venueSlug": "ocean-world",
+    "address": "Cofresí, Puerto Plata",
+    "lat": 19.8263178,
+    "lng": -70.7314779,
+    "category": "performances",
+    "categories": [
+      "culture"
+    ],
+    "format": "physical",
+    "trending": true,
+    "ticketUrl": "https://tix.do/event/RehabilitaHumorconCarlosSanchez-3",
+    "phone": "+18092911000",
+    "sourceType": "website",
+    "sourceUrl": "https://tix.do/event/RehabilitaHumorconCarlosSanchez-3",
+    "lineup": [
+      "Carlos Sánchez"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "vinoteca-banda-modelo-2027-01-16",
+    "title": "Vinoteca — Banda Modelo · 16 Jan",
+    "description": "Banda Modelo live at Vinoteca Wine House, Carretera Luperón, Hotel Marien / Costa Dorada, Puerto Plata — Saturday 16 January 2027 from 10:00 PM. Free entry. Instagram @vinotecamarienpp. Costa Dorada wine-house band night — not the free Banda Modelo Saturday on 26 September, and not Vinoteca’s NEXO bill on 26 December.",
+    "date": "2027-01-16",
+    "time": "10:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Vinoteca Wine House",
+    "venueSlug": "vinoteca-wine-house",
+    "address": "Carretera Luperón, Costa Dorada / Hotel Marien, Puerto Plata",
+    "lat": 19.7768222,
+    "lng": -70.6597699,
+    "category": "concert",
+    "categories": [
+      "music",
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "phone": "+18093201515",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/vinotecamarienpp/",
+    "instagram": "vinotecamarienpp",
+    "lineup": [
+      "Banda Modelo"
+    ],
+    "imageEmoji": "🪗"
+  },
+  {
+    "id": "gyfitness-coffee-party-run-2027-01-24",
+    "title": "GYFITNESS Coffee Party Run 6K — El Colibrí",
+    "description": "Coffee Party Run 2.0 with GYFITNESS at El Colibrí Hotel, El Batey, Sosúa — Sunday 24 January 2027 at 6:00 AM. The 6K includes breakfast, coffee, a metal medal, gifts, and surprises. RD$1,500 per person. Register on SDC Tickets or Eventbrite. Info 829-401-7224 / 809-354-3971 · Instagram @gy_fitness_sosua. Morning hotel-pool run — not a Colibrí nightlife bill, and not Hard Rock’s March Running For Love.",
+    "date": "2027-01-24",
+    "time": "6:00 AM",
+    "location": "Sosúa",
+    "venue": "El Colibri Hotel",
+    "venueSlug": "el-colibri-hotel",
+    "address": "Calle Pedro Clisante, El Batey, Sosúa",
+    "lat": 19.7709496,
+    "lng": -70.5081792,
+    "category": "sports",
+    "categories": [
+      "health-wellness"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$1,500",
+    "ticketUrl": "https://www.sdctickets.do/detail/564",
+    "phone": "+18294017224",
+    "sourceType": "website",
+    "sourceUrl": "https://www.sdctickets.do/detail/564",
+    "instagram": "gy_fitness_sosua",
+    "photoTags": [
+      "gy_fitness_sosua"
+    ],
+    "lineup": [
+      "6K run",
+      "Breakfast and coffee"
+    ],
+    "imageEmoji": "☕"
+  },
+  {
+    "id": "hard-rock-running-for-love-2027-03-06",
+    "title": "Hard Rock Sosúa — Running For Love night race",
+    "description": "Second night edition of Running For Love at Hard Rock Cafe Puerto Plata, Calle Duarte #7, El Batey, Sosúa — Saturday 6 March 2027 from 6:00 PM. Registration RD$2,000 on Smart Ticket, including a shirt (XS–XXXL) and kit; signup deadline 15 February. Distance and route are not published. Downtown Sosúa night race from the Hard Rock floor — not the January GYFITNESS 6K at El Colibrí, and not a Hard Rock concert night.",
+    "date": "2027-03-06",
+    "time": "6:00 PM",
+    "location": "Sosúa",
+    "venue": "Hard Rock Cafe Puerto Plata",
+    "venueSlug": "hard-rock-sosua",
+    "address": "Calle Duarte #7, El Batey, Sosúa",
+    "lat": 19.7634107,
+    "lng": -70.5162309,
+    "category": "sports",
+    "categories": [],
+    "format": "physical",
+    "trending": true,
+    "ticketUrl": "https://www.smartticket.com.do/evento/running-for-love-2da-edicion",
+    "phone": "+18495057778",
+    "sourceType": "website",
+    "sourceUrl": "https://www.smartticket.com.do/evento/running-for-love-2da-edicion",
+    "lineup": [
+      "Running For Love 2.0"
+    ],
+    "imageEmoji": "🏃"
   }
 ]

@@ -1327,3 +1327,12 @@ Curated images under `public/events/` and `public/venues/`.
 | `hideout-save-the-date-2027-01-02.jpg` | POP-supplied — The Hideout *Save the Date* flyer ([@thehideoutpop](https://www.instagram.com/thehideoutpop/)) | Sat 2 Jan 2027; line-up to be announced; editor-provided; typography-heavy |
 | `venues/brasero-brazilian-steakhouse-exterior.jpg` | POP-supplied — Brasero night exterior, veranda house at Playa Dorada Golf Club | Main venue hero (editor-provided; compressed) |
 | `venues/brasero-brazilian-steakhouse-interior.jpg` | POP-supplied — Brasero dining room | Second venue gallery photo (editor-provided; screen overlay cropped; compressed) |
+| `kerubanda-bomba-texaco-imbert-2026-12-30.jpg` | Ticket / Qué Hay — Kerubanda *La Fiesta Oficial de la Navidad* flyer | Wed 30 Dec 2026 10:00 PM Bomba Texaco Imbert; ExpressTix; typography-heavy |
+| `neutro-teeva-nye-2026-12-31.jpg` | Ticket / Qué Hay — NEUTRO NYE 2027 flyer (Boletu) | Thu 31 Dec 2026 11:00 PM Teeva Golf Eatery & Lounge; typography-heavy |
+| `darustin-dj-flow-nye-2026-12-31.jpg` | POP-supplied — Darustin Bar *El último party* / DJ Flow flyer | Thu 31 Dec 2026 El Batey, Sosúa; free entry, all ages on flyer; typography-heavy |
+| `rehabilitahumor-carlos-sanchez-ocean-world-2027-01-10.jpg` | Ticket / Qué Hay — RehabilitaHumor listing art (TIX.do) | Sun 10 Jan 2027 8:00 PM Ocean World Adventure Park |
+| `vinoteca-banda-modelo-2027-01-16.jpg` | POP-supplied — Vinoteca Wine House *Banda Modelo* flyer ([@vinotecamarienpp](https://www.instagram.com/vinotecamarienpp/)) | Sat 16 Jan 2027 from 10:00 PM; free entry; typography-heavy |
+| `gyfitness-coffee-party-run-2027-01-24.jpg` | Ticket / Qué Hay — GYFITNESS *Coffee Party Run 2.0* flyer | Sun 24 Jan 2027 6:00 AM El Colibrí Hotel; RD$1,500; typography-heavy |
+| `hard-rock-running-for-love-2027-03-06.jpg` | Ticket / Qué Hay — Hard Rock *Running For Love* 2da edición nocturna flyer | Sat 6 Mar 2027 from 6:00 PM; RD$2,000; typography-heavy; date cropped on art |
+| `venues/teeva-golf-eatery-lounge.jpg` | Place shot — Teeva Golf Eatery & Lounge interior, Playa Dorada Golf Club | Main venue hero |
+| `venues/bomba-texaco-imbert.jpg` | Place shot — Texaco station, red canopy, Imbert / Navarrete road | Main venue hero |

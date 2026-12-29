@@ -2971,6 +2971,32 @@ export const SEED_VENUES: Venue[] = [
     googleReviewCount: 89,
     googleRatingFetchedAt: "2026-12-28T22:50:00.000Z",
   },
+  {
+    slug: "teeva-golf-eatery-lounge",
+    name: "Teeva Golf Eatery & Lounge",
+    city: "Playa Dorada",
+    description:
+      "Golf-club eatery and lounge at the Playa Dorada Golf Club entrance — terrace over the course, lunch service, cocktails, and billed nights such as NEUTRO’s New Year’s Eve. Open daily 10:00 AM–10:00 PM · +1 849-570-3663 · Instagram @teevagolfeatery.",
+    // Cloud / Maps pin used on the NEUTRO NYE listing (checked 2026-12-29).
+    lat: 19.7678832,
+    lng: -70.6425903,
+    emoji: "⛳",
+    instagram: "teevagolfeatery",
+    phone: "+18495703663",
+    website: "https://instagram.com/teevagolfeatery",
+  },
+  {
+    slug: "bomba-texaco-imbert",
+    name: "Bomba Texaco Imbert",
+    city: "Imbert",
+    description:
+      "Texaco station and food-shop lot on the Navarrete–Puerto Plata highway in Imbert — fuel by day, beer and billed típico nights on the lot. Open 24 hours · +1 809-581-2998.",
+    // Pin for Estación Texaco on the Navarrete road, red canopy (checked 2026-12-29).
+    lat: 19.7583449,
+    lng: -70.8339452,
+    emoji: "⛽",
+    phone: "+18095812998",
+  },
 ];
 
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */
@@ -3728,6 +3754,14 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
     pattern:
       /brasero(\s*(brazilian)?\s*steak\s*house)?|brasero\.do|brazilian\s*steak\s*house/i,
     slug: "brasero-brazilian-steakhouse",
+  },
+  {
+    pattern: /teeva(\s*golf)?(\s*eatery)?(\s*(&|and)\s*lounge)?|teevagolfeatery/i,
+    slug: "teeva-golf-eatery-lounge",
+  },
+  {
+    pattern: /bomba\s*texaco(\s*imbert)?|texaco\s*imbert|estaci[oó]n\s*texaco.*imbert/i,
+    slug: "bomba-texaco-imbert",
   },
 ];
 

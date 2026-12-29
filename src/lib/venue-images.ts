@@ -307,6 +307,9 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "ashley-bar-and-lounge-luperon": "ashley-bar-and-lounge-luperon-interior.jpg",
   // POP-supplied night exterior of the veranda house at Playa Dorada Golf Club.
   "brasero-brazilian-steakhouse": "brasero-brazilian-steakhouse-exterior.jpg",
+  // Venue place shots for the 29 Dec Qué Hay batch.
+  "teeva-golf-eatery-lounge": "teeva-golf-eatery-lounge.jpg",
+  "bomba-texaco-imbert": "bomba-texaco-imbert.jpg",
 };
 
 /** Ordered venue gallery slides when a venue has more than one place photo. */
@@ -397,6 +400,10 @@ const VENUE_HERO_OBJECT_POSITION: Record<string, string> = {
   "ashley-bar-and-lounge-luperon": "object-[50%_38%]",
   // Portrait photo: keep the lit sign and veranda in wide crops.
   "brasero-brazilian-steakhouse": "object-[50%_62%]",
+  // Portrait lounge — keep the Teeva sign and terrace in wide crops.
+  "teeva-golf-eatery-lounge": "object-[50%_42%]",
+  // Portrait station shot — keep the red Texaco canopy in wide crops.
+  "bomba-texaco-imbert": "object-[50%_38%]",
 };
 
 export function getVenueHeroObjectPosition(slug: string): string {

@@ -15,7 +15,7 @@ End-to-end: **ingest → moderate → social → partner digest**.
 
 | Day | Step |
 |-----|------|
-| **Friday morning** | Logged-in Instagram discovery (catalog desk / `pop-instagram-ingest`) — **before** weekend nights |
+| **When asked** | Logged-in Instagram discovery (catalog desk / `pop-instagram-ingest`) — not a standing Friday schedule |
 | **Friday ~9:00 AST** | Partner digest + social repost |
 | **Sunday ~12:00 AST** | Ingest (GitHub Action) + this pipeline — **no** full Instagram rescan |
 | **Manual only** | Spotlight when asked — Facebook album + Instagram image posts via `daily-today-spotlight.yml` (workflow_dispatch) or `run-today-spotlight.mjs`. Specials first, then up to 3 happening-today (cap 10). Not Reels. No daily cron. |

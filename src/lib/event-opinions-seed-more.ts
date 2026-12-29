@@ -14445,4 +14445,130 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — SAVE THE DATE 02.01.2027; THE HIDEOUT. Editor says it is a surprise, still to be announced. Date read day-first as 2 January 2027 (Saturday). Update when the line-up is revealed.",
     updatedAt: "2026-12-29T13:30:00.000Z",
   },
+  {
+    eventId: "hard-rock-running-for-love-2027-03-06",
+    body: "Register by 15 February if you want the shirt kit — the night starts at Hard Rock at 6 PM, and the route still is not published, so treat it as a downtown Sosúa race rather than a beach run.",
+    localized: {
+      es: "Inscríbete antes del 15 de febrero si quieres el kit con camiseta — la noche arranca en Hard Rock a las 6 PM, y el recorrido aún no está publicado, así que tómalo como carrera en el centro de Sosúa, no como carrera de playa.",
+      fr: "Inscrivez-vous avant le 15 février si vous voulez le kit t-shirt — la soirée part du Hard Rock à 18 h, et le parcours n’est toujours pas publié, donc voyez-la comme une course au centre de Sosúa, pas une course de plage.",
+    },
+    priceFeel: "moderate",
+    priceNote: "RD$2,000 includes shirt and kit — Smart Ticket; deadline 15 Feb",
+    priceNoteLocalized: {
+      es: "RD$2,000 incluye camiseta y kit — Smart Ticket; límite 15 feb",
+      fr: "RD$2,000 comprend t-shirt et kit — Smart Ticket ; date limite 15 fév.",
+    },
+    attribution: "POP research · Smart Ticket Running For Love flyer · Qué Hay RD",
+    researchNotes:
+      "Qué Hay RD + Smart Ticket — Running For Love 2da Edición Nocturna; Hard Rock Cafe Puerto Plata; sábado 6 marzo 2027 from 6:00 PM; RD$2,000; shirt XS–XXXL and kit; signup deadline 15 February. Distance and route not published. Saved Hard Rock pin 19.7634107,-70.5162309.",
+    updatedAt: "2026-12-29T14:00:00.000Z",
+  },
+  {
+    eventId: "gyfitness-coffee-party-run-2027-01-24",
+    body: "This is a 6:00 AM hotel-pool 6K with breakfast after, so it is a morning plan — register ahead, and do not show up expecting a Colibrí nightclub.",
+    localized: {
+      es: "Es un 6K a las 6:00 AM en la piscina del hotel con desayuno después: plan de mañana — inscríbete antes, y no llegues esperando disco en Colibrí.",
+      fr: "C’est un 6K à 6 h à la piscine de l’hôtel avec petit-déjeuner ensuite : plan du matin — inscrivez-vous avant, et n’arrivez pas en pensant à une disco au Colibrí.",
+    },
+    priceFeel: "moderate",
+    priceNote: "RD$1,500 — includes breakfast, coffee, medal · SDC Tickets / Eventbrite",
+    priceNoteLocalized: {
+      es: "RD$1,500 — incluye desayuno, café, medalla · SDC Tickets / Eventbrite",
+      fr: "RD$1,500 — comprend petit-déjeuner, café, médaille · SDC Tickets / Eventbrite",
+    },
+    attribution: "POP research · GYFITNESS Coffee Party Run 2.0 flyer · SDC Tickets",
+    researchNotes:
+      "Flyer + SDC Tickets detail/564 — Coffee Party Run 2.0; domingo 24 de enero 2027; 6:00 AM; Hotel Colibrí El Batey Sosúa; RD$1,500; includes desayuno, café, medalla metálica, regalos. Phones 829-401-7224 / 809-354-3971 · @gy_fitness_sosua. Saved El Colibrí pin 19.7709496,-70.5081792.",
+    updatedAt: "2026-12-29T14:30:00.000Z",
+  },
+  {
+    eventId: "rehabilitahumor-carlos-sanchez-ocean-world-2027-01-10",
+    body: "Go for the indoor comedy set and the rehab fundraiser, not a dolphin-show add-on — buy on TIX, and do not confuse this with terrace karaoke the same park hosts on other nights.",
+    localized: {
+      es: "Ve por el set de comedia bajo techo y la recaudación, no como extra del show de delfines — compra en TIX, y no lo confundas con el karaoke de la terraza que el mismo parque hace otras noches.",
+      fr: "Allez-y pour le stand-up en salle et la collecte, pas comme extra du spectacle de dauphins — achetez sur TIX, et ne le confondez pas avec le karaoké de terrasse que le même parc fait d’autres soirs.",
+    },
+    priceFeel: "moderate",
+    priceNote: "General RD$1,000 · VIP RD$2,000 — TIX.do",
+    priceNoteLocalized: {
+      es: "General RD$1,000 · VIP RD$2,000 — TIX.do",
+      fr: "Général RD$1,000 · VIP RD$2,000 — TIX.do",
+    },
+    attribution: "POP research · TIX.do RehabilitaHumor · Destino Puerto Plata",
+    researchNotes:
+      "TIX.do RehabilitaHumorconCarlosSanchez-3 + Qué Hay — domingo 10 enero 2027 8:00 PM; Ocean World Adventure Park Cofresí; General RD$1,000 / VIP RD$2,000. Benefit for Asociación Dominicana de Rehabilitación. Not terrace karaoke; not the postponed October 2026 date. Saved Ocean World pin 19.8263178,-70.7314779. Categories kept off adventure: indoor comedy is not an outing.",
+    updatedAt: "2026-12-29T15:00:00.000Z",
+  },
+  {
+    eventId: "neutro-teeva-nye-2026-12-31",
+    body: "Treat this as a late golf-club lounge countdown, not a beach fireworks walk-up — and recheck Boletu the day of, because the request ticket has already shown sold out.",
+    localized: {
+      es: "Tómalo como cuenta regresiva tarde en el lounge del golf, no como walk-up de fuegos en la playa — y revisa Boletu el mismo día, porque el ticket por solicitud ya apareció agotado.",
+      fr: "Voyez-le comme un compte à rebours tardif dans le lounge du golf, pas comme un walk-up feu d’artifice plage — et revérifiez Boletu le jour même, car le billet sur demande s’est déjà affiché complet.",
+    },
+    priceFeel: "moderate",
+    priceNote: "From RD$1,000 + fees on Boletu; request approval; currently listed sold out",
+    priceNoteLocalized: {
+      es: "Desde RD$1,000 + cargos en Boletu; aprobación por solicitud; ahora figura agotado",
+      fr: "Dès RD$1,000 + frais sur Boletu ; accord sur demande ; actuellement affiché complet",
+    },
+    attribution: "POP research · Boletu NEUTRO NYE 2027 · Qué Hay RD",
+    researchNotes:
+      "Boletu new-years-eve-2027 + Qué Hay — NEUTRO Thursday 31 December 2026 from 11:00 PM at Teeva Golf Eatery & Lounge, Playa Dorada. First release from RD$1,000 plus fees; entry by request. Boletu showed sold out on harvest. Same NEUTRO night also listed at Don Mocho Lounge in Santiago — this seed is the Puerto Plata room. Venue pin 19.7678832,-70.6425903. Primary christmas.",
+    updatedAt: "2026-12-29T15:30:00.000Z",
+  },
+  {
+    eventId: "kerubanda-bomba-texaco-imbert-2026-12-30",
+    body: "This is a highway-lot típico night in Imbert, so plan a ride and a table — walk-up beach-bar logic does not apply, and capacity is limited.",
+    localized: {
+      es: "Es una noche de típico en el patio de la bomba en Imbert: planea transporte y mesa — no funciona como beach bar walk-up, y el cupo es limitado.",
+      fr: "C’est une nuit típico sur le parking de la station à Imbert : prévoyez trajet et table — ça ne marche pas comme un beach bar walk-up, et la capacité est limitée.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Presale RD$700 + RD$70 fee — 829-752-2516 · ExpressTix",
+    priceNoteLocalized: {
+      es: "Preventa RD$700 + RD$70 de cargo — 829-752-2516 · ExpressTix",
+      fr: "Prévente RD$700 + RD$70 de frais — 829-752-2516 · ExpressTix",
+    },
+    attribution: "POP research · ExpressTix Kerubanda flyer · Qué Hay RD",
+    researchNotes:
+      "Flyer + ExpressTix keru-banda-wd/91324 + Qué Hay — Kerubanda miércoles 30 dic 2026 10:00 PM; Bomba Texaco Imbert, Carr. Navarrete–Puerto Plata; mesas y botellas; cupo limitado. Presale RD$700 + RD$70. Event phone 829-752-2516; station phone +1 809-581-2998. Pin 19.7583449,-70.8339452 Estación Texaco red canopy. Primary christmas.",
+    updatedAt: "2026-12-29T16:00:00.000Z",
+  },
+  {
+    eventId: "vinoteca-banda-modelo-2027-01-16",
+    body: "Free 10 PM Banda Modelo night at Hotel Marien’s wine lounge — same Costa Dorada room as the September Banda Modelo Saturday, so confirm this 16 January date on @vinotecamarienpp rather than assuming the old flyer.",
+    localized: {
+      es: "Noche gratis de Banda Modelo a las 10 PM en la vinoteca del Hotel Marien — el mismo salón de Costa Dorada que el sábado de Banda Modelo en septiembre, así que confirma esta fecha del 16 de enero en @vinotecamarienpp y no asumas el flyer viejo.",
+      fr: "Soirée Banda Modelo gratuite à 22 h au lounge à vins de l’Hotel Marien — même salle Costa Dorada que le samedi Banda Modelo de septembre, donc confirmez cette date du 16 janvier sur @vinotecamarienpp au lieu de reprendre l’ancienne affiche.",
+    },
+    priceFeel: "moderate",
+    priceNote: "Free entry · wine-bar tabs · @vinotecamarienpp",
+    priceNoteLocalized: {
+      es: "Entrada gratis · cuenta de vinoteca · @vinotecamarienpp",
+      fr: "Entrée gratuite · addition bar à vins · @vinotecamarienpp",
+    },
+    attribution: "POP research · @vinotecamarienpp Banda Modelo flyer",
+    researchNotes:
+      "Editor flyer — BANDA Modelo; SÁBADO 16 DE ENERO; A PARTIR DE LAS 10:00PM; Gratis; Vinoteca Wine House. Title kept distinct from banda-modelo-vinoteca-2026-09-26. isFree true. Saved Vinoteca pin 19.7768222,-70.6597699.",
+    updatedAt: "2026-12-29T17:00:00.000Z",
+  },
+  {
+    eventId: "darustin-dj-flow-nye-2026-12-31",
+    body: "Free NYE door at Darustin across from Coral Reef Casino — midnight toast and a bottle raffle are on the flyer, but doors time is not, so call +1 829-212-3467 before you treat it like a ticketed club countdown.",
+    localized: {
+      es: "Puerta gratis de fin de año en Darustin frente al Casino Coral Reef — el brindis de medianoche y la rifa de una botella están en el flyer, pero la hora de puertas no, así que llama al +1 829-212-3467 antes de tratarlo como countdown de club con boleta.",
+      fr: "Entrée gratuite du réveillon au Darustin en face du Coral Reef Casino — le toast de minuit et la tombola d’une bouteille sont sur l’affiche, mais pas l’heure d’ouverture, donc appelez le +1 829-212-3467 avant d’en faire un countdown de club avec billet.",
+    },
+    priceFeel: "budget",
+    priceNote: "Free entry · free midnight toast · bottle raffle · +1 829-212-3467",
+    priceNoteLocalized: {
+      es: "Entrada gratis · brindis gratis a medianoche · rifa de una botella · +1 829-212-3467",
+      fr: "Entrée gratuite · toast gratuit à minuit · tombola d’une bouteille · +1 829-212-3467",
+    },
+    attribution: "POP research · DJ Flow / Darustin Bar flyer · Google Maps",
+    researchNotes:
+      "Flyer — DARUSTIN BAR; EL ULTIMO PARTY DEL AÑO; DJ FLOW; Jueves 31 de diciembre; Sosúa frente al Casino Coral; ENTRADA GRATIS PARA TODO PUBLICO; brindis gratis 12:00 AM; rifa de una botella. No doors time. Maps Darustin club bar +1 829-212-3467 · @djflow05. Pin 19.7624241,-70.5167164. No venue seed. ageHint all-ages from flyer. Primary christmas.",
+    updatedAt: "2026-12-29T17:30:00.000Z",
+  },
 ];

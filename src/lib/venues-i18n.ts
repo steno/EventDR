@@ -1637,6 +1637,18 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Steakhouse brésilien à Green One, Playa Dorada Golf Club — une maison blanche à véranda et volets rouges sous les palmiers, avec picanha, grillades et dîners animés par des artistes live. Réservations +1 829-775-2602 · Instagram @brasero.do.",
     },
   },
+  "teeva-golf-eatery-lounge": {
+    description: {
+      es: "Eatery y lounge en la entrada del Playa Dorada Golf Club — terraza sobre el campo, almuerzo, cócteles y noches con cartel como el Fin de Año de NEUTRO. Abierto todos los días 10:00 AM–10:00 PM · +1 849-570-3663 · Instagram @teevagolfeatery.",
+      fr: "Eatery et lounge à l’entrée du Playa Dorada Golf Club — terrasse sur le parcours, déjeuner, cocktails et soirées à l’affiche comme le réveillon NEUTRO. Ouvert tous les jours 10 h–22 h · +1 849-570-3663 · Instagram @teevagolfeatery.",
+    },
+  },
+  "bomba-texaco-imbert": {
+    description: {
+      es: "Estación Texaco y food shop en la carretera Navarrete–Puerto Plata, Imbert — combustible de día, cerveza y noches de típico con cartel en el patio. Abierto 24 horas · +1 809-581-2998.",
+      fr: "Station Texaco et food shop sur la route Navarrete–Puerto Plata, Imbert — carburant le jour, bière et soirées típico à l’affiche sur le parking. Ouvert 24 h · +1 809-581-2998.",
+    },
+  },
 };
 
 export function localizeVenue(venue: Venue, locale: Locale): Venue {

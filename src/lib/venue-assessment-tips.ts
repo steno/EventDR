@@ -1785,4 +1785,20 @@ export const VENUE_TIP_COPY: Record<
       fr: "Dîner grill brésilien dans Green One / Playa Dorada Golf Club, avec des tables sous la véranda ou à l’intérieur. Réservez au +1 829-775-2602 pour le dîner Ray Junior du 31 déc. dès 18 h ; soirée steakhouse assise, pas le compte à rebours de Twenty au mall.",
     },
   },
+  "teeva-golf-eatery-lounge": {
+    body: "Come for the golf-course terrace and a late lounge night, not a beach sunset — Teeva sits at the Playa Dorada clubhouse, inland from the sand. Call +1 849-570-3663; for 31 Dec NEUTRO, confirm Boletu before you taxi in, because that ticket is request-only and has already shown sold out.",
+    localized: {
+      en: "Come for the golf-course terrace and a late lounge night, not a beach sunset — Teeva sits at the Playa Dorada clubhouse, inland from the sand. Call +1 849-570-3663; for 31 Dec NEUTRO, confirm Boletu before you taxi in, because that ticket is request-only and has already shown sold out.",
+      es: "Ven por la terraza del campo de golf y una noche tarde de lounge, no por un atardecer de playa — Teeva está en la casa club de Playa Dorada, tierra adentro de la arena. Llama al +1 849-570-3663; para NEUTRO del 31 dic, confirma Boletu antes del taxi, porque ese ticket es por solicitud y ya apareció agotado.",
+      fr: "Venez pour la terrasse du golf et une soirée lounge tardive, pas pour un coucher de soleil plage — Teeva est au clubhouse de Playa Dorada, en retrait du sable. Appelez le +1 849-570-3663 ; pour NEUTRO le 31 déc., confirmez Boletu avant le taxi, car ce billet est sur demande et s’est déjà affiché complet.",
+    },
+  },
+  "bomba-texaco-imbert": {
+    body: "This is a highway gas-station lot in Imbert, not a beach club — fine for a loud típico night, awkward if you wanted a quiet dinner. Pin Estación Texaco on the Navarrete road; the town also has other Texaco names, and the party is the station with the red canopy.",
+    localized: {
+      en: "This is a highway gas-station lot in Imbert, not a beach club — fine for a loud típico night, awkward if you wanted a quiet dinner. Pin Estación Texaco on the Navarrete road; the town also has other Texaco names, and the party is the station with the red canopy.",
+      es: "Es el patio de una bomba en la carretera de Imbert, no un beach club — bien para una noche fuerte de típico, raro si querías cena tranquila. Clava Estación Texaco en la vía Navarrete; el pueblo tiene otros nombres Texaco, y la fiesta es la estación del canopy rojo.",
+      fr: "C’est le parking d’une station-service sur la route d’Imbert, pas un beach club — bien pour une nuit típico bruyante, maladroit pour un dîner calme. Épinglez Estación Texaco sur la route Navarrete ; le bourg a d’autres noms Texaco, et la fête est la station à l’auvent rouge.",
+    },
+  },
 };

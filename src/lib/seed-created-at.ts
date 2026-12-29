@@ -802,6 +802,14 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "natura-new-years-eve-dinner-2026-12-31": "2026-12-29T12:30:00.000Z",
   "twenty-disco-lil-nay-2027-01-01": "2026-12-29T13:00:00.000Z",
   "hideout-save-the-date-2027-01-02": "2026-12-29T13:30:00.000Z",
+  "hard-rock-running-for-love-2027-03-06": "2026-12-29T14:00:00.000Z",
+  "gyfitness-coffee-party-run-2027-01-24": "2026-12-29T14:30:00.000Z",
+  "rehabilitahumor-carlos-sanchez-ocean-world-2027-01-10":
+    "2026-12-29T15:00:00.000Z",
+  "neutro-teeva-nye-2026-12-31": "2026-12-29T15:30:00.000Z",
+  "kerubanda-bomba-texaco-imbert-2026-12-30": "2026-12-29T16:00:00.000Z",
+  "vinoteca-banda-modelo-2027-01-16": "2026-12-29T17:00:00.000Z",
+  "darustin-dj-flow-nye-2026-12-31": "2026-12-29T17:30:00.000Z",
   "tiki-bar-nye-dr-jake-ronald-2026-12-31": "2026-12-28T17:00:00.000Z",
   "voyvoy-dominican-party-folklore-2026-12-29": "2026-12-28T16:30:00.000Z",
 };

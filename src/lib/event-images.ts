@@ -955,6 +955,17 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "twenty-disco-lil-nay-2027-01-01.jpg",
   "hideout-save-the-date-2027-01-02":
     "hideout-save-the-date-2027-01-02.jpg",
+  "kerubanda-bomba-texaco-imbert-2026-12-30":
+    "kerubanda-bomba-texaco-imbert-2026-12-30.jpg",
+  "neutro-teeva-nye-2026-12-31": "neutro-teeva-nye-2026-12-31.jpg",
+  "darustin-dj-flow-nye-2026-12-31": "darustin-dj-flow-nye-2026-12-31.jpg",
+  "rehabilitahumor-carlos-sanchez-ocean-world-2027-01-10":
+    "rehabilitahumor-carlos-sanchez-ocean-world-2027-01-10.jpg",
+  "vinoteca-banda-modelo-2027-01-16": "vinoteca-banda-modelo-2027-01-16.jpg",
+  "gyfitness-coffee-party-run-2027-01-24":
+    "gyfitness-coffee-party-run-2027-01-24.jpg",
+  "hard-rock-running-for-love-2027-03-06":
+    "hard-rock-running-for-love-2027-03-06.jpg",
   // Filename bump — Domingo de Desacato flyer (replaces Domingo de Calle art).
   "disco-club-domingo-de-calle": "disco-club-domingo-de-desacato.jpg",
   "licor-lab-car-show-2026-10-10": "licor-lab-car-show-2026-10-10.jpg",
@@ -1852,6 +1863,13 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "natura-new-years-eve-dinner-2026-12-31": "object-center",
   "twenty-disco-lil-nay-2027-01-01": "object-top",
   "hideout-save-the-date-2027-01-02": "object-center",
+  "kerubanda-bomba-texaco-imbert-2026-12-30": "object-top",
+  "neutro-teeva-nye-2026-12-31": "object-center",
+  "darustin-dj-flow-nye-2026-12-31": "object-top",
+  "rehabilitahumor-carlos-sanchez-ocean-world-2027-01-10": "object-center",
+  "vinoteca-banda-modelo-2027-01-16": "object-top",
+  "gyfitness-coffee-party-run-2027-01-24": "object-center",
+  "hard-rock-running-for-love-2027-03-06": "object-center",
   "natura-cabana-halloween-2026-10-31": "object-center",
   "blue-ice-halloween-chimbala-2026-10-31": "object-center",
   "amarea-one-last-escape-2026-11-07": "object-center",
@@ -3376,6 +3394,12 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "natura-new-years-eve-dinner-2026-12-31.jpg",
   "twenty-disco-lil-nay-2027-01-01.jpg",
   "hideout-save-the-date-2027-01-02.jpg",
+  "kerubanda-bomba-texaco-imbert-2026-12-30.jpg",
+  "neutro-teeva-nye-2026-12-31.jpg",
+  "darustin-dj-flow-nye-2026-12-31.jpg",
+  "vinoteca-banda-modelo-2027-01-16.jpg",
+  "gyfitness-coffee-party-run-2027-01-24.jpg",
+  "hard-rock-running-for-love-2027-03-06.jpg",
   "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg",
   "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg",
   "disco-club-domingo-de-calle.jpg",

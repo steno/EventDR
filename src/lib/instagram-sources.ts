@@ -1,13 +1,13 @@
 /**
  * North Coast Instagram accounts for discovery.
  *
- * Cron / public scrape (`ingest-social`) often hits login walls and returns
- * little from profile URLs — web-search queries are the real automated fallback.
- * Rich coverage (posts, Reels, Stories) needs a logged-in Cursor browser run of
- * skill `pop-instagram-ingest` / rule `instagram-weekly`.
+ * Weekly Sunday ingest no longer reads Instagram profiles or IG search —
+ * login walls made that crawl unreliable. Discovery is a manual logged-in
+ * Cursor browser run of skill `pop-instagram-ingest` / rule `instagram-weekly`
+ * when asked.
  *
  * Cadence:
- * - **Friday:** scan {@link INSTAGRAM_TIER_A} only (weekend flyers).
+ * - **When asked (weekend / Friday scout):** scan {@link INSTAGRAM_TIER_A} only.
  * - **Monthly / as asked:** full list {@link INSTAGRAM_ACCOUNTS} (A then B).
  * - Do not duplicate a full catalog scan on Sunday.
  *

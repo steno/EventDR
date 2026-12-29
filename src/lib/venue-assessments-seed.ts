@@ -2562,6 +2562,28 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
       { key: "live_music", sentiment: "positive" },
     ],
   }),
+  editorial({
+    venueSlug: "teeva-golf-eatery-lounge",
+    verdictKey: "reliable_visitor_pick",
+    crowdFit: ["visitor", "mixed", "nightlife"],
+    axes: { recommend: 4.1, atmosphere: 4.2, value: 3.6, practical: 3.7 },
+    themes: [
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+      { key: "easy_to_find", sentiment: "positive" },
+      { key: "live_music", sentiment: "mixed" },
+    ],
+  }),
+  editorial({
+    venueSlug: "bomba-texaco-imbert",
+    verdictKey: "strong_local_nightlife",
+    crowdFit: ["local", "nightlife"],
+    axes: { recommend: 3.6, atmosphere: 3.8, value: 4.0, practical: 3.2 },
+    themes: [
+      { key: "loud_late", sentiment: "positive", audience: "nightlife" },
+      { key: "easy_to_find", sentiment: "mixed" },
+      { key: "live_music", sentiment: "positive" },
+    ],
+  }),
 ];
 
 const bySlug = new Map(

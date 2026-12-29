@@ -5,7 +5,7 @@ description: >-
   Reels, Stories, and hashtags using a logged-in browser, adds only verified new
   events to POP Events seeds, and confirms ingest. Use for Friday Instagram
   discovery (primary), weekend flyer scouts, or refreshing Dominican coverage.
-  Do not run a second full catalog scan on Sunday.
+  Run when asked. Sunday ingest reads Qué Hay, not Instagram.
 ---
 
 # POP Events — Instagram ingest
@@ -20,8 +20,8 @@ Source of truth: `src/lib/instagram-sources.ts` — Friday uses `INSTAGRAM_TIER_
 
 | When | What |
 |------|------|
-| **Friday morning (primary)** | Logged-in discovery on **Tier A only** (~27 VIP handles) — weekend bills first. Catalog desk habit; not a Cursor Automation yet. |
-| **Sunday** | Do **not** repeat a full Instagram catalog scan. Light catch-up only if Friday was thin or blocked (still Tier A, not the full list). |
+| **When asked** | Logged-in discovery on **Tier A only** (~27 VIP handles) — weekend bills first. Not a standing Friday schedule. |
+| **Sunday** | Do **not** run an Instagram catalog scan. Sunday ingest reads Qué Hay and the other public boards. |
 | **Monthly / as asked** | Full catalog: Tier A then Tier B via `instagramAccountsForScan("full")`. |
 | **Other days** | Only when the user asks for a targeted refresh. |
 
@@ -157,4 +157,4 @@ Summarize:
 - Data: `src/lib/instagram-sources.ts`
 - Rule: `.cursor/rules/instagram-weekly.mdc`
 - Skill: `pop-content-pipeline`
-- Action: `.github/workflows/weekly-event-ingest.yml` (public-profile and web-search fallback only)
+- Action: `.github/workflows/weekly-event-ingest.yml` (Qué Hay + public boards; Instagram is out of the weekly crawl)
