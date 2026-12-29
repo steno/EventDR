@@ -17,6 +17,7 @@ import { ArrowLeft } from "lucide-react";
 import { AppHeader } from "@/components/AppHeader";
 import { PhotoHero } from "@/components/PhotoHero";
 import { CruiseShipEntry } from "@/components/CruiseShipEntry";
+import { CategoryGrid } from "@/components/CategoryGrid";
 import { CityLocationPicker } from "@/components/CityLocationPicker";
 import { CityPrimingSheet } from "@/components/CityPrimingSheet";
 import { EventList } from "@/components/EventList";
@@ -968,6 +969,16 @@ function HomeApp({
                     returnTo={homePath}
                     alerts={homeAlerts}
                   />
+
+                  {/* After today: vibe browse without crowding specials/today. */}
+                  <div className="mb-6">
+                    <CategoryGrid
+                      locale={locale}
+                      dict={dict}
+                      citySlug={selectedCity}
+                      events={eventsReady ? scopedEvents : undefined}
+                    />
+                  </div>
 
                   <TodayHighlights
                     events={discoverLayout.halloweenEvents}
