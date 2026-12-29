@@ -29,7 +29,7 @@ Do not invent posts, networks, or a daily cron.
 | Sunday pipeline | `pop-facebook-ingest` (optional), then `pop-content-pipeline`. Light IG catch-up only if Friday was thin. Rule: `facebook-groups-weekly`. |
 | Friday social | `pop-social-weekly` |
 | Friday partners | `pop-weekend-b2b-digest` |
-| Run today’s / tomorrow’s specials, or this post | `pop-spotlight-specials` — dry-run, assign `es`/`en` per venue, confirm, then post |
+| Run today’s / tomorrow’s specials, or this post | `pop-spotlight-specials` — dry-run, unique live IG card mats from the flyer, assign `es`/`en` per venue, confirm, then post. Do not recommit per event for card color. |
 | Spotlight (specials + happening today) | `.cursor/rules/weekly-marketing-routine.mdc` — manual only, cap 10, not Reels; still use locale table when splitting |
 | Reel crew / voiced reel | `pop-reel-crew` — producer, copy, ElevenCreative voice, review. Draft only until they confirm |
 

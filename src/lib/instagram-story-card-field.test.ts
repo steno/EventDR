@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
+  ANTHRACITE_STORY_FIELD,
   DEFAULT_STORY_FIELD,
   IVORY_STORY_FIELD,
   getStoryFieldOverride,
@@ -42,10 +43,10 @@ function whiteWithSparseAccents(): Uint8ClampedArray {
 }
 
 describe("storyFieldGradientFromPixels", () => {
-  it("falls back when pixels are gray", () => {
+  it("uses anthracite when pixels are gray", () => {
     assert.deepEqual(
       storyFieldGradientFromPixels(fillRgb(128, 128, 128)),
-      DEFAULT_STORY_FIELD,
+      ANTHRACITE_STORY_FIELD,
     );
   });
 
@@ -66,7 +67,42 @@ describe("storyFieldGradientFromPixels", () => {
   it("does not let muddy brown pixels own the share mat", () => {
     // Chocolate / dung brown — must not become a brown field.
     const field = storyFieldGradientFromPixels(fillRgb(92, 58, 28));
-    assert.deepEqual(field, DEFAULT_STORY_FIELD);
+    assert.notEqual(field.from, "#5c3a1c");
+    const from = field.from.replace("#", "");
+    const r = Number.parseInt(from.slice(0, 2), 16);
+    const g = Number.parseInt(from.slice(2, 4), 16);
+    const b = Number.parseInt(from.slice(4, 6), 16);
+    const luma = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    assert.ok(luma > 90, `expected a lifted non-mud field, got ${field.from}`);
+    assert.ok(
+      !(r < 140 && g < 110 && b < 80),
+      `did not expect dung-brown field, got ${field.from}`,
+    );
+  });
+
+  it("keeps gold lettering gold instead of brand coral", () => {
+    const field = storyFieldGradientFromPixels(fillRgb(240, 184, 64));
+    assert.notEqual(field.from, DEFAULT_STORY_FIELD.from);
+    const from = field.from.replace("#", "");
+    const r = Number.parseInt(from.slice(0, 2), 16);
+    const g = Number.parseInt(from.slice(2, 4), 16);
+    const b = Number.parseInt(from.slice(4, 6), 16);
+    assert.ok(r > 180 && g > 120 && b < 120, `expected gold field, got ${field.from}`);
+  });
+
+  it("keeps fire-red plates red instead of brand coral", () => {
+    const field = storyFieldGradientFromPixels(fillRgb(220, 36, 28));
+    const from = field.from.replace("#", "");
+    const r = Number.parseInt(from.slice(0, 2), 16);
+    const g = Number.parseInt(from.slice(2, 4), 16);
+    const b = Number.parseInt(from.slice(4, 6), 16);
+    assert.ok(r > g + 40 && r > b + 40, `expected red field, got ${field.from}`);
+  });
+
+  it("gives different hues different share mats", () => {
+    const gold = storyFieldGradientFromPixels(fillRgb(240, 184, 64));
+    const red = storyFieldGradientFromPixels(fillRgb(220, 36, 28));
+    assert.notEqual(gold.from, red.from);
   });
 
   it("picks a cool field for saturated blue pixels", () => {
@@ -93,9 +129,10 @@ describe("storyFieldGradientFromPixels", () => {
 });
 
 describe("sanitizeStoryFieldHue", () => {
-  it("remaps shit-brown / terracotta into coral-rose", () => {
-    assert.equal(sanitizeStoryFieldHue(28), 8);
-    assert.equal(sanitizeStoryFieldHue(36), 8);
+  it("leaves vivid gold / amber / orange hues alone", () => {
+    assert.equal(sanitizeStoryFieldHue(28), 28);
+    assert.equal(sanitizeStoryFieldHue(36), 36);
+    assert.equal(sanitizeStoryFieldHue(46), 46);
   });
 
   it("remaps olive drab into emerald", () => {
@@ -118,21 +155,14 @@ describe("storyFieldGradientFromHue", () => {
     assert.notEqual(violet.from, violet.to);
   });
 
-  it("never emits a muddy brown share mat from earth hues", () => {
+  it("keeps a vivid orange share mat luminous, not chocolate", () => {
     const field = storyFieldGradientFromHue(28);
     const from = field.from.replace("#", "");
-    const to = field.to.replace("#", "");
     const fr = Number.parseInt(from.slice(0, 2), 16);
     const fg = Number.parseInt(from.slice(2, 4), 16);
     const fb = Number.parseInt(from.slice(4, 6), 16);
-    const tr = Number.parseInt(to.slice(0, 2), 16);
-    const tg = Number.parseInt(to.slice(2, 4), 16);
-    const tb = Number.parseInt(to.slice(4, 6), 16);
-    // Coral-rose: red leads; green is not a brown companion (g ≉ r*0.6).
-    assert.ok(fr > fg && fr > fb, `expected coral-rose light stop, got ${field.from}`);
-    assert.ok(tr > tg && tr > tb, `expected coral-rose dark stop, got ${field.to}`);
-    assert.ok(fg / fr < 0.72, `light stop still reads brownish, got ${field.from}`);
-    assert.ok(tg / tr < 0.72, `dark stop still reads brownish, got ${field.to}`);
+    assert.ok(fr > fg && fg > fb, `expected orange light stop, got ${field.from}`);
+    assert.ok(fr > 200, `expected luminous orange, got ${field.from}`);
   });
 });
 

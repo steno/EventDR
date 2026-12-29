@@ -24,14 +24,22 @@ export const IVORY_STORY_FIELD: StoryFieldGradient = {
 /** Mostly light plate → cool paper field (ignore sparse gift/logo accent pixels). */
 const LIGHT_PLATE_FRACTION = 0.55;
 
+/** Dark / gray plates with no strong accent → stone mat, never brand orange. */
+export const ANTHRACITE_STORY_FIELD: StoryFieldGradient = {
+  from: "#3a3f44",
+  to: "#1c2024",
+};
+
+/** Sample grid used by server + Share cards. Larger than 48 so gold type survives. */
+export const STORY_FIELD_SAMPLE_SIZE = 96;
+
 /**
- * Muddy brown / terracotta / sand / olive drab — never as the outer share mat.
- * Remap to a vivid non-earth neighbor (poster-skill earth-tone ban).
+ * Olive drab / khaki — never as the outer share mat.
+ * Vivid gold, amber, orange, and fire-red stay in their own hue so each
+ * flyer keeps a unique mat (do not collapse warm plates onto brand coral).
  */
 export function sanitizeStoryFieldHue(hueDeg: number): number {
   const h = ((hueDeg % 360) + 360) % 360;
-  // Shit-brown / terracotta / dung / sand-amber → vivid coral-rose
-  if (h >= 15 && h < 42) return 8;
   // Olive drab / khaki → emerald
   if (h >= 55 && h < 85) return 152;
   return h;
@@ -110,8 +118,9 @@ function rgbToHex(r: number, g: number, b: number): string {
 export function storyFieldGradientFromHue(hueDeg: number): StoryFieldGradient {
   const raw = ((hueDeg % 360) + 360) % 360;
   const h = sanitizeStoryFieldHue(raw);
-  // Vivid gold/amber keeps a lifted dark stop so it stays gold, not chocolate.
-  const darkL = raw >= 42 && raw < 55 ? 0.46 : 0.38;
+  // Vivid gold / amber / warm orange keeps a lifted dark stop so it stays
+  // gold, not chocolate.
+  const darkL = raw >= 32 && raw < 55 ? 0.46 : 0.38;
   const from = hslToRgb(h, 0.84, 0.56);
   const to = hslToRgb(h, 0.78, darkL);
   return {
@@ -214,10 +223,36 @@ export function getStoryFieldOverride(
   return STORY_FIELD_OVERRIDES[eventId];
 }
 
+type HueSample = { h: number; weight: number };
+
+function circularHue(samples: HueSample[]): { hue: number; weight: number } | null {
+  let sumSin = 0;
+  let sumCos = 0;
+  let weightSum = 0;
+  for (const sample of samples) {
+    const rad = (sample.h * Math.PI) / 180;
+    sumSin += Math.sin(rad) * sample.weight;
+    sumCos += Math.cos(rad) * sample.weight;
+    weightSum += sample.weight;
+  }
+  if (weightSum < 1e-6) return null;
+  const hue = (Math.atan2(sumSin / weightSum, sumCos / weightSum) * 180) / Math.PI;
+  return { hue, weight: weightSum };
+}
+
+/** Dull wood / dirt / olive mud — skip. Vivid gold, flame, neon stay. */
+function isMuddyEarth(h: number, s: number, l: number): boolean {
+  if (h >= 55 && h < 85 && s < 0.45) return true;
+  if (h >= 15 && h < 38 && s < 0.42 && l < 0.52) return true;
+  return false;
+}
+
 /**
  * Weighted circular hue from raw RGB(A) pixels. Skips near-white / near-black
  * and low-sat samples so skin/gray plates do not flatten the field.
  * Predominantly light / white plates → cool paper mist.
+ * Dark gray plates with no strong accent → anthracite.
+ * Warm gold / orange / red plates keep their own hue (unique live mats).
  */
 export function storyFieldGradientFromPixels(
   data: ArrayLike<number>,
@@ -227,11 +262,11 @@ export function storyFieldGradientFromPixels(
   const len = data.length;
   if (len < channels) return DEFAULT_STORY_FIELD;
 
-  let sumSin = 0;
-  let sumCos = 0;
-  let weightSum = 0;
+  const vivid: HueSample[] = [];
+  const accents: HueSample[] = [];
   let opaque = 0;
   let light = 0;
+  let gray = 0;
 
   for (let i = 0; i + channels - 1 < len; i += channels) {
     if (channels === 4 && (data[i + 3] ?? 255) < 32) continue;
@@ -239,23 +274,40 @@ export function storyFieldGradientFromPixels(
     const { h, s, l } = rgbToHsl(data[i]!, data[i + 1]!, data[i + 2]!);
     // Warm paper / cream counts as light even with a little gold tint.
     if (l > 0.82 && s < 0.35) light += 1;
-    if (l < 0.12 || l > 0.9 || s < 0.18) continue;
-    // Skip muddy earth samples (wood, dirt, skin-brown, olive mud).
-    if (h >= 15 && h < 42 && l < 0.58) continue;
-    if (h >= 55 && h < 85 && s < 0.5) continue;
-    // Prefer saturated mid tones (poster field intensity).
-    const weight = s * s * (1 - Math.abs(l - 0.52) * 1.4);
+    if (s < 0.18) gray += 1;
+    if (l < 0.1 || l > 0.92 || s < 0.2) continue;
+    if (isMuddyEarth(h, s, l)) continue;
+    const weight = s * s * (0.4 + l);
     if (weight <= 0) continue;
-    const rad = (h * Math.PI) / 180;
-    sumSin += Math.sin(rad) * weight;
-    sumCos += Math.cos(rad) * weight;
-    weightSum += weight;
+    vivid.push({ h, weight });
+    if (s >= 0.4 && l >= 0.42) {
+      accents.push({ h, weight: s * s * l * 2 });
+    }
   }
 
   if (opaque > 0 && light / opaque >= LIGHT_PLATE_FRACTION) {
     return IVORY_STORY_FIELD;
   }
-  if (weightSum < 1e-6) return DEFAULT_STORY_FIELD;
-  const hue = (Math.atan2(sumSin / weightSum, sumCos / weightSum) * 180) / Math.PI;
-  return storyFieldGradientFromHue(hue);
+
+  const grayPlate = opaque > 0 && gray / opaque >= 0.62;
+  const accent = circularHue(accents);
+  const main = circularHue(vivid);
+  // Dark club / stone plates: use bright lettering or neon when it is strong
+  // enough; otherwise a stone mat rather than the shared brand orange.
+  if (grayPlate) {
+    if (accent && accents.length >= Math.max(24, opaque * 0.03)) {
+      return storyFieldGradientFromHue(accent.hue);
+    }
+    if (!main || main.weight < 8) return ANTHRACITE_STORY_FIELD;
+  }
+
+  const picked = accent && accent.weight >= (main?.weight ?? 0) * 0.35
+    ? accent
+    : main;
+  if (!picked) {
+    return grayPlate || gray / Math.max(opaque, 1) >= 0.45
+      ? ANTHRACITE_STORY_FIELD
+      : DEFAULT_STORY_FIELD;
+  }
+  return storyFieldGradientFromHue(picked.hue);
 }

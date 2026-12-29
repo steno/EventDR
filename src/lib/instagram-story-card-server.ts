@@ -6,6 +6,7 @@ import { SITE_URL } from "./site-url";
 import {
   DEFAULT_STORY_FIELD,
   getStoryFieldOverride,
+  STORY_FIELD_SAMPLE_SIZE,
   storyFieldGradientFromPixels,
   type StoryFieldGradient,
 } from "./instagram-story-card-field";
@@ -94,7 +95,7 @@ async function fieldGradientFromFlyer(
   try {
     const { data, info } = await sharp(raw)
       .rotate()
-      .resize(48, 48, { fit: "cover" })
+      .resize(STORY_FIELD_SAMPLE_SIZE, STORY_FIELD_SAMPLE_SIZE, { fit: "cover" })
       .removeAlpha()
       .raw()
       .toBuffer({ resolveWithObject: true });

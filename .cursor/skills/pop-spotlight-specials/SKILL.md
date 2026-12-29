@@ -96,14 +96,21 @@ For each id: `https://pop-event.com/api/ig-card/{id}.jpg` (or localhost while
 iterating). Confirm flyer fills the cream card (no cream letterbox; colored
 field only outside).
 
-**Outer share-mat color:** pick a **unique, fitting accent from that poster** —
-sweater orange, chrome grey, pool blue, night navy, hot red, etc. Do **not**
-default to brand orange→rose or terracotta just because auto-sampling failed
-(black/grey plates, earth hues skipped). If the preview mat clashes or looks
-generic vs the flyer, add a `STORY_FIELD_OVERRIDES` entry in
-`instagram-story-card-field.ts` before go-live and re-show the card. Still ban
-muddy earth share mats (taupe / olive / sand / dung brown); remap those to a
-vivid non-earth neighbor from the art.
+**Outer share-mat color (live, no per-event recommit):** `/api/ig-card` samples
+the flyer and paints a **unique** mat from that art — gold lettering stays gold,
+fire plates stay red/orange, pool nights stay blue, gray/stone plates go
+anthracite or chrome. Do **not** add a `STORY_FIELD_OVERRIDES` entry just to
+get a unique color, and do **not** commit/push for each new flyer. Overrides
+are only for a curated exception after the auto mat still clashes. Still ban
+muddy earth share mats (taupe / olive / sand / dung brown).
+
+Before go-live, open the **production** card URL Meta will fetch
+(`https://pop-event.com/api/ig-card/{id}.jpg?ar=3-4&v=…`) and confirm the mat
+is unique to that flyer, not the shared brand orange/coral. Localhost preview
+is not enough. If production still shows the old shared mat, the sampler
+deploy is missing or the CDN is stale — bump `IG_CARD_CACHE_BUST` in
+`meta-spotlight.ts` only when the field algorithm itself changes, then wait
+for that one deploy. Do not post on a generic live mat.
 
 **Always show the user a visual sample of the IG card before they say post /
 go live.** Do not stop at a URL alone — fetch/open the card image so they can

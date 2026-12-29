@@ -2,6 +2,7 @@ import type { Locale } from "@/i18n/config";
 import type { Event } from "./types";
 import {
   DEFAULT_STORY_FIELD,
+  STORY_FIELD_SAMPLE_SIZE,
   getStoryFieldOverride,
   storyFieldGradientFromPixels,
   type StoryFieldGradient,
@@ -56,13 +57,18 @@ function loadImage(src: string): Promise<HTMLImageElement> {
 
 function fieldGradientFromImage(img: HTMLImageElement): StoryFieldGradient {
   const sample = document.createElement("canvas");
-  sample.width = 48;
-  sample.height = 48;
+  sample.width = STORY_FIELD_SAMPLE_SIZE;
+  sample.height = STORY_FIELD_SAMPLE_SIZE;
   const sampleCtx = sample.getContext("2d", { willReadFrequently: true });
   if (!sampleCtx) return DEFAULT_STORY_FIELD;
-  sampleCtx.drawImage(img, 0, 0, 48, 48);
+  sampleCtx.drawImage(img, 0, 0, STORY_FIELD_SAMPLE_SIZE, STORY_FIELD_SAMPLE_SIZE);
   try {
-    const { data } = sampleCtx.getImageData(0, 0, 48, 48);
+    const { data } = sampleCtx.getImageData(
+      0,
+      0,
+      STORY_FIELD_SAMPLE_SIZE,
+      STORY_FIELD_SAMPLE_SIZE,
+    );
     return storyFieldGradientFromPixels(data, 4);
   } catch {
     return DEFAULT_STORY_FIELD;
