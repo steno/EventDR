@@ -798,6 +798,10 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "la-lola-new-years-eve-gala-2026-12-31": "2026-12-28T19:00:00.000Z",
   "petit-francois-new-years-eve-2026-12-31": "2026-12-28T19:30:00.000Z",
   "natura-market-2027-01-03": "2026-12-28T20:00:00.000Z",
+  "front-loop-tyson-soul-nye-dinner-2026-12-31": "2026-12-29T12:00:00.000Z",
+  "natura-new-years-eve-dinner-2026-12-31": "2026-12-29T12:30:00.000Z",
+  "twenty-disco-lil-nay-2027-01-01": "2026-12-29T13:00:00.000Z",
+  "hideout-save-the-date-2027-01-02": "2026-12-29T13:30:00.000Z",
   "tiki-bar-nye-dr-jake-ronald-2026-12-31": "2026-12-28T17:00:00.000Z",
   "voyvoy-dominican-party-folklore-2026-12-29": "2026-12-28T16:30:00.000Z",
 };

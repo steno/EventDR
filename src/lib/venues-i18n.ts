@@ -1577,8 +1577,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Kiandy Ranch",
     },
     description: {
-      es: "Rancho con piscina y centro recreativo en El Carril, Villa Isabela — al oeste de la ciudad de Puerto Plata, camino a Playa La Ensenada. Piscina con palapas, fuente de piedra y tarima para noches con cartel. Google Maps clava el pin en el Plus Code RWJJ+WG, horario diurno que cierra alrededor de las 5 PM, y teléfono +1 809-915-1874. Las noches de concierto usan el WhatsApp del flyer. No es la glorieta del parque municipal ni D’Ocean Bar.",
-      fr: "Ranch avec piscine et centre de loisirs à El Carril, Villa Isabela — à l’ouest de Puerto Plata, sur la route de Playa La Ensenada. Piscine à palapas, fontaine en pierre et scène pour les soirées à l’affiche. Google Maps épingle le Plus Code RWJJ+WG, des horaires de jour qui ferment vers 17 h, et le téléphone +1 809-915-1874. Les nuits de concert passent par le WhatsApp du flyer. Pas la gloriette du parc municipal, ni D’Ocean Bar.",
+      es: "Rancho con piscina y centro recreativo en El Carril, Villa Isabela — al oeste de la ciudad de Puerto Plata, camino a Playa La Ensenada. Piscina con palapas, fuente de piedra y tarima para noches con cartel. El horario diurno cierra alrededor de las 5 PM; teléfono +1 809-915-1874. Las noches de concierto usan el WhatsApp del flyer. No es la glorieta del parque municipal ni D’Ocean Bar.",
+      fr: "Ranch avec piscine et centre de loisirs à El Carril, Villa Isabela — à l’ouest de Puerto Plata, sur la route de Playa La Ensenada. Piscine à palapas, fontaine en pierre et scène pour les soirées à l’affiche. En journée, fermeture vers 17 h ; téléphone +1 809-915-1874. Les nuits de concert passent par le WhatsApp du flyer. Pas la gloriette du parc municipal, ni D’Ocean Bar.",
     },
   },
   "plaza-40": {
@@ -1627,14 +1627,14 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Ashley Bar and Lounge",
     },
     description: {
-      es: "Bar y lounge de esquina en la Av. 27 de Febrero, justo frente al Parque Central de Luperón — fachada de mármol negro, cócteles y noches de DJ en el pueblo de Luperón, al oeste de la ciudad de Puerto Plata. Google Maps marca Plus Code V2RQ+WGC y teléfono +1 809-571-8169; confirma puertas y carteles en Instagram @ashley_bar_and_lounge. No es un bar de la Av. 27 de Febrero en Puerto Plata ciudad.",
-      fr: "Bar-lounge d’angle sur l’Av. 27 de Febrero, juste en face du Parque Central de Luperón — façade en marbre noir, cocktails et soirées DJ dans le bourg de Luperón, à l’ouest de la ville de Puerto Plata. Google Maps indique le Plus Code V2RQ+WGC et le téléphone +1 809-571-8169 ; confirmez l’ouverture et les affiches sur Instagram @ashley_bar_and_lounge. Ce n’est pas un bar de l’Av. 27 de Febrero dans Puerto Plata ville.",
+      es: "Bar y lounge de esquina en la Av. 27 de Febrero, justo frente al Parque Central de Luperón — fachada de mármol negro, cócteles y noches de DJ en el pueblo de Luperón, al oeste de la ciudad de Puerto Plata. Teléfono +1 809-571-8169; confirma puertas y carteles en Instagram @ashley_bar_and_lounge. No es un bar de la Av. 27 de Febrero en Puerto Plata ciudad.",
+      fr: "Bar-lounge d’angle sur l’Av. 27 de Febrero, juste en face du Parque Central de Luperón — façade en marbre noir, cocktails et soirées DJ dans le bourg de Luperón, à l’ouest de la ville de Puerto Plata. Téléphone +1 809-571-8169 ; confirmez l’ouverture et les affiches sur Instagram @ashley_bar_and_lounge. Ce n’est pas un bar de l’Av. 27 de Febrero dans Puerto Plata ville.",
     },
   },
   "brasero-brazilian-steakhouse": {
     description: {
-      es: "Steakhouse brasileño ahora dentro de Green One Playa Dorada / Playa Dorada Golf Club — picanha, parrilla y cenas con cartel. Pin de Google Maps 19.7673844,-70.642938; teléfono +1 829-775-2602 · Instagram @brasero.do. Fichas viejas aún citan el salón de playa anterior en Q9C2+QWR.",
-      fr: "Steakhouse brésilien désormais dans Green One Playa Dorada / Playa Dorada Golf Club — picanha, grillades et dîners à l’affiche. Pin Google Maps 19.7673844,-70.642938 ; téléphone +1 829-775-2602 · Instagram @brasero.do. D’anciennes fiches citent encore l’ancienne salle face à la plage au Q9C2+QWR.",
+      es: "Steakhouse brasileño en Green One, Playa Dorada Golf Club — una casa blanca con galería y persianas rojas entre palmeras, con picanha, parrilla y noches de cena con artistas en vivo. Reservas +1 829-775-2602 · Instagram @brasero.do.",
+      fr: "Steakhouse brésilien à Green One, Playa Dorada Golf Club — une maison blanche à véranda et volets rouges sous les palmiers, avec picanha, grillades et dîners animés par des artistes live. Réservations +1 829-775-2602 · Instagram @brasero.do.",
     },
   },
 };

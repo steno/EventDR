@@ -305,6 +305,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "kibayo-cabarete": "kibayo-cabarete-entrance.jpg",
   // POP-supplied interior club stage / ASHLEY BAR AND LOUNGE LED wall (Parque de Luperón).
   "ashley-bar-and-lounge-luperon": "ashley-bar-and-lounge-luperon-interior.jpg",
+  // POP-supplied night exterior of the veranda house at Playa Dorada Golf Club.
+  "brasero-brazilian-steakhouse": "brasero-brazilian-steakhouse-exterior.jpg",
 };
 
 /** Ordered venue gallery slides when a venue has more than one place photo. */
@@ -322,6 +324,18 @@ const VENUE_GALLERY_SLIDES: Record<
       file: "ashley-bar-and-lounge-luperon-exterior.jpg",
       objectPosition: "object-center",
       label: "Exterior",
+    },
+  ],
+  "brasero-brazilian-steakhouse": [
+    {
+      file: "brasero-brazilian-steakhouse-exterior.jpg",
+      objectPosition: "object-[50%_62%]",
+      label: "Exterior",
+    },
+    {
+      file: "brasero-brazilian-steakhouse-interior.jpg",
+      objectPosition: "object-[50%_65%]",
+      label: "Inside",
     },
   ],
 };
@@ -381,6 +395,8 @@ const VENUE_HERO_OBJECT_POSITION: Record<string, string> = {
   "kibayo-cabarete": "object-bottom",
   // Interior club shot — keep the glowing ASHLEY LED wall and live band stage framed in wide crops.
   "ashley-bar-and-lounge-luperon": "object-[50%_38%]",
+  // Portrait photo: keep the lit sign and veranda in wide crops.
+  "brasero-brazilian-steakhouse": "object-[50%_62%]",
 };
 
 export function getVenueHeroObjectPosition(slug: string): string {

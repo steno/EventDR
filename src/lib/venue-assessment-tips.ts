@@ -1690,11 +1690,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "ibiza-lounge-cabarete": {
-    body: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club (QH7H+46) — Ataby/Afrodita electronic nights and vinyl bills like Noche de Vinilos on @ibizacabarete; use that Maps pin and confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
+    body: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — Ataby/Afrodita electronic nights and vinyl bills like Noche de Vinilos on @ibizacabarete; confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
     localized: {
-      en: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club (QH7H+46) — Ataby/Afrodita electronic nights and vinyl bills like Noche de Vinilos on @ibizacabarete; use that Maps pin and confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
-      es: "Lounge en Kite Beach en Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club (QH7H+46) — noches electrónicas Ataby/Afrodita y carteles de vinilo como Noche de Vinilos en @ibizacabarete; usa ese pin de Maps y confirma la entrada en el IG del evento antes de tratarlo como Aura en Calle Principal.",
-      fr: "Lounge Kite Beach à Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club (QH7H+46) — soirées électro Ataby/Afrodita et affiches vinyle comme Noche de Vinilos sur @ibizacabarete ; utilisez ce pin Maps et confirmez l’entrée sur l’IG de l’événement avant de le prendre pour Aura sur Calle Principal.",
+      en: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — Ataby/Afrodita electronic nights and vinyl bills like Noche de Vinilos on @ibizacabarete; confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
+      es: "Lounge en Kite Beach en Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — noches electrónicas Ataby/Afrodita y carteles de vinilo como Noche de Vinilos en @ibizacabarete; confirma la entrada en el IG del evento antes de tratarlo como Aura en Calle Principal.",
+      fr: "Lounge Kite Beach à Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — soirées électro Ataby/Afrodita et affiches vinyle comme Noche de Vinilos sur @ibizacabarete ; confirmez l’entrée sur l’IG de l’événement avant de le prendre pour Aura sur Calle Principal.",
     },
   },
   "steven-cafe-sosua": {
@@ -1762,27 +1762,27 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "kibayo-cabarete": {
-    body: "Lagoon group stay at Tropical Goleta (QH6C+MQ), off the Cabarete main strip — open thatch pavilion and billed nights like TIDES; pin Kibayo Cabarete, not a Kite Beach bar, and call +1 829-972-6343 or check @kibayocabarete before you taxi out.",
+    body: "Lagoon group stay at Tropical Goleta, off the Cabarete main strip — open thatch pavilion and billed nights like TIDES; pin Kibayo Cabarete, not a Kite Beach bar, and call +1 829-972-6343 or check @kibayocabarete before you taxi out.",
     localized: {
-      en: "Lagoon group stay at Tropical Goleta (QH6C+MQ), off the Cabarete main strip — open thatch pavilion and billed nights like TIDES; pin Kibayo Cabarete, not a Kite Beach bar, and call +1 829-972-6343 or check @kibayocabarete before you taxi out.",
-      es: "Estancia de grupo en la laguna de Tropical Goleta (QH6C+MQ), fuera de la franja principal de Cabarete — pabellón de palma y noches con cartel como TIDES; clava Kibayo Cabarete, no un bar de Kite Beach, y llama al +1 829-972-6343 o mira @kibayocabarete antes del taxi.",
-      fr: "Séjour de groupe sur la lagune de Tropical Goleta (QH6C+MQ), hors de la rue principale de Cabarete — pavillon en palme et soirées à l’affiche comme TIDES ; épinglez Kibayo Cabarete, pas un bar de Kite Beach, et appelez le +1 829-972-6343 ou vérifiez @kibayocabarete avant le taxi.",
+      en: "Lagoon group stay at Tropical Goleta, off the Cabarete main strip — open thatch pavilion and billed nights like TIDES; pin Kibayo Cabarete, not a Kite Beach bar, and call +1 829-972-6343 or check @kibayocabarete before you taxi out.",
+      es: "Estancia de grupo en la laguna de Tropical Goleta, fuera de la franja principal de Cabarete — pabellón de palma y noches con cartel como TIDES; clava Kibayo Cabarete, no un bar de Kite Beach, y llama al +1 829-972-6343 o mira @kibayocabarete antes del taxi.",
+      fr: "Séjour de groupe sur la lagune de Tropical Goleta, hors de la rue principale de Cabarete — pavillon en palme et soirées à l’affiche comme TIDES ; épinglez Kibayo Cabarete, pas un bar de Kite Beach, et appelez le +1 829-972-6343 ou vérifiez @kibayocabarete avant le taxi.",
     },
   },
   "ashley-bar-and-lounge-luperon": {
-    body: "Corner lounge on Av. 27 de Febrero across from Parque Central in Luperón town (Plus Code V2RQ+WGC) — west of Puerto Plata city, not Puerto Plata’s downtown Av. 27 de Febrero. Call +1 809-571-8169 or check @ashley_bar_and_lounge to confirm doors and billed DJ nights before making the coastal drive.",
+    body: "Corner lounge on Av. 27 de Febrero across from Parque Central in Luperón town — west of Puerto Plata city, not Puerto Plata’s downtown Av. 27 de Febrero. Call +1 809-571-8169 or check @ashley_bar_and_lounge to confirm doors and billed DJ nights before making the coastal drive.",
     localized: {
-      en: "Corner lounge on Av. 27 de Febrero across from Parque Central in Luperón town (Plus Code V2RQ+WGC) — west of Puerto Plata city, not Puerto Plata’s downtown Av. 27 de Febrero. Call +1 809-571-8169 or check @ashley_bar_and_lounge to confirm doors and billed DJ nights before making the coastal drive.",
-      es: "Lounge de esquina en la Av. 27 de Febrero frente al Parque Central del pueblo de Luperón (Plus Code V2RQ+WGC) — al oeste de la ciudad de Puerto Plata, no la Av. 27 de Febrero del centro de Puerto Plata. Llama al +1 809-571-8169 o revisa @ashley_bar_and_lounge para confirmar puertas y noches de DJ antes de manejar hasta allá.",
-      fr: "Lounge d’angle sur l’Av. 27 de Febrero face au Parque Central du bourg de Luperón (Plus Code V2RQ+WGC) — à l’ouest de la ville de Puerto Plata, pas l’Av. 27 de Febrero du centre de Puerto Plata. Appelez le +1 809-571-8169 ou vérifiez @ashley_bar_and_lounge pour confirmer l’ouverture et les soirées DJ avant de faire la route.",
+      en: "Corner lounge on Av. 27 de Febrero across from Parque Central in Luperón town — west of Puerto Plata city, not Puerto Plata’s downtown Av. 27 de Febrero. Call +1 809-571-8169 or check @ashley_bar_and_lounge to confirm doors and billed DJ nights before making the coastal drive.",
+      es: "Lounge de esquina en la Av. 27 de Febrero frente al Parque Central del pueblo de Luperón — al oeste de la ciudad de Puerto Plata, no la Av. 27 de Febrero del centro de Puerto Plata. Llama al +1 809-571-8169 o revisa @ashley_bar_and_lounge para confirmar puertas y noches de DJ antes de manejar hasta allá.",
+      fr: "Lounge d’angle sur l’Av. 27 de Febrero face au Parque Central du bourg de Luperón — à l’ouest de la ville de Puerto Plata, pas l’Av. 27 de Febrero du centre de Puerto Plata. Appelez le +1 809-571-8169 ou vérifiez @ashley_bar_and_lounge pour confirmer l’ouverture et les soirées DJ avant de faire la route.",
     },
   },
   "brasero-brazilian-steakhouse": {
-    body: "Brazilian grill dinner inside Green One / Playa Dorada Golf Club — use the current Maps pin, not the old beach-room listing at Q9C2+QWR. Reserve +1 829-775-2602 for the 31 Dec Ray Junior dinner from 6 PM; this is a sit-down steakhouse night, not Twenty’s mall countdown.",
+    body: "Brazilian grill dinner inside Green One / Playa Dorada Golf Club, with tables on the veranda or indoors. Reserve +1 829-775-2602 for the 31 Dec Ray Junior dinner from 6 PM; this is a sit-down steakhouse night, not Twenty’s mall countdown.",
     localized: {
-      en: "Brazilian grill dinner inside Green One / Playa Dorada Golf Club — use the current Maps pin, not the old beach-room listing at Q9C2+QWR. Reserve +1 829-775-2602 for the 31 Dec Ray Junior dinner from 6 PM; this is a sit-down steakhouse night, not Twenty’s mall countdown.",
-      es: "Cena de parrilla brasileña dentro de Green One / Playa Dorada Golf Club — usa el pin actual de Maps, no la ficha vieja del salón de playa en Q9C2+QWR. Reserva al +1 829-775-2602 para la cena de Ray Junior del 31 dic desde las 6 PM; es noche de steakhouse sentado, no la cuenta regresiva de Twenty en el mall.",
-      fr: "Dîner grill brésilien dans Green One / Playa Dorada Golf Club — utilisez le pin Maps actuel, pas l’ancienne fiche de la salle plage au Q9C2+QWR. Réservez au +1 829-775-2602 pour le dîner Ray Junior du 31 déc. dès 18 h ; soirée steakhouse assise, pas le compte à rebours de Twenty au mall.",
+      en: "Brazilian grill dinner inside Green One / Playa Dorada Golf Club, with tables on the veranda or indoors. Reserve +1 829-775-2602 for the 31 Dec Ray Junior dinner from 6 PM; this is a sit-down steakhouse night, not Twenty’s mall countdown.",
+      es: "Cena de parrilla brasileña dentro de Green One / Playa Dorada Golf Club, con mesas en la galería o adentro. Reserva al +1 829-775-2602 para la cena de Ray Junior del 31 dic desde las 6 PM; es noche de steakhouse sentado, no la cuenta regresiva de Twenty en el mall.",
+      fr: "Dîner grill brésilien dans Green One / Playa Dorada Golf Club, avec des tables sous la véranda ou à l’intérieur. Réservez au +1 829-775-2602 pour le dîner Ray Junior du 31 déc. dès 18 h ; soirée steakhouse assise, pas le compte à rebours de Twenty au mall.",
     },
   },
 };

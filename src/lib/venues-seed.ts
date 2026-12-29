@@ -2874,7 +2874,7 @@ export const SEED_VENUES: Venue[] = [
     name: "Kiandy Ranch",
     city: "Villa Isabela",
     description:
-      "Pool ranch and recreation center in El Carril, Villa Isabela — west of Puerto Plata city, on the road toward Playa La Ensenada. Palapa pool, stone fountain, and a stage for billed nights. Google Maps pins Plus Code RWJJ+WG, lists daytime hours closing around 5 PM, and phone +1 809-915-1874. Concert nights use the flyer WhatsApp. Not the municipal park glorieta and not D’Ocean Bar.",
+      "Pool ranch and recreation center in El Carril, Villa Isabela — west of Puerto Plata city, on the road toward Playa La Ensenada. Palapa pool, stone fountain, and a stage for billed nights. Daytime hours close around 5 PM; phone +1 809-915-1874. Concert nights use the flyer WhatsApp. Not the municipal park glorieta and not D’Ocean Bar.",
     // Google Maps place Kiandy Ranch — 19.8323319, -71.0686992 (Plus Code RWJJ+WG).
     lat: 19.8323319,
     lng: -71.0686992,
@@ -2942,7 +2942,7 @@ export const SEED_VENUES: Venue[] = [
     name: "Ashley Bar and Lounge",
     city: "Luperón",
     description:
-      "Corner bar and lounge on Av. 27 de Febrero directly across from Parque Central de Luperón — black-marble facade, cocktails, and late DJ nights in Luperón town, west of Puerto Plata city. Google Maps pins Plus Code V2RQ+WGC and phone +1 809-571-8169; confirm doors and billed nights on Instagram @ashley_bar_and_lounge. Not a Puerto Plata city bar on Av. 27 de Febrero.",
+      "Corner bar and lounge on Av. 27 de Febrero directly across from Parque Central de Luperón — black-marble facade, cocktails, and late DJ nights in Luperón town, west of Puerto Plata city. Phone +1 809-571-8169; confirm doors and billed nights on Instagram @ashley_bar_and_lounge. Not a Puerto Plata city bar on Av. 27 de Febrero.",
     // Google Maps place Ashley Bar and Lounge — 19.892318, -70.961228 (Plus Code V2RQ+WGC, frente al Parque Central de Luperón, Av. 27 de Febrero, Luperón 57000).
     lat: 19.892318,
     lng: -70.961228,
@@ -2959,7 +2959,7 @@ export const SEED_VENUES: Venue[] = [
     name: "Brasero Brazilian Steakhouse",
     city: "Playa Dorada",
     description:
-      "Brazilian steakhouse now inside Green One Playa Dorada / Playa Dorada Golf Club — picanha, grill plates, and billed dinner nights. Google Maps pin 19.7673844,-70.642938; phone +1 829-775-2602 · Instagram @brasero.do. Older listings still cite the former beach room at Q9C2+QWR.",
+      "Brazilian steakhouse at Green One, Playa Dorada Golf Club — a white veranda house with red shutters under the palms, serving picanha, grill plates and dinner nights with live acts. Reservations +1 829-775-2602 · Instagram @brasero.do.",
     // Live Google Maps place pin for Brasero Brazilian Steakhouse (checked 2026-12-28). Address text still shows former Q9C2+QWR Green One; current pin sits inland at the Playa Dorada golf / Green One complex, not the old beach-view room at 19.772025,-70.647697.
     lat: 19.7673844,
     lng: -70.642938,

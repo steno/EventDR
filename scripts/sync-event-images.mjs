@@ -684,6 +684,18 @@ const FILE_TO_EVENT_ID = {
     "tiki-bar-nye-dr-jake-ronald-2026-12-31",
   "brasero-ray-junior-nye-dinner-2026-12-31.jpg":
     "brasero-ray-junior-nye-dinner-2026-12-31",
+  "front-loop-tyson-soul-nye-dinner-2026-12-31.jpg":
+    "front-loop-tyson-soul-nye-dinner-2026-12-31",
+  "natura-new-years-eve-dinner-2026-12-31.jpg":
+    "natura-new-years-eve-dinner-2026-12-31",
+  "twenty-disco-lil-nay-2027-01-01.jpg":
+    "twenty-disco-lil-nay-2027-01-01",
+  "hideout-save-the-date-2027-01-02.jpg":
+    "hideout-save-the-date-2027-01-02",
+  "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg":
+    "natura-new-years-eve-dinner-menu-en-2026-12-31",
+  "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg":
+    "natura-new-years-eve-dinner-menu-es-2026-12-31",
   "aura-eduardo-abi-harb-violin-2026-12-31.jpg":
     "aura-eduardo-abi-harb-violin-2026-12-31",
   "petit-francois-new-years-eve-2026-12-31.jpg":
@@ -1870,6 +1882,10 @@ const FILE_TO_VENUE_SLUG = {
     "ashley-bar-and-lounge-luperon-interior",
   "ashley-bar-and-lounge-luperon-exterior.jpg":
     "ashley-bar-and-lounge-luperon-exterior",
+  "brasero-brazilian-steakhouse-exterior.jpg":
+    "brasero-brazilian-steakhouse-exterior",
+  "brasero-brazilian-steakhouse-interior.jpg":
+    "brasero-brazilian-steakhouse-interior",
   "ya-habibi-cabarete-screens.jpg": "ya-habibi-cabarete",
   "steven-cafe-sosua-sunset.jpg": "steven-cafe-sosua",
   "steven-cafe-sosua-patio.jpg": "steven-cafe-sosua",

@@ -947,6 +947,14 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "natura-market-2026-10-04": "natura-market-2026-10-04.jpg",
   "natura-market-2026-11-01": "natura-market-2026-11-01.jpg",
   "natura-market-2027-01-03": "natura-market-2027-01-03.jpg",
+  "front-loop-tyson-soul-nye-dinner-2026-12-31":
+    "front-loop-tyson-soul-nye-dinner-2026-12-31.jpg",
+  "natura-new-years-eve-dinner-2026-12-31":
+    "natura-new-years-eve-dinner-2026-12-31.jpg",
+  "twenty-disco-lil-nay-2027-01-01":
+    "twenty-disco-lil-nay-2027-01-01.jpg",
+  "hideout-save-the-date-2027-01-02":
+    "hideout-save-the-date-2027-01-02.jpg",
   // Filename bump — Domingo de Desacato flyer (replaces Domingo de Calle art).
   "disco-club-domingo-de-calle": "disco-club-domingo-de-desacato.jpg",
   "licor-lab-car-show-2026-10-10": "licor-lab-car-show-2026-10-10.jpg",
@@ -1840,6 +1848,10 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "disco-club-domingo-de-calle": "object-center",
   "natura-market-2026-11-01": "object-center",
   "natura-market-2027-01-03": "object-center",
+  "front-loop-tyson-soul-nye-dinner-2026-12-31": "object-center",
+  "natura-new-years-eve-dinner-2026-12-31": "object-center",
+  "twenty-disco-lil-nay-2027-01-01": "object-top",
+  "hideout-save-the-date-2027-01-02": "object-center",
   "natura-cabana-halloween-2026-10-31": "object-center",
   "blue-ice-halloween-chimbala-2026-10-31": "object-center",
   "amarea-one-last-escape-2026-11-07": "object-center",
@@ -2009,6 +2021,23 @@ const EVENT_GALLERY_SLIDES: Record<
   string,
   Array<{ file: string; venueSlug?: string; label?: string }>
 > = {
+  "natura-new-years-eve-dinner-2026-12-31": [
+    {
+      file: "natura-new-years-eve-dinner-2026-12-31.jpg",
+      venueSlug: "natura-cabana",
+      label: "New Year’s dinner",
+    },
+    {
+      file: "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg",
+      venueSlug: "natura-cabana",
+      label: "Menu (English)",
+    },
+    {
+      file: "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg",
+      venueSlug: "natura-cabana",
+      label: "Menú (español)",
+    },
+  ],
   "petit-francois-new-years-eve-2026-12-31": [
     {
       file: "petit-francois-new-years-eve-2026-12-31.jpg",
@@ -3343,6 +3372,12 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "natura-market-2026-10-04.jpg",
   "natura-market-2026-11-01.jpg",
   "natura-market-2027-01-03.jpg",
+  "front-loop-tyson-soul-nye-dinner-2026-12-31.jpg",
+  "natura-new-years-eve-dinner-2026-12-31.jpg",
+  "twenty-disco-lil-nay-2027-01-01.jpg",
+  "hideout-save-the-date-2027-01-02.jpg",
+  "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg",
+  "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg",
   "disco-club-domingo-de-calle.jpg",
   "licor-lab-car-show-2026-10-10.jpg",
   "petit-francois-friday-karaoke.jpg",

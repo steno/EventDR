@@ -14285,10 +14285,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "brasero-ray-junior-nye-dinner-2026-12-31",
-    body: "Sit-down NYE dinner at 6 PM with Ray Junior at Brasero, the Brazilian steakhouse now inside Green One / Playa Dorada Golf Club. Book +1 829-775-2602; dinner price isn’t printed, and this is an early restaurant send-off rather than Twenty’s later mall countdown. Use the current Maps pin — older listings still point at the former beach room.",
+    body: "Sit-down NYE dinner at 6 PM with Ray Junior at Brasero, the Brazilian steakhouse now inside Green One / Playa Dorada Golf Club. Book +1 829-775-2602; dinner price isn’t printed, and this is an early restaurant send-off rather than Twenty’s later mall countdown.",
     localized: {
-      es: "Cena de fin de año sentada a las 6 PM con Ray Junior en Brasero, el steakhouse brasileño ahora dentro de Green One / Playa Dorada Golf Club. Reserva al +1 829-775-2602; el precio de la cena no figura, y es una despedida temprana de restaurante, no la cuenta regresiva más tarde de Twenty en el mall. Usa el pin actual de Maps — fichas viejas aún apuntan al salón de playa anterior.",
-      fr: "Dîner assis du réveillon à 18 h avec Ray Junior au Brasero, le steakhouse brésilien désormais dans Green One / Playa Dorada Golf Club. Réservez au +1 829-775-2602 ; le prix du dîner n’est pas imprimé, et c’est un au revoir tôt au restaurant, pas le compte à rebours plus tardif de Twenty au mall. Utilisez le pin Maps actuel — d’anciennes fiches pointent encore vers l’ancienne salle plage.",
+      es: "Cena de fin de año sentada a las 6 PM con Ray Junior en Brasero, el steakhouse brasileño ahora dentro de Green One / Playa Dorada Golf Club. Reserva al +1 829-775-2602; el precio de la cena no figura, y es una despedida temprana de restaurante, no la cuenta regresiva más tarde de Twenty en el mall.",
+      fr: "Dîner assis du réveillon à 18 h avec Ray Junior au Brasero, le steakhouse brésilien désormais dans Green One / Playa Dorada Golf Club. Réservez au +1 829-775-2602 ; le prix du dîner n’est pas imprimé, et c’est un au revoir tôt au restaurant, pas le compte à rebours plus tardif de Twenty au mall.",
     },
     priceFeel: "varies",
     priceNote: "Dinner price TBA · +1 829-775-2602 · @brasero.do",
@@ -14372,5 +14372,77 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — SUNDAY, JAN 3; 10:30 AM–3 PM; local goods, food, art, community, DJ set; free entry; dogs welcome on a leash. Same date and hours on naturacabana.com/events, checked 28 Dec 2026. DJ not named; card acceptance not stated.",
     updatedAt: "2026-12-28T20:00:00.000Z",
+  },
+  {
+    eventId: "front-loop-tyson-soul-nye-dinner-2026-12-31",
+    body: "There are four hours between dinner and the band, so book the table for when you want to eat, not for when the music starts. Eat late if you want one seating that runs into Tyson Soul at ten and midnight on the beach.",
+    localized: {
+      es: "Hay cuatro horas entre la cena y la banda, así que reserva según cuándo quieras comer, no según la música. Cena tarde si quieres una sola mesa que llegue hasta Tyson Soul a las diez y la medianoche en la playa.",
+      fr: "Quatre heures séparent le dîner du concert : réservez selon l’heure où vous voulez manger, pas selon la musique. Dînez tard pour garder la même table jusqu’à Tyson Soul à 22 h et minuit sur la plage.",
+    },
+    priceFeel: "varies",
+    priceNote: "Dinner price not printed — reserve +1 849-591-1497",
+    priceNoteLocalized: {
+      es: "Precio de la cena no impreso — reserva al +1 849-591-1497",
+      fr: "Prix du dîner non imprimé — réservez au +1 849-591-1497",
+    },
+    attribution: "POP research · Front Loop NYE dinner flyer",
+    researchNotes:
+      "Editor flyer — New Year's Eve SPECIAL DINNER; live music featuring Tyson Soul Experience; DECEMBER 31, 2026; DINNER 6 PM · LIVE MUSIC 10 PM. Venue not printed; editor confirmed Front Loop Cabarete. Phone from the saved venue record.",
+    updatedAt: "2026-12-29T12:00:00.000Z",
+  },
+  {
+    eventId: "natura-new-years-eve-dinner-2026-12-31",
+    body: "The quiet choice for the last night of the year: a set dinner by the water, with lobster on the menu and tax and service already in the price. Vegetarians get a proper main in the sweet potato gnocchi. Seats are limited, so call rather than turn up.",
+    localized: {
+      es: "La opción tranquila para la última noche del año: cena de menú junto al mar, con langosta en la carta y servicio e impuestos ya incluidos. Los vegetarianos tienen un fondo de verdad con el gnocchi de batata. Los cupos son limitados, así que llama antes de ir.",
+      fr: "Le choix calme pour la dernière nuit de l’année : un dîner au menu face à la mer, avec langouste à la carte, service et taxe déjà compris. Les végétariens ont un vrai plat avec les gnocchis de patate douce. Places limitées : appelez avant de venir.",
+    },
+    priceFeel: "upscale",
+    priceNote: "US$98 per person, service and tax included — kids menu US$20",
+    priceNoteLocalized: {
+      es: "US$98 por persona, servicio e ITBIS incluidos — menú de niños US$20",
+      fr: "US$98 par personne, service et taxe compris — menu enfant US$20",
+    },
+    attribution: "POP research · naturacabana.com New Year’s Eve dinner page and menu",
+    researchNotes:
+      "naturacabana.com event page, flyer and PDF menu checked 28 Dec 2026 — 31 Dec 6:00 PM to 1 Jan 1:00 AM; $98 PP; kids menu $20; 10% service and 18% ITBIS included; amuse-bouche, live music, DJ, toast, party favors; advance reservations required; +1 849-214-7010. Dollar sign read as US dollars.",
+    updatedAt: "2026-12-29T12:30:00.000Z",
+  },
+  {
+    eventId: "twenty-disco-lil-nay-2027-01-01",
+    body: "A New Year’s Day show for anyone who still has energy after the countdown. The flyer gives no door time or cover, so message the club that afternoon before you set out for the mall.",
+    localized: {
+      es: "Un show de Año Nuevo para quien todavía tenga energía después de la cuenta regresiva. El flyer no trae hora ni cover, así que escríbele a la disco esa misma tarde antes de salir para el mall.",
+      fr: "Un show du jour de l’An pour ceux qui ont encore de l’énergie après le compte à rebours. Le flyer ne donne ni heure ni cover : écrivez au club l’après-midi même avant de partir pour le mall.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — ask @twenty_disco_lounge",
+    priceNoteLocalized: {
+      es: "Cover no impreso — pregunta a @twenty_disco_lounge",
+      fr: "Cover non imprimé — demandez à @twenty_disco_lounge",
+    },
+    attribution: "POP research · @twenty_disco_lounge Lil Nay flyer",
+    researchNotes:
+      "Editor flyer and caption — LIL NAY; VIERNES 1 DE ENERO; Playa Dorada Mall; Invita Santana Events. Caption posted 28 Dec ends with FELIZ DIA DE LOS INOCENTES; flagged to the editor, who asked to list it. No independent confirmation found. Recheck before promoting.",
+    updatedAt: "2026-12-29T13:00:00.000Z",
+  },
+  {
+    eventId: "hideout-save-the-date-2027-01-02",
+    body: "All anyone outside the bar knows is the date. Keep the Saturday loose and check their Instagram in the days before; if the reveal isn’t your thing, you have lost nothing by waiting.",
+    localized: {
+      es: "Fuera del bar solo se sabe la fecha. Deja el sábado abierto y revisa su Instagram en los días previos; si el anuncio no es lo tuyo, no pierdes nada por esperar.",
+      fr: "Hors du bar, on ne connaît que la date. Gardez votre samedi souple et surveillez leur Instagram les jours d’avant ; si l’annonce ne vous tente pas, vous n’aurez rien perdu à attendre.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover to be announced — @thehideoutpop",
+    priceNoteLocalized: {
+      es: "Cover por anunciar — @thehideoutpop",
+      fr: "Cover à annoncer — @thehideoutpop",
+    },
+    attribution: "POP research · The Hideout save-the-date flyer",
+    researchNotes:
+      "Editor flyer — SAVE THE DATE 02.01.2027; THE HIDEOUT. Editor says it is a surprise, still to be announced. Date read day-first as 2 January 2027 (Saturday). Update when the line-up is revealed.",
+    updatedAt: "2026-12-29T13:30:00.000Z",
   },
 ];
