@@ -14429,21 +14429,21 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "hideout-save-the-date-2027-01-02",
-    body: "All anyone outside the bar knows is the date. Keep the Saturday loose and check their Instagram in the days before; if the reveal isn’t your thing, you have lost nothing by waiting.",
+    body: "Saturday 9 PM upstairs on Luis Ginebra: Shiny Disco Balls with Yona Ramz. Cover is still not printed, so message @thehideoutpop before you climb past Cigar Town — this is a lounge disco night, not Chameleon’s Yoan Retro show the same Saturday in Sosúa.",
     localized: {
-      es: "Fuera del bar solo se sabe la fecha. Deja el sábado abierto y revisa su Instagram en los días previos; si el anuncio no es lo tuyo, no pierdes nada por esperar.",
-      fr: "Hors du bar, on ne connaît que la date. Gardez votre samedi souple et surveillez leur Instagram les jours d’avant ; si l’annonce ne vous tente pas, vous n’aurez rien perdu à attendre.",
+      es: "Sábado 9 PM arriba en Luis Ginebra: Shiny Disco Balls con Yona Ramz. El cover sigue sin imprimirse, así que escribe a @thehideoutpop antes de subir junto a Cigar Town — es noche disco de lounge, no el show de Yoan Retro de Chameleon el mismo sábado en Sosúa.",
+      fr: "Samedi 21 h à l’étage sur Luis Ginebra : Shiny Disco Balls avec Yona Ramz. Le cover n’est toujours pas imprimé, donc écrivez à @thehideoutpop avant de monter près de Cigar Town — soirée disco lounge, pas le show Yoan Retro de Chameleon le même samedi à Sosúa.",
     },
     priceFeel: "varies",
-    priceNote: "Cover to be announced — @thehideoutpop",
+    priceNote: "Cover not printed — @thehideoutpop · +1 809-690-2559",
     priceNoteLocalized: {
-      es: "Cover por anunciar — @thehideoutpop",
-      fr: "Cover à annoncer — @thehideoutpop",
+      es: "Cover no impreso — @thehideoutpop · +1 809-690-2559",
+      fr: "Cover non imprimé — @thehideoutpop · +1 809-690-2559",
     },
-    attribution: "POP research · The Hideout save-the-date flyer",
+    attribution: "POP research · The Hideout Shiny Disco Balls flyer",
     researchNotes:
-      "Editor flyer — SAVE THE DATE 02.01.2027; THE HIDEOUT. Editor says it is a surprise, still to be announced. Date read day-first as 2 January 2027 (Saturday). Update when the line-up is revealed.",
-    updatedAt: "2026-12-29T13:30:00.000Z",
+      "Editor flyer — SHINY DISCO BALLS; 02.01.2027; 21:00; YONA RAMZ; RESERVACIONES @THEHIDEOUTPOP. Date read day-first as Saturday 2 January 2027. Replaces the earlier save-the-date hero. Cover not printed — callForPricing. photoTags yonaramzmusic from prior catalog confirmation. Google/Places pin 19.78886,-70.677546 matches saved The Hideout pin at Av. Luis Ginebra #56. Age not printed — omitted. Not branded New Year — primary parties.",
+    updatedAt: "2026-12-30T13:00:00.000Z",
   },
   {
     eventId: "hard-rock-running-for-love-2027-03-06",
@@ -14626,5 +14626,113 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — NEW YEAR'S EVE; DJ CHRISTOO; 10:00PM. Flyer does not print venue; editor confirmed Aura Beach Club Cabarete. Dated Thu 31 Dec 2026. Cover not printed — callForPricing. Google Maps Aura Beach Club Cabarete, Calle Principale 5, pin 19.7500769,-70.4070417 matches saved venue pin. Eventbrite NYE feat YounJosh Marley at Aura: headliner 8pm-10pm, doors 6 PM, ages 18+, event to 2 AM. Christoo flyer does not print age — ageHint omitted. photoTags djchristoo. Primary christmas. Distinct from aura-younjosh-marley-nye-2026-12-31 and aura-gatsby-by-the-sea-nye-2026-12-31.",
     updatedAt: "2026-12-29T19:00:00.000Z",
+  },
+  {
+    eventId: "plaza-sinfonica-juvenil-ano-nuevo-2027-01-01",
+    body: "Free 7 PM New Year concert in the downtown park — bring the family, skip the club cover, and expect Christmas classics from the youth orchestra rather than a midnight countdown.",
+    localized: {
+      es: "Concierto gratis de Año Nuevo a las 7 PM en el parque del centro — lleva a la familia, sáltate el cover de club y espera clásicos de Navidad de la orquesta juvenil, no una cuenta regresiva de medianoche.",
+      fr: "Concert gratuit du Nouvel An à 19 h dans le parc du centre — venez en famille, évitez le cover de club, et attendez des classiques de Noël de l’orchestre junior plutôt qu’un compte à rebours de minuit.",
+    },
+    priceFeel: "free",
+    priceNote: "Free family concert — Alcaldía / MIAVISION",
+    priceNoteLocalized: {
+      es: "Concierto familiar gratis — Alcaldía / MIAVISION",
+      fr: "Concert familial gratuit — Alcaldía / MIAVISION",
+    },
+    attribution: "POP research · MIAVISION / Alcaldía Sinfónica Juvenil flyer",
+    researchNotes:
+      "Editor flyer + @miavisiontv caption — RECIBAMOS JUNTOS EL AÑO NUEVO 2027; Viernes 1 de enero de 2027; 7:00 p.m.; Plaza Independencia, Puerto Plata; TOTALMENTE GRATIS PARA TODA LA FAMILIA; Orquesta Sinfónica Juvenil Puertoplateña; Alcaldía de Puerto Plata and MIAVISION. ageHint family from flyer. Primary christmas (Año Nuevo + Christmas classics). Google/Places Independence Park pin 19.797662,-70.693286 matches saved plaza-independencia pin. No independent press listing found as of 30 Dec 2026.",
+    updatedAt: "2026-12-30T15:00:00.000Z",
+  },
+  {
+    eventId: "ojo-welcome-2027-nye-2026-12-31",
+    body: "If you want a Cabarete beach countdown with live DJs, reserve a table early — Ojo is first come, first served, and the flyer never prints cover or start time. Confirm whether Ninafrika’s usual Thursday Latin floor is still on before you plan both.",
+    localized: {
+      es: "Si quieres cuenta regresiva en la playa de Cabarete con DJs en vivo, reserva mesa temprano — en Ojo es por orden de llegada, y el flyer no imprime cover ni hora. Confirma si el piso latino habitual del jueves de Ninafrika sigue en pie antes de planear ambos.",
+      fr: "Si vous voulez un compte à rebours plage à Cabarete avec DJs live, réservez une table tôt — à Ojo c’est premier arrivé, et l’affiche n’imprime ni cover ni heure. Confirmez si le parquet latin habituel du jeudi de Ninafrika tient encore avant de prévoir les deux.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — +1 829-745-8811 / @ojoclubcabarete",
+    priceNoteLocalized: {
+      es: "Cover no impreso — +1 829-745-8811 / @ojoclubcabarete",
+      fr: "Cover non imprimé — +1 829-745-8811 / @ojoclubcabarete",
+    },
+    attribution: "POP research · @ojoclubcabarete Welcome 2027 NYE flyer",
+    researchNotes:
+      "Editor flyer + caption — WELCOME 2027; NYE PARTY; LIVE DJS; JUE.31.DIC; Playa Cabarete; Reservación de mesas sólo por orden de llegada. Cover and start not printed — callForPricing. Primary christmas. Saved LAX/Ojo pin 19.7503643,-70.406125; Places listing OJO CLUB 19.750297,-70.406677 is the same beachfront venue. Weekly ojo-latin-night-thursday also falls on 31 Dec — listed separately; flyer does not say Latin Thursdays is cancelled. Age not printed — omitted.",
+    updatedAt: "2026-12-30T16:00:00.000Z",
+  },
+  {
+    eventId: "the-last-drink-los-de-la-vibra-2027-01-01",
+    body: "New Year’s Day street party by the Guinea bridge with DJ Yosma: cover is not printed, but the flyer does print the useful prices — One and Light at RD$100, Corona RD$150, hookah RD$400 all night.",
+    localized: {
+      es: "Party de calle el Día de Año Nuevo junto al puente de la Guinea con DJ Yosma: el cover no está impreso, pero el flyer sí trae los precios útiles — One y Light a RD$100, Corona RD$150, hookah RD$400 toda la noche.",
+      fr: "Fête de rue le jour de l’An près du pont de la Guinea avec DJ Yosma : le cover n’est pas imprimé, mais l’affiche donne les prix utiles — One et Light à RD$100, Corona RD$150, chicha RD$400 toute la nuit.",
+    },
+    priceFeel: "budget",
+    priceNote: "Cover TBA · One/Light peq RD$100 · Corona RD$150 · hookah RD$400 · @djyosma",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · One/Light peq RD$100 · Corona RD$150 · hookah RD$400 · @djyosma",
+      fr: "Cover à confirmer · One/Light peq RD$100 · Corona RD$150 · chicha RD$400 · @djyosma",
+    },
+    attribution: "POP research · The Last Drink Los de la Vibra Vol. 2.0 flyer",
+    researchNotes:
+      "Editor flyer — Viernes 1 2027; The LAST DRINK; Los de la Vibra VOL. 2.0; Music by DJ YOSMA; One peq $100; Light peq $100; Corona $150; Hooka $400 TODA LA NOCHE; YOU READY | PARTY DE LA PERSONA 2.0; PUENTE DE LA GUINEA. No cover or start time — callForPricing. photoTags djyosma. Saved venue pin 19.795615,-70.695012 is Repuestos Amin Cid at José del Carmen Ariza 85, next to The Last Drink. Age not printed — omitted. Flyer does not brand Año Nuevo — primary parties.",
+    updatedAt: "2026-12-30T14:00:00.000Z",
+  },
+  {
+    eventId: "aruma-fiesta-fin-de-ano-2026-12-31",
+    body: "Late El Batey countdown from 11 PM with Darlin and DJ Ricky — Thursday karaoke is the usual 7:30 bill, so this is a second Aruma night. Drink prices are printed and cover is not; WhatsApp +1 829-405-3888 before you treat the free welcome tequila shot as the door deal.",
+    localized: {
+      es: "Cuenta regresiva tarde en El Batey desde las 11 PM con Darlin y DJ Ricky — el karaoke del jueves es el cartel habitual de las 7:30, así que esta es una segunda noche en Aruma. Los precios de tragos están impresos y el cover no; escribe al WhatsApp +1 829-405-3888 antes de asumir que el shot de tequila de bienvenida es la entrada.",
+      fr: "Compte à rebours tardif à El Batey dès 23 h avec Darlin et DJ Ricky — le karaoké du jeudi est l’affiche habituelle de 19 h 30, donc c’est une seconde soirée à Aruma. Les prix des verres sont imprimés et le cover non ; WhatsApp +1 829-405-3888 avant de traiter le shot de tequila offert comme l’entrée.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · beers $200 · Extra Viejo $1000 · Doble Reserva $1600 · welcome tequila shot free · +1 829-405-3888",
+    priceNoteLocalized: {
+      es: "Cover no impreso · cervezas $200 · Extra Viejo $1000 · Doble Reserva $1600 · shot de tequila de bienvenida gratis · +1 829-405-3888",
+      fr: "Cover non imprimé · bières $200 · Extra Viejo $1000 · Doble Reserva $1600 · shot de tequila offert · +1 829-405-3888",
+    },
+    attribution: "POP research · @arumalounge Fiesta de Fin de Año flyer",
+    researchNotes:
+      "Editor flyer — ARUMA Lounge & Auto Spa; Darlin; DJ Ricky; FIESTA DE FIN DE AÑO; Noche de Deto; Especiales Doble Reserva $1600, Extra Viejo $1000, Cervezas $200; Whisky Johnnie Walker Todos a Bajo Precio; Shot de Tequila GRATIS de Bienvenida; Location El Batey Sosua (Antiguo NYC Drink); A Partir de las 11. Cover and age not printed — callForPricing, ageHint omitted. Primary christmas. Saved Aruma pin 19.771387,-70.506877 matches Antiguo NY/NYC Drink on Pedro Clisante. Distinct from recurring aruma-jueves-karaoke at 7:30 PM the same Thursday. Flyer used as supplied.",
+    updatedAt: "2026-12-30T17:00:00.000Z",
+  },
+  {
+    eventId: "disco-club-happy-new-year-party-2026-12-31",
+    body: "Puerto Plata club countdown across from the Brugal depots — the flyer prints Thursday 31 December and 829-563-9469, not cover or start time. This is not Wednesday’s Ángel Carela gogo night, so don’t carry that door plan into New Year’s Eve.",
+    localized: {
+      es: "Cuenta regresiva de club en Puerto Plata frente a los depósitos Brugal — el flyer imprime jueves 31 de diciembre y 829-563-9469, no el cover ni la hora. No es la noche de gogo con Ángel Carela del miércoles, así que no lleves ese plan de puerta al Año Nuevo.",
+      fr: "Compte à rebours club à Puerto Plata face aux dépôts Brugal — l’affiche imprime jeudi 31 décembre et 829-563-9469, pas le cover ni l’heure. Ce n’est pas la soirée gogo avec Ángel Carela du mercredi, donc n’emportez pas ce plan d’entrée au Nouvel An.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — 829-563-9469 / @latindiscoclubpp",
+    priceNoteLocalized: {
+      es: "Cover no impreso — 829-563-9469 / @latindiscoclubpp",
+      fr: "Cover non imprimé — 829-563-9469 / @latindiscoclubpp",
+    },
+    attribution: "POP research · @latindiscoclubpp Happy New Year Party flyer",
+    researchNotes:
+      "Editor flyer + IG caption @latindiscoclubpp — LATIN DISCO CLUB PRESENTA; JUEVES 31 DE DICIEMBRE; HAPPY NEW YEAR PARTY; Goodbye 2026, welcome 2027; INFORMACIÓN 829-563-9469; AVENIDA CIRCUNVALACIÓN SUR FRENTE A LOS DEPÓSITOS DE BRUGAL, PUERTO PLATA. Caption: despedimos 2026 y recibimos 2027. Cover, start, and age not printed — callForPricing, ageHint omitted. Not a gogo/stripper bill. Primary christmas. Saved disco-club-brugal pin 19.7792778,-70.6690061. Distinct from disco-club-gogo-angel-carela-2026-12-30. Flyer used as supplied.",
+    updatedAt: "2026-12-30T18:00:00.000Z",
+  },
+  {
+    eventId: "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31",
+    body: "Last billed night on the Luis Ginebra rooftop, with Sebastián Cross and Chris Plasencia until sunrise. Cover and start are not printed; reserve 829-374-7028, and don’t mix it with Ambar’s New Year On Top the same night on the same street.",
+    localized: {
+      es: "Última noche anunciada en el rooftop de Luis Ginebra, con Sebastián Cross y Chris Plasencia hasta que salga el sol. El cover y la hora no están impresos; reserva 829-374-7028, y no la mezcles con New Year On Top de Ambar la misma noche en la misma calle.",
+      fr: "Dernière nuit annoncée sur le rooftop Luis Ginebra, avec Sebastián Cross et Chris Plasencia jusqu’au lever du soleil. Le cover et l’heure ne sont pas imprimés ; réservez 829-374-7028, et ne la confondez pas avec New Year On Top d’Ambar le même soir dans la même rue.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — 829-374-7028 / @meclaorooftop",
+    priceNoteLocalized: {
+      es: "Cover no impreso — 829-374-7028 / @meclaorooftop",
+      fr: "Cover non imprimé — 829-374-7028 / @meclaorooftop",
+    },
+    attribution: "POP research · @meclaorooftop Happy New Year flyer",
+    researchNotes:
+      "Editor flyer + caption @meclaorooftop — MECLA'O Rooftop Lounge; happy NEW YEAR; JUE 31 DIC; SEBASTIÁN CROSS X CHRIS PLASENCIA. Caption says miércoles 31 de diciembre and hasta que salga el sol; flyer JUE 31 DIC wins because 31 Dec 2026 is Thursday. Caption: última noche del año y último día en MECLAO; Sebastián Cross x Chris Plasencia. Venue seed already notes closing after New Year. Cover, start, and age not printed — callForPricing, ageHint omitted. Primary christmas. Saved pin 19.788312,-70.677453. photoTags sebastiancrozz chrisplasencia_. Distinct from ambar-lounge-new-year-on-top-2026-12-31 and meclao-feliz-navidad-sebastian-crozz-2026-12-24. Flyer used as supplied.",
+    updatedAt: "2026-12-30T19:00:00.000Z",
   },
 ];

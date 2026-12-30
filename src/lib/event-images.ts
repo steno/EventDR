@@ -960,7 +960,19 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "twenty-disco-lil-nay-2027-01-01":
     "twenty-disco-lil-nay-2027-01-01.jpg",
   "hideout-save-the-date-2027-01-02":
-    "hideout-save-the-date-2027-01-02.jpg",
+    "hideout-shiny-disco-balls-yona-ramz-2027-01-02.jpg",
+  "plaza-sinfonica-juvenil-ano-nuevo-2027-01-01":
+    "plaza-sinfonica-juvenil-ano-nuevo-2027-01-01.jpg",
+  "ojo-welcome-2027-nye-2026-12-31":
+    "ojo-welcome-2027-nye-2026-12-31.jpg",
+  "the-last-drink-los-de-la-vibra-2027-01-01":
+    "the-last-drink-los-de-la-vibra-2027-01-01.jpg",
+  "aruma-fiesta-fin-de-ano-2026-12-31":
+    "aruma-fiesta-fin-de-ano-2026-12-31.jpg",
+  "disco-club-happy-new-year-party-2026-12-31":
+    "disco-club-happy-new-year-party-2026-12-31.jpg",
+  "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31":
+    "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31.jpg",
   "kerubanda-bomba-texaco-imbert-2026-12-30":
     "kerubanda-bomba-texaco-imbert-2026-12-30.jpg",
   "neutro-teeva-nye-2026-12-31": "neutro-teeva-nye-2026-12-31.jpg",
@@ -1872,6 +1884,13 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "natura-new-years-eve-dinner-2026-12-31": "object-center",
   "twenty-disco-lil-nay-2027-01-01": "object-top",
   "hideout-save-the-date-2027-01-02": "object-center",
+  "plaza-sinfonica-juvenil-ano-nuevo-2027-01-01": "object-top",
+  "ojo-welcome-2027-nye-2026-12-31": "object-center",
+  "the-last-drink-los-de-la-vibra-2027-01-01": "object-top",
+  "aruma-fiesta-fin-de-ano-2026-12-31": "object-center",
+  "disco-club-happy-new-year-party-2026-12-31": "object-center",
+  "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31":
+    "object-center",
   "kerubanda-bomba-texaco-imbert-2026-12-30": "object-top",
   "neutro-teeva-nye-2026-12-31": "object-center",
   "darustin-dj-flow-nye-2026-12-31": "object-top",
@@ -3413,6 +3432,13 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "ambar-lounge-the-end-bandoleras-2026-12-30.jpg",
   "aura-dj-christoo-nye-2026-12-31.jpg",
   "toscana-welcome-2027-dj-yosma-2026-12-31.jpg",
+  "hideout-shiny-disco-balls-yona-ramz-2027-01-02.jpg",
+  "plaza-sinfonica-juvenil-ano-nuevo-2027-01-01.jpg",
+  "ojo-welcome-2027-nye-2026-12-31.jpg",
+  "the-last-drink-los-de-la-vibra-2027-01-01.jpg",
+  "aruma-fiesta-fin-de-ano-2026-12-31.jpg",
+  "disco-club-happy-new-year-party-2026-12-31.jpg",
+  "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31.jpg",
   "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg",
   "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg",
   "disco-club-domingo-de-calle.jpg",

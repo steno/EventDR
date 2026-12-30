@@ -19472,9 +19472,10 @@
   },
   {
     "id": "hideout-save-the-date-2027-01-02",
-    "title": "The Hideout — Save the Date · Soirée surprise",
-    "description": "The Hideout garde la surprise : réservez votre samedi 2 janvier 2027 au 56 Av. Luis Ginebra, deuxième niveau, Puerto Plata. L’affiche, l’heure et le cover restent à annoncer. Suivez @thehideoutpop sur Instagram ou appelez le +1 809-690-2559.",
+    "title": "The Hideout — Shiny Disco Balls · Yona Ramz · 2 janv",
+    "description": "Shiny Disco Balls avec Yona Ramz au Hideout, 56 Av. Luis Ginebra, deuxième niveau, Puerto Plata — samedi 2 janvier 2027 à 21 h. Le cover n’est pas imprimé. Réservations via Instagram @thehideoutpop ou +1 809-690-2559. C’est l’affiche annoncée du samedi, après le save-the-date — pas le Welcome 2027 de Chameleon Sosúa avec Yoan Retro la même soirée à El Batey.",
     "date": "2027-01-02",
+    "time": "9:00 PM",
     "location": "Puerto Plata",
     "venue": "The Hideout",
     "venueSlug": "the-hideout-puerto-plata",
@@ -19482,7 +19483,9 @@
     "lat": 19.78886,
     "lng": -70.677546,
     "category": "parties",
-    "categories": [],
+    "categories": [
+      "music"
+    ],
     "format": "physical",
     "trending": true,
     "callForPricing": true,
@@ -19491,7 +19494,10 @@
     "sourceUrl": "https://www.instagram.com/thehideoutpop/",
     "instagram": "thehideoutpop",
     "lineup": [
-      "Surprise, à annoncer"
+      "Yona Ramz"
+    ],
+    "photoTags": [
+      "yonaramzmusic"
     ],
     "imageEmoji": "🪩"
   },
@@ -19789,5 +19795,188 @@
       "djchristoo"
     ],
     "imageEmoji": "🎧"
+  },
+  {
+    "id": "plaza-sinfonica-juvenil-ano-nuevo-2027-01-01",
+    "title": "Plaza Independencia — Sinfónica Juvenil · 1 janv",
+    "description": "Concert gratuit du Nouvel An par l’Orquesta Sinfónica Juvenil de Puerto Plata à Plaza Independencia, Puerto Plata — vendredi 1er janvier 2027 à 19 h. Classiques de Noël pour toute la famille, présentés par l’Alcaldía de Puerto Plata et MIAVISION. Entièrement gratuit. Accueil de 2027 dans le parc du centre — pas le concert du 19 nov. au Teatro Iván García, ni la soirée Lil Nay de Twenty Disco le même vendredi à Playa Dorada Mall. Instagram @miavisiontv.",
+    "date": "2027-01-01",
+    "time": "7:00 PM",
+    "location": "Puerto Plata",
+    "venue": "Plaza Independencia (Parque Central)",
+    "venueSlug": "plaza-independencia",
+    "address": "Parque Central / Plaza Independencia, Puerto Plata",
+    "lat": 19.7976623,
+    "lng": -70.6932862,
+    "category": "christmas",
+    "categories": [
+      "music",
+      "culture"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "ageHint": "family",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/miavisiontv/",
+    "instagram": "miavisiontv",
+    "lineup": [
+      "Orquesta Sinfónica Juvenil de Puerto Plata",
+      "Alcaldía de Puerto Plata",
+      "MIAVISION"
+    ],
+    "imageEmoji": "🎻"
+  },
+  {
+    "id": "ojo-welcome-2027-nye-2026-12-31",
+    "title": "Ojo Club Cabarete — Welcome 2027 NYE · 31 déc",
+    "description": "Soirée du Nouvel An Welcome 2027 avec DJs live à Ojo Club, Playa Cabarete (LAX Cabarete) — jeudi 31 décembre 2026. Réservation de tables par ordre d’arrivée. Le cover et l’heure de début ne sont pas imprimés. Instagram @ojoclubcabarete · réservations +1 829-745-8811 / WhatsApp +1 829-745-8812. Compte à rebours face à la mer à Cabarete — pas l’affiche Younjosh Marley ou DJ Christoo à Aura la même soirée, ni un remplacement du listing hebdo Latin Thursdays de Ninafrika dans le même club.",
+    "date": "2026-12-31",
+    "location": "Cabarete",
+    "venue": "Ojo Club at LAX Cabarete",
+    "venueSlug": "lax-cabarete",
+    "address": "Playa Cabarete, Cabarete",
+    "lat": 19.7503643,
+    "lng": -70.406125,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18297458811",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ojoclubcabarete/",
+    "instagram": "ojoclubcabarete",
+    "lineup": [
+      "DJs live",
+      "Welcome 2027 NYE Party"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "the-last-drink-los-de-la-vibra-2027-01-01",
+    "title": "The Last Drink — Los de la Vibra · DJ Yosma · 1 janv",
+    "description": "Los de la Vibra Vol. 2.0 / Party de la Persona 2.0 au The Last Drink, à côté de Repuesto Amin Cid près du Puente de la Guinea, Calle José del Carmen Ariza, Barrio La Rigola, Puerto Plata — vendredi 1er janvier 2027 avec DJ Yosma. Le cover et l’heure de début ne sont pas imprimés. Spéciaux : One peq et Light peq RD$100, Corona RD$150 ; chicha RD$400 toute la nuit. Instagram @the_last_drink_pop · @djyosma. Vendredi de bar de rue près du pont — pas le Party de la Persona du 25 déc. au Last Drink, ni la soirée Lil Nay de Twenty Disco le même vendredi à Playa Dorada Mall.",
+    "date": "2027-01-01",
+    "location": "Puerto Plata",
+    "venue": "The Last Drink",
+    "venueSlug": "the-last-drink",
+    "address": "Próximo al Puente de la Guinea, al lado de Repuesto Amin Cid (antiguo Maggy Bar), Calle José del Carmen Ariza, Barrio La Rigola, Puerto Plata",
+    "lat": 19.795615,
+    "lng": -70.695012,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/the_last_drink_pop/",
+    "instagram": "the_last_drink_pop",
+    "lineup": [
+      "DJ Yosma"
+    ],
+    "photoTags": [
+      "djyosma"
+    ],
+    "imageEmoji": "🍺"
+  },
+  {
+    "id": "aruma-fiesta-fin-de-ano-2026-12-31",
+    "title": "Aruma Lounge — Fiesta de Fin de Año · 31 déc",
+    "description": "Fiesta de Fin de Año / Noche de Deto à Aruma Lounge, El Batey, Sosúa (ancien NYC Drink) — jeudi 31 décembre 2026 à partir de 23 h, avec Darlin et DJ Ricky. Spéciaux de l’affiche : Doble Reserva $1600, Extra Viejo $1000, bières $200, whisky Johnnie Walker à bas prix, et un shot de tequila offert à l’arrivée. Le cover n’est pas imprimé. WhatsApp +1 829-405-3888 · Instagram @arumalounge. Compte à rebours tardif à El Batey, après le karaoké hebdo de 19 h 30 — pas la soirée Rock & Roll de Hard Rock plus tôt le même soir à Plaza Downtown, ni le Happy New Year de Santa Fe Club à Sosúa Ocean Village.",
+    "date": "2026-12-31",
+    "time": "11:00 PM",
+    "location": "Sosúa",
+    "venue": "Aruma Lounge",
+    "venueSlug": "aruma-lounge-sosua",
+    "address": "Av. Pedro Clisante (Antiguo NY Drink / NYC Drink), El Batey, Sosúa",
+    "lat": 19.771387,
+    "lng": -70.506877,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18294053888",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/arumalounge/",
+    "instagram": "arumalounge",
+    "lineup": [
+      "Darlin",
+      "DJ Ricky",
+      "Fiesta de Fin de Año"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "disco-club-happy-new-year-party-2026-12-31",
+    "title": "Latin Disco Club — Happy New Year Party · 31 déc",
+    "description": "Happy New Year Party au Latin Disco Club, Av. Circunvalación Sur face aux dépôts Brugal, Puerto Plata — jeudi 31 décembre 2026. Goodbye 2026, welcome 2027. Le cover et l’heure de début ne sont pas imprimés. Infos 829-563-9469 · Instagram @latindiscoclubpp. Compte à rebours club à Puerto Plata près de Brugal — pas la soirée gogo avec Ángel Carela de la veille, ni New Year Madness de Twenty Disco le même soir à Playa Dorada Mall.",
+    "date": "2026-12-31",
+    "location": "Puerto Plata",
+    "venue": "Latin Disco Club",
+    "venueSlug": "disco-club-brugal",
+    "address": "Av. Circunvalación Sur, frente a los depósitos de Brugal, Puerto Plata",
+    "lat": 19.7792778,
+    "lng": -70.6690061,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18295639469",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/latindiscoclubpp/",
+    "instagram": "latindiscoclubpp",
+    "lineup": [
+      "Happy New Year Party",
+      "Goodbye 2026, welcome 2027"
+    ],
+    "imageEmoji": "🎆"
+  },
+  {
+    "id": "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31",
+    "title": "Mecla'o — Happy New Year · Crozz & Plasencia · 31 déc",
+    "description": "Happy New Year avec Sebastián Cross et Chris Plasencia au Mecla'o Rooftop Lounge, 49 Av. Luis Ginebra, Puerto Plata — jeudi 31 décembre 2026, jusqu’au lever du soleil. Le post du lieu présente cette nuit comme la dernière de l’année et le dernier jour de Mecla'o. Le cover et l’heure de début ne sont pas imprimés. Réservations 829-374-7028 · Instagram @meclaorooftop · @sebastiancrozz · @chrisplasencia_. Adieu sur le rooftop Luis Ginebra — pas New Year On Top d’Ambar Lounge le même soir dans la même rue, ni le réveillon de Noël de Mecla'o avec Sebastian Crozz le 24 déc.",
+    "date": "2026-12-31",
+    "location": "Puerto Plata",
+    "venue": "Mecla'o Rooftop Lounge",
+    "venueSlug": "meclao-rooftop",
+    "address": "Av. Luis Ginebra No. 49, Puerto Plata",
+    "lat": 19.788312,
+    "lng": -70.677453,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "phone": "+18293747028",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/meclaorooftop/",
+    "instagram": "meclaorooftop",
+    "lineup": [
+      "Sebastián Cross",
+      "Chris Plasencia",
+      "Happy New Year"
+    ],
+    "photoTags": [
+      "sebastiancrozz",
+      "chrisplasencia_"
+    ],
+    "imageEmoji": "✨"
   }
 ]

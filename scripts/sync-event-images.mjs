@@ -700,6 +700,20 @@ const FILE_TO_EVENT_ID = {
     "twenty-disco-lil-nay-2027-01-01",
   "hideout-save-the-date-2027-01-02.jpg":
     "hideout-save-the-date-2027-01-02",
+  "hideout-shiny-disco-balls-yona-ramz-2027-01-02.jpg":
+    "hideout-shiny-disco-balls-yona-ramz-2027-01-02",
+  "plaza-sinfonica-juvenil-ano-nuevo-2027-01-01.jpg":
+    "plaza-sinfonica-juvenil-ano-nuevo-2027-01-01",
+  "ojo-welcome-2027-nye-2026-12-31.jpg":
+    "ojo-welcome-2027-nye-2026-12-31",
+  "the-last-drink-los-de-la-vibra-2027-01-01.jpg":
+    "the-last-drink-los-de-la-vibra-2027-01-01",
+  "aruma-fiesta-fin-de-ano-2026-12-31.jpg":
+    "aruma-fiesta-fin-de-ano-2026-12-31",
+  "disco-club-happy-new-year-party-2026-12-31.jpg":
+    "disco-club-happy-new-year-party-2026-12-31",
+  "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31.jpg":
+    "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31",
   "kerubanda-bomba-texaco-imbert-2026-12-30.jpg":
     "kerubanda-bomba-texaco-imbert-2026-12-30",
   "neutro-teeva-nye-2026-12-31.jpg": "neutro-teeva-nye-2026-12-31",

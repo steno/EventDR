@@ -801,7 +801,7 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "front-loop-tyson-soul-nye-dinner-2026-12-31": "2026-12-29T12:00:00.000Z",
   "natura-new-years-eve-dinner-2026-12-31": "2026-12-29T12:30:00.000Z",
   "twenty-disco-lil-nay-2027-01-01": "2026-12-29T13:00:00.000Z",
-  "hideout-save-the-date-2027-01-02": "2026-12-29T13:30:00.000Z",
+  "hideout-save-the-date-2027-01-02": "2026-12-30T13:00:00.000Z",
   "hard-rock-running-for-love-2027-03-06": "2026-12-29T14:00:00.000Z",
   "gyfitness-coffee-party-run-2027-01-24": "2026-12-29T14:30:00.000Z",
   "rehabilitahumor-carlos-sanchez-ocean-world-2027-01-10":
@@ -815,6 +815,13 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "aura-dj-christoo-nye-2026-12-31": "2026-12-29T19:00:00.000Z",
   "tiki-bar-nye-dr-jake-ronald-2026-12-31": "2026-12-28T17:00:00.000Z",
   "voyvoy-dominican-party-folklore-2026-12-29": "2026-12-28T16:30:00.000Z",
+  "the-last-drink-los-de-la-vibra-2027-01-01": "2026-12-30T14:00:00.000Z",
+  "plaza-sinfonica-juvenil-ano-nuevo-2027-01-01": "2026-12-30T15:00:00.000Z",
+  "ojo-welcome-2027-nye-2026-12-31": "2026-12-30T16:00:00.000Z",
+  "aruma-fiesta-fin-de-ano-2026-12-31": "2026-12-30T17:00:00.000Z",
+  "disco-club-happy-new-year-party-2026-12-31": "2026-12-30T18:00:00.000Z",
+  "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31":
+    "2026-12-30T19:00:00.000Z",
 };
 
 /** Fill missing `createdAt` from {@link SEED_CREATED_AT} (does not overwrite). */

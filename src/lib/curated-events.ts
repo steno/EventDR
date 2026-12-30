@@ -2890,6 +2890,46 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "toscana-nightclub",
     sourceUrl: "https://www.instagram.com/toscana_bar_and_lounge/",
   },
+  "hideout-save-the-date-2027-01-02": {
+    callForPricing: true,
+    phone: "+18096902559",
+    venueSlug: "the-hideout-puerto-plata",
+    sourceUrl: "https://www.instagram.com/thehideoutpop/",
+  },
+  "plaza-sinfonica-juvenil-ano-nuevo-2027-01-01": {
+    isFree: true,
+    venueSlug: "plaza-independencia",
+    sourceUrl: "https://www.instagram.com/miavisiontv/",
+  },
+  "ojo-welcome-2027-nye-2026-12-31": {
+    callForPricing: true,
+    phone: "+18297458811",
+    venueSlug: "lax-cabarete",
+    sourceUrl: "https://www.instagram.com/ojoclubcabarete/",
+  },
+  "the-last-drink-los-de-la-vibra-2027-01-01": {
+    callForPricing: true,
+    venueSlug: "the-last-drink",
+    sourceUrl: "https://www.instagram.com/the_last_drink_pop/",
+  },
+  "aruma-fiesta-fin-de-ano-2026-12-31": {
+    callForPricing: true,
+    phone: "+18294053888",
+    venueSlug: "aruma-lounge-sosua",
+    sourceUrl: "https://www.instagram.com/arumalounge/",
+  },
+  "disco-club-happy-new-year-party-2026-12-31": {
+    callForPricing: true,
+    phone: "+18295639469",
+    venueSlug: "disco-club-brugal",
+    sourceUrl: "https://www.instagram.com/latindiscoclubpp/",
+  },
+  "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31": {
+    callForPricing: true,
+    phone: "+18293747028",
+    venueSlug: "meclao-rooftop",
+    sourceUrl: "https://www.instagram.com/meclaorooftop/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {
