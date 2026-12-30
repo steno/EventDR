@@ -680,6 +680,10 @@ const FILE_TO_EVENT_ID = {
     "toscana-nightclub-party-de-despedida-nye-2026-12-31",
   "lokuras-pop-chiche-almonte-2027-01-03.jpg":
     "lokuras-pop-chiche-almonte-2027-01-03",
+  "ambar-lounge-the-end-bandoleras-2026-12-30.jpg":
+    "ambar-lounge-the-end-bandoleras-2026-12-30",
+  "aura-dj-christoo-nye-2026-12-31.jpg":
+    "aura-dj-christoo-nye-2026-12-31",
   "disco-club-gogo-angel-carela-2026-12-30.jpg":
     "disco-club-gogo-angel-carela-2026-12-30",
   "voyvoy-dominican-party-folklore-2026-12-29.jpg":

@@ -14589,4 +14589,42 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + IG caption @lokuraspop — CHICHE ALMONTE; BIENVENIDA DEL 2027; DOMINGO DE TIPICO; DOMINGO 03 DE ENERO 2027 DESDE LAS 7PM; CONCIERTO EN VIVO TOTALMENTE GRATIS; PARA RSV 809-586-8052 - 809-753-7221; Calle prof. Juan Bosch #11 (Al lado de nuevo color). Caption: primer domingo del 2027. Primary christmas (New Year welcome through Reyes). Google Maps Lokura's PoP pin 19.7993952,-70.6946618 (Prof. Juan Bosch casi esq. C. 30 de Marzo); previous catalog pin 19.79875,-70.69395 sat on Banco BHD ~103 m away and was corrected on venue + Lokura's seeds. isFree true. Age not printed — ageHint omitted. Chiche Instagram handle unconfirmed — photoTags omitted. Distinct from natura-market-2027-01-03 and lokuras-pop-los-waristiky-2026-12-27.",
     updatedAt: "2026-12-29T18:00:00.000Z",
   },
+  {
+    eventId: "ambar-lounge-the-end-bandoleras-2026-12-30",
+    body: "Last Bandoleras Wednesday on Luis Ginebra #45: Jhon Parra, ladies’ free drinks until 11 PM, RSVP (809) 781-8677. Two-floor downtown room — go for the finale, and don’t expect a printed cover or a Friday Bandoleras clock; New Year On Top is the next night in the same building.",
+    localized: {
+      es: "Último miércoles de Bandoleras en Luis Ginebra #45: Jhon Parra, tragos gratis para damas hasta las 11 PM, RSVP (809) 781-8677. Sala de dos niveles en el centro — ve por el cierre, y no esperes cover impreso ni el horario de Bandoleras de viernes; New Year On Top es la noche siguiente en el mismo edificio.",
+      fr: "Dernier mercredi Bandoleras au 45 Luis Ginebra : Jhon Parra, boissons gratuites pour les dames jusqu’à 23 h, RSVP (809) 781-8677. Salle downtown sur deux niveaux — venez pour la finale, et n’attendez ni cover imprimé ni l’horaire Bandoleras du vendredi ; New Year On Top est le lendemain dans le même bâtiment.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · ladies’ free drinks until 11 PM — @ambarloungepop · (809) 781-8677",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · tragos gratis para damas hasta las 11 PM — @ambarloungepop · (809) 781-8677",
+      fr: "Cover à confirmer · boissons gratuites pour les dames jusqu’à 23 h — @ambarloungepop · (809) 781-8677",
+    },
+    attribution: "POP research · @ambarloungepop The End Bandoleras flyer + caption · Google Maps",
+    researchNotes:
+      "Editor flyer + IG caption @ambarloungepop — AMBAR Lounge; MIE 30 DIC; BEATS BY JHON PARRA; ALWAYS BANDOLERA; THE END. Caption: Última reunión de bandoleras este miércoles; FREE DRINKS FOR LADYS HASTA LAS 11:00PM; Beats by @djhxnparra; RSVP 809-781-8677; AVENIDA LUIS GINEBRA NO 45, SEGUNDO Y TERCER NIVEL. Year not printed; dated Wed 30 Dec 2026. No start time or cover on art — callForPricing. Google Maps Ámbar lounge, Av. Luis Ginebra 45, pin 19.7894021,-70.678834 matches saved venue pin. photoTags djhxnparra. Age not printed — ageHint omitted. Not christmas primary. Distinct from twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30 and ambar-lounge-new-year-on-top-2026-12-31. Older Bandoleras Jhon Parra titles stay unique via · 30 Dec.",
+    updatedAt: "2026-12-29T18:30:00.000Z",
+  },
+  {
+    eventId: "aura-dj-christoo-nye-2026-12-31",
+    body: "NYE at Aura Cabarete from 10 PM with DJ Christoo — the set after YounJosh Marley’s 8–10 PM bill the same night. Beach-club room on Calle Principal; cover is not on the flyer, so WhatsApp +1 829-787-0140, and don’t treat this as the Gatsby dinner package.",
+    localized: {
+      es: "NYE en Aura Cabarete desde las 10 PM con DJ Christoo — el set después del cartel de YounJosh Marley de 8 a 10 PM la misma noche. Beach club en Calle Principal; el cover no está en el flyer, así que WhatsApp +1 829-787-0140, y no lo trates como el paquete cena Gatsby.",
+      fr: "NYE à Aura Cabarete dès 22 h avec DJ Christoo — le set après l’affiche YounJosh Marley de 20 h à 22 h la même soirée. Beach club sur Calle Principal ; le cover n’est pas sur le flyer, donc WhatsApp +1 829-787-0140, et ne le prenez pas pour le forfait dîner Gatsby.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA — +1 829-787-0140 · @auracabarete · @djchristoo",
+    priceNoteLocalized: {
+      es: "Cover por confirmar — +1 829-787-0140 · @auracabarete · @djchristoo",
+      fr: "Cover à confirmer — +1 829-787-0140 · @auracabarete · @djchristoo",
+    },
+    attribution: "POP research · editor DJ Christoo NYE flyer · Aura Beach Club · Google Maps",
+    ratingCite: "Google 4.4",
+    googleRating: 4.4,
+    researchNotes:
+      "Editor flyer — NEW YEAR'S EVE; DJ CHRISTOO; 10:00PM. Flyer does not print venue; editor confirmed Aura Beach Club Cabarete. Dated Thu 31 Dec 2026. Cover not printed — callForPricing. Google Maps Aura Beach Club Cabarete, Calle Principale 5, pin 19.7500769,-70.4070417 matches saved venue pin. Eventbrite NYE feat YounJosh Marley at Aura: headliner 8pm-10pm, doors 6 PM, ages 18+, event to 2 AM. Christoo flyer does not print age — ageHint omitted. photoTags djchristoo. Primary christmas. Distinct from aura-younjosh-marley-nye-2026-12-31 and aura-gatsby-by-the-sea-nye-2026-12-31.",
+    updatedAt: "2026-12-29T19:00:00.000Z",
+  },
 ];

@@ -26,11 +26,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "aura-beach-club-cabarete": {
-    body: "Calle Principal beach club facing Cabarete Bay — doors Sun–Thu 11:00 AM–12:00 AM, Fri–Sat to 2:00 AM; Saturday Aura Disco from 11:30 PM with house DJ Christo; reserve WhatsApp +1 829-787-0140, not a walk-up kiosk bar.",
+    body: "Calle Principal beach club facing Cabarete Bay — doors Sun–Thu 11:00 AM–12:00 AM, Fri–Sat to 2:00 AM; Saturday Aura Disco from 11:30 PM with house DJ Christo, and NYE 31 Dec DJ Christoo from 10:00 PM. Reserve WhatsApp +1 829-787-0140, not a walk-up kiosk bar.",
     localized: {
-      en: "Calle Principal beach club facing Cabarete Bay — doors Sun–Thu 11:00 AM–12:00 AM, Fri–Sat to 2:00 AM; Saturday Aura Disco from 11:30 PM with house DJ Christo; reserve WhatsApp +1 829-787-0140, not a walk-up kiosk bar.",
-      es: "Beach club en Calle Principal frente a la bahía de Cabarete — abierto dom–jue 11:00 AM–12:00 AM, vie–sáb hasta las 2:00 AM; sábado Aura Disco desde las 11:30 PM con DJ house Christo; reserva WhatsApp +1 829-787-0140, no es un kiosk walk-up.",
-      fr: "Beach club sur Calle Principal face à la baie de Cabarete — ouvert dim–jeu 11 h–minuit, ven–sam jusqu’à 2 h ; samedi Aura Disco dès 23 h 30 avec le DJ house Christo ; réservez WhatsApp +1 829-787-0140, pas un kiosk walk-up.",
+      en: "Calle Principal beach club facing Cabarete Bay — doors Sun–Thu 11:00 AM–12:00 AM, Fri–Sat to 2:00 AM; Saturday Aura Disco from 11:30 PM with house DJ Christo, and NYE 31 Dec DJ Christoo from 10:00 PM. Reserve WhatsApp +1 829-787-0140, not a walk-up kiosk bar.",
+      es: "Beach club en Calle Principal frente a la bahía de Cabarete — abierto dom–jue 11:00 AM–12:00 AM, vie–sáb hasta las 2:00 AM; sábado Aura Disco desde las 11:30 PM con DJ house Christo, y NYE 31 dic DJ Christoo desde las 10:00 PM. Reserva WhatsApp +1 829-787-0140, no es un kiosk walk-up.",
+      fr: "Beach club sur Calle Principal face à la baie de Cabarete — ouvert dim–jeu 11 h–minuit, ven–sam jusqu’à 2 h ; samedi Aura Disco dès 23 h 30 avec le DJ house Christo, et NYE 31 déc. DJ Christoo dès 22 h. Réservez WhatsApp +1 829-787-0140, pas un kiosk walk-up.",
     },
   },
   "kite-beach": {
@@ -1458,11 +1458,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "ambar-lounge-pop": {
-    body: "Second level on Luis Ginebra #45 — Bandoleras Fridays and billed live nights; Pregame Roof is the third-level deck above, same phone. DM @ambarloungepop or call (809) 781-8677 before you assume walk-in. Closed Tuesdays.",
+    body: "Second level on Luis Ginebra #45 — Bandoleras Fridays plus billed nights such as the 30 Dec last Bandoleras Wednesday; Pregame Roof is the third-level deck above, same phone. DM @ambarloungepop or call (809) 781-8677 before you assume walk-in. Closed Tuesdays.",
     localized: {
-      en: "Second level on Luis Ginebra #45 — Bandoleras Fridays and billed live nights; Pregame Roof is the third-level deck above, same phone. DM @ambarloungepop or call (809) 781-8677 before you assume walk-in. Closed Tuesdays.",
-      es: "Segundo nivel en Luis Ginebra #45 — Bandoleras los viernes y noches en vivo con cartel; Pregame Roof es la terraza del tercer nivel, mismo teléfono. DM @ambarloungepop o llama al (809) 781-8677 antes de asumir walk-in. Cerrado martes.",
-      fr: "Deuxième niveau au 45 Luis Ginebra — Bandoleras le vendredi et soirées live à l’affiche ; Pregame Roof est la terrasse du troisième niveau, même téléphone. DM @ambarloungepop ou appelez le (809) 781-8677 avant de compter sur le walk-in. Fermé mardi.",
+      en: "Second level on Luis Ginebra #45 — Bandoleras Fridays plus billed nights such as the 30 Dec last Bandoleras Wednesday; Pregame Roof is the third-level deck above, same phone. DM @ambarloungepop or call (809) 781-8677 before you assume walk-in. Closed Tuesdays.",
+      es: "Segundo nivel en Luis Ginebra #45 — Bandoleras los viernes y noches con cartel, como el último miércoles de Bandoleras el 30 dic; Pregame Roof es la terraza del tercer nivel, mismo teléfono. DM @ambarloungepop o llama al (809) 781-8677 antes de asumir walk-in. Cerrado martes.",
+      fr: "Deuxième niveau au 45 Luis Ginebra — Bandoleras le vendredi et soirées à l’affiche, comme le dernier mercredi Bandoleras le 30 déc. ; Pregame Roof est la terrasse du troisième niveau, même téléphone. DM @ambarloungepop ou appelez le (809) 781-8677 avant de compter sur le walk-in. Fermé mardi.",
     },
   },
   "pregame-roof-puerto-plata": {

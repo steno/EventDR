@@ -16325,7 +16325,7 @@
   {
     "id": "aura-younjosh-marley-nye-2026-12-31",
     "title": "Aura — YounJosh Marley · NYE 31 Dic",
-    "description": "New Year’s Eve with YounJosh Marley at Aura Beach Club, Calle Principal, Cabarete — Thursday 31 December 2026. Same NYE calendar night as Aura’s Gatsby by the Sea experience — confirm which package/doors via Instagram @auracabarete · WhatsApp +1 829-787-0140. Cabarete beach-club NYE — not Santa Fe Club’s Happy New Year 2027 at Sosúa Ocean Village the same evening.",
+    "description": "New Year’s Eve with YounJosh Marley at Aura Beach Club, Calle Principal, Cabarete — Thursday 31 December 2026. Eventbrite lists the public YounJosh set 8:00–10:00 PM, with DJ Christoo billed from 10:00 PM the same Aura night. Same NYE calendar night as Aura’s Gatsby by the Sea experience — confirm which package/doors via Instagram @auracabarete · WhatsApp +1 829-787-0140. Cabarete beach-club NYE — not Santa Fe Club’s Happy New Year 2027 at Sosúa Ocean Village the same evening.",
     "date": "2026-12-31",
     "location": "Cabarete",
     "venue": "Aura Beach Club Cabarete",
@@ -19726,5 +19726,69 @@
       "Domingo de Típico"
     ],
     "imageEmoji": "🪗"
+  },
+  {
+    "id": "ambar-lounge-the-end-bandoleras-2026-12-30",
+    "title": "Ambar Lounge — The End Bandoleras · 30 Dec",
+    "description": "The End — Always Bandolera, the last Bandoleras Wednesday, with beats by Jhon Parra at Ambar Lounge POP, Av. Luis Ginebra No. 45, second and third level, Puerto Plata — Wednesday 30 December 2026. Free drinks for ladies until 11:00 PM. Start time and cover are not printed. RSVP (809) 781-8677 · Instagram @ambarloungepop · @djhxnparra. Downtown Luis Ginebra Wednesday — not Twenty Disco’s Antes que se acabe the same night at Playa Dorada Mall, and not Ambar’s New Year On Top party the next evening.",
+    "date": "2026-12-30",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "phone": "+18097818677",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "lineup": [
+      "Jhon Parra",
+      "Always Bandolera"
+    ],
+    "photoTags": [
+      "djhxnparra"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "aura-dj-christoo-nye-2026-12-31",
+    "title": "Aura — DJ Christoo · NYE 31 Dec",
+    "description": "DJ Christoo on New Year’s Eve at Aura Beach Club, Calle Principal, Cabarete — Thursday 31 December 2026 from 10:00 PM. Cover is not printed. Confirm tables via Instagram @auracabarete or WhatsApp +1 829-787-0140 · @djchristoo. Cabarete beach-club NYE set after YounJosh Marley’s 8–10 PM bill the same Aura night, and separate from Aura’s Gatsby by the Sea package.",
+    "date": "2026-12-31",
+    "time": "10:00 PM",
+    "location": "Cabarete",
+    "venue": "Aura Beach Club Cabarete",
+    "venueSlug": "aura-beach-club-cabarete",
+    "address": "Calle Principal, Cabarete 57000",
+    "lat": 19.7500769,
+    "lng": -70.4070417,
+    "phone": "+18297870140",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/auracabarete/",
+    "instagram": "auracabarete",
+    "lineup": [
+      "DJ Christoo"
+    ],
+    "photoTags": [
+      "djchristoo"
+    ],
+    "imageEmoji": "🎧"
   }
 ]

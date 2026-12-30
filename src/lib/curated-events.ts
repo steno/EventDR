@@ -2873,6 +2873,18 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "lokuras-pop",
     sourceUrl: "https://www.instagram.com/lokuraspop/",
   },
+  "ambar-lounge-the-end-bandoleras-2026-12-30": {
+    callForPricing: true,
+    phone: "+18097818677",
+    venueSlug: "ambar-lounge-pop",
+    sourceUrl: "https://www.instagram.com/ambarloungepop/",
+  },
+  "aura-dj-christoo-nye-2026-12-31": {
+    callForPricing: true,
+    phone: "+18297870140",
+    venueSlug: "aura-beach-club-cabarete",
+    sourceUrl: "https://www.instagram.com/auracabarete/",
+  },
   "toscana-nightclub-party-de-despedida-nye-2026-12-31": {
     callForPricing: true,
     venueSlug: "toscana-nightclub",
