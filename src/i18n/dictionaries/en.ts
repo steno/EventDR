@@ -78,9 +78,9 @@ export type Dictionary = {
     browseDayPrev: string;
     /** Desktop All calendar — next event in a day column slider. */
     browseDayNext: string;
-    /** Desktop All day-fold — overflow tile label. Use `{count}`. */
+    /** Desktop All day card — overflow link that slides the next page in. */
     moreThatDay: string;
-    /** Desktop All day-fold — overflow tile aria. Use `{count}`. */
+    /** Desktop All day card — overflow link aria. */
     moreThatDayAria: string;
     /** Load-more on a category list. Use `{category}`. */
     moreCategory: string;
@@ -226,8 +226,11 @@ export type Dictionary = {
     emptyWhen: {
       today: string;
       tomorrow: string;
+      week: string;
       weekend: string;
     };
+    /** Home date dropdown when the range is All. */
+    anyDate: string;
     /** Heading above alternate day suggestion cards. */
     tryTheseDays: string;
     activeTitle: string;
@@ -876,7 +879,7 @@ export const en: Dictionary = {
     eventsInPlace: "Events in {place}",
     eventsOnRegion: "Events on the {place}",
     noEvents: "No events in this category yet.",
-    allCategories: "All categories",
+    allCategories: "Categories",
     allCategoriesIntro: "Find events by vibe — music, parties, sports, and more across the North Coast.",
     allEvents: "All Events",
     scrollHint: "Scroll",
@@ -901,8 +904,8 @@ export const en: Dictionary = {
     moreEvents: "More events",
     browseDayPrev: "Previous event that day",
     browseDayNext: "Next event that day",
-    moreThatDay: "+{count} more",
-    moreThatDayAria: "Show {count} more events that day",
+    moreThatDay: "More",
+    moreThatDayAria: "Show more events that day",
     moreCategory: "More {category}",
     yourEventHereTitle: "Your event here?",
     yourEventHere: "Add your {category} event",
@@ -1009,8 +1012,10 @@ export const en: Dictionary = {
     emptyWhen: {
       today: "today",
       tomorrow: "tomorrow",
+      week: "this week",
       weekend: "this weekend",
     },
+    anyDate: "Dates",
     tryTheseDays: "Try these days",
     activeTitle: "Search results",
     places: "Places",
@@ -1020,6 +1025,7 @@ export const en: Dictionary = {
     all: "All",
     today: "Today",
     tomorrow: "Tomorrow",
+    week: "This week",
     weekend: "Weekend",
   },
   nav: {

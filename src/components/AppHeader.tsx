@@ -3,16 +3,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import { Map as MapIcon, Search, X } from "lucide-react";
 import { HeaderPrefsMenu } from "@/components/HeaderPrefsMenu";
 import { IntentLink } from "@/components/IntentLink";
 import { getBrandAssets } from "@/lib/brand-assets";
 import { clearHomeArea } from "@/lib/cities";
-import {
-  hasSeenOnboarding,
-  markOnboardingSeen,
-} from "@/lib/onboarding";
+import { markOnboardingSeen } from "@/lib/onboarding";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 
@@ -31,6 +28,11 @@ interface AppHeaderProps {
     onToggle: () => void;
     controlsId: string;
   };
+  /**
+   * `belowLg` hides the prefs menu from `lg` up — home discover puts
+   * language and theme on the desktop discover bar instead.
+   */
+  prefs?: "always" | "belowLg";
 }
 
 export function AppHeader({
@@ -40,21 +42,16 @@ export function AppHeader({
   desktopActions,
   search,
   searchToggle,
+  prefs = "always",
 }: AppHeaderProps) {
   const pathname = usePathname();
   const homeHref = `/${locale}`;
   const mapHref = `/${locale}/map`;
   const onHome = pathname === homeHref;
   const onMap = pathname === mapHref;
-  const [showMapNew, setShowMapNew] = useState(false);
 
   useEffect(() => {
-    if (onMap) {
-      markOnboardingSeen("map-feature-seen");
-      setShowMapNew(false);
-      return;
-    }
-    setShowMapNew(!hasSeenOnboarding("map-feature-seen"));
+    if (onMap) markOnboardingSeen("map-feature-seen");
   }, [onMap]);
 
   const brand = getBrandAssets();
@@ -106,32 +103,30 @@ export function AppHeader({
         {/* Desktop only — mobile Map lives in BottomNav. */}
         <IntentLink
           href={mapHref}
-          aria-label={
-            showMapNew
-              ? `${dict.nav.map} — ${dict.map.newBadge}`
-              : dict.nav.map
-          }
+          aria-label={dict.nav.map}
           title={dict.nav.map}
           aria-current={onMap ? "page" : undefined}
-          className={`relative hidden lg:flex ${headerIconClass} ${
-            onMap
-              ? "text-orange-600 ring-orange-400/70 hover:text-orange-700 dark:text-orange-300 dark:ring-orange-300/50 dark:hover:text-orange-200"
-              : "text-neutral-500 ring-neutral-200/70 hover:text-neutral-900 dark:text-neutral-300 dark:ring-neutral-700/70 dark:hover:text-neutral-100"
-          }`}
+          className={`
+            hidden h-10 shrink-0 items-center gap-1.5 rounded-full
+            px-3.5 text-sm font-bold tracking-tight
+            ring-2 transition-[color,background-color,box-shadow,transform]
+            active:scale-[0.98] touch-manipulation lg:inline-flex
+            focus-visible:outline focus-visible:outline-2
+            focus-visible:outline-offset-2 focus-visible:outline-orange-500
+            ${
+              onMap
+                ? "bg-orange-500/12 text-orange-700 ring-orange-500/70 hover:bg-orange-500/18 dark:bg-orange-400/15 dark:text-orange-300 dark:ring-orange-400/60"
+                : "bg-white/85 text-orange-700 ring-orange-500/45 hover:bg-orange-500/10 hover:ring-orange-500/70 dark:bg-neutral-800/85 dark:text-orange-300 dark:ring-orange-400/45 dark:hover:bg-orange-400/10 dark:hover:ring-orange-400/70"
+            }
+          `}
         >
           <MapIcon className="h-4 w-4" strokeWidth={2.25} aria-hidden />
-          {showMapNew ? (
-            <span
-              className="pointer-events-none absolute -right-1 -top-1 z-[1] rounded bg-neutral-950 px-1 py-px text-[8px] font-black uppercase leading-none tracking-wide text-white shadow-sm ring-1 ring-white/80 dark:bg-white dark:text-neutral-950 dark:ring-neutral-900"
-              aria-hidden
-            >
-              {/* Fixed “MAP” — English stays short; localized words blew past the icon. */}
-              MAP
-            </span>
-          ) : null}
+          <span>{dict.nav.map}</span>
         </IntentLink>
         {/* SoundCloudHeaderToggle — hidden for now */}
-        <HeaderPrefsMenu locale={locale} dict={dict} />
+        <div className={prefs === "belowLg" ? "lg:hidden" : undefined}>
+          <HeaderPrefsMenu locale={locale} dict={dict} />
+        </div>
         {searchToggle ? (
           <button
             type="button"

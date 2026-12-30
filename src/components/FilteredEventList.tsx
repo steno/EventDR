@@ -433,7 +433,7 @@ export function FilteredEventList({
     const ordered =
       activeRange === "weekend"
         ? eventsInWeekendOrder(clustered)
-        : activeRange === "all"
+        : activeRange === "all" || activeRange === "week"
           ? eventsInAllBrowseOrder(clustered)
           : clustered;
     return ordered;
@@ -442,7 +442,7 @@ export function FilteredEventList({
   /** All + cards: dated day-fold cells (desktop xl) + weekly/daily tail. */
   const allBrowseSections = useMemo(
     () =>
-      activeRange === "all" && view === "cards"
+      (activeRange === "all" || activeRange === "week") && view === "cards"
         ? splitAllBrowseSections(displayEvents)
         : null,
     [activeRange, view, displayEvents],
@@ -495,7 +495,10 @@ export function FilteredEventList({
    * full list is already on screen.
    */
   const allListSections = useMemo(() => {
-    if (activeRange === "all" && !(allBrowseSections && isXlShell)) {
+    if (
+      (activeRange === "all" || activeRange === "week") &&
+      !(allBrowseSections && isXlShell)
+    ) {
       return splitAllBrowseSections(visibleEvents);
     }
     if (
@@ -544,6 +547,7 @@ export function FilteredEventList({
     view === "cards"
       ? activeRange === "weekend" ||
         activeRange === "all" ||
+        activeRange === "week" ||
         activeRange === "today" ||
         activeRange === "tomorrow"
         ? "full"

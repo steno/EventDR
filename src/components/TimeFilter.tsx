@@ -63,7 +63,7 @@ export function TimeFilter({
       className={`
         ${
           sticky
-            ? `sticky top-[calc(var(--sticky-list-header-height,3.5rem)-4px)] z-10 mb-4 md:mb-3 ${PAGE_GUTTER_BLEED_CLASS} ${STICKY_CHROME_SURFACE_CLASS} pt-px ${SCROLL_CHROME_TRANSITION_CLASS}`
+            ? `sticky top-[calc(var(--sticky-list-header-height,3.5rem)-4px)] z-[15] mb-4 md:mb-3 ${PAGE_GUTTER_BLEED_CLASS} ${STICKY_CHROME_SURFACE_CLASS} pt-px ${SCROLL_CHROME_TRANSITION_CLASS}`
             : ""
         }
         ${className}

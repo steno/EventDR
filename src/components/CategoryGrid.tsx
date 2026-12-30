@@ -23,6 +23,26 @@ import {
   sortCategoryIdsByEventCount,
 } from "@/lib/event-navigation";
 
+const CARD_BASE = `
+  flex h-[7.25rem] w-[5.75rem] shrink-0 flex-col items-center justify-center gap-1.5
+  rounded-2xl px-1.5 py-2.5 text-center
+  bg-neutral-100 ring-1 ring-orange-500/40
+  hover:bg-neutral-200/90 hover:ring-orange-500/55
+  dark:bg-neutral-900 dark:ring-orange-400/30
+  dark:hover:bg-neutral-800 dark:hover:ring-orange-400/50
+  transition-[transform,opacity,background-color,box-shadow] duration-150
+  active:scale-[0.97] touch-manipulation
+  outline-none focus-visible:outline focus-visible:outline-2
+  focus-visible:outline-offset-2 focus-visible:outline-orange-500
+  [-webkit-tap-highlight-color:transparent]
+`;
+
+const CARD_LABEL =
+  "flex min-h-[2.25rem] items-center justify-center text-xs font-semibold leading-tight text-neutral-800 dark:text-neutral-100";
+
+const CARD_EMOJI =
+  "text-4xl leading-none select-none";
+
 interface CategoryGridProps {
   locale: Locale;
   dict: Dictionary;
@@ -36,6 +56,14 @@ interface CategoryGridProps {
   headerStart?: ReactNode;
   /** Control beside the section title (e.g. cruise ship pill). */
   headerAction?: ReactNode;
+  /** Home uses icon cards; browse directory keeps text pills. */
+  variant?: "pills" | "cards";
+}
+
+function cardTone(pending: boolean, dimmed: boolean) {
+  return `${pending ? ` ${CATEGORY_PILL_PENDING}` : ""}${
+    dimmed ? ` ${CATEGORY_PILL_DIMMED}` : ""
+  }`;
 }
 
 export function CategoryGrid({
@@ -46,6 +74,7 @@ export function CategoryGrid({
   onCategorySelect,
   headerStart,
   headerAction,
+  variant = "pills",
 }: CategoryGridProps) {
   const router = useRouter();
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -77,6 +106,7 @@ export function CategoryGrid({
   // All Events + categories + Venues
   const pillCount = categories.length + 2;
   const [pendingHref, setPendingHref] = useState<string | null>(null);
+  const cards = variant === "cards";
 
   // Mobile has no hover — warm visible category routes after first paint so
   // the first tap overlaps with an in-flight RSC fetch.
@@ -103,6 +133,14 @@ export function CategoryGrid({
     return () => cancel(id);
   }, [allEventsHref, categoryHrefs, venuesHref, router]);
 
+  function pillClass(href: string) {
+    const pending = pendingHref === href;
+    const dimmed = pendingHref != null && pendingHref !== href;
+    return `${CATEGORY_PILL_BASE} ${CATEGORY_PILL_IDLE}${
+      pending ? ` ${CATEGORY_PILL_PENDING}` : ""
+    }${dimmed ? ` ${CATEGORY_PILL_DIMMED}` : ""}`;
+  }
+
   return (
     <section aria-label={label}>
       <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-2">
@@ -128,22 +166,33 @@ export function CategoryGrid({
             onCategorySelect?.();
           }}
           aria-busy={pendingHref === allEventsHref || undefined}
-          className={`${CATEGORY_PILL_BASE} ${CATEGORY_PILL_IDLE}${
-            pendingHref === allEventsHref ? ` ${CATEGORY_PILL_PENDING}` : ""
-          }${
-            pendingHref != null && pendingHref !== allEventsHref
-              ? ` ${CATEGORY_PILL_DIMMED}`
-              : ""
-          }`}
+          className={
+            cards
+              ? `${CARD_BASE}${cardTone(
+                  pendingHref === allEventsHref,
+                  pendingHref != null && pendingHref !== allEventsHref,
+                )}`
+              : pillClass(allEventsHref)
+          }
           aria-label={allEventsLabel}
         >
-          {allEventsLabel}
+          {cards ? (
+            <>
+              <span className={CARD_EMOJI} aria-hidden>
+                📅
+              </span>
+              <span className={CARD_LABEL}>
+                <span className="line-clamp-2">{allEventsLabel}</span>
+              </span>
+            </>
+          ) : (
+            allEventsLabel
+          )}
         </IntentLink>
         {categories.map((cat) => {
           const href = categoryPath(locale, cat.id, citySlug);
           const pending = pendingHref === href;
           const dimmed = pendingHref != null && pendingHref !== href;
-
           return (
             <IntentLink
               key={cat.id}
@@ -154,12 +203,25 @@ export function CategoryGrid({
                 onCategorySelect?.();
               }}
               aria-busy={pending || undefined}
-              className={`${CATEGORY_PILL_BASE} ${CATEGORY_PILL_IDLE}${
-                pending ? ` ${CATEGORY_PILL_PENDING}` : ""
-              }${dimmed ? ` ${CATEGORY_PILL_DIMMED}` : ""}`}
+              className={
+                cards
+                  ? `${CARD_BASE}${cardTone(pending, dimmed)}`
+                  : pillClass(href)
+              }
               aria-label={cat.label}
             >
-              {cat.label}
+              {cards ? (
+                <>
+                  <span className={CARD_EMOJI} aria-hidden>
+                    {cat.emoji}
+                  </span>
+                  <span className={CARD_LABEL}>
+                    <span className="line-clamp-2">{cat.label}</span>
+                  </span>
+                </>
+              ) : (
+                cat.label
+              )}
             </IntentLink>
           );
         })}
@@ -171,16 +233,28 @@ export function CategoryGrid({
             onCategorySelect?.();
           }}
           aria-busy={pendingHref === venuesHref || undefined}
-          className={`${CATEGORY_PILL_BASE} ${CATEGORY_PILL_IDLE}${
-            pendingHref === venuesHref ? ` ${CATEGORY_PILL_PENDING}` : ""
-          }${
-            pendingHref != null && pendingHref !== venuesHref
-              ? ` ${CATEGORY_PILL_DIMMED}`
-              : ""
-          }`}
+          className={
+            cards
+              ? `${CARD_BASE}${cardTone(
+                  pendingHref === venuesHref,
+                  pendingHref != null && pendingHref !== venuesHref,
+                )}`
+              : pillClass(venuesHref)
+          }
           aria-label={dict.venues.directory.title}
         >
-          {dict.venues.directory.title}
+          {cards ? (
+            <>
+              <span className={CARD_EMOJI} aria-hidden>
+                📍
+              </span>
+              <span className={CARD_LABEL}>
+                <span className="line-clamp-2">{dict.venues.directory.title}</span>
+              </span>
+            </>
+          ) : (
+            dict.venues.directory.title
+          )}
         </IntentLink>
       </PillScrollRail>
     </section>

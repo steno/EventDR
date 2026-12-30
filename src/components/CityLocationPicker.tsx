@@ -3,7 +3,7 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useRouter } from "next/navigation";
-import { Anchor, Check, ChevronDown } from "lucide-react";
+import { Anchor, Check, ChevronDown, MapPin } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
 import {
   CITIES,
@@ -41,7 +41,7 @@ interface CityLocationPickerProps {
    * `hero` inlines the control as the home H1 place name (gradient + chevron).
    * `chip` is the listing-page filter control.
    */
-  variant?: "chip" | "hero";
+  variant?: "chip" | "hero" | "bar";
   /**
    * Hero only: when true (default), desktop uses light photo-overlay colors.
    * Set false on pages without a photo hero so the mobile home look stays.
@@ -75,6 +75,7 @@ export function CityLocationPicker({
   cruisePort = null,
 }: CityLocationPickerProps) {
   const isHero = variant === "hero";
+  const isBar = variant === "bar";
   const heroOnPhoto = isHero && photoOverlay;
   const router = useRouter();
   const [open, setOpen] = useState(false);
@@ -196,11 +197,13 @@ export function CityLocationPicker({
     <div
       ref={rootRef}
       className={
-        heroOnPhoto
-          ? "relative block w-full sm:inline-flex sm:w-auto sm:shrink-0 sm:align-baseline"
-          : isHero
-            ? "relative block w-full sm:inline-flex sm:w-auto sm:shrink-0"
-            : "relative max-w-full shrink-0"
+        isBar
+          ? "relative min-w-0 shrink"
+          : heroOnPhoto
+            ? "relative block w-full sm:inline-flex sm:w-auto sm:shrink-0 sm:align-baseline"
+            : isHero
+              ? "relative block w-full sm:inline-flex sm:w-auto sm:shrink-0"
+              : "relative max-w-full shrink-0"
       }
     >
       <button
@@ -212,7 +215,17 @@ export function CityLocationPicker({
         aria-label={`${dict.cities.chooseArea}: ${currentLabel}`}
         onClick={() => setOpen((value) => !value)}
         className={
-          isHero
+          isBar
+            ? `
+              inline-flex h-11 max-w-[11.5rem] items-center gap-1.5
+              rounded-full px-2.5 text-left text-sm font-semibold
+              text-neutral-800 touch-manipulation
+              hover:bg-orange-100/70
+              focus-visible:outline focus-visible:outline-2
+              focus-visible:outline-offset-2 focus-visible:outline-orange-500
+              dark:text-neutral-100 dark:hover:bg-white/10
+            `
+            : isHero
             ? `
               relative isolate inline-flex w-full min-w-[12rem] items-center justify-between gap-1
               whitespace-nowrap rounded-lg px-2 py-1.5 text-left text-[1em]
@@ -244,6 +257,9 @@ export function CityLocationPicker({
         }
       >
         {heroOnPhoto ? <HeroCityPickerStroke /> : null}
+        {isBar ? (
+          <MapPin className="h-4 w-4 shrink-0 text-neutral-500" aria-hidden />
+        ) : null}
         <span
           className={
             isHero

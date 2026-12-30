@@ -54,6 +54,13 @@ describe("EVENT_PATH_REDIRECTS (GSC soft 404s)", () => {
     );
   });
 
+  it("sends removed Mecla'o weekly live nights to the venue", () => {
+    assert.equal(
+      resolveEventPathRedirect("meclao-rooftop-live-nights"),
+      "/venue/meclao-rooftop",
+    );
+  });
+
   it("keeps every redirect path locale-free and absolute within the app", () => {
     for (const [id, path] of Object.entries(EVENT_PATH_REDIRECTS)) {
       assert.ok(path.startsWith("/"), `${id} → ${path}`);

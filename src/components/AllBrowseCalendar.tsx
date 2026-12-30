@@ -1,17 +1,22 @@
 "use client";
 
-import { useState, type ReactNode, type Ref } from "react";
+import {
+  useRef,
+  useState,
+  type PointerEvent,
+  type ReactNode,
+  type Ref,
+} from "react";
+import { ChevronRight } from "lucide-react";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import type { FilterTimeRange } from "@/lib/filters";
 import type { AllBrowseDayGroup } from "@/lib/list-day-groups";
 import {
-  browseDayFoldPlan,
-  BROWSE_DAY_FOLD_CAP,
+  chunkBrowseDayEvents,
+  BROWSE_DAY_PAGE_SIZE,
 } from "@/lib/list-day-groups";
-import { fillTemplate } from "@/lib/seo";
 import {
-  BRAND_GRADIENT_TEXT_CLASS,
   CARD_GRID_CLASS,
   DAY_GROUP_TITLE_CLASS,
 } from "@/lib/page-shell";
@@ -36,6 +41,11 @@ const BROWSE_DAY_FOLD_GAP_CLASS = "gap-1";
 /** Muted day tray — warm cream on light (matches page `#f6f3ee`), not cool grey. */
 const BROWSE_DAY_TRAY_CLASS =
   "flex min-w-0 flex-col rounded-2xl bg-[#ebe6dc]/90 p-2 ring-1 ring-stone-400/25 dark:bg-neutral-800/70 dark:ring-white/12";
+
+const BROWSE_DAY_MORE_CLASS =
+  "inline-flex h-9 shrink-0 items-center gap-0.5 rounded-lg bg-orange-50 px-2 text-xs font-bold text-orange-600 transition-colors touch-manipulation hover:bg-orange-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 dark:bg-orange-950/50 dark:text-orange-300 dark:hover:bg-orange-950/70";
+
+const SWIPE_THRESHOLD_PX = 40;
 
 type BrowseEvent = EventWithVenueSiblings;
 
@@ -69,17 +79,61 @@ interface BrowseDayColumnProps {
   showEnlarge: boolean;
 }
 
-function foldGridClass(visibleCount: number, hasMoreTile: boolean): string {
-  const cells = visibleCount + (hasMoreTile ? 1 : 0);
-  if (cells <= 1) return "h-full min-h-0";
-  if (cells === 2)
+function foldGridClass(visibleCount: number): string {
+  if (visibleCount <= 1) return "h-full min-h-0";
+  if (visibleCount === 2)
     return `grid h-full min-h-0 grid-cols-2 grid-rows-1 ${BROWSE_DAY_FOLD_GAP_CLASS}`;
   return `grid h-full min-h-0 grid-cols-2 grid-rows-2 ${BROWSE_DAY_FOLD_GAP_CLASS}`;
 }
 
+function BrowseDayEventGrid({
+  events,
+  dict,
+  locale,
+  returnTo,
+  returnTitle,
+  listTimeRange,
+  pendingId,
+  onNavigate,
+  showEnlarge,
+}: {
+  events: BrowseEvent[];
+  dict: Dictionary;
+  locale: Locale;
+  returnTo?: string;
+  returnTitle?: string | null;
+  listTimeRange: FilterTimeRange;
+  pendingId: string | null;
+  onNavigate: (id: string) => void;
+  showEnlarge: boolean;
+}) {
+  return (
+    <div className={foldGridClass(events.length)}>
+      {events.map((event) => (
+        <div key={event.id} className="min-h-0 min-w-0">
+          <EventCard
+            event={event}
+            dict={dict}
+            locale={locale}
+            returnTo={returnTo}
+            returnTitle={returnTitle}
+            listTimeRange={listTimeRange}
+            omitRelativeDayLabels
+            view="cards"
+            pending={pendingId === event.id}
+            dimmed={pendingId != null && pendingId !== event.id}
+            onNavigate={() => onNavigate(event.id)}
+            showEnlarge={showEnlarge}
+          />
+        </div>
+      ))}
+    </div>
+  );
+}
+
 /**
- * One date cell — fixed poster footprint; multiple same-day events fold
- * inside (2-up / 2×2). Beyond the fold cap, a “+N more” tile expands in place.
+ * One date cell — fixed poster footprint. Busy days keep that size; More
+ * slides the next page of posters inside the card.
  */
 function BrowseDayColumn({
   day,
@@ -92,72 +146,115 @@ function BrowseDayColumn({
   onNavigate,
   showEnlarge,
 }: BrowseDayColumnProps) {
-  const count = day.events.length;
-  const [expanded, setExpanded] = useState(false);
-  const plan = browseDayFoldPlan(count, BROWSE_DAY_FOLD_CAP);
-  const showAll = expanded || plan.more === 0;
-  const visible = showAll ? day.events : day.events.slice(0, plan.show);
-  const more = showAll ? 0 : plan.more;
-  const growing = expanded && count > BROWSE_DAY_FOLD_CAP;
+  const pages = chunkBrowseDayEvents(day.events, BROWSE_DAY_PAGE_SIZE);
+  const pageCount = pages.length;
+  const [page, setPage] = useState(0);
+  const pointerStart = useRef<{ x: number; y: number } | null>(null);
+  const swiped = useRef(false);
+  const activePage = pageCount === 0 ? 0 : Math.min(page, pageCount - 1);
+  const canSlide = pageCount > 1;
 
-  if (count === 0) return null;
+  if (pageCount === 0) return null;
 
-  const moreLabel = fillTemplate(dict.events.moreThatDay, {
-    count: String(more),
-  });
+  function goTo(next: number) {
+    if (pageCount <= 1) return;
+    setPage(((next % pageCount) + pageCount) % pageCount);
+  }
+
+  function onPointerDown(event: PointerEvent<HTMLDivElement>) {
+    if (!canSlide) return;
+    pointerStart.current = { x: event.clientX, y: event.clientY };
+    swiped.current = false;
+  }
+
+  function onPointerUp(event: PointerEvent<HTMLDivElement>) {
+    const start = pointerStart.current;
+    pointerStart.current = null;
+    if (!start || !canSlide) return;
+    const dx = event.clientX - start.x;
+    const dy = event.clientY - start.y;
+    if (Math.abs(dx) < SWIPE_THRESHOLD_PX || Math.abs(dx) < Math.abs(dy)) return;
+    swiped.current = true;
+    goTo(activePage + (dx < 0 ? 1 : -1));
+  }
+
+  const moreButton = canSlide ? (
+    <button
+      type="button"
+      onClick={() => goTo(activePage + 1)}
+      className={BROWSE_DAY_MORE_CLASS}
+      aria-label={dict.events.moreThatDayAria}
+    >
+      {dict.events.moreThatDay}
+      <ChevronRight className="h-3.5 w-3.5" aria-hidden />
+    </button>
+  ) : null;
 
   return (
     <section role="listitem" className={BROWSE_DAY_TRAY_CLASS}>
-      <BrowseDayTitleBar date={day.date} locale={locale} variant="tray" />
+      <BrowseDayTitleBar
+        date={day.date}
+        locale={locale}
+        variant="tray"
+        trailing={moreButton}
+      />
       <div
-        className={
-          growing
-            ? "relative isolate w-full overflow-hidden rounded-xl"
-            : BROWSE_DAY_FOLD_FRAME_CLASS
-        }
+        className={BROWSE_DAY_FOLD_FRAME_CLASS}
+        onPointerDown={onPointerDown}
+        onPointerUp={onPointerUp}
+        onPointerCancel={() => {
+          pointerStart.current = null;
+        }}
+        onClickCapture={(event) => {
+          if (!swiped.current) return;
+          event.preventDefault();
+          event.stopPropagation();
+          swiped.current = false;
+        }}
       >
-        <div
-          className={
-            growing
-              ? `grid grid-cols-2 ${BROWSE_DAY_FOLD_GAP_CLASS}`
-              : foldGridClass(visible.length, more > 0)
-          }
-        >
-          {visible.map((event) => (
-            <div key={event.id} className="min-h-0 min-w-0">
-              <EventCard
-                event={event}
-                dict={dict}
-                locale={locale}
-                returnTo={returnTo}
-                returnTitle={returnTitle}
-                listTimeRange={listTimeRange}
-                omitRelativeDayLabels
-                view="cards"
-                pending={pendingId === event.id}
-                dimmed={pendingId != null && pendingId !== event.id}
-                onNavigate={() => onNavigate(event.id)}
-                showEnlarge={showEnlarge}
-              />
-            </div>
-          ))}
-          {more > 0 ? (
-            <button
-              type="button"
-              onClick={() => setExpanded(true)}
-              className="flex min-h-0 min-w-0 flex-col items-center justify-center rounded-xl bg-white/70 text-center ring-1 ring-black/5 transition-colors touch-manipulation hover:bg-white hover:ring-orange-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 dark:bg-neutral-950/70 dark:ring-white/10 dark:hover:bg-neutral-950 dark:hover:ring-orange-500/40"
-              aria-label={fillTemplate(dict.events.moreThatDayAria, {
-                count: String(more),
-              })}
-            >
-              <span
-                className={`font-sans text-lg font-extrabold tabular-nums ${BRAND_GRADIENT_TEXT_CLASS}`}
+        {canSlide ? (
+          <div
+            className="flex h-full transition-transform duration-300 ease-out motion-reduce:transition-none"
+            style={{
+              width: `${pageCount * 100}%`,
+              transform: `translateX(-${(activePage * 100) / pageCount}%)`,
+            }}
+          >
+            {pages.map((pageEvents, pageIndex) => (
+              <div
+                key={pageEvents.map((event) => event.id).join(":")}
+                className="h-full shrink-0"
+                style={{ width: `${100 / pageCount}%` }}
+                inert={pageIndex !== activePage ? true : undefined}
+                aria-hidden={pageIndex !== activePage}
               >
-                {moreLabel}
-              </span>
-            </button>
-          ) : null}
-        </div>
+                <BrowseDayEventGrid
+                  events={pageEvents}
+                  dict={dict}
+                  locale={locale}
+                  returnTo={returnTo}
+                  returnTitle={returnTitle}
+                  listTimeRange={listTimeRange}
+                  pendingId={pendingId}
+                  onNavigate={onNavigate}
+                  showEnlarge={showEnlarge}
+                />
+              </div>
+            ))}
+          </div>
+        ) : (
+          <BrowseDayEventGrid
+            events={pages[0] ?? []}
+            dict={dict}
+            locale={locale}
+            returnTo={returnTo}
+            returnTitle={returnTitle}
+            listTimeRange={listTimeRange}
+            pendingId={pendingId}
+            onNavigate={onNavigate}
+            showEnlarge={showEnlarge}
+          />
+        )}
       </div>
     </section>
   );

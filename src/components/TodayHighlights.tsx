@@ -630,7 +630,7 @@ const TodayHighlightsComponent = ({
       </div>
 
       {count > 0 && (
-        <div className="relative">
+        <div className="relative isolate">
           {hangingSpiders ? (
             <HalloweenSpiders className="halloween-spiders--rail" />
           ) : null}

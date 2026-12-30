@@ -8,6 +8,7 @@ import {
   buildEventSearchText,
   filterByPrice,
   filterByTimeRange,
+  getThisWeekRangeISO,
   getWeekendListingBounds,
   listOtherMatchingFilterTimeRanges,
 } from "./filters";
@@ -470,5 +471,42 @@ describe("weekend filter includes Sunday", () => {
     };
     const hits = filterByTimeRange([brunch], "weekend", saturday);
     assert.equal(hits[0]?.id, "la-quinta-rosa-brunch");
+  });
+});
+
+describe("this week filter", () => {
+  /** Tuesday Dec 29, 2026 12:00 AST. */
+  const tuesday = new Date("2026-12-29T16:00:00.000Z");
+  /** Sunday Jan 3, 2027 12:00 AST. */
+  const sunday = new Date("2027-01-03T16:00:00.000Z");
+
+  it("runs from today through Sunday", () => {
+    assert.deepEqual(getThisWeekRangeISO(tuesday), {
+      start: "2026-12-29",
+      end: "2027-01-03",
+    });
+  });
+
+  it("stays on Sunday (does not jump to next week)", () => {
+    assert.deepEqual(getThisWeekRangeISO(sunday), {
+      start: "2027-01-03",
+      end: "2027-01-03",
+    });
+  });
+
+  it("keeps midweek and Sunday nights, drops next Monday", () => {
+    const hits = filterByTimeRange(
+      [
+        { id: "nye", date: "2026-12-31", title: "NYE" },
+        { id: "sun", date: "2027-01-03", title: "Sunday brunch" },
+        { id: "mon", date: "2027-01-04", title: "Next Monday" },
+      ],
+      "week",
+      tuesday,
+    );
+    assert.deepEqual(
+      hits.map((event) => event.id),
+      ["nye", "sun"],
+    );
   });
 });

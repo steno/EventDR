@@ -11,6 +11,8 @@ interface SearchBarProps {
   dict: Dictionary;
   autoFocus?: boolean;
   className?: string;
+  /** Sit inside the home discover pill — no outer gradient ring. */
+  embedded?: boolean;
 }
 
 const SEARCH_DEBOUNCE_MS = 300;
@@ -25,7 +27,10 @@ const fieldClassName =
   "min-w-0 flex-1 border-0 bg-transparent py-0.5 text-base font-medium tracking-tight text-neutral-800 placeholder:font-normal placeholder:tracking-[0.02em] placeholder:text-neutral-400/90 focus:outline-none focus-visible:outline-none dark:text-neutral-100 dark:placeholder:text-neutral-400/80 lg:text-sm [&::-webkit-search-cancel-button]:hidden [&::-webkit-search-decoration]:hidden";
 
 export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
-  function SearchBar({ value, onChange, dict, autoFocus, className }, ref) {
+  function SearchBar(
+    { value, onChange, dict, autoFocus, className, embedded = false },
+    ref,
+  ) {
     const inputRef = useRef<HTMLInputElement>(null);
     // Local draft keeps typing instant. The parent (which filters a large
     // catalog) only hears about the query after a short pause, so mobile
@@ -67,8 +72,20 @@ export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
     }, []);
 
     return (
-      <div className={`${shellClassName}${className ? ` ${className}` : ""}`}>
-        <label className={innerClassName}>
+      <div
+        className={
+          embedded
+            ? `min-w-0 flex-1${className ? ` ${className}` : ""}`
+            : `${shellClassName}${className ? ` ${className}` : ""}`
+        }
+      >
+        <label
+          className={
+            embedded
+              ? "flex min-w-0 items-center gap-2.5 px-3 py-1.5 sm:px-3.5"
+              : innerClassName
+          }
+        >
           <span className="flex shrink-0 items-center text-orange-500/80 transition-colors group-focus-within:text-orange-500 dark:text-orange-300/75 dark:group-focus-within:text-orange-300">
             <Search
               className="h-[1.05rem] w-[1.05rem] lg:h-3.5 lg:w-3.5"

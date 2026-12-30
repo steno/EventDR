@@ -26,8 +26,7 @@ interface PhotoHeroProps {
   /** Optional block under the tagline (unused on home — cruise lives with categories). */
   afterTagline?: ReactNode;
   /**
-   * Copy only — the cruise stage owns the full-bleed photo so cards can
-   * sit on the same image.
+   * Copy only on the page background — cruise uses this without a photo stage.
    */
   bare?: boolean;
 }
@@ -114,7 +113,11 @@ export function PhotoHero({
       >
         <div className="@container min-w-0">
           <p
-            className={`${bare ? "block" : "hidden sm:block"} text-xs font-bold uppercase tracking-[0.18em] text-white/80 [text-shadow:0_1px_2px_rgba(0,0,0,0.45)]`}
+            className={`${bare ? "block" : "hidden sm:block"} text-xs font-bold uppercase tracking-[0.18em] ${
+              bare
+                ? "text-neutral-500 dark:text-neutral-400"
+                : "text-white/80 [text-shadow:0_1px_2px_rgba(0,0,0,0.45)]"
+            }`}
           >
             {dict.seo.siteName}
           </p>
@@ -122,7 +125,11 @@ export function PhotoHero({
             className={`mt-0 flex w-full max-w-full flex-nowrap items-baseline gap-x-1.5 whitespace-nowrap text-[1.5rem] font-extrabold leading-none sm:mt-1 sm:w-auto sm:gap-x-2 sm:text-[clamp(1.625rem,4.5vw,2.75rem)] sm:leading-[1.05]`}
           >
             <span
-              className={`${bare ? "inline" : "hidden sm:inline"} shrink-0 text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.4)]`}
+              className={`${bare ? "inline" : "hidden sm:inline"} shrink-0 ${
+                bare
+                  ? "text-neutral-950 dark:text-neutral-50"
+                  : "text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.4)]"
+              }`}
             >
               {eventsPrefix}{" "}
             </span>
@@ -136,7 +143,11 @@ export function PhotoHero({
           </h1>
           <h2
             key={tagline}
-            className={`cruise-port-swap mt-2 max-w-xl text-copy font-medium text-white/90 [text-shadow:0_1px_2px_rgba(0,0,0,0.4)] ${bare ? "block" : "hidden sm:block"}`}
+            className={`cruise-port-swap mt-2 max-w-xl text-copy font-medium ${
+              bare
+                ? "text-neutral-600 dark:text-neutral-300"
+                : "text-white/90 [text-shadow:0_1px_2px_rgba(0,0,0,0.4)]"
+            } ${bare ? "block" : "hidden sm:block"}`}
           >
             {tagline}
           </h2>

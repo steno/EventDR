@@ -909,7 +909,7 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     googleRating: 4.5,
     googleReviewCount: 364,
     researchNotes:
-      "Venue farewell (@meclaorooftop): open only through end of 2026 / closing after New Year’s. Closed Mon; Tue–Thu/Sun 6pm–2am; Fri–Sat 6pm–4am; Av. Luis Ginebra.",
+      "REMOVED from mix — editor 2026-12-29. Generic weekly live nights; Mecla'o Rooftop shutting down. Id in REMOVED_SEED_EVENT_IDS → /venue/meclao-rooftop. Was: open only through end of 2026 / closing after New Year’s. Closed Mon; Tue–Thu/Sun 6pm–2am; Fri–Sat 6pm–4am; Av. Luis Ginebra.",
     updatedAt: "2026-12-18T18:00:00.000Z",
   },
   {

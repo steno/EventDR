@@ -37,9 +37,11 @@ const STICKY_HEADER_HEIGHT_VAR = "--sticky-list-header-height";
 export function StickyPageChrome({
   children,
   className = "",
+  surfaceClassName = STICKY_CHROME_SURFACE_CLASS,
 }: {
   children: ReactNode;
   className?: string;
+  surfaceClassName?: string;
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const chromeVisible = useScrollChromeVisible();
@@ -81,7 +83,7 @@ export function StickyPageChrome({
     <div
       ref={rootRef}
       data-sticky-list-header
-      className={`sticky top-0 z-20 ${PAGE_GUTTER_BLEED_CLASS} ${STICKY_CHROME_SURFACE_CLASS} ${SCROLL_CHROME_TRANSITION_CLASS} ${className}`}
+      className={`sticky top-0 z-20 ${PAGE_GUTTER_BLEED_CLASS} ${surfaceClassName} ${SCROLL_CHROME_TRANSITION_CLASS} ${className}`}
       aria-hidden={chromeVisible ? undefined : true}
     >
       {children}

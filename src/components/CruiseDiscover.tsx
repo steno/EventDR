@@ -10,6 +10,7 @@ import {
 } from "react";
 import { ChevronRight, Clock } from "lucide-react";
 import { EventCard } from "@/components/EventCard";
+import { EventImage } from "@/components/EventImage";
 import { IntentLink } from "@/components/IntentLink";
 import { TodayHighlights } from "@/components/TodayHighlights";
 import { VenueAudienceCards } from "@/components/VenueAudienceCards";
@@ -44,6 +45,7 @@ import {
   viableItinerariesForPort,
   visibleCruiseEvents,
 } from "@/lib/cruise";
+import { cruiseCallImageUrl } from "@/lib/cruise-call-events";
 import { CARD_GRID_CLASS, SECTION_TITLE_CLASS } from "@/lib/page-shell";
 import { fillTemplate } from "@/lib/seo";
 import type { Event, Venue } from "@/lib/types";
@@ -51,28 +53,23 @@ import type { Event, Venue } from "@/lib/types";
 const CRUISE_HIGHLIGHT_LIMIT = 6;
 const PORT_EASE = "cubic-bezier(0.16, 1, 0.3, 1)";
 
-/** Soft elevated panel — warm wash in dark so cruise cards don’t feel clinical. */
+/** Same warm wash as the weekend newsletter card. */
 const CRUISE_PANEL_CLASS =
-  "rounded-3xl border border-orange-200/45 bg-gradient-to-br from-white via-[#fffaf6] to-orange-50/50 shadow-[0_12px_32px_-18px_rgba(244,63,94,0.16)] dark:border-white/10 dark:from-[#1c1917] dark:via-[#171412] dark:to-[#201610] dark:shadow-[0_20px_48px_-24px_rgba(0,0,0,0.7),0_0_40px_-20px_rgba(249,115,22,0.28),inset_0_1px_0_0_rgba(255,255,255,0.07)]";
-
-/** Glass over the ship photo — keep the hull visible through the cards. */
-const CRUISE_PANEL_OVER_HERO_CLASS =
-  "rounded-3xl border border-white/35 bg-white/[0.08] shadow-[0_18px_40px_-24px_rgba(0,0,0,0.45)] backdrop-blur-2xl dark:border-white/25 dark:bg-white/[0.07] dark:shadow-[0_20px_48px_-24px_rgba(0,0,0,0.55)] [&_h2]:[text-shadow:0_1px_10px_rgba(0,0,0,0.7)] [&_h3]:[text-shadow:0_1px_10px_rgba(0,0,0,0.7)] [&_p]:[text-shadow:0_1px_8px_rgba(0,0,0,0.7)] [&_span]:[text-shadow:0_1px_6px_rgba(0,0,0,0.55)]";
+  "relative overflow-hidden rounded-3xl border border-orange-300/70 bg-gradient-to-br from-orange-50 via-[#fff7f0] to-rose-50/80 shadow-[0_16px_40px_-20px_rgba(244,63,94,0.28)] ring-1 ring-orange-200/40 dark:border-orange-500/35 dark:from-orange-950/45 dark:via-[#1c1410] dark:to-rose-950/30 dark:shadow-[0_20px_48px_-22px_rgba(0,0,0,0.75)] dark:ring-orange-400/15";
 
 const CRUISE_PANEL_PAD_CLASS = "px-4 py-4 sm:px-5";
 const CRUISE_GLOW_BLOB_CLASS =
-  "pointer-events-none absolute -right-10 -top-12 h-40 w-40 rounded-full bg-gradient-to-br from-orange-300/35 via-rose-300/20 to-transparent blur-3xl dark:from-orange-400/35 dark:via-rose-400/18 dark:opacity-90";
+  "pointer-events-none absolute -right-8 -top-10 h-36 w-36 rounded-full bg-gradient-to-br from-orange-400/40 via-rose-300/25 to-transparent blur-3xl dark:from-orange-400/30 dark:via-rose-400/15";
 const CRUISE_CLOCK_CHIP_CLASS =
   "mt-4 inline-flex max-w-full items-start gap-2.5 rounded-2xl bg-gradient-to-r from-amber-50 via-orange-50 to-rose-50/80 px-4 py-3 text-base font-bold leading-snug text-orange-950 ring-1 ring-orange-200/60 dark:from-amber-400/18 dark:via-orange-400/14 dark:to-rose-400/10 dark:text-orange-50 dark:ring-orange-300/20";
 const CRUISE_PRIMARY_BTN_CLASS =
   "inline-flex items-center justify-center rounded-2xl bg-gradient-to-r from-orange-500 via-rose-500 to-fuchsia-500 px-4 py-3 text-base font-bold text-white shadow-sm shadow-rose-500/30 transition-[transform,filter] active:scale-[0.98]";
 const CRUISE_FIELD_LABEL_CLASS =
   "text-sm font-bold uppercase tracking-wide text-neutral-600 dark:text-neutral-300";
-const CRUISE_SHIP_CHIP_BASE =
-  "rounded-xl px-3 py-2 text-left text-sm font-bold touch-manipulation";
-const CRUISE_SHIP_CHIP_SELECTED = `${CRUISE_SHIP_CHIP_BASE} bg-gradient-to-r from-orange-500 via-rose-500 to-fuchsia-500 text-white shadow-sm shadow-rose-500/25`;
-const CRUISE_SHIP_CHIP_IDLE = `${CRUISE_SHIP_CHIP_BASE} bg-white/90 text-neutral-800 ring-1 ring-orange-200/55 transition-colors hover:bg-orange-50 dark:bg-white/[0.06] dark:text-neutral-100 dark:ring-white/10 dark:hover:bg-white/10`;
-const CRUISE_SHIP_CHIP_IDLE_OVER_HERO = `${CRUISE_SHIP_CHIP_BASE} bg-white/10 text-white ring-1 ring-white/25 transition-colors hover:bg-white/18`;
+const CRUISE_SHIP_TILE_BASE =
+  "flex min-w-[8.5rem] flex-1 flex-col overflow-hidden rounded-2xl text-left touch-manipulation transition-[box-shadow,ring-color,transform] active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500";
+const CRUISE_SHIP_TILE_SELECTED = `${CRUISE_SHIP_TILE_BASE} bg-white/90 ring-2 ring-orange-500 shadow-sm shadow-rose-500/20 dark:bg-white/[0.08] dark:ring-orange-400`;
+const CRUISE_SHIP_TILE_IDLE = `${CRUISE_SHIP_TILE_BASE} bg-white/90 ring-1 ring-orange-200/55 hover:ring-orange-300/80 dark:bg-white/[0.06] dark:ring-white/10 dark:hover:ring-orange-400/40`;
 
 interface CruiseDiscoverProps {
   locale: Locale;
@@ -86,8 +83,7 @@ interface CruiseDiscoverProps {
   onPortChange: (port: CruisePortSlug) => void;
   onAllAboardChange: (minutes: number) => void;
   /**
-   * Cruise page: first-row cards sit on the ship photo. Home places
-   * `controls` on that hero and `feed` below it.
+   * Cruise page: caller lays out `controls` then `feed` under the port title.
    */
   children?: (parts: { controls: ReactNode; feed: ReactNode }) => ReactNode;
 }
@@ -105,8 +101,7 @@ export function CruiseDiscover({
   onAllAboardChange,
   children,
 }: CruiseDiscoverProps) {
-  const overHero = Boolean(children);
-  const panelClass = overHero ? CRUISE_PANEL_OVER_HERO_CLASS : CRUISE_PANEL_CLASS;
+  const panelClass = CRUISE_PANEL_CLASS;
   const [now, setNow] = useState(() => new Date());
   const [clockReady, setClockReady] = useState(false);
   const [customTimeOpen, setCustomTimeOpen] = useState(() => {
@@ -231,38 +226,23 @@ export function CruiseDiscover({
 
   const controls = (
       <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[minmax(18rem,0.9fr)_minmax(0,1.1fr)] lg:items-start lg:gap-8">
-        <section
-          className={`${panelClass} ${CRUISE_PANEL_PAD_CLASS} relative overflow-hidden lg:px-5 lg:py-5`}
-        >
-          {overHero ? null : <div aria-hidden className={CRUISE_GLOW_BLOB_CLASS} />}
-          <p
-            className={`relative text-sm font-bold uppercase tracking-[0.16em] ${
-              overHero
-                ? "text-orange-200"
-                : "text-orange-600 dark:text-orange-300"
-            }`}
+        <section className="min-w-0">
+          <h2 className={`mb-3 ${SECTION_TITLE_CLASS}`}>{panelEyebrow}</h2>
+          <div
+            className={`${panelClass} ${CRUISE_PANEL_PAD_CLASS} relative overflow-hidden lg:px-5 lg:py-5`}
           >
-            {panelEyebrow}
-          </p>
+          <div aria-hidden className={CRUISE_GLOW_BLOB_CLASS} />
 
           <div
             ref={portTablistRef}
-            className={`relative mt-3 flex rounded-2xl p-1 ring-1 ${
-              overHero
-                ? "bg-white/10 ring-white/25"
-                : "bg-orange-50/90 ring-orange-200/60 dark:bg-white/[0.06] dark:ring-white/12"
-            }`}
+            className="relative flex rounded-2xl bg-orange-50/90 p-1 ring-1 ring-orange-200/60 dark:bg-white/[0.06] dark:ring-white/12"
             role="tablist"
             aria-label={copy.portLabel}
           >
             <span
               key={portFlash}
               aria-hidden
-              className={`pointer-events-none absolute top-1 bottom-1 rounded-xl ${
-                overHero
-                  ? "bg-gradient-to-r from-orange-500 via-rose-500 to-fuchsia-500 shadow-[0_6px_18px_-6px_rgba(244,63,94,0.6)]"
-                  : "bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12),0_0_0_1px_rgba(249,115,22,0.28)] dark:bg-gradient-to-r dark:from-orange-500 dark:via-rose-500 dark:to-fuchsia-500 dark:shadow-[0_6px_18px_-6px_rgba(244,63,94,0.6)]"
-              } ${
+              className={`pointer-events-none absolute top-1 bottom-1 rounded-xl bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12),0_0_0_1px_rgba(249,115,22,0.28)] dark:bg-gradient-to-r dark:from-orange-500 dark:via-rose-500 dark:to-fuchsia-500 dark:shadow-[0_6px_18px_-6px_rgba(244,63,94,0.6)] ${
                 portThumb.width > 0 ? "cruise-port-thumb opacity-100" : "opacity-0"
               }`}
               style={{
@@ -283,12 +263,8 @@ export function CruiseDiscover({
                   onClick={() => selectPort(slug)}
                   className={`relative z-10 flex-1 rounded-xl px-3 py-3 text-base font-bold touch-manipulation transition-[color,transform] duration-200 ease-out active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 ${
                     selected
-                      ? overHero
-                        ? "text-white"
-                        : "text-neutral-950 dark:text-white"
-                      : overHero
-                        ? "text-white/85 hover:text-white"
-                        : "text-neutral-500 hover:text-neutral-800 dark:text-neutral-400 dark:hover:text-neutral-200"
+                      ? "text-neutral-950 dark:text-white"
+                      : "text-neutral-500 hover:text-neutral-800 dark:text-neutral-400 dark:hover:text-neutral-200"
                   }`}
                 >
                   {label}
@@ -299,18 +275,12 @@ export function CruiseDiscover({
 
           <p
             key={`hint-${port}`}
-            className={`cruise-port-swap relative mt-3 text-base font-semibold leading-snug ${
-              overHero ? "text-orange-200" : "text-orange-700 dark:text-orange-300"
-            }`}
+            className="cruise-port-swap relative mt-3 text-base font-semibold leading-snug text-orange-700 dark:text-orange-300"
             aria-live="polite"
           >
             {portLabel}
             <span
-              className={`font-medium ${
-                overHero
-                  ? "text-white/90"
-                  : "text-neutral-500 dark:text-neutral-400"
-              }`}
+              className="font-medium text-neutral-500 dark:text-neutral-400"
             >
               {" · "}
               {portHint}
@@ -320,20 +290,10 @@ export function CruiseDiscover({
           <div key={`form-${port}`} className="cruise-port-swap relative">
             {portQuiet && otherPortWithShips ? (
               <div className="mt-4">
-                <p
-                  className={`text-base font-bold ${
-                    overHero ? "text-white" : "text-neutral-900 dark:text-neutral-50"
-                  }`}
-                >
+                <p className="text-base font-bold text-neutral-900 dark:text-neutral-50">
                   {fillTemplate(copy.noShipsAtPort, { port: portLabel })}
                 </p>
-                <p
-                  className={`mt-1 text-sm font-medium ${
-                    overHero
-                      ? "text-white/90"
-                      : "text-neutral-600 dark:text-neutral-300"
-                  }`}
-                >
+                <p className="mt-1 text-sm font-medium text-neutral-600 dark:text-neutral-300">
                   {fillTemplate(copy.shipsAtOtherPort, {
                     port:
                       otherPortWithShips === "taino-bay"
@@ -358,13 +318,7 @@ export function CruiseDiscover({
               <div className="mt-4">
                 {typicalCalls.length > 0 ? (
                   <div>
-                    <span
-                      className={
-                        overHero
-                          ? "text-sm font-bold uppercase tracking-wide text-white/80"
-                          : CRUISE_FIELD_LABEL_CLASS
-                      }
-                    >
+                    <span className={CRUISE_FIELD_LABEL_CLASS}>
                       {copy.allAboardTypical}
                     </span>
                     <div
@@ -389,23 +343,26 @@ export function CruiseDiscover({
                             }}
                             className={
                               selected
-                                ? CRUISE_SHIP_CHIP_SELECTED
-                                : overHero
-                                  ? CRUISE_SHIP_CHIP_IDLE_OVER_HERO
-                                  : CRUISE_SHIP_CHIP_IDLE
+                                ? CRUISE_SHIP_TILE_SELECTED
+                                : CRUISE_SHIP_TILE_IDLE
                             }
                           >
-                            <span className="block leading-snug">{call.ship}</span>
-                            <span
-                              className={
-                                selected
-                                  ? "mt-0.5 block text-sm font-semibold text-white/90"
-                                  : overHero
-                                    ? "mt-0.5 block text-sm font-semibold text-white/85"
-                                    : "mt-0.5 block text-sm font-semibold text-neutral-500 dark:text-neutral-400"
-                              }
-                            >
-                              {backBy}
+                            <span className="relative block h-[4.5rem] w-full overflow-hidden bg-neutral-200 dark:bg-neutral-800">
+                              <EventImage
+                                src={cruiseCallImageUrl(call.ship)}
+                                alt=""
+                                sizes="160px"
+                                variant="thumb"
+                                className="object-cover"
+                              />
+                            </span>
+                            <span className="block px-2.5 py-2">
+                              <span className="block text-sm font-bold leading-snug text-neutral-900 dark:text-neutral-50">
+                                {call.ship}
+                              </span>
+                              <span className="mt-0.5 block text-xs font-semibold text-neutral-500 dark:text-neutral-400">
+                                {backBy}
+                              </span>
                             </span>
                           </button>
                         );
@@ -413,24 +370,14 @@ export function CruiseDiscover({
                     </div>
                   </div>
                 ) : (
-                  <p
-                    className={`text-sm font-medium leading-snug ${
-                      overHero
-                        ? "text-white/90"
-                        : "text-neutral-600 dark:text-neutral-300"
-                    }`}
-                  >
+                  <p className="text-sm font-medium leading-snug text-neutral-600 dark:text-neutral-300">
                     {copy.allAboardHint}
                   </p>
                 )}
                 {typicalCalls.length > 0 && !showTimeSelect ? (
                   <button
                     type="button"
-                    className={`mt-3 text-sm font-bold underline underline-offset-[3px] touch-manipulation ${
-                      overHero
-                        ? "text-orange-200 decoration-orange-200/70"
-                        : "text-orange-700 decoration-orange-300 dark:text-orange-300"
-                    }`}
+                    className="mt-3 text-sm font-bold text-orange-700 underline decoration-orange-300 underline-offset-[3px] touch-manipulation dark:text-orange-300"
                     onClick={() => setCustomTimeOpen(true)}
                   >
                     {copy.cardTimeDifferent}
@@ -438,21 +385,11 @@ export function CruiseDiscover({
                 ) : null}
                 {showTimeSelect ? (
                   <label className="mt-3 block">
-                    <span
-                      className={
-                        overHero
-                          ? "text-sm font-bold uppercase tracking-wide text-white/80"
-                          : CRUISE_FIELD_LABEL_CLASS
-                      }
-                    >
+                    <span className={CRUISE_FIELD_LABEL_CLASS}>
                       {typicalCalls.length > 0 ? copy.otherAboard : copy.allAboard}
                     </span>
                     <select
-                      className={`mt-2 w-full rounded-2xl border-0 px-4 py-3.5 text-lg font-bold outline-none focus:ring-2 focus:ring-orange-400 ${
-                        overHero
-                          ? "bg-white/10 text-white ring-1 ring-white/25"
-                          : "bg-white/95 text-neutral-950 ring-1 ring-orange-200/60 dark:bg-white/[0.08] dark:text-white dark:ring-white/12 dark:focus:ring-orange-400/70"
-                      }`}
+                      className="mt-2 w-full rounded-2xl border-0 bg-white/95 px-4 py-3.5 text-lg font-bold text-neutral-950 outline-none ring-1 ring-orange-200/60 focus:ring-2 focus:ring-orange-400 dark:bg-white/[0.08] dark:text-white dark:ring-white/12 dark:focus:ring-orange-400/70"
                       aria-label={copy.allAboardHelp}
                       value={formatAllAboardParam(allAboardMinutes)}
                       onChange={(event) => {
@@ -483,52 +420,26 @@ export function CruiseDiscover({
                 {!sailed ? (
                   <div>
                     {selectedShip ? (
-                      <p
-                        className={`text-lg font-extrabold leading-snug ${
-                          overHero
-                            ? "text-white"
-                            : "text-neutral-950 dark:text-neutral-50"
-                        }`}
-                      >
+                      <p className="text-lg font-extrabold leading-snug text-neutral-950 dark:text-neutral-50">
                         {selectedShip.ship}
                       </p>
                     ) : null}
-                    <p
-                      className={`mt-0.5 text-base font-semibold ${
-                        overHero
-                          ? "text-white/90"
-                          : "text-neutral-700 dark:text-neutral-200"
-                      }`}
-                    >
+                    <p className="mt-0.5 text-base font-semibold text-neutral-700 dark:text-neutral-200">
                       {fillTemplate(copy.returnBy, { time: aboardLabel })}
                     </p>
                   </div>
                 ) : null}
                 <p
-                  className={`${
-                    overHero
-                      ? "mt-4 inline-flex max-w-full items-start gap-2.5 rounded-2xl bg-white/10 px-4 py-3 text-base font-bold leading-snug text-orange-50 ring-1 ring-white/25"
-                      : CRUISE_CLOCK_CHIP_CLASS
-                  } ${sailed ? "" : "!mt-3"}`}
+                  className={`${CRUISE_CLOCK_CHIP_CLASS} ${sailed ? "" : "!mt-3"}`}
                 >
                   <Clock
-                    className={`mt-0.5 h-5 w-5 shrink-0 ${
-                      overHero
-                        ? "text-orange-200"
-                        : "text-orange-500 dark:text-orange-300"
-                    }`}
+                    className="mt-0.5 h-5 w-5 shrink-0 text-orange-500 dark:text-orange-300"
                     aria-hidden
                   />
                   <span>{clockLine}</span>
                 </p>
                 {clockNote ? (
-                  <p
-                    className={`mt-2 text-sm font-semibold ${
-                      overHero
-                        ? "text-white/90"
-                        : "text-neutral-600 dark:text-neutral-300"
-                    }`}
-                  >
+                  <p className="mt-2 text-sm font-semibold text-neutral-600 dark:text-neutral-300">
                     {clockNote}
                   </p>
                 ) : null}
@@ -543,6 +454,7 @@ export function CruiseDiscover({
               </a>
             ) : null}
           </div>
+          </div>
         </section>
 
         {portQuiet ? null : loopsClosed ? (
@@ -550,41 +462,23 @@ export function CruiseDiscover({
             key={`loops-closed-${port}-${sailed ? "sailed" : "leave"}`}
             className="cruise-port-swap min-w-0"
           >
+            <h2 className={`mb-3 ${SECTION_TITLE_CLASS}`}>
+              {sailed ? copy.sailedLoopsTitle : copy.leaveNowLoopsTitle}
+            </h2>
             <div
               className={`${panelClass} ${CRUISE_PANEL_PAD_CLASS} relative flex h-full flex-col justify-center overflow-hidden py-5`}
             >
-              {overHero ? null : (
-                <div
-                  aria-hidden
-                  className="pointer-events-none absolute -left-8 -top-10 h-36 w-36 rounded-full bg-gradient-to-br from-rose-300/25 via-orange-300/20 to-transparent blur-3xl dark:from-rose-400/22 dark:via-orange-400/18"
-                />
-              )}
+              <div
+                aria-hidden
+                className="pointer-events-none absolute -left-8 -top-10 h-36 w-36 rounded-full bg-gradient-to-br from-rose-300/25 via-orange-300/20 to-transparent blur-3xl dark:from-rose-400/22 dark:via-orange-400/18"
+              />
               <div className="relative mb-3 flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-orange-400/20 via-rose-400/15 to-fuchsia-400/10 ring-1 ring-orange-300/30 dark:from-orange-400/25 dark:via-rose-400/20 dark:to-fuchsia-400/15 dark:ring-orange-300/25">
                 <Clock
-                  className={`h-5 w-5 ${
-                    overHero
-                      ? "text-orange-200"
-                      : "text-orange-600 dark:text-orange-300"
-                  }`}
+                  className="h-5 w-5 text-orange-600 dark:text-orange-300"
                   aria-hidden
                 />
               </div>
-              <h2
-                className={`relative ${
-                  overHero
-                    ? "text-section font-extrabold text-orange-200 lg:text-[1.9rem] lg:leading-[1.15]"
-                    : SECTION_TITLE_CLASS
-                }`}
-              >
-                {sailed ? copy.sailedLoopsTitle : copy.leaveNowLoopsTitle}
-              </h2>
-              <p
-                className={`relative mt-2 text-sm leading-relaxed ${
-                  overHero
-                    ? "text-white/90"
-                    : "text-neutral-600 dark:text-neutral-300"
-                }`}
-              >
+              <p className="relative mt-2 text-sm leading-relaxed text-neutral-600 dark:text-neutral-300">
                 {sailed ? copy.sailedLoopsBody : copy.leaveNowLoopsBody}
               </p>
               {sailed ? (
@@ -599,13 +493,7 @@ export function CruiseDiscover({
           </section>
         ) : viableLoops.length > 0 ? (
           <section key={`loops-${port}`} className="cruise-port-swap min-w-0">
-            <h2
-              className={`mb-3 ${
-                overHero
-                  ? "text-section font-extrabold text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.4)] lg:text-[1.9rem] lg:leading-[1.15]"
-                  : SECTION_TITLE_CLASS
-              }`}
-            >
+            <h2 className={`mb-3 ${SECTION_TITLE_CLASS}`}>
               {copy.itinerariesTitle}
             </h2>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
@@ -623,7 +511,6 @@ export function CruiseDiscover({
                   }
                   returnTo={returnTo}
                   returnTitle={panelEyebrow}
-                  overHero={overHero}
                 />
               ))}
             </div>
@@ -732,7 +619,6 @@ function ItineraryCard({
   timeFit,
   returnTo,
   returnTitle,
-  overHero = false,
 }: {
   itinerary: CruiseItinerary;
   locale: Locale;
@@ -743,7 +629,6 @@ function ItineraryCard({
   timeFit: CruiseItineraryFit;
   returnTo: string;
   returnTitle: string;
-  overHero?: boolean;
 }) {
   const copy = dict.cruise.loops[itinerary.id as CruiseItineraryId];
   const stops = resolveItineraryStops(itinerary, locale, events, venues);
@@ -763,26 +648,14 @@ function ItineraryCard({
 
   return (
     <article
-      className={`${overHero ? CRUISE_PANEL_OVER_HERO_CLASS : CRUISE_PANEL_CLASS} relative overflow-hidden p-4 transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-0.5 hover:shadow-[0_16px_36px_-18px_rgba(244,63,94,0.28)] dark:hover:shadow-[0_20px_44px_-20px_rgba(244,63,94,0.35)]`}
+      className={`${CRUISE_PANEL_CLASS} p-4 transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-0.5 hover:shadow-[0_16px_36px_-18px_rgba(244,63,94,0.28)] dark:hover:shadow-[0_20px_44px_-20px_rgba(244,63,94,0.35)]`}
     >
-      {overHero ? null : (
-        <>
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-orange-400/50 to-transparent dark:via-orange-300/40"
-          />
-          <div
-            aria-hidden
-            className="pointer-events-none absolute -right-8 top-0 h-24 w-24 rounded-full bg-gradient-to-br from-orange-400/20 via-rose-400/10 to-transparent blur-2xl dark:from-orange-400/25 dark:via-rose-500/15"
-          />
-        </>
-      )}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -right-8 top-0 h-24 w-24 rounded-full bg-gradient-to-br from-orange-400/20 via-rose-400/10 to-transparent blur-2xl dark:from-orange-400/25 dark:via-rose-500/15"
+      />
       <div className="relative flex items-start justify-between gap-2">
-        <h3
-          className={`font-sans text-lg font-extrabold tracking-tight ${
-            overHero ? "text-white" : "text-neutral-950 dark:text-neutral-50"
-          }`}
-        >
+        <h3 className="font-sans text-lg font-extrabold tracking-tight text-neutral-950 dark:text-neutral-50">
           <IntentLink
             href={loopHref}
             className="underline decoration-orange-300 underline-offset-[3px] touch-manipulation"
@@ -791,20 +664,12 @@ function ItineraryCard({
           </IntentLink>
         </h3>
         <span
-          className={`shrink-0 rounded-full px-2.5 py-0.5 text-xs font-bold ring-1 ${
-            overHero
-              ? "bg-white/10 text-orange-100 ring-white/25"
-              : "bg-gradient-to-r from-orange-50 to-rose-50 text-orange-700 ring-orange-200/70 dark:from-orange-500/20 dark:to-rose-500/15 dark:text-orange-200 dark:ring-orange-400/25"
-          }`}
+          className="shrink-0 rounded-full bg-gradient-to-r from-orange-50 to-rose-50 px-2.5 py-0.5 text-xs font-bold text-orange-700 ring-1 ring-orange-200/70 dark:from-orange-500/20 dark:to-rose-500/15 dark:text-orange-200 dark:ring-orange-400/25"
         >
           {fillTemplate(dict.cruise.itineraryMinutes, { minutes: String(minutes) })}
         </span>
       </div>
-      <p
-        className={`relative mt-1 text-sm leading-snug ${
-          overHero ? "text-white/90" : "text-neutral-600 dark:text-neutral-300"
-        }`}
-      >
+      <p className="relative mt-1 text-sm leading-snug text-neutral-600 dark:text-neutral-300">
         {copy.body}
       </p>
       {fitLabel ? (
@@ -819,11 +684,7 @@ function ItineraryCard({
               href={stop.href}
               returnTo={returnTo}
               returnTitle={returnTitle}
-              className={`flex min-h-11 items-center gap-2 rounded-lg px-1 py-1.5 text-sm font-semibold touch-manipulation ${
-                overHero
-                  ? "text-orange-200 active:bg-white/10"
-                  : "text-orange-700 active:bg-orange-50 dark:text-orange-300 dark:active:bg-orange-950/40"
-              }`}
+              className="flex min-h-11 items-center gap-2 rounded-lg px-1 py-1.5 text-sm font-semibold text-orange-700 touch-manipulation active:bg-orange-50 dark:text-orange-300 dark:active:bg-orange-950/40"
             >
               <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-orange-100 to-rose-100 text-[11px] font-bold text-orange-700 dark:from-orange-500/25 dark:to-rose-500/20 dark:text-orange-200">
                 {index + 1}
@@ -842,11 +703,7 @@ function ItineraryCard({
       <IntentLink
         href={loopHref}
         pendingFeedback
-        className={`relative mt-3 flex min-h-11 items-center justify-center gap-1 rounded-2xl px-3 text-sm font-bold ring-1 touch-manipulation transition-[filter,transform,box-shadow] ${
-          overHero
-            ? "bg-white/10 text-orange-50 ring-white/25 active:bg-white/18"
-            : "bg-gradient-to-r from-orange-50 via-rose-50 to-orange-50 text-orange-800 ring-orange-200/60 active:bg-orange-100 dark:from-orange-500/22 dark:via-rose-500/16 dark:to-fuchsia-500/12 dark:text-orange-50 dark:ring-orange-300/25 dark:active:brightness-110"
-        }`}
+        className="relative mt-3 flex min-h-11 items-center justify-center gap-1 rounded-2xl bg-gradient-to-r from-orange-50 via-rose-50 to-orange-50 px-3 text-sm font-bold text-orange-800 ring-1 ring-orange-200/60 touch-manipulation transition-[filter,transform,box-shadow] active:bg-orange-100 dark:from-orange-500/22 dark:via-rose-500/16 dark:to-fuchsia-500/12 dark:text-orange-50 dark:ring-orange-300/25 dark:active:brightness-110"
       >
         {dict.cruise.viewRoute}
         <ChevronRight className="h-4 w-4" aria-hidden />

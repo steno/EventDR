@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { Locale } from "@/i18n/config";
 import {
   browseDayTearOffParts,
@@ -38,6 +39,8 @@ export type BrowseDayTitleBarProps = {
    */
   variant?: "tray" | "list";
   className?: string;
+  /** Optional control on the right of the weekday chip (desktop All “More”). */
+  trailing?: ReactNode;
 };
 
 /**
@@ -48,6 +51,7 @@ export function BrowseDayTitleBar({
   locale,
   variant = "tray",
   className,
+  trailing,
 }: BrowseDayTitleBarProps) {
   const tearOff = browseDayTearOffParts(date, locale);
   const dayLabel = formatBrowseDayHeader(date, locale);
@@ -70,6 +74,7 @@ export function BrowseDayTitleBar({
           {tearOff?.weekday ?? dayLabel}
         </span>
       </h2>
+      {trailing}
     </div>
   );
 }

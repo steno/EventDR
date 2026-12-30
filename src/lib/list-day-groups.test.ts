@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
-  browseDayFoldPlan,
+  chunkBrowseDayEvents,
   browseDayHeadingDate,
   defaultOpenWeekendDay,
   eventsInAllBrowseOrder,
@@ -242,15 +242,22 @@ describe("eventsInAllBrowseOrder", () => {
   });
 });
 
-describe("browseDayFoldPlan", () => {
-  it("shows all events when under the fold cap", () => {
-    assert.deepEqual(browseDayFoldPlan(1), { show: 1, more: 0 });
-    assert.deepEqual(browseDayFoldPlan(4), { show: 4, more: 0 });
+describe("chunkBrowseDayEvents", () => {
+  it("keeps a short day on one page", () => {
+    assert.deepEqual(chunkBrowseDayEvents(["a", "b", "c", "d"]), [
+      ["a", "b", "c", "d"],
+    ]);
   });
 
-  it("reserves one slot for +N more above the cap", () => {
-    assert.deepEqual(browseDayFoldPlan(5), { show: 3, more: 2 });
-    assert.deepEqual(browseDayFoldPlan(8), { show: 3, more: 5 });
+  it("pages a busy day into groups of 4", () => {
+    assert.deepEqual(chunkBrowseDayEvents(["a", "b", "c", "d", "e"]), [
+      ["a", "b", "c", "d"],
+      ["e"],
+    ]);
+    assert.equal(
+      chunkBrowseDayEvents(Array.from({ length: 24 }, (_, i) => i)).length,
+      6,
+    );
   });
 });
 

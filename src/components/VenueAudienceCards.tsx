@@ -244,7 +244,7 @@ function AudienceSlider({
         </div>
       </header>
 
-      <div className="relative">
+      <div className="relative isolate">
         <div
           key={railKey}
           ref={scrollRef}

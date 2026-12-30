@@ -5,7 +5,6 @@ import {
   useCallback,
   useDeferredValue,
   useEffect,
-  useId,
   useLayoutEffect,
   useMemo,
   useRef,
@@ -15,21 +14,16 @@ import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { AppHeader } from "@/components/AppHeader";
-import { EventImage } from "@/components/EventImage";
 import { PhotoHero } from "@/components/PhotoHero";
-import { CruiseShipEntry } from "@/components/CruiseShipEntry";
 import { CategoryGrid } from "@/components/CategoryGrid";
-import { CityLocationPicker } from "@/components/CityLocationPicker";
 import { CityPrimingSheet } from "@/components/CityPrimingSheet";
 import { EventList } from "@/components/EventList";
-import { SearchBar } from "@/components/SearchBar";
+import { HomeDiscoverBar } from "@/components/HomeDiscoverBar";
 import { BottomNav } from "@/components/BottomNav";
 import { StickyListFilters } from "@/components/StickyListFilters";
-import { TimeFilter } from "@/components/TimeFilter";
 import { FilteredEventList } from "@/components/FilteredEventList";
 import { getHomeAlerts } from "@/lib/alerts";
 import { trackEvent } from "@/lib/analytics";
-import { LG_MEDIA_QUERY } from "@/lib/breakpoints";
 import {
   StickyListHeader,
   StickyPageChrome,
@@ -51,7 +45,10 @@ import {
   type FilterTimeRange,
 } from "@/lib/filters";
 import { isLiveCatalogEvent } from "@/lib/event-dates";
-import { PAGE_GUTTER_BLEED_CLASS, PAGE_SHELL_CLASS } from "@/lib/page-shell";
+import {
+  HOME_STICKY_CHROME_SURFACE_CLASS,
+  PAGE_SHELL_CLASS,
+} from "@/lib/page-shell";
 import {
   countEventsByCity,
   eventMatchesCity,
@@ -202,7 +199,7 @@ function HomeApp({
   const [cityQuery, setCityQuery] = useState(cityQueryProp);
   const [tab, setTab] = useState<AppTab>("discover");
   const [searchQuery, setSearchQuery] = useState("");
-  /** Home All keeps discover rails; Today / Tomorrow / Weekend filter in place. */
+  /** Home All keeps discover rails; Today / Tomorrow / This week / Weekend filter in place. */
   const [homeTimeRange, setHomeTimeRange] = useState<FilterTimeRange>("all");
   const deferredSearchQuery = useDeferredValue(searchQuery);
   /** Keep the input responsive — catalog filter work runs as a transition. */
@@ -210,9 +207,7 @@ function HomeApp({
     startTransition(() => setSearchQuery(value));
   }, []);
   const lastSearchTracked = useRef("");
-  const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
-  const mobileSearchRef = useRef<HTMLInputElement>(null);
-  const mobileSearchPanelId = useId();
+  const homeSearchRef = useRef<HTMLInputElement>(null);
   const [submitOpen, setSubmitOpen] = useState(false);
   const [allEvents, setAllEvents] = useState<Event[]>(() => initialEvents);
   const [venues, setVenues] = useState<Venue[]>(() => initialVenues ?? []);
@@ -624,24 +619,11 @@ function HomeApp({
         ? dict.cruise.amberCoveSailedTagline
         : dict.cruise.amberCoveTagline
     : getHomeHeroTagline(locale, selectedCity, dict.hero.regionTagline);
-  const heroImageSrc = cruisePort
-    ? CRUISE_PORTS[cruisePort].imageSrc
-    : null;
   const discoverHeading = (() => {
     const isRegion = heroPlaceName === dict.cities.regionName;
     const prefix = isRegion ? dict.hero.events : dict.cities.eventsIn;
     return `${prefix} ${heroPlaceName}`.replace(/\s+/g, " ").trim();
   })();
-
-  const shipsToday = hasCruiseShipsToday(now);
-  const areaPickerProps = {
-    locale,
-    dict,
-    currentSlug: cruisePort ? null : selectedCity,
-    cruisePort,
-    onSelect: setArea,
-    counts: cityCounts,
-  } as const;
 
   // Both ports are Puerto Plata, so back out to that area instead of bare home
   // (the header's home icon already covers a fresh start).
@@ -649,24 +631,6 @@ function HomeApp({
   const cruiseBackLabel = cruiseCity
     ? getCityName(cruiseCity, locale)
     : dict.nav.discover;
-
-  const closeMobileSearch = useCallback(() => {
-    mobileSearchRef.current?.blur();
-    setMobileSearchOpen(false);
-    setSearchQuery("");
-  }, []);
-
-  const toggleMobileSearch = useCallback(() => {
-    if (mobileSearchOpen) {
-      closeMobileSearch();
-      return;
-    }
-    setMobileSearchOpen(true);
-  }, [mobileSearchOpen, closeMobileSearch]);
-
-  useEffect(() => {
-    if (searchQuery.trim().length > 0) setMobileSearchOpen(true);
-  }, [searchQuery]);
 
   useEffect(() => {
     const term = deferredSearchQuery.trim();
@@ -679,24 +643,6 @@ function HomeApp({
     return () => window.clearTimeout(timer);
   }, [deferredSearchQuery]);
 
-  useEffect(() => {
-    if (!mobileSearchOpen) return;
-    if (window.matchMedia(LG_MEDIA_QUERY).matches) return;
-    const frame = window.requestAnimationFrame(() => {
-      mobileSearchRef.current?.focus();
-    });
-    return () => window.cancelAnimationFrame(frame);
-  }, [mobileSearchOpen]);
-
-  useEffect(() => {
-    if (!mobileSearchOpen) return;
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") closeMobileSearch();
-    };
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [mobileSearchOpen, closeMobileSearch]);
-
   function handleTabChange(newTab: AppTab) {
     if (newTab === "submit") {
       setSubmitOpen(true);
@@ -704,7 +650,7 @@ function HomeApp({
     }
     setTab(newTab);
     if (newTab === "discover") {
-      closeMobileSearch();
+      setSearchQuery("");
     }
   }
 
@@ -744,13 +690,13 @@ function HomeApp({
               flushBottom
             />
           ) : (
-            <StickyPageChrome>
+            <StickyPageChrome surfaceClassName={HOME_STICKY_CHROME_SURFACE_CLASS}>
               <AppHeader
                 locale={locale}
                 dict={dict}
                 onLogoClick={() => {
                   setTab("discover");
-                  closeMobileSearch();
+                  setSearchQuery("");
                   setHomeTimeRange("all");
                   setLocalArea(null);
                   setCruisePort(null);
@@ -765,54 +711,8 @@ function HomeApp({
                     router.replace(bareHome, { scroll: false });
                   }
                 }}
-                search={
-                  tab === "discover" ? (
-                    <SearchBar
-                      value={searchQuery}
-                      onChange={updateSearchQuery}
-                      dict={dict}
-                    />
-                  ) : undefined
-                }
-                searchToggle={
-                  tab === "discover"
-                    ? {
-                        open: mobileSearchOpen,
-                        onToggle: toggleMobileSearch,
-                        controlsId: mobileSearchPanelId,
-                      }
-                    : undefined
-                }
+                prefs={tab === "discover" ? "belowLg" : "always"}
               />
-              {tab === "discover" ? (
-                <div
-                  id={mobileSearchPanelId}
-                  className={`grid lg:hidden motion-reduce:transition-none ${
-                    mobileSearchOpen
-                      ? "grid-rows-[1fr]"
-                      : "grid-rows-[0fr]"
-                  } transition-[grid-template-rows] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]`}
-                  aria-hidden={!mobileSearchOpen}
-                  {...(!mobileSearchOpen ? { inert: true } : {})}
-                >
-                  <div className="min-h-0 overflow-hidden">
-                    <div
-                      className={`pb-3 pt-0.5 ${
-                        mobileSearchOpen
-                          ? "translate-y-0"
-                          : "-translate-y-2"
-                      } transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:transition-none`}
-                    >
-                      <SearchBar
-                        ref={mobileSearchRef}
-                        value={searchQuery}
-                        onChange={updateSearchQuery}
-                        dict={dict}
-                      />
-                    </div>
-                  </div>
-                </div>
-              ) : null}
             </StickyPageChrome>
           )}
 
@@ -827,18 +727,30 @@ function HomeApp({
                     <h1>{discoverHeading}</h1>
                     {heroTagline ? <p>{heroTagline}</p> : null}
                   </div>
-                  {/* Search: keep the area select sticky while results scroll. */}
-                  {isSearching ? (
-                    <StickyListFilters>
-                      <div className="w-full text-[1.5rem] font-extrabold leading-none sm:w-auto">
-                        <CityLocationPicker
-                          variant="hero"
-                          photoOverlay={false}
-                          {...areaPickerProps}
-                        />
-                      </div>
-                    </StickyListFilters>
-                  ) : null}
+                  <StickyListFilters surfaceClassName={HOME_STICKY_CHROME_SURFACE_CLASS}>
+                    <div className="px-1 pt-1 pb-2">
+                      <HomeDiscoverBar
+                        locale={locale}
+                        dict={dict}
+                        searchQuery={searchQuery}
+                        onSearchChange={updateSearchQuery}
+                        searchInputRef={homeSearchRef}
+                        timeRange={homeTimeRange}
+                        onTimeRangeChange={(range) => {
+                          setHomeTimeRange(range);
+                          window.scrollTo({
+                            top: 0,
+                            behavior: scrollBehaviorPreference(),
+                          });
+                        }}
+                        citySlug={selectedCity}
+                        onCitySelect={setArea}
+                        cityCounts={cityCounts}
+                        events={eventsReady ? scopedEvents : undefined}
+                        onCruiseSelect={enterCruise}
+                      />
+                    </div>
+                  </StickyListFilters>
                 </>
               )}
               {cruisePort ? (
@@ -856,51 +768,17 @@ function HomeApp({
                 >
                   {({ controls, feed }) => (
                     <div className="flex flex-col gap-6">
-                      <section
-                        className={`relative isolate mb-0 min-h-[18rem] overflow-hidden sm:rounded-2xl ${PAGE_GUTTER_BLEED_CLASS} pb-5 pt-1 sm:min-h-[22rem] sm:pb-6`}
-                      >
-                        <div className="absolute inset-0">
-                          {heroImageSrc ? (
-                            <EventImage
-                              key={heroImageSrc}
-                              src={heroImageSrc}
-                              alt=""
-                              priority
-                              sizes="100vw"
-                              className="object-cover object-[center_40%]"
-                            />
-                          ) : (
-                            <div
-                              className="absolute inset-0 bg-gradient-to-br from-orange-500 via-rose-500 to-fuchsia-600"
-                              aria-hidden
-                            />
-                          )}
-                          <div
-                            className="absolute inset-0 bg-gradient-to-t from-neutral-950/55 via-neutral-950/32 to-neutral-950/18 dark:from-black/58 dark:via-black/36 dark:to-black/22"
-                            aria-hidden
-                          />
-                        </div>
-                        <div className="relative z-10">
-                          <PhotoHero
-                            key={cruisePort}
-                            dict={dict}
-                            locale={locale}
-                            featuredEvent={null}
-                            placeName={heroPlaceName}
-                            citySlug={null}
-                            tagline={heroTagline}
-                            imageSrc={heroImageSrc}
-                            bare
-                            locationPicker={
-                              <CityLocationPicker
-                                variant="hero"
-                                {...areaPickerProps}
-                              />
-                            }
-                          />
-                          {controls}
-                        </div>
-                      </section>
+                      <PhotoHero
+                        key={cruisePort}
+                        dict={dict}
+                        locale={locale}
+                        featuredEvent={null}
+                        placeName={heroPlaceName}
+                        citySlug={null}
+                        tagline={heroTagline}
+                        bare
+                      />
+                      {controls}
                       {feed}
                     </div>
                   )}
@@ -912,38 +790,6 @@ function HomeApp({
                   aria-hidden={isSearching || undefined}
                   {...(isSearching ? { inert: true } : {})}
                 >
-                  <StickyListFilters flushBottom>
-                    <div className="flex w-full items-center gap-2 pt-1 pb-2 text-[1.5rem] font-extrabold leading-none">
-                      <div className="min-w-0 flex-1 sm:flex-initial">
-                        <CityLocationPicker
-                          variant="hero"
-                          photoOverlay={false}
-                          {...areaPickerProps}
-                        />
-                      </div>
-                      {shipsToday ? (
-                        <CruiseShipEntry
-                          variant="inline"
-                          dict={dict}
-                          locale={locale}
-                          onSelectPort={enterCruise}
-                        />
-                      ) : null}
-                    </div>
-                    <TimeFilter
-                      value={homeTimeRange}
-                      onChange={(range) => {
-                        setHomeTimeRange(range);
-                        window.scrollTo({
-                          top: 0,
-                          behavior: scrollBehaviorPreference(),
-                        });
-                      }}
-                      dict={dict}
-                      sticky={false}
-                    />
-                  </StickyListFilters>
-
                   {homeTimeRange !== "all" ? (
                     <FilteredEventList
                       events={scopedEvents}
@@ -1010,6 +856,7 @@ function HomeApp({
                       dict={dict}
                       citySlug={selectedCity}
                       events={eventsReady ? scopedEvents : undefined}
+                      variant="cards"
                     />
                   </div>
 

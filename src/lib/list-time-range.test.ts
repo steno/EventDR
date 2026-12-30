@@ -37,12 +37,13 @@ function installSessionStorageMock() {
 describe("parseListTimeRange", () => {
   it("keeps a valid time chip", () => {
     assert.equal(parseListTimeRange("today"), "today");
+    assert.equal(parseListTimeRange("week"), "week");
     assert.equal(parseListTimeRange("weekend"), "weekend");
   });
 
   it("falls back to All for missing or unknown values", () => {
     assert.equal(parseListTimeRange(null), "all");
-    assert.equal(parseListTimeRange("week"), "all");
+    assert.equal(parseListTimeRange("month"), "all");
   });
 });
 

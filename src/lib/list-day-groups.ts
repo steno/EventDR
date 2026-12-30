@@ -182,19 +182,21 @@ export function eventsInWeekendOrder<T extends DatedEvent>(
   return splitWeekendDayGroups(events, now).flatMap((group) => group.events);
 }
 
-/** Max posters in a fixed desktop All day-fold cell before “+N more”. */
-export const BROWSE_DAY_FOLD_CAP = 4;
+/** Max posters on one desktop All day-card page. Extra events slide in. */
+export const BROWSE_DAY_PAGE_SIZE = 4;
 
 /**
- * How many events to render inside a fixed day cell vs a “+N more” tile.
- * Cap 4 → show all when ≤4; otherwise show 3 posters + one more tile.
+ * Split a day’s events into fixed card pages. A busy Thursday with 24 nights
+ * becomes six 4-poster slides instead of a growing dropdown.
  */
-export function browseDayFoldPlan(
-  eventCount: number,
-  cap: number = BROWSE_DAY_FOLD_CAP,
-): { show: number; more: number } {
-  if (eventCount <= 0) return { show: 0, more: 0 };
-  if (eventCount <= cap) return { show: eventCount, more: 0 };
-  const show = Math.max(1, cap - 1);
-  return { show, more: eventCount - show };
+export function chunkBrowseDayEvents<T>(
+  events: T[],
+  pageSize: number = BROWSE_DAY_PAGE_SIZE,
+): T[][] {
+  if (events.length === 0 || pageSize <= 0) return [];
+  const pages: T[][] = [];
+  for (let i = 0; i < events.length; i += pageSize) {
+    pages.push(events.slice(i, i + pageSize));
+  }
+  return pages;
 }

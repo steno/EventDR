@@ -27,6 +27,8 @@ type StickyListFiltersProps = {
    * active tab underline rests directly on the single bottom hairline.
    */
   flushBottom?: boolean;
+  /** Override the default sticky fill — home uses the warm discover wash. */
+  surfaceClassName?: string;
 };
 
 /**
@@ -43,6 +45,7 @@ export function StickyListFilters({
   belowListHeader = true,
   bleed = true,
   flushBottom = false,
+  surfaceClassName = STICKY_CHROME_SURFACE_CLASS,
 }: StickyListFiltersProps) {
   const rootRef = useRef<HTMLDivElement>(null);
 
@@ -84,14 +87,14 @@ export function StickyListFilters({
       ref={rootRef}
       data-sticky-list-filters
       className={`
-        sticky z-10 mb-0
+        sticky z-[15] mb-0
         ${
           belowListHeader
             ? "top-[calc(var(--sticky-list-header-height,3.5rem)-4px)]"
             : "top-0"
         }
         ${bleed ? PAGE_GUTTER_BLEED_CLASS : ""}
-        ${STICKY_CHROME_SURFACE_CLASS}
+        ${surfaceClassName}
         ${flushBottom ? "pt-1.5" : "pb-2 pt-1.5 md:pb-1.5 md:pt-1.5"}
         ${SCROLL_CHROME_TRANSITION_CLASS}
         ${className}

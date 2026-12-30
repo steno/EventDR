@@ -78,7 +78,7 @@ export function allEventsPath(
   locale: Locale,
   citySlug?: CitySlug | null,
   /** Time chip to land on (`?when=`). Default All. */
-  when: "all" | "today" | "tomorrow" | "weekend" = "all",
+  when: "all" | "today" | "tomorrow" | "week" | "weekend" = "all",
 ): string {
   const qs = `when=${when}&all=1`;
   if (citySlug) {

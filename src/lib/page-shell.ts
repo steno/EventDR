@@ -28,6 +28,13 @@ export const STICKY_CHROME_SURFACE_CLASS =
   "border-b border-neutral-200/90 bg-background/95 shadow-[0_1px_0_rgba(15,23,42,0.04),0_1px_3px_rgba(15,23,42,0.06)] backdrop-blur-sm dark:border-neutral-800 dark:bg-neutral-950/95 dark:shadow-[0_1px_0_rgba(255,255,255,0.06),0_1px_3px_rgba(0,0,0,0.35)]";
 
 /**
+ * Home header + discover bar band — warm newsletter wash so the top nav
+ * sits with the page glow instead of a flat black slab.
+ */
+export const HOME_STICKY_CHROME_SURFACE_CLASS =
+  "border-b border-orange-200/60 bg-gradient-to-br from-orange-50/95 via-[#fff7f0]/95 to-rose-50/90 shadow-[0_1px_0_rgba(249,115,22,0.08),0_8px_24px_-16px_rgba(244,63,94,0.28)] backdrop-blur-sm dark:border-orange-500/25 dark:from-[#2a1810]/95 dark:via-[#1c1410]/95 dark:to-[#1a1014]/95 dark:shadow-[0_1px_0_rgba(251,146,60,0.12),0_10px_28px_-16px_rgba(0,0,0,0.7)]";
+
+/**
  * Sticky bottom action chrome (event detail Reminder/Calendar/Share/Save).
  * Upward shadow + top hairline; card-matching fill so it reads on the detail panel.
  */

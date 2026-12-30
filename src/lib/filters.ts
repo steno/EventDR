@@ -14,7 +14,7 @@ import {
   SEARCH_SYNONYM_GROUPS,
 } from "./search-lexicon";
 
-export type TimeRange = "all" | "today" | "tomorrow" | "weekend";
+export type TimeRange = "all" | "today" | "tomorrow" | "week" | "weekend";
 
 /** Visible time-filter chips (home Our picks defaults to All for upcoming one-offs). */
 export type FilterTimeRange = TimeRange;
@@ -23,6 +23,7 @@ export const FILTER_TIME_RANGES: FilterTimeRange[] = [
   "all",
   "today",
   "tomorrow",
+  "week",
   "weekend",
 ];
 
@@ -44,11 +45,11 @@ export function listOtherMatchingFilterTimeRanges(
 
 /** Map legacy scroll-state values after filter chip changes. */
 export function normalizeTimeRange(value: string): TimeRange {
-  if (value === "week") return "all";
   if (
     value === "all" ||
     value === "today" ||
     value === "tomorrow" ||
+    value === "week" ||
     value === "weekend"
   ) {
     return value;
@@ -61,6 +62,7 @@ export function isFilterTimeRange(value: string): value is FilterTimeRange {
     value === "all" ||
     value === "today" ||
     value === "tomorrow" ||
+    value === "week" ||
     value === "weekend"
   );
 }
@@ -125,6 +127,19 @@ export function getWeekendListingBounds(
   return { start: addDaysISO(start, -1), end };
 }
 
+/**
+ * This calendar week: today through Sunday (ISO week ends Sunday).
+ * Sunday stays on today — do not jump to next week.
+ */
+export function getThisWeekRangeISO(
+  now: Date = new Date(),
+): { start: string; end: string } {
+  const today = localDateISO(now);
+  const day = weekdayFromISO(today);
+  const daysUntilSunday = day === 0 ? 0 : 7 - day;
+  return { start: today, end: addDaysISO(today, daysUntilSunday) };
+}
+
 function withDisplayDate<
   T extends { date: string; endDate?: string },
 >(item: T, dateIso: string): T {
@@ -184,6 +199,24 @@ function matchesTimeRange<
       return null;
     }
     return eventStart <= end && eventEnd >= friday ? item : null;
+  }
+
+  if (range === "week") {
+    const { start, end } = getThisWeekRangeISO(now);
+    const eventStart = item.date.trim();
+    const eventEnd = (item.endDate ?? item.date).trim();
+    if (!eventStart || !eventEnd) return null;
+
+    if (recurrence) {
+      const occurrence = findRecurringOccurrenceInRange(
+        recurringItem,
+        start,
+        end,
+      );
+      if (occurrence) return withDisplayDate(item, occurrence);
+      return null;
+    }
+    return eventStart <= end && eventEnd >= start ? item : null;
   }
 
   return item;
