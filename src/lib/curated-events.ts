@@ -2797,7 +2797,7 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
   "ocean-world-terrace-nye-2027-2026-12-31": {
     isFree: true,
     callForPricing: null,
-    time: "11:00 AM",
+    time: "11:00 PM",
     phone: "+18295219736",
     venueSlug: "ocean-world",
     sourceUrl: "https://www.instagram.com/oceanworldterrace/",
@@ -2808,12 +2808,12 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
       "Countdown on the big screen",
     ],
     description:
-      "New Year’s Eve party at Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — Thursday 31 December 2026. The post does not print a party start, so doors follow the terrace’s normal Thursday opening: Google Maps lists 11:00 AM–2:00 AM. Free entry. Fireworks, New Year accessories for every guest, a photo space, 360 videos until 11:00 PM, and a countdown on the big screen. No minors after 8:00 PM. Limited capacity; tables first come, first served. Información 829-521-9736 · Instagram @oceanworldterrace. Terrace NYE in Cofresí — not the dolphin-park ticket line, and not Casa Tuvá’s Black & White dinner the same night.",
+      "New Year’s Eve party at Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — Thursday 31 December 2026 at 11:00 PM. Free entry. Fireworks, New Year accessories for every guest, a photo space, 360 videos until 11:00 PM, and a countdown on the big screen. No minors after 8:00 PM. Limited capacity; tables first come, first served. Información 829-521-9736 · Instagram @oceanworldterrace. Terrace NYE in Cofresí — not the dolphin-park ticket line, and not Casa Tuvá’s Black & White dinner the same night.",
     localized: {
       description: {
-        en: "New Year’s Eve party at Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — Thursday 31 December 2026. The post does not print a party start, so doors follow the terrace’s normal Thursday opening: Google Maps lists 11:00 AM–2:00 AM. Free entry. Fireworks, New Year accessories for every guest, a photo space, 360 videos until 11:00 PM, and a countdown on the big screen. No minors after 8:00 PM. Limited capacity; tables first come, first served. Información 829-521-9736 · Instagram @oceanworldterrace. Terrace NYE in Cofresí — not the dolphin-park ticket line, and not Casa Tuvá’s Black & White dinner the same night.",
-        es: "Fiesta de Nochevieja en Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — jueves 31 de diciembre de 2026. El post no imprime hora de inicio, así que la puerta sigue el horario normal del jueves: Google Maps indica 11:00 AM–2:00 AM. Entrada gratis. Fuegos artificiales, accesorios de año nuevo para todos los invitados, espacio para fotos, videos en giro 360 hasta las 11:00 PM y conteo regresivo en pantalla grande. No aceptan menores después de las 8:00 PM. Cupo limitado; mesas por orden de llegada. Información 829-521-9736 · Instagram @oceanworldterrace. Nochevieja en la terraza de Cofresí — no es la taquilla del parque de delfines, ni la cena Black & White de Casa Tuvá la misma noche.",
-        fr: "Soirée du Nouvel An à Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — jeudi 31 décembre 2026. Le post n’imprime pas d’heure de début, donc l’entrée suit l’horaire normal du jeudi : Google Maps indique 11 h–2 h. Entrée gratuite. Feux d’artifice, accessoires du Nouvel An pour tous les invités, espace photo, vidéos 360 jusqu’à 23 h et compte à rebours sur grand écran. Pas de mineurs après 20 h. Capacité limitée ; tables par ordre d’arrivée. Información 829-521-9736 · Instagram @oceanworldterrace. Réveillon sur la terrasse de Cofresí — pas la billetterie du parc des dauphins, ni le dîner Black & White de Casa Tuvá le même soir.",
+        en: "New Year’s Eve party at Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — Thursday 31 December 2026 at 11:00 PM. Free entry. Fireworks, New Year accessories for every guest, a photo space, 360 videos until 11:00 PM, and a countdown on the big screen. No minors after 8:00 PM. Limited capacity; tables first come, first served. Información 829-521-9736 · Instagram @oceanworldterrace. Terrace NYE in Cofresí — not the dolphin-park ticket line, and not Casa Tuvá’s Black & White dinner the same night.",
+        es: "Fiesta de Nochevieja en Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — jueves 31 de diciembre de 2026 a las 11:00 PM. Entrada gratis. Fuegos artificiales, accesorios de año nuevo para todos los invitados, espacio para fotos, videos en giro 360 hasta las 11:00 PM y conteo regresivo en pantalla grande. No aceptan menores después de las 8:00 PM. Cupo limitado; mesas por orden de llegada. Información 829-521-9736 · Instagram @oceanworldterrace. Nochevieja en la terraza de Cofresí — no es la taquilla del parque de delfines, ni la cena Black & White de Casa Tuvá la misma noche.",
+        fr: "Soirée du Nouvel An à Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — jeudi 31 décembre 2026 à 23 h. Entrée gratuite. Feux d’artifice, accessoires du Nouvel An pour tous les invités, espace photo, vidéos 360 jusqu’à 23 h et compte à rebours sur grand écran. Pas de mineurs après 20 h. Capacité limitée ; tables par ordre d’arrivée. Información 829-521-9736 · Instagram @oceanworldterrace. Réveillon sur la terrasse de Cofresí — pas la billetterie du parc des dauphins, ni le dîner Black & White de Casa Tuvá le même soir.",
       },
     },
   },
@@ -2956,6 +2956,22 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     admissionPrice: "RD$200",
     venueSlug: "ibiza-lounge-cabarete",
     sourceUrl: "https://www.instagram.com/ibizacabarete/",
+  },
+  "d-monchi-sabado-prendio-junier-lockward-2027-01-02": {
+    callForPricing: true,
+    phone: "+18298484259",
+    venueSlug: "d-monchi-disco-bar",
+    sourceUrl: "https://www.instagram.com/dmonchidiscobar/",
+  },
+  "d-monchi-sin-limites-dj-real-2027-01-03": {
+    callForPricing: true,
+    phone: "+18298484259",
+    venueSlug: "d-monchi-disco-bar",
+    sourceUrl: "https://www.instagram.com/dmonchidiscobar/",
+  },
+  "playa-cabarete-simpaticos-quimico-2027-01-04": {
+    callForPricing: true,
+    sourceUrl: "https://www.instagram.com/cabarete.com.do/",
   },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {

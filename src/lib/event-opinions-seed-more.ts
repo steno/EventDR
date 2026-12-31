@@ -13997,10 +13997,10 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "ocean-world-terrace-nye-2027-2026-12-31",
-    body: "Free New Year’s Eve on the Cofresí terrace, from the normal Thursday opening at 11:00 AM. Fireworks, a photo space, 360 videos until 11 PM, and a big-screen countdown. No minors after 8 PM, and tables are first come. This is Calle Principal #3, not the dolphin-park gate.",
+    body: "Free New Year’s Eve on the Cofresí terrace from 11:00 PM. Fireworks, a photo space, 360 videos until 11 PM, and a big-screen countdown. No minors after 8 PM, and tables are first come. This is Calle Principal #3, not the dolphin-park gate.",
     localized: {
-      es: "Nochevieja gratis en la terraza de Cofresí, desde la apertura normal del jueves a las 11:00 AM. Fuegos artificiales, espacio para fotos, videos 360 hasta las 11 PM y conteo en pantalla grande. No aceptan menores después de las 8 PM, y las mesas son por orden de llegada. Es Calle Principal #3, no la puerta del parque de delfines.",
-      fr: "Réveillon gratuit sur la terrasse de Cofresí, dès l’ouverture normale du jeudi à 11 h. Feux d’artifice, espace photo, vidéos 360 jusqu’à 23 h et compte à rebours sur grand écran. Pas de mineurs après 20 h, et les tables sont par ordre d’arrivée. C’est le Calle Principal #3, pas la porte du parc des dauphins.",
+      es: "Nochevieja gratis en la terraza de Cofresí desde las 11:00 PM. Fuegos artificiales, espacio para fotos, videos 360 hasta las 11 PM y conteo en pantalla grande. No aceptan menores después de las 8 PM, y las mesas son por orden de llegada. Es Calle Principal #3, no la puerta del parque de delfines.",
+      fr: "Réveillon gratuit sur la terrasse de Cofresí dès 23 h. Feux d’artifice, espace photo, vidéos 360 jusqu’à 23 h et compte à rebours sur grand écran. Pas de mineurs après 20 h, et les tables sont par ordre d’arrivée. C’est le Calle Principal #3, pas la porte du parc des dauphins.",
     },
     priceFeel: "free",
     priceNote: "Entrada gratis · 829-521-9736",
@@ -14010,8 +14010,8 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     },
     attribution: "POP research · Ocean World Terrace NYE 2027 flyer + caption",
     researchNotes:
-      "Editor flyer — Ocean World Terrace; NEW YEAR’S EVE PARTY; NYE 2027; FUEGOS ARTIFICIALES // PHOTO BOOTH // VIDEOS EN GIRO 360; CALLE PRINCIPAL #3, COFRESI; INFORMACIÓN 829-521-9736. Caption @oceanworldterrace: jueves 31 de diciembre; fuegos artificiales; accesorios de año nuevo; espacio para fotos; videos en giro 360 hasta las 11pm; conteo regresivo en pantalla grande; entrada gratis; no menores después de las 8pm; cupo limitado, mesas por orden de llegada. Party start not printed — time set to Maps Thursday hours 11 AM–2 AM. isFree true. ageHint omitted: minors allowed until 8 PM, so not a full-night 18-plus bill. Primary christmas. Google Maps Terraza Ocean World 19.8263296,-70.7320518, Plus Code R7G9+G5. Maps phone (809) 815-9682 differs from the flyer line.",
-    updatedAt: "2026-12-24T17:00:00.000Z",
+      "Editor flyer — Ocean World Terrace; NEW YEAR’S EVE PARTY; NYE 2027; FUEGOS ARTIFICIALES // PHOTO BOOTH // VIDEOS EN GIRO 360; CALLE PRINCIPAL #3, COFRESI; INFORMACIÓN 829-521-9736. Caption @oceanworldterrace: jueves 31 de diciembre; fuegos artificiales; accesorios de año nuevo; espacio para fotos; videos en giro 360 hasta las 11pm; conteo regresivo en pantalla grande; entrada gratis; no menores después de las 8pm; cupo limitado, mesas por orden de llegada. Editor correction 2026-12-31: party start is 11:00 PM. isFree true. ageHint omitted: minors allowed until 8 PM, so not a full-night 18-plus bill. Primary christmas. Google Maps Terraza Ocean World 19.8263296,-70.7320518, Plus Code R7G9+G5. Maps phone (809) 815-9682 differs from the flyer line.",
+    updatedAt: "2026-12-31T15:00:00.000Z",
   },
   {
     eventId: "rancho-catalina-sarah-graciano-2026-12-27",
@@ -14825,5 +14825,59 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer — GOLDEN GROOVE DAYPARTY; JANUARY 2ND (left edge of flyer crop is tight); 11AM–11PM; Nissa Gomez / Valentin Rodriguez 11AM–8PM; SURPRISE DJ 8PM–11PM; IBIZA | GROOVARA. Caption @ibizacabarete: GOLDEN GROOVE – DAYPARTY; Start the new year…; January 2nd; 11AM–11PM; Ibiza Lounge – Kite Beach, Cabarete; Entrance RD$200. Year read as 2027. admissionPrice RD$200. Age not printed — omitted. Caption names Groovara without a handle — photoTags omitted. Primary christmas because the caption brands the new year. Saved venue pin 19.7627503,-70.4219289. Flyer left as editor crop; compressed only. Distinct from ibiza-lounge-nye-gino-le-noir-2026-12-31.",
     updatedAt: "2026-12-30T18:00:00.000Z",
+  },
+  {
+    eventId: "d-monchi-sabado-prendio-junier-lockward-2027-01-02",
+    body: "Saturday 8 PM headliner night at D’ Monchi in Maimón, not another Kitipo Saturday. Call 829-848-4259 for the cover before you ride out from the coast; Ibiza’s Golden Groove that day is a Kite Beach dayparty, and Chameleon’s Yoan Retro bill is in Sosúa.",
+    localized: {
+      es: "Sábado a las 8 PM, noche de cabeza de cartel en D’ Monchi de Maimón, no otro sábado de Kitipo. Llama al 829-848-4259 por el cover antes de salir de la costa; Golden Groove de Ibiza ese día es un dayparty en Kite Beach, y Yoan Retro en Chameleon es en Sosúa.",
+      fr: "Samedi à 20 h, soirée tête d’affiche chez D’ Monchi à Maimón, pas un autre samedi Kitipo. Appelez le 829-848-4259 pour le cover avant de quitter la côte ; Golden Groove d’Ibiza ce jour-là est un dayparty à Kite Beach, et Yoan Retro au Chameleon est à Sosúa.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — call or WhatsApp 829-848-4259 · @dmonchidiscobar",
+    priceNoteLocalized: {
+      es: "Cover no impreso — llama o WhatsApp 829-848-4259 · @dmonchidiscobar",
+      fr: "Cover non imprimé — appelez ou WhatsApp 829-848-4259 · @dmonchidiscobar",
+    },
+    attribution: "POP research · @dmonchidiscobar Sábado Prendío flyer + caption",
+    researchNotes:
+      "Editor flyer — SÁBADO PRENDÍO; JUNIER LOCKWARD; SÁBADO 02 ENE; HORA 8 P.M.; @DMONCHIDISCOBAR; 829 848 4259. Caption: @dmonchidiscobar ¡ESTE SÁBADO SE PRENDE D MONCHI DISCO BAR!; Llega @jlockward; Calle Pepillo Salcedo #37 Don Gregorio Maimón, Puerto Plata. Year read as 2027 (2 Jan 2027 is a Saturday). Cover/age not printed — callForPricing true; ageHint omitted. photoTags jlockward from the caption. Saved venue pin 19.8234634,-70.7767833. Flyer left as editor crop; compressed only. Distinct from d-monchi-sabado-de-bandidos-kitipo-2026-12-26.",
+    updatedAt: "2026-12-31T12:00:00.000Z",
+  },
+  {
+    eventId: "d-monchi-sin-limites-dj-real-2027-01-03",
+    body: "Sunday 8 PM DJ night at the same Maimón disco, the night after Lockward. Cover still isn’t on the flyer, so confirm on 829-848-4259; Friday remains the weekly stripper bill, and this is a club Sunday rather than Lokura’s free típico in Puerto Plata.",
+    localized: {
+      es: "Domingo a las 8 PM, noche de DJ en la misma disco de Maimón, al día siguiente de Lockward. El cover sigue sin estar en el flyer, así que confirma al 829-848-4259; el viernes sigue siendo la noche semanal de stripper, y esto es un domingo de club, no el típico gratis de Lokura’s en Puerto Plata.",
+      fr: "Dimanche à 20 h, soirée DJ dans la même disco de Maimón, le lendemain de Lockward. Le cover n’est toujours pas sur le flyer, donc confirmez au 829-848-4259 ; le vendredi reste la soirée stripper hebdo, et c’est un dimanche club, pas le típico gratuit de Lokura’s à Puerto Plata.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — call or WhatsApp 829-848-4259 · @dmonchidiscobar",
+    priceNoteLocalized: {
+      es: "Cover no impreso — llama o WhatsApp 829-848-4259 · @dmonchidiscobar",
+      fr: "Cover non imprimé — appelez ou WhatsApp 829-848-4259 · @dmonchidiscobar",
+    },
+    attribution: "POP research · @dmonchidiscobar Sin Límites flyer + caption",
+    researchNotes:
+      "Editor flyer — SIN LÍMITES; DJ REAL; 03 ENE; HORA 8 P.M.; @DMONCHIDISCOBAR; 829 848 4259. Caption: @dmonchidiscobar ¡ESTE DOMINGO SE PRENDE D MONCHI DISCO BAR!; Llega @djrealofficial_; Calle Pepillo Salcedo #37 Don Gregorio Maimón, Puerto Plata. Year read as 2027 (3 Jan 2027 is a Sunday). Cover/age not printed — callForPricing true; ageHint omitted. photoTags djrealofficial_ from the caption. Saved venue pin 19.8234634,-70.7767833. Flyer left as editor crop; compressed only. Distinct from d-monchi-viernes-stripper and d-monchi-sabado-prendio-junier-lockward-2027-01-02.",
+    updatedAt: "2026-12-31T13:00:00.000Z",
+  },
+  {
+    eventId: "playa-cabarete-simpaticos-quimico-2027-01-04",
+    body: "Holiday Monday beach concert on Cabarete Bay with Los Simpáticos Típicos and Químico Ultra Mega — the caption bills it as a family night, but neither the hour nor the cover is printed yet. Pin the bay beach, not Kite Beach; wait for cabarete.com.do to post the start time before you plan the evening.",
+    localized: {
+      es: "Concierto de lunes feriado en la bahía de Cabarete con Los Simpáticos Típicos y Químico Ultra Mega — el anuncio lo vende como noche en familia, pero todavía no figuran ni la hora ni el cover. Clava la playa de la bahía, no Kite Beach; espera a que cabarete.com.do publique la hora antes de armar la noche.",
+      fr: "Concert du lundi férié sur la baie de Cabarete avec Los Simpáticos Típicos et Químico Ultra Mega — l’annonce parle d’une soirée en famille, mais ni l’heure ni le cover ne sont encore imprimés. Épinglez la plage de la baie, pas Kite Beach ; attendez que cabarete.com.do publie l’heure avant de prévoir la soirée.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover and start time not printed · cabarete.com.do",
+    priceNoteLocalized: {
+      es: "Cover y hora de inicio no impresos · cabarete.com.do",
+      fr: "Cover et heure de début non imprimés · cabarete.com.do",
+    },
+    attribution: "POP research · cabarete.com.do Playa Cabarete flyer + caption",
+    researchNotes:
+      "Editor flyer — LUNES 4 DE ENERO · PLAYA CABARETE; Los Simpáticos y Químico: Fiesta en Playa Cabarete. Caption cabarete.com.do: Cabarete el lunes 4 de enero: anuncian a Los Simpáticos Típicos y a Químico Ultra Mega; invita al presidente Luis Abinader y al director Freddy Cruz; una noche para disfrutar en familia; lunes es feriado por el Día de Reyes; La hora todavía no la han dicho. Year read as 2027. Ministerio de Trabajo: Reyes 6 Jan 2027 moves to Monday 4 Jan. Start time and cover not printed — time omitted; callForPricing true. ageHint family from the stated family-night caption. No artist handles on the attached screens — photoTags omitted. No named club, so no venueSlug; event pin is OSM Cabarete Beach node 14330514359 at 19.7505457,-70.4076485, distinct from kite-beach 19.7637836,-70.4226424. Independent web search did not find a second listing beyond the supplied flyer and caption. Flyer left as editor crop; compressed only.",
+    updatedAt: "2026-12-31T14:00:00.000Z",
   },
 ];

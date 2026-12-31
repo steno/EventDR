@@ -18782,9 +18782,9 @@
     ],
     "imageEmoji": "🎆",
     "title": "Ocean World Terrace — NYE 2027 · 31 dic",
-    "description": "Fiesta de Nochevieja en Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — jueves 31 de diciembre de 2026. El post no imprime hora de inicio, así que la puerta sigue el horario normal del jueves: Google Maps indica 11:00 AM–2:00 AM. Entrada gratis. Fuegos artificiales, accesorios de año nuevo para todos los invitados, espacio para fotos, videos en giro 360 hasta las 11:00 PM y conteo regresivo en pantalla grande. No aceptan menores después de las 8:00 PM. Cupo limitado; mesas por orden de llegada. Información 829-521-9736 · Instagram @oceanworldterrace. Nochevieja en la terraza de Cofresí — no es la taquilla del parque de delfines, ni la cena Black & White de Casa Tuvá la misma noche.",
+    "description": "Fiesta de Nochevieja en Ocean World Terrace, Calle Principal #3, Cofresí, Puerto Plata — jueves 31 de diciembre de 2026 a las 11:00 PM. Entrada gratis. Fuegos artificiales, accesorios de año nuevo para todos los invitados, espacio para fotos, videos en giro 360 hasta las 11:00 PM y conteo regresivo en pantalla grande. No aceptan menores después de las 8:00 PM. Cupo limitado; mesas por orden de llegada. Información 829-521-9736 · Instagram @oceanworldterrace. Nochevieja en la terraza de Cofresí — no es la taquilla del parque de delfines, ni la cena Black & White de Casa Tuvá la misma noche.",
     "isFree": true,
-    "time": "11:00 AM"
+    "time": "11:00 PM"
   },
   {
     "id": "rancho-catalina-sarah-graciano-2026-12-27",
@@ -20109,5 +20109,95 @@
       "Surprise DJ"
     ],
     "imageEmoji": "☀️"
+  },
+  {
+    "id": "d-monchi-sabado-prendio-junier-lockward-2027-01-02",
+    "title": "D’ Monchi Disco — Sábado Prendío · Junier Lockward · 2 ene",
+    "description": "Sábado Prendío con Junier Lockward en D’ Monchi Disco Bar, Calle Pepillo Salcedo 37, Don Gregorio, Maimón — sábado 2 de enero de 2027 a las 8:00 PM. Cover no está impreso. Llama o WhatsApp 829-848-4259 · Instagram @dmonchidiscobar · @jlockward. Noche de baile en Maimón — no es Sábado de Bandidos de D’ Monchi con DJ Kitipo el 26 dic, ni Golden Groove de Ibiza Lounge el mismo sábado en Kite Beach, ni Welcome 2027 de Chameleon Sosúa con Yoan Retro esa noche en El Batey.",
+    "date": "2027-01-02",
+    "time": "8:00 PM",
+    "location": "Maimón",
+    "venue": "D’ Monchi Disco Bar",
+    "venueSlug": "d-monchi-disco-bar",
+    "address": "Calle Pepillo Salcedo 37, Don Gregorio, Maimón, Puerto Plata",
+    "lat": 19.8234634,
+    "lng": -70.7767833,
+    "phone": "+18298484259",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/dmonchidiscobar/",
+    "instagram": "dmonchidiscobar",
+    "lineup": [
+      "Junier Lockward"
+    ],
+    "photoTags": [
+      "jlockward"
+    ],
+    "imageEmoji": "🔥"
+  },
+  {
+    "id": "d-monchi-sin-limites-dj-real-2027-01-03",
+    "title": "D’ Monchi Disco — Sin Límites · DJ Real · 3 ene",
+    "description": "Sin Límites con DJ Real en D’ Monchi Disco Bar, Calle Pepillo Salcedo 37, Don Gregorio, Maimón — domingo 3 de enero de 2027 a las 8:00 PM. Cover no está impreso. Llama o WhatsApp 829-848-4259 · Instagram @dmonchidiscobar · @djrealofficial_. Noche de baile de domingo en Maimón — no es el viernes semanal de stripper en el mismo club, ni el Sábado Prendío con Junier Lockward la noche anterior, ni el típico gratis de Chiche Almonte en Lokura’s Pop el mismo domingo en Puerto Plata.",
+    "date": "2027-01-03",
+    "time": "8:00 PM",
+    "location": "Maimón",
+    "venue": "D’ Monchi Disco Bar",
+    "venueSlug": "d-monchi-disco-bar",
+    "address": "Calle Pepillo Salcedo 37, Don Gregorio, Maimón, Puerto Plata",
+    "lat": 19.8234634,
+    "lng": -70.7767833,
+    "phone": "+18298484259",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/dmonchidiscobar/",
+    "instagram": "dmonchidiscobar",
+    "lineup": [
+      "DJ Real"
+    ],
+    "photoTags": [
+      "djrealofficial_"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "playa-cabarete-simpaticos-quimico-2027-01-04",
+    "title": "Playa Cabarete — Los Simpáticos y Químico · 4 ene",
+    "description": "Fiesta en Playa Cabarete con Los Simpáticos Típicos y Químico Ultra Mega en Cabarete Beach — lunes 4 de enero de 2027, feriado observado del Día de Reyes. Hora de inicio y cover no están impresos. El anuncio de cabarete.com.do habla de una noche en familia y dice que publicará la hora cuando se confirme. Fiesta en la bahía — no es Kite Beach / Punta Goleta, ni los carteles de Año Nuevo de Ibiza Lounge en la franja kite.",
+    "date": "2027-01-04",
+    "location": "Cabarete",
+    "venue": "Playa Cabarete",
+    "address": "Cabarete Beach, Cabarete",
+    "lat": 19.7505457,
+    "lng": -70.4076485,
+    "category": "christmas",
+    "categories": [
+      "concert",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/cabarete.com.do/",
+    "instagram": "cabarete.com.do",
+    "lineup": [
+      "Los Simpáticos Típicos",
+      "Químico Ultra Mega"
+    ],
+    "imageEmoji": "🌴",
+    "ageHint": "family"
   }
 ]

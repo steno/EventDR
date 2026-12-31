@@ -197,6 +197,8 @@ const EVENT_PHONE_BY_ID: Record<string, string> = {
   "d-monchi-noche-de-soltera-2026-12-28": "+18298484259",
   "d-monchi-new-year-2027-dj-kitipo-2026-12-31": "+18298484259",
   "d-monchi-viernes-stripper": "+18298484259",
+  "d-monchi-sabado-prendio-junier-lockward-2027-01-02": "+18298484259",
+  "d-monchi-sin-limites-dj-real-2027-01-03": "+18298484259",
   "hard-rock-nick-ken-2026-12-26": "+18495057778",
   "punto-frio-show-de-strippers-2026-12-24": "+18099825850",
   "037-bar-crazy-design-2026-12-27": "+18497851822",

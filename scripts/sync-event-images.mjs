@@ -692,6 +692,12 @@ const FILE_TO_EVENT_ID = {
     "ibiza-lounge-nye-gino-le-noir-2026-12-31",
   "ibiza-lounge-golden-groove-2027-01-02.jpg":
     "ibiza-lounge-golden-groove-2027-01-02",
+  "d-monchi-sabado-prendio-junier-lockward-2027-01-02.jpg":
+    "d-monchi-sabado-prendio-junier-lockward-2027-01-02",
+  "d-monchi-sin-limites-dj-real-2027-01-03.jpg":
+    "d-monchi-sin-limites-dj-real-2027-01-03",
+  "playa-cabarete-simpaticos-quimico-2027-01-04.jpg":
+    "playa-cabarete-simpaticos-quimico-2027-01-04",
   "disco-club-gogo-angel-carela-2026-12-30.jpg":
     "disco-club-gogo-angel-carela-2026-12-30",
   "voyvoy-dominican-party-folklore-2026-12-29.jpg":

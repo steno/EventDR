@@ -295,6 +295,12 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "ibiza-lounge-nye-gino-le-noir-2026-12-31.jpg",
   "ibiza-lounge-golden-groove-2027-01-02":
     "ibiza-lounge-golden-groove-2027-01-02.jpg",
+  "d-monchi-sabado-prendio-junier-lockward-2027-01-02":
+    "d-monchi-sabado-prendio-junier-lockward-2027-01-02.jpg",
+  "d-monchi-sin-limites-dj-real-2027-01-03":
+    "d-monchi-sin-limites-dj-real-2027-01-03.jpg",
+  "playa-cabarete-simpaticos-quimico-2027-01-04":
+    "playa-cabarete-simpaticos-quimico-2027-01-04.jpg",
   "disco-club-gogo-angel-carela-2026-12-30":
     "disco-club-gogo-angel-carela-2026-12-30.jpg",
   "voyvoy-dominican-party-folklore-2026-12-29":
@@ -1743,6 +1749,9 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "ambar-lounge-the-end-bandoleras-2026-12-30": "object-top",
   "aura-dj-christoo-nye-2026-12-31": "object-top",
   "d-monchi-new-year-2027-dj-kitipo-2026-12-31": "object-top",
+  "d-monchi-sabado-prendio-junier-lockward-2027-01-02": "object-top",
+  "d-monchi-sin-limites-dj-real-2027-01-03": "object-top",
+  "playa-cabarete-simpaticos-quimico-2027-01-04": "object-top",
   "toscana-welcome-2027-dj-choco-2027-01-01": "object-top",
   "ibiza-lounge-nye-gino-le-noir-2026-12-31": "object-top",
   "ibiza-lounge-golden-groove-2027-01-02": "object-top",
@@ -2827,6 +2836,9 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "d-monchi-noche-stripper-2026-12-25.jpg",
   "the-last-drink-party-de-la-persona-2026-12-25.jpg",
   "d-monchi-sabado-de-bandidos-kitipo-2026-12-26.jpg",
+  "d-monchi-sabado-prendio-junier-lockward-2027-01-02.jpg",
+  "d-monchi-sin-limites-dj-real-2027-01-03.jpg",
+  "playa-cabarete-simpaticos-quimico-2027-01-04.jpg",
   "hard-rock-nick-ken-2026-12-26.jpg",
   "hard-rock-nick-ken-2026-12-26-v2.jpg",
   "d-monchi-noche-de-soltera-2026-12-28.jpg",
@@ -3455,6 +3467,9 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "toscana-welcome-2027-dj-choco-2027-01-01.jpg",
   "ibiza-lounge-nye-gino-le-noir-2026-12-31.jpg",
   "ibiza-lounge-golden-groove-2027-01-02.jpg",
+  "d-monchi-sabado-prendio-junier-lockward-2027-01-02.jpg",
+  "d-monchi-sin-limites-dj-real-2027-01-03.jpg",
+  "playa-cabarete-simpaticos-quimico-2027-01-04.jpg",
   "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg",
   "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg",
   "disco-club-domingo-de-calle.jpg",
