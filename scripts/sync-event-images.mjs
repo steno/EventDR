@@ -684,6 +684,14 @@ const FILE_TO_EVENT_ID = {
     "ambar-lounge-the-end-bandoleras-2026-12-30",
   "aura-dj-christoo-nye-2026-12-31.jpg":
     "aura-dj-christoo-nye-2026-12-31",
+  "d-monchi-new-year-2027-dj-kitipo-2026-12-31.jpg":
+    "d-monchi-new-year-2027-dj-kitipo-2026-12-31",
+  "toscana-welcome-2027-dj-choco-2027-01-01.jpg":
+    "toscana-welcome-2027-dj-choco-2027-01-01",
+  "ibiza-lounge-nye-gino-le-noir-2026-12-31.jpg":
+    "ibiza-lounge-nye-gino-le-noir-2026-12-31",
+  "ibiza-lounge-golden-groove-2027-01-02.jpg":
+    "ibiza-lounge-golden-groove-2027-01-02",
   "disco-club-gogo-angel-carela-2026-12-30.jpg":
     "disco-club-gogo-angel-carela-2026-12-30",
   "voyvoy-dominican-party-folklore-2026-12-29.jpg":

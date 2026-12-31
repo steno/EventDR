@@ -3974,5 +3974,33 @@
       "Tyson Soul Experience"
     ],
     "imageEmoji": "🎤"
+  },
+  {
+    "id": "d-monchi-viernes-stripper",
+    "title": "D’ Monchi Disco — Friday Stripper Night",
+    "description": "Weekly Friday stripper night at D’ Monchi Disco Bar, Calle Pepillo Salcedo 37, Don Gregorio, Maimón — typically from 8:00 PM. Cover is not printed. Call or WhatsApp 829-848-4259 · Instagram @dmonchidiscobar. Adult Friday bill in Maimón — not the dated 25 Dec Noche Stripper listing, and not Los Primos Disco Bar on Calle Principal.",
+    "date": "2026-12-25",
+    "time": "8:00 PM",
+    "location": "Maimón",
+    "venue": "D’ Monchi Disco Bar",
+    "venueSlug": "d-monchi-disco-bar",
+    "address": "Calle Pepillo Salcedo 37, Don Gregorio, Maimón, Puerto Plata",
+    "lat": 19.8234634,
+    "lng": -70.7767833,
+    "phone": "+18298484259",
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "recurrence": "weekly",
+    "recurrenceDay": 5,
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/dmonchidiscobar/",
+    "instagram": "dmonchidiscobar",
+    "imageEmoji": "🪩",
+    "ageHint": "18-plus"
   }
 ]

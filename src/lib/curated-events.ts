@@ -2930,6 +2930,33 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "meclao-rooftop",
     sourceUrl: "https://www.instagram.com/meclaorooftop/",
   },
+  "d-monchi-new-year-2027-dj-kitipo-2026-12-31": {
+    callForPricing: true,
+    phone: "+18298484259",
+    venueSlug: "d-monchi-disco-bar",
+    sourceUrl: "https://www.instagram.com/dmonchidiscobar/",
+  },
+  "d-monchi-viernes-stripper": {
+    callForPricing: true,
+    phone: "+18298484259",
+    venueSlug: "d-monchi-disco-bar",
+    sourceUrl: "https://www.instagram.com/dmonchidiscobar/",
+  },
+  "toscana-welcome-2027-dj-choco-2027-01-01": {
+    callForPricing: true,
+    venueSlug: "toscana-nightclub",
+    sourceUrl: "https://www.instagram.com/toscana_bar_and_lounge/",
+  },
+  "ibiza-lounge-nye-gino-le-noir-2026-12-31": {
+    admissionPrice: "RD$200",
+    venueSlug: "ibiza-lounge-cabarete",
+    sourceUrl: "https://www.instagram.com/groovara.events/",
+  },
+  "ibiza-lounge-golden-groove-2027-01-02": {
+    admissionPrice: "RD$200",
+    venueSlug: "ibiza-lounge-cabarete",
+    sourceUrl: "https://www.instagram.com/ibizacabarete/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

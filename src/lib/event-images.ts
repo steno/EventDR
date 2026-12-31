@@ -287,6 +287,14 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "ambar-lounge-the-end-bandoleras-2026-12-30.jpg",
   "aura-dj-christoo-nye-2026-12-31":
     "aura-dj-christoo-nye-2026-12-31.jpg",
+  "d-monchi-new-year-2027-dj-kitipo-2026-12-31":
+    "d-monchi-new-year-2027-dj-kitipo-2026-12-31.jpg",
+  "toscana-welcome-2027-dj-choco-2027-01-01":
+    "toscana-welcome-2027-dj-choco-2027-01-01.jpg",
+  "ibiza-lounge-nye-gino-le-noir-2026-12-31":
+    "ibiza-lounge-nye-gino-le-noir-2026-12-31.jpg",
+  "ibiza-lounge-golden-groove-2027-01-02":
+    "ibiza-lounge-golden-groove-2027-01-02.jpg",
   "disco-club-gogo-angel-carela-2026-12-30":
     "disco-club-gogo-angel-carela-2026-12-30.jpg",
   "voyvoy-dominican-party-folklore-2026-12-29":
@@ -1734,6 +1742,10 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "lokuras-pop-chiche-almonte-2027-01-03": "object-top",
   "ambar-lounge-the-end-bandoleras-2026-12-30": "object-top",
   "aura-dj-christoo-nye-2026-12-31": "object-top",
+  "d-monchi-new-year-2027-dj-kitipo-2026-12-31": "object-top",
+  "toscana-welcome-2027-dj-choco-2027-01-01": "object-top",
+  "ibiza-lounge-nye-gino-le-noir-2026-12-31": "object-top",
+  "ibiza-lounge-golden-groove-2027-01-02": "object-top",
   "disco-club-gogo-angel-carela-2026-12-30": "object-center",
   "voyvoy-dominican-party-folklore-2026-12-29": "object-center",
   "tiki-bar-nye-dr-jake-ronald-2026-12-31": "object-center",
@@ -2818,6 +2830,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "hard-rock-nick-ken-2026-12-26.jpg",
   "hard-rock-nick-ken-2026-12-26-v2.jpg",
   "d-monchi-noche-de-soltera-2026-12-28.jpg",
+  "d-monchi-new-year-2027-dj-kitipo-2026-12-31.jpg",
   "punto-frio-show-de-strippers-2026-12-24.jpg",
   "terraza-isla-deury-2026-12-25.jpg",
   "037-bar-crazy-design-2026-12-27.jpg",
@@ -3439,6 +3452,9 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "aruma-fiesta-fin-de-ano-2026-12-31.jpg",
   "disco-club-happy-new-year-party-2026-12-31.jpg",
   "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31.jpg",
+  "toscana-welcome-2027-dj-choco-2027-01-01.jpg",
+  "ibiza-lounge-nye-gino-le-noir-2026-12-31.jpg",
+  "ibiza-lounge-golden-groove-2027-01-02.jpg",
   "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg",
   "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg",
   "disco-club-domingo-de-calle.jpg",

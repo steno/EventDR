@@ -19979,5 +19979,133 @@
       "chrisplasencia_"
     ],
     "imageEmoji": "✨"
+  },
+  {
+    "id": "d-monchi-new-year-2027-dj-kitipo-2026-12-31",
+    "title": "D’ Monchi Maimón — New Year 2027 · DJ Kitipo",
+    "description": "New Year 2027 DJ night with DJ Kitipo at D’ Monchi Disco Bar, Calle Pepillo Salcedo 37, Don Gregorio, Maimón — Thursday 31 December 2026 at 8:00 PM. Cover is not printed. Call or WhatsApp 829-848-4259 · Instagram @dmonchidiscobar · @djkitipo.01. Maimón disco NYE — not Los Primos Disco Bar’s New Year 2027 with DJ Choco the same night on Calle Principal.",
+    "date": "2026-12-31",
+    "time": "8:00 PM",
+    "location": "Maimón",
+    "venue": "D’ Monchi Disco Bar",
+    "venueSlug": "d-monchi-disco-bar",
+    "address": "Calle Pepillo Salcedo 37, Don Gregorio, Maimón, Puerto Plata",
+    "lat": 19.8234634,
+    "lng": -70.7767833,
+    "phone": "+18298484259",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/dmonchidiscobar/",
+    "instagram": "dmonchidiscobar",
+    "lineup": [
+      "DJ Kitipo"
+    ],
+    "photoTags": [
+      "djkitipo.01"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "toscana-welcome-2027-dj-choco-2027-01-01",
+    "title": "Toscana — Welcome 2027 · DJ Choco · 1 Jan",
+    "description": "Welcome 2027 night with DJ Choco live at Toscana Bar and Lounge, Plaza Siblings, segundo nivel, Av. Luis Ginebra, Puerto Plata (next to Palacio de Justicia) — Friday 1 January 2027. Cover and start time are not printed. Instagram @toscana_bar_and_lounge. New Year’s Day mixology-club party — not Toscana’s Welcome 2027 countdown with DJ Yosma the night before, and not Chameleon’s Welcome 2027 with Yoan Retro on 2 Jan in Sosúa.",
+    "date": "2027-01-01",
+    "location": "Puerto Plata",
+    "venue": "Toscana Nightclub",
+    "venueSlug": "toscana-nightclub",
+    "address": "Plaza Siblings Food Park, segundo nivel, Av. Luis Ginebra, Puerto Plata (al lado del Palacio de Justicia)",
+    "lat": 19.784313,
+    "lng": -70.673503,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/toscana_bar_and_lounge/",
+    "instagram": "toscana_bar_and_lounge",
+    "lineup": [
+      "DJ Choco"
+    ],
+    "imageEmoji": "🥂"
+  },
+  {
+    "id": "ibiza-lounge-nye-gino-le-noir-2026-12-31",
+    "title": "Ibiza Lounge — New Year’s Eve · Gino Le Noir",
+    "description": "New Year’s Eve at Ibiza Lounge Bar, Old Kite Club, Kite Beach / Punta Goleta 5, Cabarete — Thursday 31 December 2026 from 6:00 PM till late. International DJ Gino Le Noir with Nissa Gomez, Valentín Rodríguez, Alex Knight, Taïf, Carlos Arnaun, Alden Kings, Melvin, and a surprise DJ. Entrance 200 DOP. Bonfire and fireworks. Instagram @groovara.events · @ibizacabarete. Kite Beach NYE — not Aura’s Gatsby by the Sea on Calle Principal, and not Ibiza Lounge’s Golden Groove dayparty on 2 Jan.",
+    "date": "2026-12-31",
+    "time": "6:00 PM",
+    "location": "Cabarete",
+    "venue": "Ibiza Lounge Cabarete",
+    "venueSlug": "ibiza-lounge-cabarete",
+    "address": "Ibiza Lounge Bar & Restaurant, Kite Beach, Punta Goleta 5, Cabarete (Old Kite Club)",
+    "lat": 19.7627503,
+    "lng": -70.4219289,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$200",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/groovara.events/",
+    "instagram": "ibizacabarete",
+    "lineup": [
+      "Gino Le Noir",
+      "Nissa Gomez",
+      "Valentín Rodríguez",
+      "Alex Knight",
+      "Taïf",
+      "Carlos Arnaun",
+      "Alden Kings",
+      "Melvin",
+      "Surprise DJ"
+    ],
+    "photoTags": [
+      "groovara.events"
+    ],
+    "imageEmoji": "🎆"
+  },
+  {
+    "id": "ibiza-lounge-golden-groove-2027-01-02",
+    "title": "Ibiza Lounge — Golden Groove · 2 Jan",
+    "description": "Golden Groove dayparty at Ibiza Lounge, Kite Beach, Cabarete — Saturday 2 January 2027 from 11:00 AM to 11:00 PM. Nissa Gomez b2b Valentín Rodríguez 11:00 AM–8:00 PM, then a surprise DJ 8:00 PM–11:00 PM. Entrance RD$200. Instagram @ibizacabarete · Groovara. Start-of-year beach dayparty — not Ibiza Lounge’s New Year’s Eve with Gino Le Noir on 31 Dec, and not Chameleon’s Welcome 2027 with Yoan Retro the same Saturday in Sosúa.",
+    "date": "2027-01-02",
+    "time": "11:00 AM – 11:00 PM",
+    "location": "Cabarete",
+    "venue": "Ibiza Lounge Cabarete",
+    "venueSlug": "ibiza-lounge-cabarete",
+    "address": "Ibiza Lounge Bar & Restaurant, Kite Beach, Punta Goleta 5, Cabarete (Old Kite Club)",
+    "lat": 19.7627503,
+    "lng": -70.4219289,
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "RD$200",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ibizacabarete/",
+    "instagram": "ibizacabarete",
+    "lineup": [
+      "Nissa Gomez",
+      "Valentín Rodríguez",
+      "Surprise DJ"
+    ],
+    "imageEmoji": "☀️"
   }
 ]

@@ -14735,4 +14735,95 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer + caption @meclaorooftop — MECLA'O Rooftop Lounge; happy NEW YEAR; JUE 31 DIC; SEBASTIÁN CROSS X CHRIS PLASENCIA. Caption says miércoles 31 de diciembre and hasta que salga el sol; flyer JUE 31 DIC wins because 31 Dec 2026 is Thursday. Caption: última noche del año y último día en MECLAO; Sebastián Cross x Chris Plasencia. Venue seed already notes closing after New Year. Cover, start, and age not printed — callForPricing, ageHint omitted. Primary christmas. Saved pin 19.788312,-70.677453. photoTags sebastiancrozz chrisplasencia_. Distinct from ambar-lounge-new-year-on-top-2026-12-31 and meclao-feliz-navidad-sebastian-crozz-2026-12-24. Flyer used as supplied.",
     updatedAt: "2026-12-30T19:00:00.000Z",
   },
+  {
+    eventId: "d-monchi-new-year-2027-dj-kitipo-2026-12-31",
+    body: "Thursday 8 PM New Year night in Maimón: DJ Kitipo at D’ Monchi on Calle Pepillo Salcedo 37. Cover is not printed — call 829-848-4259. Same night as Los Primos’ DJ Choco countdown a few streets over; pick this room if you want the 8 PM Kitipo set, and don’t expect a printed door price.",
+    localized: {
+      es: "Jueves 8 PM, Año Nuevo en Maimón: DJ Kitipo en D’ Monchi, Calle Pepillo Salcedo 37. El cover no está impreso — llama al 829-848-4259. La misma noche que la cuenta regresiva de DJ Choco en Los Primos, a pocas calles; elige esta sala si quieres el set de Kitipo a las 8 PM, y no esperes un precio de puerta impreso.",
+      fr: "Jeudi 20 h, Nouvel An à Maimón : DJ Kitipo au D’ Monchi, Calle Pepillo Salcedo 37. Le cover n’est pas imprimé — appelez le 829-848-4259. Même soir que le compte à rebours DJ Choco aux Los Primos, à quelques rues ; choisissez cette salle pour le set Kitipo de 20 h, et n’attendez pas un prix de porte imprimé.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · @djkitipo.01 · 829-848-4259",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · @djkitipo.01 · 829-848-4259",
+      fr: "Cover à confirmer · @djkitipo.01 · 829-848-4259",
+    },
+    attribution: "POP research · @dmonchidiscobar New Year / DJ Kitipo flyer + caption",
+    researchNotes:
+      "Editor flyer — NEW YEAR; JUE 31; HORA 8PM; DJ KITIPO; @DMONCHIDISCOBAR; 829 848 4259; CALLE PEPILLO SALCEDO #37 DON GREGORIO MAIMÓN. Caption: ¡DESPEDIMOS EL AÑO COMO SE DEBE!; Este jueves 31 llega A @dmonchidiscobar @djkitipo.01 … para recibir el Año Nuevo. photoTags djkitipo.01 from caption. No cover — callForPricing. Age not printed — omitted. Primary christmas (Año Nuevo / New Year). Saved venue pin 19.8234634,-70.7767833; OSM reverse-geocode hits Calle Pepillo Salcedo, Maimón. Flyer footer second address line was clipped on the editor crop — listing keeps the full street address. Distinct from los-primos-new-year-2027-dj-choco-2026-12-31 and d-monchi-sabado-de-bandidos-kitipo-2026-12-26.",
+    updatedAt: "2026-12-30T12:00:00.000Z",
+  },
+  {
+    eventId: "d-monchi-viernes-stripper",
+    seriesKey: "d-monchi-disco-bar:weekly:5",
+    body: "Friday stripper night at D’ Monchi in Maimón, usually from 8 PM. Bring ID — this is an adult bill. Cover is not printed; call 829-848-4259. The 25 Dec flyer named DJ La Nota as mixer; confirm this Friday’s mixer on @dmonchidiscobar, and pin the Pepillo Salcedo club, not the downtown liquor store.",
+    localized: {
+      es: "Viernes de stripper en D’ Monchi en Maimón, normalmente desde las 8 PM. Lleva ID — es un cartel para adultos. El cover no está impreso; llama al 829-848-4259. El flyer del 25 dic nombró a DJ La Nota como mixer; confirma el mixer de este viernes en @dmonchidiscobar, y clava el club de Pepillo Salcedo, no la licorería del centro.",
+      fr: "Vendredi stripper au D’ Monchi à Maimón, en général dès 20 h. Prenez une pièce d’identité — c’est une affiche pour adultes. Le cover n’est pas imprimé ; appelez le 829-848-4259. Le flyer du 25 déc. nommait DJ La Nota comme mixer ; confirmez le mixer de ce vendredi sur @dmonchidiscobar, et épinglez le club de Pepillo Salcedo, pas la cave du centre.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · 829-848-4259",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · 829-848-4259",
+      fr: "Cover à confirmer · 829-848-4259",
+    },
+    attribution: "POP research · editor confirmation that D’ Monchi Friday stripper is weekly · 25 Dec Noche Stripper flyer",
+    researchNotes:
+      "Editor confirmed Viernes de Stripper is a recurring Friday night at D’ Monchi. Dated 25 Dec seed stays as the Christmas Friday one-off. Flyer for that night — NOCHE Stripper; MIXER BY DJ LA NOTA; HORA 8:00 PM; VIE. 25 DIC. Recurring hero uses the venue lounge place shot, not the dated 25 DIC flyer. ageHint 18-plus because the bill is a stripper show. Saved venue pin 19.8234634,-70.7767833. Time 8 PM taken from the 25 Dec flyer; confirm later Fridays on Instagram.",
+    updatedAt: "2026-12-30T15:00:00.000Z",
+  },
+  {
+    eventId: "toscana-welcome-2027-dj-choco-2027-01-01",
+    body: "Friday 1 Jan at Toscana on Plaza Siblings’ second floor: Welcome 2027 with DJ Choco live, the night after DJ Yosma’s 31 Dec countdown in the same room. Cover and start time are not printed — check @toscana_bar_and_lounge before you climb. Same Luis Ginebra block as Ambar and Mecla’o, different doors.",
+    localized: {
+      es: "Viernes 1 ene en Toscana, segundo nivel de Plaza Siblings: Welcome 2027 con DJ Choco en vivo, la noche después de la cuenta regresiva de DJ Yosma el 31 dic en la misma sala. Cover y hora de inicio no están impresos — revisa @toscana_bar_and_lounge antes de subir. El mismo tramo de Luis Ginebra que Ambar y Mecla’o, otras puertas.",
+      fr: "Vendredi 1er janv. au Toscana, 2e niveau de Plaza Siblings : Welcome 2027 avec DJ Choco en live, le lendemain du compte à rebours DJ Yosma du 31 déc. dans la même salle. Cover et heure de début non imprimés — vérifiez @toscana_bar_and_lounge avant de monter. Même tronçon Luis Ginebra qu’Ambar et Mecla’o, autres portes.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · @toscana_bar_and_lounge",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · @toscana_bar_and_lounge",
+      fr: "Cover à confirmer · @toscana_bar_and_lounge",
+    },
+    attribution: "POP research · @toscana_bar_and_lounge Welcome 2027 / DJ Choco flyer + caption",
+    researchNotes:
+      "Editor flyer — VIE 01 ENERO; Welcome 2027; TOSCANA BAR AND LOUNGE; Av. Luis Ginebra, Plaza Siblings, Segundo Nivel, Junto al palacio de Justicia. Caption: ¿Quién dijo que la fiesta se acaba el 31?; EL 1RO DE ENERO SEGUIMOS PRENDÍO; Viernes 01 de enero; Toscana Bar and Lounge; DJ Choco en VIVO. Year read as 2027. No start time or cover — callForPricing. Age not printed — omitted. No DJ handle on this post — photoTags omitted. Primary christmas (Welcome 2027 / New Year). Saved venue pin 19.784313,-70.673503; OSM reverse-geocode hits Av. Luis Ginebra, Puerto Plata. Flyer left as editor crop; compressed only. Distinct from toscana-nightclub-party-de-despedida-nye-2026-12-31.",
+    updatedAt: "2026-12-30T16:00:00.000Z",
+  },
+  {
+    eventId: "ibiza-lounge-nye-gino-le-noir-2026-12-31",
+    body: "Kite Beach NYE from 6 PM: Gino Le Noir plus a long local DJ list at Ibiza Lounge / Old Kite Club, 200 DOP walk-up, bonfire and fireworks. Aura’s Gatsby night on Calle Principal is reservation-only with no printed door price; this one is sand-road Kite Beach, not the bayfront strip. Golden Groove is the follow-up dayparty here on 2 Jan.",
+    localized: {
+      es: "Fin de año en Kite Beach desde las 6 PM: Gino Le Noir y una lista larga de DJs locales en Ibiza Lounge / Old Kite Club, 200 DOP en puerta, fogata y fuegos artificiales. La noche Gatsby de Aura en Calle Principal es solo con reserva y sin precio de puerta impreso; esta es el camino de arena de kite, no la franja de la bahía. Golden Groove es el dayparty de seguimiento aquí el 2 ene.",
+      fr: "Réveillon Kite Beach dès 18 h : Gino Le Noir et une longue liste de DJs locaux à Ibiza Lounge / Old Kite Club, 200 DOP à l’entrée, feu de camp et feu d’artifice. La nuit Gatsby d’Aura sur Calle Principal est sur réservation, sans prix d’entrée imprimé ; ici c’est la route de sable kite, pas la baie. Golden Groove est le dayparty de suite ici le 2 janv.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$200 · @groovara.events · @ibizacabarete",
+    priceNoteLocalized: {
+      es: "RD$200 · @groovara.events · @ibizacabarete",
+      fr: "RD$200 · @groovara.events · @ibizacabarete",
+    },
+    attribution: "POP research · @groovara.events NYE flyer + caption · Ibiza Lounge Cabarete",
+    researchNotes:
+      "Editor flyer — NEW YEAR’S EVE; 31 DECEMBER; 6PM TILL LATE; GINO LE NOIR international dj; Nissa Gomez; Valentín Rodríguez; Alex Knight; Taïf; Carlos Arnaun; Alden Kings; Melvin; SURPRISE DJ; IBIZA LOUNGEBAR · OLD KITE CLUB; ENTRANCE 200 PESO; BONFIRE & FIREWORKS. Caption @groovara.events: New Year’s Eve; Ibiza Loungebar · Old Kite Club; December 31; 6 PM till late; Entrance 200 DOP. Year read as 2026. admissionPrice RD$200. Age not printed — omitted. photoTags groovara.events as promoter; no DJ handles on the post. Primary christmas. Saved venue pin 19.7627503,-70.4219289 (Maps Ibiza Lounge Bar & Restaurant, QH7H+46). OSM reverse nearest named node is Kite Boarding School Cabarete beside that Kite Beach pin. Flyers left as editor crops; compressed only. Distinct from ibiza-lounge-golden-groove-2027-01-02.",
+    updatedAt: "2026-12-30T17:00:00.000Z",
+  },
+  {
+    eventId: "ibiza-lounge-golden-groove-2027-01-02",
+    body: "Saturday 11 AM–11 PM beach dayparty at Ibiza Lounge: Nissa Gomez b2b Valentín Rodríguez until 8 PM, then a surprise DJ, RD$200 at the door. A daylight start on the same Kite Beach sand as Thursday’s NYE; Chameleon’s Yoan Retro night the same Saturday is in Sosúa, not here.",
+    localized: {
+      es: "Sábado 11 AM–11 PM, dayparty de playa en Ibiza Lounge: Nissa Gomez b2b Valentín Rodríguez hasta las 8 PM, luego un DJ sorpresa, RD$200 en puerta. Arranque de día en la misma arena de Kite Beach que el fin de año del jueves; la noche de Yoan Retro en Chameleon el mismo sábado es en Sosúa, no aquí.",
+      fr: "Samedi 11 h–23 h, dayparty de plage à Ibiza Lounge : Nissa Gomez b2b Valentín Rodríguez jusqu’à 20 h, puis un DJ surprise, RD$200 à l’entrée. Départ en journée sur le même sable de Kite Beach que le réveillon du jeudi ; la soirée Yoan Retro au Chameleon le même samedi est à Sosúa, pas ici.",
+    },
+    priceFeel: "budget",
+    priceNote: "RD$200 · @ibizacabarete · Groovara",
+    priceNoteLocalized: {
+      es: "RD$200 · @ibizacabarete · Groovara",
+      fr: "RD$200 · @ibizacabarete · Groovara",
+    },
+    attribution: "POP research · @ibizacabarete Golden Groove flyer + caption",
+    researchNotes:
+      "Editor flyer — GOLDEN GROOVE DAYPARTY; JANUARY 2ND (left edge of flyer crop is tight); 11AM–11PM; Nissa Gomez / Valentin Rodriguez 11AM–8PM; SURPRISE DJ 8PM–11PM; IBIZA | GROOVARA. Caption @ibizacabarete: GOLDEN GROOVE – DAYPARTY; Start the new year…; January 2nd; 11AM–11PM; Ibiza Lounge – Kite Beach, Cabarete; Entrance RD$200. Year read as 2027. admissionPrice RD$200. Age not printed — omitted. Caption names Groovara without a handle — photoTags omitted. Primary christmas because the caption brands the new year. Saved venue pin 19.7627503,-70.4219289. Flyer left as editor crop; compressed only. Distinct from ibiza-lounge-nye-gino-le-noir-2026-12-31.",
+    updatedAt: "2026-12-30T18:00:00.000Z",
+  },
 ];

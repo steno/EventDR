@@ -1634,11 +1634,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "toscana-nightclub": {
-    body: "Segundo-nivel mixology club inside Plaza Siblings Food Park on Luis Ginebra (by Palacio de Justicia) — not Ambar at No. 45 or Mecla'o at No. 49; confirm doors and cover on @toscana_bar_and_lounge before you climb, especially for the 31 Dec Welcome 2027 night with DJ Yosma.",
+    body: "Segundo-nivel mixology club inside Plaza Siblings Food Park on Luis Ginebra (by Palacio de Justicia) — not Ambar at No. 45 or Mecla'o at No. 49; confirm doors and cover on @toscana_bar_and_lounge before you climb. Welcome 2027 runs two nights: DJ Yosma on 31 Dec, then DJ Choco on 1 Jan.",
     localized: {
-      en: "Segundo-nivel mixology club inside Plaza Siblings Food Park on Luis Ginebra (by Palacio de Justicia) — not Ambar at No. 45 or Mecla'o at No. 49; confirm doors and cover on @toscana_bar_and_lounge before you climb, especially for the 31 Dec Welcome 2027 night with DJ Yosma.",
-      es: "Club de mixología en el segundo nivel de Plaza Siblings Food Park en Luis Ginebra (junto al Palacio de Justicia) — no es Ambar en el No. 45 ni Mecla'o en el No. 49; confirma puertas y cover en @toscana_bar_and_lounge antes de subir, sobre todo para Welcome 2027 con DJ Yosma el 31 dic.",
-      fr: "Club mixologie au 2e niveau de Plaza Siblings Food Park sur Luis Ginebra (près du Palacio de Justicia) — pas Ambar au n° 45 ni Mecla'o au n° 49 ; confirmez portes et cover sur @toscana_bar_and_lounge avant de monter, surtout pour Welcome 2027 avec DJ Yosma le 31 déc.",
+      en: "Segundo-nivel mixology club inside Plaza Siblings Food Park on Luis Ginebra (by Palacio de Justicia) — not Ambar at No. 45 or Mecla'o at No. 49; confirm doors and cover on @toscana_bar_and_lounge before you climb. Welcome 2027 runs two nights: DJ Yosma on 31 Dec, then DJ Choco on 1 Jan.",
+      es: "Club de mixología en el segundo nivel de Plaza Siblings Food Park en Luis Ginebra (junto al Palacio de Justicia) — no es Ambar en el No. 45 ni Mecla'o en el No. 49; confirma puertas y cover en @toscana_bar_and_lounge antes de subir. Welcome 2027 son dos noches: DJ Yosma el 31 dic, luego DJ Choco el 1 ene.",
+      fr: "Club mixologie au 2e niveau de Plaza Siblings Food Park sur Luis Ginebra (près du Palacio de Justicia) — pas Ambar au n° 45 ni Mecla'o au n° 49 ; confirmez portes et cover sur @toscana_bar_and_lounge avant de monter. Welcome 2027 dure deux soirs : DJ Yosma le 31 déc., puis DJ Choco le 1er janv.",
     },
   },
   "goddess-la-diosa-cabarete": {
@@ -1690,11 +1690,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "ibiza-lounge-cabarete": {
-    body: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — Ataby/Afrodita electronic nights and vinyl bills like Noche de Vinilos on @ibizacabarete; confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
+    body: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — NYE with Gino Le Noir from 6 PM on 31 Dec (200 DOP, bonfire and fireworks) and Golden Groove on 2 Jan; confirm the gate on @ibizacabarete or @groovara.events before you treat it like Aura on Calle Principal.",
     localized: {
-      en: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — Ataby/Afrodita electronic nights and vinyl bills like Noche de Vinilos on @ibizacabarete; confirm the gate on the event IG before you treat it like Aura on Calle Principal.",
-      es: "Lounge en Kite Beach en Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — noches electrónicas Ataby/Afrodita y carteles de vinilo como Noche de Vinilos en @ibizacabarete; confirma la entrada en el IG del evento antes de tratarlo como Aura en Calle Principal.",
-      fr: "Lounge Kite Beach à Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — soirées électro Ataby/Afrodita et affiches vinyle comme Noche de Vinilos sur @ibizacabarete ; confirmez l’entrée sur l’IG de l’événement avant de le prendre pour Aura sur Calle Principal.",
+      en: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — NYE with Gino Le Noir from 6 PM on 31 Dec (200 DOP, bonfire and fireworks) and Golden Groove on 2 Jan; confirm the gate on @ibizacabarete or @groovara.events before you treat it like Aura on Calle Principal.",
+      es: "Lounge en Kite Beach en Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — fin de año con Gino Le Noir desde las 6 PM el 31 dic (200 DOP, fogata y fuegos) y Golden Groove el 2 ene; confirma la entrada en @ibizacabarete o @groovara.events antes de tratarlo como Aura en Calle Principal.",
+      fr: "Lounge Kite Beach à Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — réveillon avec Gino Le Noir dès 18 h le 31 déc. (200 DOP, feu de camp et feu d’artifice) et Golden Groove le 2 janv. ; confirmez l’entrée sur @ibizacabarete ou @groovara.events avant de le prendre pour Aura sur Calle Principal.",
     },
   },
   "steven-cafe-sosua": {
@@ -1754,11 +1754,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "d-monchi-disco-bar": {
-    body: "Calle Pepillo Salcedo 37 disco in Don Gregorio, Maimón — Maps hours 7 PM–2 AM and phone +1 829-848-4259; pin this Maimón club, not D’Monchi Liquor Store downtown in Puerto Plata city and not Los Primos on Calle Principal. Confirm the night on @dmonchidiscobar before you ride out from the coast.",
+    body: "Calle Pepillo Salcedo 37 disco in Don Gregorio, Maimón — Maps hours 7 PM–2 AM and phone +1 829-848-4259; pin this Maimón club, not D’Monchi Liquor Store downtown in Puerto Plata city and not Los Primos on Calle Principal. Friday is the weekly stripper night, usually from 8 PM; confirm the mixer on @dmonchidiscobar before you ride out from the coast.",
     localized: {
-      en: "Calle Pepillo Salcedo 37 disco in Don Gregorio, Maimón — Maps hours 7 PM–2 AM and phone +1 829-848-4259; pin this Maimón club, not D’Monchi Liquor Store downtown in Puerto Plata city and not Los Primos on Calle Principal. Confirm the night on @dmonchidiscobar before you ride out from the coast.",
-      es: "Disco en Calle Pepillo Salcedo 37, Don Gregorio, Maimón — horario en Maps 7 PM–2 AM y teléfono +1 829-848-4259; clava este club de Maimón, no D’Monchi Liquor Store en el centro de Puerto Plata ni Los Primos en Calle Principal. Confirma la noche en @dmonchidiscobar antes de salir de la costa.",
-      fr: "Disco au Calle Pepillo Salcedo 37, Don Gregorio, Maimón — horaires Maps 19 h–2 h et téléphone +1 829-848-4259 ; épinglez ce club de Maimón, pas D’Monchi Liquor Store au centre de Puerto Plata ni Los Primos sur Calle Principal. Confirmez la soirée sur @dmonchidiscobar avant de quitter la côte.",
+      en: "Calle Pepillo Salcedo 37 disco in Don Gregorio, Maimón — Maps hours 7 PM–2 AM and phone +1 829-848-4259; pin this Maimón club, not D’Monchi Liquor Store downtown in Puerto Plata city and not Los Primos on Calle Principal. Friday is the weekly stripper night, usually from 8 PM; confirm the mixer on @dmonchidiscobar before you ride out from the coast.",
+      es: "Disco en Calle Pepillo Salcedo 37, Don Gregorio, Maimón — horario en Maps 7 PM–2 AM y teléfono +1 829-848-4259; clava este club de Maimón, no D’Monchi Liquor Store en el centro de Puerto Plata ni Los Primos en Calle Principal. El viernes es la noche semanal de stripper, normalmente desde las 8 PM; confirma el mixer en @dmonchidiscobar antes de salir de la costa.",
+      fr: "Disco au Calle Pepillo Salcedo 37, Don Gregorio, Maimón — horaires Maps 19 h–2 h et téléphone +1 829-848-4259 ; épinglez ce club de Maimón, pas D’Monchi Liquor Store au centre de Puerto Plata ni Los Primos sur Calle Principal. Le vendredi est la soirée stripper hebdo, en général dès 20 h ; confirmez le mixer sur @dmonchidiscobar avant de quitter la côte.",
     },
   },
   "kibayo-cabarete": {

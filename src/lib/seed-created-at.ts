@@ -822,6 +822,11 @@ export const SEED_CREATED_AT: Readonly<Record<string, string>> = {
   "disco-club-happy-new-year-party-2026-12-31": "2026-12-30T18:00:00.000Z",
   "meclao-happy-new-year-sebastian-crozz-chris-plasencia-2026-12-31":
     "2026-12-30T19:00:00.000Z",
+  "d-monchi-new-year-2027-dj-kitipo-2026-12-31": "2026-12-30T20:00:00.000Z",
+  "d-monchi-viernes-stripper": "2026-12-30T21:00:00.000Z",
+  "toscana-welcome-2027-dj-choco-2027-01-01": "2026-12-30T22:00:00.000Z",
+  "ibiza-lounge-nye-gino-le-noir-2026-12-31": "2026-12-30T23:00:00.000Z",
+  "ibiza-lounge-golden-groove-2027-01-02": "2026-12-30T23:30:00.000Z",
 };
 
 /** Fill missing `createdAt` from {@link SEED_CREATED_AT} (does not overwrite). */
