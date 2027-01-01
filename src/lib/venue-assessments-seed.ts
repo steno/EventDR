@@ -2584,6 +2584,17 @@ export const SEED_VENUE_ASSESSMENTS: VenueAssessment[] = [
       { key: "live_music", sentiment: "positive" },
     ],
   }),
+  editorial({
+    venueSlug: "crew-heaven-restaurant",
+    verdictKey: "reliable_visitor_pick",
+    crowdFit: ["visitor", "mixed", "local"],
+    axes: { recommend: 4.4, atmosphere: 4.3, value: 4.0, practical: 4.1 },
+    themes: [
+      { key: "good_for_guests", sentiment: "positive", audience: "visitor" },
+      { key: "easy_to_find", sentiment: "positive" },
+      { key: "live_music", sentiment: "positive" },
+    ],
+  }),
 ];
 
 const bySlug = new Map(

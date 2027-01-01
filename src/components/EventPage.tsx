@@ -6,6 +6,7 @@ import type { Event, EventOpinion } from "@/lib/types";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import { EventDetailSheet } from "@/components/EventDetailSheet";
+import { HolidayHoursBanner } from "@/components/HolidayHoursBanner";
 import { StickyListHeader } from "@/components/StickyListHeader";
 import { warmRoutesIdle } from "@/components/IntentLink";
 import { useSavedEvents } from "@/hooks/useSavedEvents";
@@ -108,6 +109,8 @@ export function EventPage({
           variant="detail"
           showWeather
         />
+
+        <HolidayHoursBanner dict={dict} />
 
         <EventDetailSheet
           event={event}

@@ -237,8 +237,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
   },
   "gypsy-bowls-cabarete": {
     description: {
-      es: "Bowls saludables, smoothies y patio de día en Carretera Principal — normalmente lun–sáb 8:00 AM–5:00 PM. Cerrado por remodelación después del 3 de octubre 2026; vuelve el 15 de octubre.",
-      fr: "Bowls healthy, smoothies et patio de jour sur Carretera Principal — en général lun–sam 8 h–17 h. Fermé pour remodelage après le 3 octobre 2026 ; de retour le 15 octobre.",
+      es: "Bowls saludables, smoothies, café y patio de día en Carretera Principal, frente a Supermercado La Rosa — normalmente lun–sáb 8:00 AM–5:00 PM. El domingo 3 de enero de 2027 hay un hangout con cartel con Allison Sade, 10:00 AM–1:00 PM. Instagram @gypsybowls.",
+      fr: "Bowls healthy, smoothies, café et patio de jour sur Carretera Principal, en face de Supermercado La Rosa — en général lun–sam 8 h–17 h. Le dimanche 3 janvier 2027, hangout annoncé avec Allison Sade, 10 h–13 h. Instagram @gypsybowls.",
     },
   },
   "aura-beach-club-cabarete": {
@@ -1647,6 +1647,16 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
     description: {
       es: "Estación Texaco y food shop en la carretera Navarrete–Puerto Plata, Imbert — combustible de día, cerveza y noches de típico con cartel en el patio. Abierto 24 horas · +1 809-581-2998.",
       fr: "Station Texaco et food shop sur la route Navarrete–Puerto Plata, Imbert — carburant le jour, bière et soirées típico à l’affiche sur le parking. Ouvert 24 h · +1 809-581-2998.",
+    },
+  },
+  "crew-heaven-restaurant": {
+    name: {
+      es: "Crew Heaven Restaurant",
+      fr: "Crew Heaven Restaurant",
+    },
+    description: {
+      es: "Restaurante asiático-dominicano en el Centro Histórico de Puerto Plata, Calle Padre Castellanos #4 (Google también lista C. Beller 50) — porche colonial con contraventanas verdes y columnas blancas. Teléfono del restaurante +1 809-561-3757 · Instagram @crewheavenpop.",
+      fr: "Restaurant asiatico-dominicain dans le Centro Histórico de Puerto Plata, Calle Padre Castellanos #4 (Google indique aussi C. Beller 50) — porche colonial à volets verts et colonnes blanches. Téléphone du restaurant +1 809-561-3757 · Instagram @crewheavenpop.",
     },
   },
 };

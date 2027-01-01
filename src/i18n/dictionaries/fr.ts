@@ -476,6 +476,12 @@ export const fr: Dictionary = {
     reopensOn: "Réouverture {date}",
     reopensAround: "Réouverture prévue vers {date}",
   },
+  holidayHours: {
+    eyebrow: "Semaine du Nouvel An",
+    dismiss: "Compris",
+    banner:
+      "Semaine du Nouvel An : les événements quotidiens et récurrents peuvent changer. Appelez ou écrivez au lieu sur WhatsApp avant d’y aller.",
+  },
   cruise: {
     metaTitle: "Journée croisière à Puerto Plata depuis {port} | POP Events",
     metaDescription:

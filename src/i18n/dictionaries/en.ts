@@ -498,6 +498,11 @@ export type Dictionary = {
     /** `{date}` = year, e.g. 2028 */
     reopensAround: string;
   };
+  holidayHours: {
+    eyebrow: string;
+    dismiss: string;
+    banner: string;
+  };
   cruise: {
     metaTitle: string;
     metaDescription: string;
@@ -1279,6 +1284,12 @@ export const en: Dictionary = {
     closedNotice: "Temporarily closed — check before you plan a visit.",
     reopensOn: "Reopens {date}",
     reopensAround: "Expected reopen around {date}",
+  },
+  holidayHours: {
+    eyebrow: "New Year week",
+    dismiss: "Got it",
+    banner:
+      "New Year week: daily and repeating events may differ. Call or WhatsApp the venue before you go.",
   },
   cruise: {
     metaTitle: "Puerto Plata cruise day from {port} | POP Events",

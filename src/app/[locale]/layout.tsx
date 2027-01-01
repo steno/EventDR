@@ -15,6 +15,7 @@ import { NavigationLoading } from "@/components/NavigationLoading";
 import { PwaRegister } from "@/components/PwaRegister";
 import { PullToReload } from "@/components/PullToReload";
 import { SkipToContent } from "@/components/SkipToContent";
+import { HolidayHoursNotice } from "@/components/HolidayHoursNotice";
 import { SupportNudge } from "@/components/SupportNudge";
 import { GlobalSoundCloudProvider } from "@/components/GlobalSoundCloudPlayer";
 import { CruiseSlateProvider } from "@/components/CruiseSlateProvider";
@@ -105,6 +106,7 @@ export default async function LocaleLayout({
       >
         {children}
       </CruiseSlateProvider>
+      <HolidayHoursNotice locale={locale} dict={dict} />
       <SupportNudge locale={locale} dict={dict} />
       <AppFooter locale={locale} dict={dict} />
     </GlobalSoundCloudProvider>

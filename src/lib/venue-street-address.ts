@@ -181,6 +181,8 @@ export const VENUE_STREET_ADDRESS: Readonly<Record<string, string>> = {
   "zona-acapella-club": "Cuarto de Milla, Av. Gral. Gregorio Luperón",
   "ashley-bar-and-lounge-luperon":
     "Av. 27 de Febrero, frente al Parque de Luperón, Luperón, Puerto Plata",
+  "crew-heaven-restaurant":
+    "Calle Padre Castellanos #4, Centro Histórico, Puerto Plata",
 };
 
 export function getVenueStreetAddress(slug?: string | null): string | undefined {

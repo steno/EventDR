@@ -698,6 +698,16 @@ const FILE_TO_EVENT_ID = {
     "d-monchi-sin-limites-dj-real-2027-01-03",
   "playa-cabarete-simpaticos-quimico-2027-01-04.jpg":
     "playa-cabarete-simpaticos-quimico-2027-01-04",
+  "037-bar-pedrito-reynoso-banda-sin-limites-2027-01-02.jpg":
+    "037-bar-pedrito-reynoso-banda-sin-limites-2027-01-02",
+  "gypsy-bowls-allison-sade-2027-01-03.jpg":
+    "gypsy-bowls-allison-sade-2027-01-03",
+  "ibiza-lounge-afro-house-aldenkings-taif-2027-01-08.jpg":
+    "ibiza-lounge-afro-house-aldenkings-taif-2027-01-08",
+  "trolley-pop-arranca-2027-sosua-2027-01-08.jpg":
+    "trolley-pop-arranca-2027-sosua-2027-01-08",
+  "crew-heaven-ano-nuevo-junier-lockward-2027-01-01-v2.jpg":
+    "crew-heaven-ano-nuevo-junier-lockward-2027-01-01",
   "disco-club-gogo-angel-carela-2026-12-30.jpg":
     "disco-club-gogo-angel-carela-2026-12-30",
   "voyvoy-dominican-party-folklore-2026-12-29.jpg":
@@ -1935,6 +1945,7 @@ const FILE_TO_VENUE_SLUG = {
     "brasero-brazilian-steakhouse-interior",
   "teeva-golf-eatery-lounge.jpg": "teeva-golf-eatery-lounge",
   "bomba-texaco-imbert.jpg": "bomba-texaco-imbert",
+  "crew-heaven-restaurant-facade.jpg": "crew-heaven-restaurant",
   "ya-habibi-cabarete-screens.jpg": "ya-habibi-cabarete",
   "steven-cafe-sosua-sunset.jpg": "steven-cafe-sosua",
   "steven-cafe-sosua-patio.jpg": "steven-cafe-sosua",

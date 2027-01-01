@@ -15,6 +15,7 @@ import {
 import type { Event, Venue, VenueAssessment } from "@/lib/types";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
+import { HolidayHoursBanner } from "@/components/HolidayHoursBanner";
 import { VenueEventList } from "@/components/VenueEventList";
 import { VenueDetailActions } from "@/components/VenueDetailActions";
 import { StickyListHeader } from "@/components/StickyListHeader";
@@ -369,6 +370,8 @@ export function VenuePage({
             onBack={handleBack}
             variant="detail"
           />
+
+          <HolidayHoursBanner dict={dict} />
 
           <div className="lg:grid lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)] lg:items-start lg:gap-6">
             {/* Place card: photo + map + directions (left column on desktop) */}

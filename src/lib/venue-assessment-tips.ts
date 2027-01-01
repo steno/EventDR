@@ -122,11 +122,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "gypsy-bowls-cabarete": {
-    body: "Daytime bowls on Carretera Principal — last Saturday before remodel is 3 Oct 2026; closed until they reopen 15 Oct, so don’t send brunch guests mid-renovation.",
+    body: "Daytime bowls and coffee on Carretera Principal across from La Rosa — Sunday 3 Jan is a 10 AM–1 PM hangout with Allison Sade, so don’t treat that morning as a closed Sunday; weekday hours are still the usual daytime window.",
     localized: {
-      en: "Daytime bowls on Carretera Principal — last Saturday before remodel is 3 Oct 2026; closed until they reopen 15 Oct, so don’t send brunch guests mid-renovation.",
-      es: "Bowls de día en Carretera Principal — el último sábado antes del remodel es el 3 oct 2026; cerrado hasta reabrir el 15 oct, no mandes brunch a mitad de obra.",
-      fr: "Bowls de jour sur Carretera Principal — dernier samedi avant remodelage le 3 oct. 2026 ; fermé jusqu’à la réouverture le 15 oct., n’envoyez pas le brunch en plein travaux.",
+      en: "Daytime bowls and coffee on Carretera Principal across from La Rosa — Sunday 3 Jan is a 10 AM–1 PM hangout with Allison Sade, so don’t treat that morning as a closed Sunday; weekday hours are still the usual daytime window.",
+      es: "Bowls y café de día en Carretera Principal frente a La Rosa — el domingo 3 ene es un hangout de 10 AM–1 PM con Allison Sade, así que no trates esa mañana como domingo cerrado; el horario de semana sigue siendo la ventana de día de siempre.",
+      fr: "Bowls et café de jour sur Carretera Principal en face de La Rosa — le dimanche 3 janv. est un hangout de 10 h à 13 h avec Allison Sade, donc ne traitez pas ce matin comme un dimanche fermé ; les horaires de semaine restent la fenêtre de jour habituelle.",
     },
   },
   "ocean-world": {
@@ -1354,11 +1354,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "037-bar-restaurant": {
-    body: "Malecón neon seafood bar at Gregorio Luperón #34 A — karaoke and cocktail nights here, not Victrola 037 Arte Café down the same avenue (@victrolart); confirm doors on @037barrestaurant or WhatsApp +1 849-785-1822 before you treat it as a walk-up tourist café.",
+    body: "Malecón neon seafood bar at Gregorio Luperón #34 A — Saturday 2 Jan is Pedrito Reynoso y Banda Sin Límites from 9 PM, totally free; not Victrola 037 Arte Café down the same avenue. Confirm doors on @037barrestaurant or WhatsApp +1 849-785-1822.",
     localized: {
-      en: "Malecón neon seafood bar at Gregorio Luperón #34 A — karaoke and cocktail nights here, not Victrola 037 Arte Café down the same avenue (@victrolart); confirm doors on @037barrestaurant or WhatsApp +1 849-785-1822 before you treat it as a walk-up tourist café.",
-      es: "Bar de mariscos con neón en el Malecón en Gregorio Luperón #34 A — karaoke y cócteles aquí, no Victrola 037 Arte Café en la misma avenida (@victrolart); confirma puertas en @037barrestaurant o WhatsApp +1 849-785-1822 antes de tratarlo como café turístico walk-up.",
-      fr: "Bar fruits de mer néon sur le Malecón au Gregorio Luperón #34 A — karaoke et cocktails ici, pas Victrola 037 Arte Café sur la même avenue (@victrolart) ; confirmez les portes sur @037barrestaurant ou WhatsApp +1 849-785-1822 avant de le traiter comme un café touristique walk-up.",
+      en: "Malecón neon seafood bar at Gregorio Luperón #34 A — Saturday 2 Jan is Pedrito Reynoso y Banda Sin Límites from 9 PM, totally free; not Victrola 037 Arte Café down the same avenue. Confirm doors on @037barrestaurant or WhatsApp +1 849-785-1822.",
+      es: "Bar de mariscos con neón en el Malecón en Gregorio Luperón #34 A — el sábado 2 ene es Pedrito Reynoso y Banda Sin Límites desde las 9 PM, totalmente gratis; no es Victrola 037 Arte Café en la misma avenida. Confirma puertas en @037barrestaurant o WhatsApp +1 849-785-1822.",
+      fr: "Bar fruits de mer néon sur le Malecón au Gregorio Luperón #34 A — le samedi 2 janv., Pedrito Reynoso y Banda Sin Límites dès 21 h, entièrement gratuit ; pas Victrola 037 Arte Café sur la même avenue. Confirmez les portes sur @037barrestaurant ou WhatsApp +1 849-785-1822.",
     },
   },
   "federacion-ganaderos-norte-montellano": {
@@ -1554,11 +1554,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "trolley-city-tours": {
-    body: "Public evening outings are themed weekend trolley parties with Saturday nights prioritized — not a daily hop-on; book the mural bus (or a private charter) via @trolleycitytours / (809) 769-8732, and expect Victrola / Kite Street–style stops when billed.",
+    body: "Friday 8 Jan is a Sosúa Trolley POP outing, then karaoke and music at Victrola 037 — reserve by DM @trolleycitytours / (809) 769-8732. Public nights are reservation trolley parties, not a daily hop-on; Saturday remains the usual public night.",
     localized: {
-      en: "Public evening outings are themed weekend trolley parties with Saturday nights prioritized — not a daily hop-on; book the mural bus (or a private charter) via @trolleycitytours / (809) 769-8732, and expect Victrola / Kite Street–style stops when billed.",
-      es: "Las salidas públicas de noche son trolley parties temáticos de fin de semana con prioridad el sábado — no es hop-on diario; reserva el bus mural (o charter privado) con @trolleycitytours / (809) 769-8732, y espera paradas tipo Victrola / Kite Street cuando haya cartel.",
-      fr: "Les sorties publiques du soir sont des trolley parties thématiques du week-end avec priorité samedi — pas un hop-on quotidien ; réservez le bus mural (ou charter privé) via @trolleycitytours / (809) 769-8732, et attendez des arrêts type Victrola / Kite Street selon l’affiche.",
+      en: "Friday 8 Jan is a Sosúa Trolley POP outing, then karaoke and music at Victrola 037 — reserve by DM @trolleycitytours / (809) 769-8732. Public nights are reservation trolley parties, not a daily hop-on; Saturday remains the usual public night.",
+      es: "El viernes 8 ene es una salida Trolley POP a Sosúa, luego karaoke y música en Victrola 037 — reserva por DM @trolleycitytours / (809) 769-8732. Las noches públicas son trolley parties con reserva, no un hop-on diario; el sábado sigue siendo la noche pública habitual.",
+      fr: "Le vendredi 8 janv. est une sortie Trolley POP à Sosúa, puis karaoké et musique à Victrola 037 — réservez par DM @trolleycitytours / (809) 769-8732. Les soirées publiques sont des trolley parties sur réservation, pas un hop-on quotidien ; le samedi reste la soirée publique habituelle.",
     },
   },
   "hotel-villa-taina": {
@@ -1690,11 +1690,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "ibiza-lounge-cabarete": {
-    body: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — NYE with Gino Le Noir from 6 PM on 31 Dec (200 DOP, bonfire and fireworks) and Golden Groove on 2 Jan; confirm the gate on @ibizacabarete or @groovara.events before you treat it like Aura on Calle Principal.",
+    body: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — after NYE and Golden Groove, Friday 8 Jan is Ataby’s Afro House with Aldenkings and Taïf, free 8–9 PM then a stepped cover. Confirm the gate on @ibizacabarete before you treat it like Aura on Calle Principal.",
     localized: {
-      en: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — NYE with Gino Le Noir from 6 PM on 31 Dec (200 DOP, bonfire and fireworks) and Golden Groove on 2 Jan; confirm the gate on @ibizacabarete or @groovara.events before you treat it like Aura on Calle Principal.",
-      es: "Lounge en Kite Beach en Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — fin de año con Gino Le Noir desde las 6 PM el 31 dic (200 DOP, fogata y fuegos) y Golden Groove el 2 ene; confirma la entrada en @ibizacabarete o @groovara.events antes de tratarlo como Aura en Calle Principal.",
-      fr: "Lounge Kite Beach à Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — réveillon avec Gino Le Noir dès 18 h le 31 déc. (200 DOP, feu de camp et feu d’artifice) et Golden Groove le 2 janv. ; confirmez l’entrée sur @ibizacabarete ou @groovara.events avant de le prendre pour Aura sur Calle Principal.",
+      en: "Kite Beach lounge at Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — after NYE and Golden Groove, Friday 8 Jan is Ataby’s Afro House with Aldenkings and Taïf, free 8–9 PM then a stepped cover. Confirm the gate on @ibizacabarete before you treat it like Aura on Calle Principal.",
+      es: "Lounge en Kite Beach en Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — después del fin de año y Golden Groove, el viernes 8 ene es el Afro House de Ataby con Aldenkings y Taïf, gratis de 8 a 9 PM y luego cover escalonado. Confirma la entrada en @ibizacabarete antes de tratarlo como Aura en Calle Principal.",
+      fr: "Lounge Kite Beach à Ibiza Lounge Bar & Restaurant, Punta Goleta 5 / Old Kite Club — après le réveillon et Golden Groove, le vendredi 8 janv. est l’Afro House d’Ataby avec Aldenkings et Taïf, gratuit de 20 h à 21 h puis cover par paliers. Confirmez l’entrée sur @ibizacabarete avant de le prendre pour Aura sur Calle Principal.",
     },
   },
   "steven-cafe-sosua": {
@@ -1799,6 +1799,14 @@ export const VENUE_TIP_COPY: Record<
       en: "This is a highway gas-station lot in Imbert, not a beach club — fine for a loud típico night, awkward if you wanted a quiet dinner. Pin Estación Texaco on the Navarrete road; the town also has other Texaco names, and the party is the station with the red canopy.",
       es: "Es el patio de una bomba en la carretera de Imbert, no un beach club — bien para una noche fuerte de típico, raro si querías cena tranquila. Clava Estación Texaco en la vía Navarrete; el pueblo tiene otros nombres Texaco, y la fiesta es la estación del canopy rojo.",
       fr: "C’est le parking d’une station-service sur la route d’Imbert, pas un beach club — bien pour une nuit típico bruyante, maladroit pour un dîner calme. Épinglez Estación Texaco sur la route Navarrete ; le bourg a d’autres noms Texaco, et la fête est la station à l’auvent rouge.",
+    },
+  },
+  "crew-heaven-restaurant": {
+    body: "Centro Histórico porch restaurant on Padre Castellanos #4 — Friday 1 Jan the Año Nuevo bill starts at 1:00 AM with Junier Lockward y Los Waristiky, so this is a late after-midnight table, not a New Year’s Eve dinner. Reserve that night on 829-929-5566; the day-to-day restaurant line is +1 809-561-3757.",
+    localized: {
+      en: "Centro Histórico porch restaurant on Padre Castellanos #4 — Friday 1 Jan the Año Nuevo bill starts at 1:00 AM with Junier Lockward y Los Waristiky, so this is a late after-midnight table, not a New Year’s Eve dinner. Reserve that night on 829-929-5566; the day-to-day restaurant line is +1 809-561-3757.",
+      es: "Restaurante de porche en el Centro Histórico, Padre Castellanos #4 — el viernes 1 ene el cartel de Año Nuevo empieza a la 1:00 AM con Junier Lockward y Los Waristiky, así que es una mesa tarde después de medianoche, no una cena de Nochevieja. Reserva esa noche al 829-929-5566; la línea del día a día es +1 809-561-3757.",
+      fr: "Restaurant à porche dans le Centro Histórico, Padre Castellanos #4 — le vendredi 1er janv., l’affiche Año Nuevo commence à 1 h avec Junier Lockward y Los Waristiky, donc c’est une table tardive après minuit, pas un dîner de réveillon. Réservez cette nuit au 829-929-5566 ; la ligne du quotidien est le +1 809-561-3757.",
     },
   },
 };

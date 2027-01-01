@@ -310,6 +310,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   // Venue place shots for the 29 Dec Qué Hay batch.
   "teeva-golf-eatery-lounge": "teeva-golf-eatery-lounge.jpg",
   "bomba-texaco-imbert": "bomba-texaco-imbert.jpg",
+  // POP-supplied colonial porch facade with the Crew Heaven Restaurant roundel.
+  "crew-heaven-restaurant": "crew-heaven-restaurant-facade.jpg",
 };
 
 /** Ordered venue gallery slides when a venue has more than one place photo. */
@@ -404,6 +406,8 @@ const VENUE_HERO_OBJECT_POSITION: Record<string, string> = {
   "teeva-golf-eatery-lounge": "object-[50%_42%]",
   // Portrait station shot — keep the red Texaco canopy in wide crops.
   "bomba-texaco-imbert": "object-[50%_38%]",
+  // Portrait facade — keep the Crew Heaven roundel and porch columns in wide crops.
+  "crew-heaven-restaurant": "object-[42%_48%]",
 };
 
 export function getVenueHeroObjectPosition(slug: string): string {

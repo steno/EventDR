@@ -2973,6 +2973,34 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     callForPricing: true,
     sourceUrl: "https://www.instagram.com/cabarete.com.do/",
   },
+  "037-bar-pedrito-reynoso-banda-sin-limites-2027-01-02": {
+    isFree: true,
+    phone: "+18497851822",
+    venueSlug: "037-bar-restaurant",
+    sourceUrl: "https://www.instagram.com/037barrestaurant/",
+  },
+  "gypsy-bowls-allison-sade-2027-01-03": {
+    callForPricing: true,
+    phone: "+18299454543",
+    venueSlug: "gypsy-bowls-cabarete",
+    sourceUrl: "https://www.instagram.com/gypsybowls/",
+  },
+  "ibiza-lounge-afro-house-aldenkings-taif-2027-01-08": {
+    venueSlug: "ibiza-lounge-cabarete",
+    sourceUrl: "https://www.instagram.com/ibizacabarete/",
+  },
+  "trolley-pop-arranca-2027-sosua-2027-01-08": {
+    callForPricing: true,
+    phone: "+18097698732",
+    venueSlug: "trolley-city-tours",
+    sourceUrl: "https://www.instagram.com/trolleycitytours/",
+  },
+  "crew-heaven-ano-nuevo-junier-lockward-2027-01-01": {
+    callForPricing: true,
+    phone: "+18299295566",
+    venueSlug: "crew-heaven-restaurant",
+    sourceUrl: "https://www.instagram.com/crewheavenpop/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

@@ -20196,5 +20196,148 @@
     ],
     "imageEmoji": "🌴",
     "ageHint": "family"
+  },
+  {
+    "id": "037-bar-pedrito-reynoso-banda-sin-limites-2027-01-02",
+    "title": "037 Bar — Pedrito Reynoso · 2 janv",
+    "description": "Pedrito Reynoso y Banda Sin Límites — La Mandataria — en live au 037 Bar Restaurante, Av. Gregorio Luperón #34, Malecón, Puerto Plata — samedi 2 janvier 2027 dès 21 h. Entrée entièrement gratuite. Instagram @037barrestaurant · WhatsApp +1 849-785-1822. Soirée live gratuite sur le Malecón — pas le dimanche Crazy Design au 037 le 27 déc., ni Sábado Prendío de D’ Monchi le même samedi à Maimón, ni Victrola 037 Arte Café sur la même avenue.",
+    "date": "2027-01-02",
+    "time": "9:00 PM",
+    "location": "Puerto Plata",
+    "venue": "037 Bar Restaurante",
+    "venueSlug": "037-bar-restaurant",
+    "address": "Av. Gregorio Luperón #34, Malecón, Puerto Plata",
+    "lat": 19.7992,
+    "lng": -70.6904,
+    "phone": "+18497851822",
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/037barrestaurant/",
+    "instagram": "037barrestaurant",
+    "lineup": [
+      "Pedrito Reynoso",
+      "Banda Sin Límites"
+    ],
+    "imageEmoji": "🎤"
+  },
+  {
+    "id": "gypsy-bowls-allison-sade-2027-01-03",
+    "title": "Gypsy Bowls — Allison Sade dimanche · 3 janv",
+    "description": "Sunday Hang-Out avec musique live d’Allison Sade chez Gypsy Bowls Cabarete, Carretera Principal — dimanche 3 janvier 2027, 10 h–13 h. Café et dimanche matin tranquille ; le cover n’est pas imprimé. Instagram @gypsybowls · @allisonsadeofficial. Rendez-vous de jour à Cabarete — pas le marché du dimanche de Natura Cabana le même matin, ni le típico gratuit de Chiche Almonte chez Lokura’s ce dimanche à Puerto Plata, ni la soirée DJ Real de D’ Monchi plus tard à Maimón.",
+    "date": "2027-01-03",
+    "time": "10:00 AM – 1:00 PM",
+    "location": "Cabarete",
+    "venue": "Gypsy Bowls Cabarete",
+    "venueSlug": "gypsy-bowls-cabarete",
+    "address": "Carretera Principal, Cabarete 57000",
+    "lat": 19.752326,
+    "lng": -70.416217,
+    "phone": "+18299454543",
+    "category": "food-drinks",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/gypsybowls/",
+    "instagram": "gypsybowls",
+    "lineup": [
+      "Allison Sade"
+    ],
+    "photoTags": [
+      "allisonsadeofficial"
+    ],
+    "imageEmoji": "🥣"
+  },
+  {
+    "id": "ibiza-lounge-afro-house-aldenkings-taif-2027-01-08",
+    "title": "Ibiza Lounge — Afro House · Aldenkings & Taïf · 8 janv",
+    "description": "Afro House & Groovie Beach Party avec Aldenkings et Taïf à Ibiza Lounge & Bar at Kite Club, Kite Beach, Cabarete — vendredi 8 janvier 2027, 21 h–2 h. Entrée gratuite de 20 h à 21 h, RD$300 de 21 h à 21 h 30, puis RD$500 après 21 h 30. Production Ataby. Soirée lounge à Kite Beach — pas le dayparty Golden Groove d’Ibiza Lounge le 2 janv., ni la sortie Trolley POP à Sosúa le même vendredi.",
+    "date": "2027-01-08",
+    "time": "8:00 PM – 2:00 AM",
+    "location": "Cabarete",
+    "venue": "Ibiza Lounge Cabarete",
+    "venueSlug": "ibiza-lounge-cabarete",
+    "address": "Ibiza Lounge Bar & Restaurant, Kite Beach, Punta Goleta 5, Cabarete (Old Kite Club)",
+    "lat": 19.7627503,
+    "lng": -70.4219289,
+    "category": "parties",
+    "categories": [
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "admissionPrice": "Gratuit 20 h–21 h · RD$300 21 h–21 h 30 · RD$500 après 21 h 30",
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ibizacabarete/",
+    "instagram": "ibizacabarete",
+    "lineup": [
+      "Aldenkings",
+      "Taïf"
+    ],
+    "imageEmoji": "🎧"
+  },
+  {
+    "id": "trolley-pop-arranca-2027-sosua-2027-01-08",
+    "title": "Trolley POP — Arranca el 2027 · Sosúa · 8 janv",
+    "description": "Trolley POP lance 2027 sur roues avec une sortie à Sosúa — vendredi 8 janvier 2027. L’affiche annonce de nouvelles têtes, karaoké et musique à Victrola ; la légende dit que le trajet va à Sosúa et que la soirée continue à Victrola 037. Heure de départ, arrêt à Sosúa et prix non imprimés — réservez votre place par DM sur Instagram @trolleycitytours · (809) 769-8732. Soirée trolley à Sosúa — pas le trolley party hebdo du samedi à Puerto Plata, ni l’Afro House d’Ibiza Lounge le même vendredi à Kite Beach.",
+    "date": "2027-01-08",
+    "location": "Sosúa",
+    "venue": "TrolleyCity Tours POP",
+    "venueSlug": "trolley-city-tours",
+    "address": "Sortie à Sosúa ; karaoké et musique continuent à Victrola 037, Malecón, Puerto Plata",
+    "lat": 19.7995463,
+    "lng": -70.6909467,
+    "phone": "+18097698732",
+    "category": "christmas",
+    "categories": [
+      "adventure",
+      "parties"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/trolleycitytours/",
+    "instagram": "trolleycitytours",
+    "imageEmoji": "🚎"
+  },
+  {
+    "id": "crew-heaven-ano-nuevo-junier-lockward-2027-01-01",
+    "date": "2027-01-01",
+    "time": "1:00 AM",
+    "location": "Puerto Plata",
+    "venue": "Crew Heaven Restaurant",
+    "venueSlug": "crew-heaven-restaurant",
+    "address": "Calle Padre Castellanos #4, Centro Histórico, Puerto Plata",
+    "lat": 19.797849,
+    "lng": -70.692042,
+    "phone": "+18299295566",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/crewheavenpop/",
+    "instagram": "crewheavenpop",
+    "lineup": [
+      "Junier Lockward",
+      "Los Waristiky"
+    ],
+    "imageEmoji": "🥂",
+    "title": "Crew Heaven — Año Nuevo · Junier Lockward · 1 janv",
+    "description": "Año Nuevo avec Junier Lockward y Los Waristiky au Crew Heaven Restaurant, Calle Padre Castellanos #4, Centro Histórico, Puerto Plata — vendredi 1er janvier 2027, arrivée à 1 h. Le départ est libre (« Salida : dime tú »). La légende annonce une fête du Nouvel An avec repas, boissons et DJ. Le cover n’est pas imprimé. Réservations 829-929-5566. Fête du Nouvel An après minuit — pas le Welcome 2027 de Toscana avec DJ Choco plus tard ce vendredi à Puerto Plata, ni la soirée Lil Nay de Twenty Disco le même jour à Playa Dorada."
   }
 ]

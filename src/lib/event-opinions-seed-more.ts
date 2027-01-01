@@ -14880,4 +14880,94 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — LUNES 4 DE ENERO · PLAYA CABARETE; Los Simpáticos y Químico: Fiesta en Playa Cabarete. Caption cabarete.com.do: Cabarete el lunes 4 de enero: anuncian a Los Simpáticos Típicos y a Químico Ultra Mega; invita al presidente Luis Abinader y al director Freddy Cruz; una noche para disfrutar en familia; lunes es feriado por el Día de Reyes; La hora todavía no la han dicho. Year read as 2027. Ministerio de Trabajo: Reyes 6 Jan 2027 moves to Monday 4 Jan. Start time and cover not printed — time omitted; callForPricing true. ageHint family from the stated family-night caption. No artist handles on the attached screens — photoTags omitted. No named club, so no venueSlug; event pin is OSM Cabarete Beach node 14330514359 at 19.7505457,-70.4076485, distinct from kite-beach 19.7637836,-70.4226424. Independent web search did not find a second listing beyond the supplied flyer and caption. Flyer left as editor crop; compressed only.",
     updatedAt: "2026-12-31T14:00:00.000Z",
   },
+  {
+    eventId: "037-bar-pedrito-reynoso-banda-sin-limites-2027-01-02",
+    body: "Saturday from 9 PM on the Malecón: Pedrito Reynoso y Banda Sin Límites — La Mandataria — live at 037 Bar, totally free. Seafood-bar live night at Luperón #34 — not Victrola 037 down the avenue, and not D’ Monchi’s Sábado Prendío the same Saturday in Maimón.",
+    localized: {
+      es: "Sábado desde las 9 PM en el Malecón: Pedrito Reynoso y Banda Sin Límites — La Mandataria — en vivo en 037 Bar, totalmente gratis. Noche en vivo del bar de mariscos en Luperón #34 — no es Victrola 037 en la avenida, ni Sábado Prendío de D’ Monchi el mismo sábado en Maimón.",
+      fr: "Samedi dès 21 h sur le Malecón : Pedrito Reynoso y Banda Sin Límites — La Mandataria — en live au 037 Bar, entièrement gratuit. Soirée live du bar de fruits de mer au Luperón #34 — pas Victrola 037 sur l’avenue, ni Sábado Prendío de D’ Monchi le même samedi à Maimón.",
+    },
+    priceFeel: "free",
+    priceNote: "Totalmente gratis · WhatsApp +1 849-785-1822",
+    priceNoteLocalized: {
+      es: "Totalmente gratis · WhatsApp +1 849-785-1822",
+      fr: "Entièrement gratuit · WhatsApp +1 849-785-1822",
+    },
+    attribution: "POP research · @037barrestaurant Pedrito Reynoso flyer + caption",
+    researchNotes:
+      "Editor flyer — 037 BAR RESTAURANTE PRESENTA; Pedrito Reynoso y BANDA SIN LIMITES; La Mandataria; SÁBADO 2 DE ENERO; 9:00 PM; TOTALMENTE GRATIS; Avenida Gregorio Luperón #34 (Malecón), Puerto Plata RD. Caption @037barrestaurant: sábado 2 de enero; PEDRITO REYNOSO Y BANDA SIN LÍMITES – LA MANDATARIA; Desde las 9:00 PM; TOTALMENTE GRATIS; Avenida Gregorio Luperón #34, Malecón. Year read as 2027 (2 Jan 2027 is a Saturday). isFree true. Age not printed — omitted. No performer handles on the attached screens — photoTags omitted. Kept saved venue pin 19.7992,-70.6904 used by prior 037 nights; OSM reverse hits Bomberos beside that Malecón block. 037 pescados y mariscos is a different listing (No. 37 / +1 809-261-4082) and was not substituted. Flyer left as editor crop; compressed only.",
+    updatedAt: "2026-12-31T15:00:00.000Z",
+  },
+  {
+    eventId: "gypsy-bowls-allison-sade-2027-01-03",
+    body: "Sunday 10 AM–1 PM hangout at Gypsy Bowls on Carretera Principal, with Allison Sade live over coffee. Cover isn’t on the flyer, so don’t assume a free door; this is a daytime Cabarete patio, not Natura’s Sunday market and not a nightclub set.",
+    localized: {
+      es: "Domingo 10 AM–1 PM de hangout en Gypsy Bowls, Carretera Principal, con Allison Sade en vivo y café. El cover no está en el flyer, así que no asumas puerta gratis; es un patio de día en Cabarete, no el mercado dominical de Natura ni un set de club.",
+      fr: "Dimanche 10 h–13 h, hangout chez Gypsy Bowls sur Carretera Principal, avec Allison Sade en live autour d’un café. Le cover n’est pas sur l’affiche, donc ne supposez pas une entrée gratuite ; c’est un patio de jour à Cabarete, pas le marché du dimanche de Natura ni un set de club.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · @gypsybowls · @allisonsadeofficial",
+    priceNoteLocalized: {
+      es: "Cover no impreso · @gypsybowls · @allisonsadeofficial",
+      fr: "Cover non imprimé · @gypsybowls · @allisonsadeofficial",
+    },
+    attribution: "POP research · @gypsybowls Sunday Hang-Outs flyer + caption",
+    researchNotes:
+      "Editor flyer — Sunday Hang-Outs at Gypsy Bowls Cabarete; 10:00 am – 1:00 pm; Jan 3/27; ALLISON SADE. Caption @gypsybowls: Join us at Gypsy Bowls Cabarete; live music with @allisonsadeofficial; Sunday, January 3; 10:00 AM – 1:00 PM; coffee. Year read as 2027. Cover not printed — callForPricing true; ageHint omitted. photoTags allisonsadeofficial from the caption. Saved venue pin 19.752326,-70.416217 matches the public Gypsy Bowls place coordinates; OSM reverse hits Carretera Sosúa-Cabarete. Venue copy that still said closed for remodel through 15 Oct 2026 was refreshed. Flyer left as editor crop; compressed only.",
+    updatedAt: "2026-12-31T16:00:00.000Z",
+  },
+  {
+    eventId: "ibiza-lounge-afro-house-aldenkings-taif-2027-01-08",
+    body: "Friday beach party at Ibiza Lounge on Kite Beach: Aldenkings and Taïf, 9 PM–2 AM, with free entry 8–9 PM, RD$300 until 9:30, then RD$500. Same Old Kite Club sand as Golden Groove, later and ticketed after the first hour; Trolley POP’s Sosúa outing the same Friday is a different night.",
+    localized: {
+      es: "Viernes de beach party en Ibiza Lounge, Kite Beach: Aldenkings y Taïf, 9 PM–2 AM, con entrada gratis de 8 a 9 PM, RD$300 hasta las 9:30 y luego RD$500. La misma arena del Old Kite Club que Golden Groove, más tarde y con cover después de la primera hora; la salida de Trolley POP a Sosúa el mismo viernes es otra noche.",
+      fr: "Vendredi beach party à Ibiza Lounge, Kite Beach : Aldenkings et Taïf, 21 h–2 h, entrée gratuite de 20 h à 21 h, RD$300 jusqu’à 21 h 30, puis RD$500. Le même sable de l’Old Kite Club que Golden Groove, plus tard et avec cover après la première heure ; la sortie Trolley POP à Sosúa le même vendredi est une autre soirée.",
+    },
+    priceFeel: "budget",
+    priceNote: "Free 8–9 PM · RD$300 until 9:30 PM · RD$500 after",
+    priceNoteLocalized: {
+      es: "Gratis 8–9 PM · RD$300 hasta 9:30 PM · RD$500 después",
+      fr: "Gratuit 20 h–21 h · RD$300 jusqu’à 21 h 30 · RD$500 ensuite",
+    },
+    attribution: "POP research · Ataby Afro House flyer at Ibiza Lounge Cabarete",
+    researchNotes:
+      "Editor flyer only — Ataby; AFRO HOUSE & GROOVIE BEACH PARTY; JANUARY 8TH 2027; ALDENKINGS / TAÏF; 9PM–2AM; 8PM–9PM FREE ENTRANCE; 9PM–9:30PM 300 PESOS; AFTER 9:30PM 500 PESOS; IBIZA LOUNGE & BAR AT KITE CLUB, CABARETE. No caption attached, so photoTags omitted and sourceUrl is the venue Instagram. Age not printed — omitted. Time stored 8:00 PM–2:00 AM to include the free-entry hour; party window on the flyer is 9 PM–2 AM. Primary parties, not christmas — the flyer does not brand New Year. Saved venue pin 19.7627503,-70.4219289 (Maps Ibiza Lounge Bar & Restaurant, QH7H+46). OSM reverse nearest named node is Kite Boarding School Cabarete beside that Kite Beach pin. Flyer left as editor crop; compressed only.",
+    updatedAt: "2026-12-31T17:00:00.000Z",
+  },
+  {
+    eventId: "trolley-pop-arranca-2027-sosua-2027-01-08",
+    body: "Friday Trolley POP outing billed as Arranca el 2027 to Sosúa, with karaoke and music continuing at Victrola 037. Start time, Sosúa street stop, and price aren’t printed — DM @trolleycitytours to hold a seat. Map pin is the saved trolley / Victrola Malecón pin, because no Sosúa stop was named.",
+    localized: {
+      es: "Viernes de salida Trolley POP, Arranca el 2027 a Sosúa, con karaoke y música que siguen en Victrola 037. Hora de salida, parada en Sosúa y precio no están impresos — escribe por DM a @trolleycitytours para guardar cupo. El pin del mapa es el del trolley / Victrola en el Malecón, porque no nombraron una parada en Sosúa.",
+      fr: "Vendredi, sortie Trolley POP Arranca el 2027 vers Sosúa, avec karaoké et musique qui continuent à Victrola 037. Heure de départ, arrêt à Sosúa et prix non imprimés — DM @trolleycitytours pour garder une place. L’épingle carte est celle du trolley / Victrola sur le Malecón, faute d’arrêt nommé à Sosúa.",
+    },
+    priceFeel: "varies",
+    priceNote: "Reserve by DM · @trolleycitytours · (809) 769-8732",
+    priceNoteLocalized: {
+      es: "Reserva por DM · @trolleycitytours · (809) 769-8732",
+      fr: "Réservez par DM · @trolleycitytours · (809) 769-8732",
+    },
+    attribution: "POP research · @trolleycitytours Arranca el 2027 flyer + caption",
+    researchNotes:
+      "Editor flyer — Trolley ARRANCA EL 2027 sobre ruedas; SOSÚA 8 de enero; Gente nueva, karaoke y música en Victrola; Reserva tu cupo por DM. Caption @trolleycitytours: El primer junte del 2027; viernes 8 de enero; Sosúa con Trolley POP; la noche sigue en Victrola 037 con música y karaoke; reserva por DM. Year read as 2027 (8 Jan 2027 is a Friday). Time and price not printed — time omitted; callForPricing true. Age not printed — omitted. Primary christmas because the flyer and caption brand the first 2027 gathering. Event lat/lng set to the saved trolley-city-tours / Victrola pin 19.7995463,-70.6909467; Hard Rock Sosúa pin was not borrowed because this flyer does not name that stop. Flyer left as editor crop; compressed only.",
+    updatedAt: "2026-12-31T18:00:00.000Z",
+  },
+  {
+    eventId: "crew-heaven-ano-nuevo-junier-lockward-2027-01-01",
+    body: "After-midnight Año Nuevo at Crew Heaven on Padre Castellanos #4: arrival 1:00 AM Friday with Junier Lockward y Los Waristiky, and you set your own leave time. Cover isn’t printed, so reserve on 829-929-5566; this is a 1 AM Centro table, not a New Year’s Eve dinner and not Toscana’s Welcome 2027 later that Friday.",
+    localized: {
+      es: "Año Nuevo después de medianoche en Crew Heaven, Padre Castellanos #4: llegada 1:00 AM del viernes con Junier Lockward y Los Waristiky, y la salida la dices tú. El cover no está impreso, así que reserva al 829-929-5566; es una mesa del Centro a la 1 AM, no una cena de Nochevieja ni el Welcome 2027 de Toscana más tarde ese viernes.",
+      fr: "Año Nuevo après minuit chez Crew Heaven, Padre Castellanos #4 : arrivée à 1 h le vendredi avec Junier Lockward y Los Waristiky, et vous fixez l’heure de départ. Le cover n’est pas imprimé, donc réservez au 829-929-5566 ; c’est une table du Centro à 1 h, pas un dîner de réveillon ni le Welcome 2027 de Toscana plus tard ce vendredi.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed · reservas 829-929-5566",
+    priceNoteLocalized: {
+      es: "Cover no impreso · reservas 829-929-5566",
+      fr: "Cover non imprimé · réservations 829-929-5566",
+    },
+    attribution: "POP research · Crew Heaven Año Nuevo flyer + caption",
+    researchNotes:
+      "Editor flyer — AÑO NUEVO; Recibelo con JUNIER LOCKWARD Y LOS WARISTIKY; VIERNES 01 DE ENERO; LUGAR: CREW HEAVEN; LLEGADA: 1:00AM; SALIDA: DIME TU; RESERVAS AL 829-929-5566. Caption: El Plan perfecto para recibir Este nuevo año está en Crew Heavens; fiesta, comida, bebida y los DJ del momento. Year read as 2027 (1 Jan 2027 is a Friday). Date stored 2027-01-01 because the flyer prints Friday 01 January and arrival 1:00 AM. Cover and age not printed — callForPricing true; ageHint omitted. No talent handles on the attached screens — photoTags omitted. New venue crew-heaven-restaurant. Pin from the Google listing named CREW HEAVEN RESTAURANT at 19.797849,-70.692042 (address text C. Beller 50); OSM reverse hits Calle Padre Castellanos, matching press address Calle Padre Castellanos #4. User Google card shows 4.7 (45). Press: @crewheavenpop and restaurant phone +1 809-561-3757; event reservations use the flyer number. Flyer left as editor crop; compressed only. Venue hero is the editor facade photo.",
+    updatedAt: "2026-12-31T19:00:00.000Z",
+  },
 ];

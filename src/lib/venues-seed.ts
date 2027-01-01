@@ -389,7 +389,7 @@ export const SEED_VENUES: Venue[] = [
     name: "Gypsy Bowls Cabarete",
     city: "Cabarete",
     description:
-      "Healthy bowls, smoothies, and daytime patio on Carretera Principal — usually Mon–Sat 8:00 AM–5:00 PM. Closed for remodel after 3 October 2026; back 15 October.",
+      "Healthy bowls, smoothies, coffee, and daytime patio on Carretera Principal, across from Supermercado La Rosa — usually listed Mon–Sat 8:00 AM–5:00 PM. Sunday 3 January 2027 is a billed hangout with Allison Sade, 10:00 AM–1:00 PM. Instagram @gypsybowls.",
     lat: 19.752326,
     lng: -70.416217,
     emoji: "🥣",
@@ -2997,6 +2997,23 @@ export const SEED_VENUES: Venue[] = [
     emoji: "⛽",
     phone: "+18095812998",
   },
+  {
+    slug: "crew-heaven-restaurant",
+    name: "Crew Heaven Restaurant",
+    city: "Puerto Plata",
+    description:
+      "Asian-Dominican restaurant in Puerto Plata’s Centro Histórico at Calle Padre Castellanos #4 (Google also lists C. Beller 50) — colonial porch with green shutters and white columns. Restaurant phone +1 809-561-3757 · Instagram @crewheavenpop.",
+    // Google listing CREW HEAVEN RESTAURANT, C. Beller 50 — 19.797849, -70.692042. OSM reverse lands on Calle Padre Castellanos, matching the press address Padre Castellanos #4. Sibling “Crew Heaven” pin 19.797639,-70.691947 is ~25 m away and was not used.
+    lat: 19.797849,
+    lng: -70.692042,
+    emoji: "⚓",
+    instagram: "crewheavenpop",
+    phone: "+18095613757",
+    website: "https://www.instagram.com/crewheavenpop/",
+    googleRating: 4.7,
+    googleReviewCount: 45,
+    googleRatingFetchedAt: "2027-01-01T01:00:00.000Z",
+  },
 ];
 
 /** Extra name fragments → seed slug (checked before fuzzy name includes). */
@@ -3762,6 +3779,10 @@ const VENUE_ALIASES: { pattern: RegExp; slug: string }[] = [
   {
     pattern: /bomba\s*texaco(\s*imbert)?|texaco\s*imbert|estaci[oó]n\s*texaco.*imbert/i,
     slug: "bomba-texaco-imbert",
+  },
+  {
+    pattern: /crew\s*heavens?|crewheaven(pop|restaurant)?/i,
+    slug: "crew-heaven-restaurant",
   },
 ];
 

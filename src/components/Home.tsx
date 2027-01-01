@@ -18,6 +18,7 @@ import { PhotoHero } from "@/components/PhotoHero";
 import { CategoryGrid } from "@/components/CategoryGrid";
 import { CityPrimingSheet } from "@/components/CityPrimingSheet";
 import { EventList } from "@/components/EventList";
+import { HolidayHoursBanner } from "@/components/HolidayHoursBanner";
 import { HomeDiscoverBar } from "@/components/HomeDiscoverBar";
 import { BottomNav } from "@/components/BottomNav";
 import { StickyListFilters } from "@/components/StickyListFilters";
@@ -85,6 +86,7 @@ import {
   isCityPrimingHeld,
   markOnboardingSeen,
 } from "@/lib/onboarding";
+import { notifyCityPrimingClosed } from "@/lib/holiday-hours-notice";
 import { fillTemplate, cityListingSeo } from "@/lib/seo";
 import { buildListingSearchCopy } from "@/lib/search-snippets";
 import { filterCatalogForScope } from "@/lib/scope-listing";
@@ -354,6 +356,7 @@ function HomeApp({
     }
     clearCityPrimingHold();
     setCityPrimingOpen(false);
+    notifyCityPrimingClosed();
   }, [areaChosen, cruisePort]);
 
   const setArea = useCallback(
@@ -494,6 +497,7 @@ function HomeApp({
       markOnboardingSeen("city-primed");
       clearCityPrimingHold();
       setCityPrimingOpen(false);
+      notifyCityPrimingClosed();
       // Shore day has no search field, so a query typed on home must not survive.
       setSearchQuery("");
       if (cruisePort) {
@@ -718,6 +722,7 @@ function HomeApp({
 
           {tab === "discover" && (
             <>
+              {cityPrimingOpen ? null : <HolidayHoursBanner dict={dict} />}
               {cruisePort ? null : !cityPrimingOpen ? (
                 <InstallBanner dict={dict} />
               ) : null}
@@ -1111,6 +1116,7 @@ function HomeApp({
           markOnboardingSeen("city-primed");
           clearCityPrimingHold();
           setCityPrimingOpen(false);
+          notifyCityPrimingClosed();
           setArea(city);
         }}
         onChooseCruise={enterCruise}
@@ -1118,6 +1124,7 @@ function HomeApp({
           markOnboardingSeen("city-primed");
           clearCityPrimingHold();
           setCityPrimingOpen(false);
+          notifyCityPrimingClosed();
         }}
       />
     </>
