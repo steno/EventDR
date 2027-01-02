@@ -214,6 +214,12 @@ const STORY_FIELD_OVERRIDES: Record<string, StoryFieldGradient> = {
     from: "#e0b84a",
     to: "#a67c12",
   },
+  // Gypsy Bowls Allison Sade — teal share mat from the dusty powder plate
+  // (#9fbcc2). Auto sampling pulls portrait warmth onto terracotta.
+  "gypsy-bowls-allison-sade-2027-01-03": {
+    from: "#22d3c7",
+    to: "#1a8982",
+  },
 };
 
 export function getStoryFieldOverride(

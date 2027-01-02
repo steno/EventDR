@@ -239,4 +239,13 @@ describe("getStoryFieldOverride", () => {
     assert.equal(field.from, "#e01828");
     assert.equal(field.to, "#8a0a14");
   });
+
+  it("forces teal share mat for Gypsy Bowls Allison Sade", () => {
+    const field = getStoryFieldOverride(
+      "gypsy-bowls-allison-sade-2027-01-03",
+    );
+    assert.ok(field);
+    assert.equal(field.from, "#22d3c7");
+    assert.equal(field.to, "#1a8982");
+  });
 });
