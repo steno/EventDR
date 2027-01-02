@@ -2469,7 +2469,7 @@ export const SEED_VENUES: Venue[] = [
     name: "Goddess La Diosa",
     city: "Cabarete",
     description:
-      "Oceanfront beach club (Goddess Beach Club / La Diosa) on Cabarete’s sand — pool, restaurant-bar, and billed live afternoons and evenings. Confirm hours and covers via Instagram @goddess.cabarete or +1 829-521-2365.",
+      "Oceanfront beach club (Goddess Beach Club / La Diosa) on Carretera Principal, Cabarete beachfront, opposite Dreem Hotel — open dining pavilion, pool, restaurant-bar, and billed live afternoons and evenings. Confirm hours and covers via Instagram @goddess.cabarete or +1 829-521-2365.",
     lat: 19.7470726,
     lng: -70.3961885,
     emoji: "🏖️",

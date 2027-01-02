@@ -1642,11 +1642,11 @@ export const VENUE_TIP_COPY: Record<
     },
   },
   "goddess-la-diosa-cabarete": {
-    body: "Cabarete beachfront pool-and-bar club (Goddess Beach Club / La Diosa) — afternoon live sets and dinner energy on the sand, not VOYVOY’s bayfront dance sessions or Natura Cabana’s hillside calendar; confirm doors on @goddess.cabarete / +1 829-521-2365.",
+    body: "Open dining pavilion on Cabarete’s sand at Goddess Beach Club / La Diosa, Carretera Principal opposite Dreem Hotel — lunch and dinner with an ocean view, plus billed afternoon live sets; not VOYVOY’s bayfront dance sessions. Confirm doors on @goddess.cabarete / +1 829-521-2365.",
     localized: {
-      en: "Cabarete beachfront pool-and-bar club (Goddess Beach Club / La Diosa) — afternoon live sets and dinner energy on the sand, not VOYVOY’s bayfront dance sessions or Natura Cabana’s hillside calendar; confirm doors on @goddess.cabarete / +1 829-521-2365.",
-      es: "Beach club con piscina y bar frente al mar en Cabarete (Goddess Beach Club / La Diosa) — sets en vivo de tarde y energía de cena en la arena, no las sesiones de baile frente a la bahía de VOYVOY ni el calendario de Natura Cabana en la ladera; confirma puertas en @goddess.cabarete / +1 829-521-2365.",
-      fr: "Beach club piscine-bar face à la mer à Cabarete (Goddess Beach Club / La Diosa) — sets live d’après-midi et énergie dîner sur le sable, pas les sessions dance face à la baie de VOYVOY ni le calendrier de Natura Cabana sur la colline ; confirmez les portes sur @goddess.cabarete / +1 829-521-2365.",
+      en: "Open dining pavilion on Cabarete’s sand at Goddess Beach Club / La Diosa, Carretera Principal opposite Dreem Hotel — lunch and dinner with an ocean view, plus billed afternoon live sets; not VOYVOY’s bayfront dance sessions. Confirm doors on @goddess.cabarete / +1 829-521-2365.",
+      es: "Pabellón de comedor abierto en la arena de Cabarete, en Goddess Beach Club / La Diosa, Carretera Principal frente al Dreem Hotel — almuerzo y cena con vista al mar, más sets en vivo de tarde; no las sesiones de baile frente a la bahía de VOYVOY. Confirma puertas en @goddess.cabarete / +1 829-521-2365.",
+      fr: "Pavillon de restaurant ouvert sur le sable de Cabarete, au Goddess Beach Club / La Diosa, Carretera Principal en face du Dreem Hotel — déjeuner et dîner vue mer, plus sets live d’après-midi ; pas les sessions dance face à la baie de VOYVOY. Confirmez les portes sur @goddess.cabarete / +1 829-521-2365.",
     },
   },
   "casa-de-arte-sosua": {

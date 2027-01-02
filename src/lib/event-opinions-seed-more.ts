@@ -14447,21 +14447,21 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "hard-rock-running-for-love-2027-03-06",
-    body: "Register by 15 February if you want the shirt kit — the night starts at Hard Rock at 6 PM, and the route still is not published, so treat it as a downtown Sosúa race rather than a beach run.",
+    body: "Register by 15 February if you want the medal, shirt, hydration, snacks, and awards — the night starts at Hard Rock at 6 PM, and the route still is not published, so treat it as a downtown Sosúa race rather than a beach run.",
     localized: {
-      es: "Inscríbete antes del 15 de febrero si quieres el kit con camiseta — la noche arranca en Hard Rock a las 6 PM, y el recorrido aún no está publicado, así que tómalo como carrera en el centro de Sosúa, no como carrera de playa.",
-      fr: "Inscrivez-vous avant le 15 février si vous voulez le kit t-shirt — la soirée part du Hard Rock à 18 h, et le parcours n’est toujours pas publié, donc voyez-la comme une course au centre de Sosúa, pas une course de plage.",
+      es: "Inscríbete antes del 15 de febrero si quieres medalla, camiseta, hidratación, snacks y premiación — la noche arranca en Hard Rock a las 6 PM, y el recorrido aún no está publicado, así que tómalo como carrera en el centro de Sosúa, no como carrera de playa.",
+      fr: "Inscrivez-vous avant le 15 février si vous voulez médaille, t-shirt, hydratation, snacks et remises de prix — la soirée part du Hard Rock à 18 h, et le parcours n’est toujours pas publié, donc voyez-la comme une course au centre de Sosúa, pas une course de plage.",
     },
     priceFeel: "moderate",
-    priceNote: "RD$2,000 includes shirt and kit — Smart Ticket; deadline 15 Feb",
+    priceNote: "RD$2,000 includes medal, shirt, hydration, snacks, awards — Smart Ticket / SD Tickets / 849-505-7778; deadline 15 Feb",
     priceNoteLocalized: {
-      es: "RD$2,000 incluye camiseta y kit — Smart Ticket; límite 15 feb",
-      fr: "RD$2,000 comprend t-shirt et kit — Smart Ticket ; date limite 15 fév.",
+      es: "RD$2,000 incluye medalla, camiseta, hidratación, snacks y premiación — Smart Ticket / SD Tickets / 849-505-7778; límite 15 feb",
+      fr: "RD$2,000 comprend médaille, t-shirt, hydratation, snacks et prix — Smart Ticket / SD Tickets / 849-505-7778 ; date limite 15 fév.",
     },
-    attribution: "POP research · Smart Ticket Running For Love flyer · Qué Hay RD",
+    attribution: "POP research · Smart Ticket Running For Love flyer · Qué Hay RD · editor flyer",
     researchNotes:
-      "Qué Hay RD + Smart Ticket — Running For Love 2da Edición Nocturna; Hard Rock Cafe Puerto Plata; sábado 6 marzo 2027 from 6:00 PM; RD$2,000; shirt XS–XXXL and kit; signup deadline 15 February. Distance and route not published. Saved Hard Rock pin 19.7634107,-70.5162309.",
-    updatedAt: "2026-12-29T14:00:00.000Z",
+      "Qué Hay RD + Smart Ticket — Running For Love 2da Edición Nocturna; Hard Rock Cafe Puerto Plata; sábado 6 marzo 2027 from 6:00 PM; RD$2,000; shirt XS–XXXL and kit; signup deadline 15 February. Editor flyer 2027-01-02 prints MARZO 06 in full (prior hero cropped the date), plus medal, shirt, hydration, snacks, awards, and Smart Ticket / SD Tickets. Phone 849-505-7778 from the caption. Distance and route not published. Saved Hard Rock pin 19.7634107,-70.5162309. Hero bumped to hard-rock-running-for-love-2027-03-06-v2.jpg.",
+    updatedAt: "2027-01-02T16:00:00.000Z",
   },
   {
     eventId: "gyfitness-coffee-party-run-2027-01-24",
@@ -14864,21 +14864,21 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
   },
   {
     eventId: "playa-cabarete-simpaticos-quimico-2027-01-04",
-    body: "Holiday Monday beach concert on Cabarete Bay with Los Simpáticos Típicos and Químico Ultra Mega — the caption bills it as a family night, but neither the hour nor the cover is printed yet. Pin the bay beach, not Kite Beach; wait for cabarete.com.do to post the start time before you plan the evening.",
+    body: "Holiday Monday beach concert on Cabarete Bay with Los Simpáticos Típicos and Químico Ultra Mega at 9:00 PM. Cover still is not printed. Pin the bay beach, not Kite Beach; this is a family Fiestas Navideñas night, not an Ibiza Lounge kite-strip bill.",
     localized: {
-      es: "Concierto de lunes feriado en la bahía de Cabarete con Los Simpáticos Típicos y Químico Ultra Mega — el anuncio lo vende como noche en familia, pero todavía no figuran ni la hora ni el cover. Clava la playa de la bahía, no Kite Beach; espera a que cabarete.com.do publique la hora antes de armar la noche.",
-      fr: "Concert du lundi férié sur la baie de Cabarete avec Los Simpáticos Típicos et Químico Ultra Mega — l’annonce parle d’une soirée en famille, mais ni l’heure ni le cover ne sont encore imprimés. Épinglez la plage de la baie, pas Kite Beach ; attendez que cabarete.com.do publie l’heure avant de prévoir la soirée.",
+      es: "Concierto de lunes feriado en la bahía de Cabarete con Los Simpáticos Típicos y Químico Ultra Mega a las 9:00 PM. El cover sigue sin imprimirse. Clava la playa de la bahía, no Kite Beach; es noche en familia de Fiestas Navideñas, no un cartel de Ibiza Lounge en la franja kite.",
+      fr: "Concert du lundi férié sur la baie de Cabarete avec Los Simpáticos Típicos et Químico Ultra Mega à 21 h. Le cover n’est toujours pas imprimé. Épinglez la plage de la baie, pas Kite Beach ; c’est une soirée en famille Fiestas Navideñas, pas une affiche d’Ibiza Lounge sur la bande kite.",
     },
     priceFeel: "varies",
-    priceNote: "Cover and start time not printed · cabarete.com.do",
+    priceNote: "Cover not printed · 9:00 PM · cabarete.com.do",
     priceNoteLocalized: {
-      es: "Cover y hora de inicio no impresos · cabarete.com.do",
-      fr: "Cover et heure de début non imprimés · cabarete.com.do",
+      es: "Cover no impreso · 9:00 PM · cabarete.com.do",
+      fr: "Cover non imprimé · 21 h · cabarete.com.do",
     },
-    attribution: "POP research · cabarete.com.do Playa Cabarete flyer + caption",
+    attribution: "POP research · cabarete.com.do Playa Cabarete flyer + caption · editor Fiestas Navideñas flyer",
     researchNotes:
-      "Editor flyer — LUNES 4 DE ENERO · PLAYA CABARETE; Los Simpáticos y Químico: Fiesta en Playa Cabarete. Caption cabarete.com.do: Cabarete el lunes 4 de enero: anuncian a Los Simpáticos Típicos y a Químico Ultra Mega; invita al presidente Luis Abinader y al director Freddy Cruz; una noche para disfrutar en familia; lunes es feriado por el Día de Reyes; La hora todavía no la han dicho. Year read as 2027. Ministerio de Trabajo: Reyes 6 Jan 2027 moves to Monday 4 Jan. Start time and cover not printed — time omitted; callForPricing true. ageHint family from the stated family-night caption. No artist handles on the attached screens — photoTags omitted. No named club, so no venueSlug; event pin is OSM Cabarete Beach node 14330514359 at 19.7505457,-70.4076485, distinct from kite-beach 19.7637836,-70.4226424. Independent web search did not find a second listing beyond the supplied flyer and caption. Flyer left as editor crop; compressed only.",
-    updatedAt: "2026-12-31T14:00:00.000Z",
+      "Editor flyer — LUNES 4 DE ENERO · PLAYA CABARETE; Los Simpáticos y Químico: Fiesta en Playa Cabarete. Caption cabarete.com.do: Cabarete el lunes 4 de enero: anuncian a Los Simpáticos Típicos y a Químico Ultra Mega; invita al presidente Luis Abinader y al director Freddy Cruz; una noche para disfrutar en familia; lunes es feriado por el Día de Reyes; La hora todavía no la han dicho. Year read as 2027. Ministerio de Trabajo: Reyes 6 Jan 2027 moves to Monday 4 Jan. Later editor flyer 2027-01-02: Fiestas Navideñas 2026; LUNES 04 ENERO; LOS SIMPÁTICOS + QUÍMICO ULTRA MEGA; LUGAR PLAYA CABARETE; DISTRITO CABARETE; 9:00PM. Time set to 9:00 PM. Cover still not printed — callForPricing true. ageHint family from the stated family-night caption. No artist handles on the attached screens — photoTags omitted. No named club, so no venueSlug; event pin is OSM Cabarete Beach node 14330514359 at 19.7505457,-70.4076485, distinct from kite-beach 19.7637836,-70.4226424. Hero bumped to playa-cabarete-simpaticos-quimico-2027-01-04-v2.jpg. Primary christmas kept.",
+    updatedAt: "2027-01-02T16:30:00.000Z",
   },
   {
     eventId: "037-bar-pedrito-reynoso-banda-sin-limites-2027-01-02",
@@ -14987,5 +14987,41 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
     researchNotes:
       "Editor flyer + IG caption @ambarloungepop — AMBAR Lounge; The First; SAB 02 ENE; BEATS BY MARBEL SOLIS. Caption: THE FIRST, nuestro primer encuentro en casita para empezar el 2027 como se debe; FREE SHOTS ALL NIGHT; BEATS BY @djmarbelsolis_ From Canadá; AVENIDA LUIS GINEBRA NO 45, SEGUNDO Y TERCER NIVEL; RSVP (809)-781-8677. Year read as 2027 (2 Jan 2027 is a Saturday). No start time or cover on art — callForPricing. Free shots are a drink special, not free entry. Age not printed — ageHint omitted. photoTags djmarbelsolis_. Primary christmas because the caption brands the first 2027 gathering. Saved venue pin 19.7894021,-70.678834 (Google Places Ámbar lounge, Av. Luis Ginebra 45-a); OSM reverse of that pin hits Av. Luis Ginebra, Ensanche Luperón. Distinct from twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30 and hideout-save-the-date-2027-01-02. Flyer left as editor crop; compressed only.",
     updatedAt: "2027-01-02T12:00:00.000Z",
+  },
+  {
+    eventId: "twenty-disco-not-sleep-jhnx-parra-2027-01-02",
+    body: "Saturday Not Sleep at Twenty in Playa Dorada Mall: Jhnx Parra live with DJ Gaby Luna, Santana Events. Cover and start time are not printed — reserve 849-281-7727. Mall disco the night after Lil Nay, and not Ambar’s The First with Marbel Solis the same Saturday on Luis Ginebra. The flyer bills Jhnx Parra; that is not confirmed as Twenty’s usual Jhon Parra.",
+    localized: {
+      es: "Sábado Not Sleep en Twenty, Playa Dorada Mall: Jhnx Parra en vivo con DJ Gaby Luna, Santana Events. Cover y hora de inicio no están impresos — reserva 849-281-7727. Disco del mall la noche después de Lil Nay, y no The First de Ambar con Marbel Solis el mismo sábado en Luis Ginebra. El flyer dice Jhnx Parra; no está confirmado que sea el Jhon Parra habitual de Twenty.",
+      fr: "Samedi Not Sleep au Twenty, Playa Dorada Mall : Jhnx Parra en live avec DJ Gaby Luna, Santana Events. Cover et heure de début non imprimés — réservez au 849-281-7727. Disco du mall le lendemain de Lil Nay, et pas The First d’Ambar avec Marbel Solis le même samedi sur Luis Ginebra. L’affiche dit Jhnx Parra ; ce n’est pas confirmé comme le Jhon Parra habituel de Twenty.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover not printed — reservations 849-281-7727 · @twenty_disco_lounge",
+    priceNoteLocalized: {
+      es: "Cover no impreso — reservaciones 849-281-7727 · @twenty_disco_lounge",
+      fr: "Cover non imprimé — réservations 849-281-7727 · @twenty_disco_lounge",
+    },
+    attribution: "POP research · Twenty Disco Not Sleep flyer + caption · @ruddydelossantos_",
+    researchNotes:
+      "Editor flyer — TWENTY DISCO & LOUNGE; NOT SLEEP; 02 ENE; LIVE PERFORMANCE JHNX PARRA-DJ GABY LUNA; PLAYA DORADA MALL, RESERVACIONES: 849-281-7727; Santana Events / Ruddy De Los Santos. Caption @ruddydelossantos_. Year read as 2027 (2 Jan 2027 is a Saturday). Cover and start time not printed — callForPricing. Age not printed — ageHint omitted. photoTags djgabyluna from prior catalog confirmation of Gaby Luna; JHNX PARRA is not confirmed as Jhon Parra / djhxnparra, so that handle is omitted. Saved Twenty pin 19.769476,-70.643033; OSM reverse hits Calle Principal Playa Dorada / Playa Dorada Mall. Caption does not brand New Year — primary parties. Distinct from twenty-disco-lil-nay-2027-01-01 and ambar-lounge-the-first-marbel-solis-2027-01-02. Flyer left as editor crop; compressed only.",
+    updatedAt: "2027-01-02T18:00:00.000Z",
+  },
+  {
+    eventId: "rancho-catalina-emileni-francisco-2027-01-03",
+    body: "Sunday 2:30 PM at Rancho La Catalina: Emileni Francisco, no cover. Daytime ranch set in El Cupey to start the year — book if the Sunday room fills, and don’t use the old Cupey hamlet pin. Maps pin is La Catalina, P7FV+CX. Not Lokura’s Chiche Almonte típico the same Sunday evening in town.",
+    localized: {
+      es: "Domingo 2:30 PM en Rancho La Catalina: Emileni Francisco, sin cover. Set de día en el rancho de El Cupey para empezar el año — reserva si el domingo se llena, y no uses el pin viejo del caserío de Cupey. El pin de Maps es La Catalina, P7FV+CX. No es el típico de Chiche Almonte en Lokura’s Pop la misma noche de domingo en el pueblo.",
+      fr: "Dimanche 14 h 30 à Rancho La Catalina : Emileni Francisco, sans cover. Set de jour au ranch d’El Cupey pour commencer l’année — réservez si le dimanche se remplit, et n’utilisez pas l’ancien pin du hameau de Cupey. Le pin Maps est La Catalina, P7FV+CX. Pas le típico Chiche Almonte de Lokura’s Pop le même dimanche soir en ville.",
+    },
+    priceFeel: "free",
+    priceNote: "No cover · +1 809-781-3737",
+    priceNoteLocalized: {
+      es: "Sin cover · +1 809-781-3737",
+      fr: "Sans cover · +1 809-781-3737",
+    },
+    attribution: "POP research · @rancholacatalina Emileni Francisco flyer + caption",
+    researchNotes:
+      "Editor flyer — Rancho La Catalina Restaurant; ENE 03; Música en Vivo; EMILENI FRANCISCO; 2:30PM; NO COVER. Caption @rancholacatalina. Year read as 2027 (3 Jan 2027 is a Sunday). isFree true. Age not printed — omitted. Caption “empezar el año” is weaker than Christmas/Año Nuevo branding — primary music. Saved venue pin 19.7235751,-70.7050601 (Maps La Catalina, P7FV+CX); OSM reverse hits Carretera El Cupey. Distinct from emileni-francisco-rancho-catalina-2026-10-11 and rancho-catalina-sarah-graciano-2026-12-27. Flyer left as editor crop; compressed only.",
+    updatedAt: "2027-01-02T17:00:00.000Z",
   },
 ];

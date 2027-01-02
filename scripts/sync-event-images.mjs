@@ -696,7 +696,7 @@ const FILE_TO_EVENT_ID = {
     "d-monchi-sabado-prendio-junier-lockward-2027-01-02",
   "d-monchi-sin-limites-dj-real-2027-01-03.jpg":
     "d-monchi-sin-limites-dj-real-2027-01-03",
-  "playa-cabarete-simpaticos-quimico-2027-01-04.jpg":
+  "playa-cabarete-simpaticos-quimico-2027-01-04-v2.jpg":
     "playa-cabarete-simpaticos-quimico-2027-01-04",
   "037-bar-pedrito-reynoso-banda-sin-limites-2027-01-02.jpg":
     "037-bar-pedrito-reynoso-banda-sin-limites-2027-01-02",
@@ -710,6 +710,10 @@ const FILE_TO_EVENT_ID = {
     "crew-heaven-ano-nuevo-junier-lockward-2027-01-01",
   "ambar-lounge-the-first-marbel-solis-2027-01-02.jpg":
     "ambar-lounge-the-first-marbel-solis-2027-01-02",
+  "twenty-disco-not-sleep-jhnx-parra-2027-01-02.jpg":
+    "twenty-disco-not-sleep-jhnx-parra-2027-01-02",
+  "rancho-catalina-emileni-francisco-2027-01-03.jpg":
+    "rancho-catalina-emileni-francisco-2027-01-03",
   "disco-club-gogo-angel-carela-2026-12-30.jpg":
     "disco-club-gogo-angel-carela-2026-12-30",
   "voyvoy-dominican-party-folklore-2026-12-29.jpg":
@@ -749,7 +753,7 @@ const FILE_TO_EVENT_ID = {
   "vinoteca-banda-modelo-2027-01-16.jpg": "vinoteca-banda-modelo-2027-01-16",
   "gyfitness-coffee-party-run-2027-01-24.jpg":
     "gyfitness-coffee-party-run-2027-01-24",
-  "hard-rock-running-for-love-2027-03-06.jpg":
+  "hard-rock-running-for-love-2027-03-06-v2.jpg":
     "hard-rock-running-for-love-2027-03-06",
   "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg":
     "natura-new-years-eve-dinner-menu-en-2026-12-31",
@@ -1983,6 +1987,8 @@ const FILE_TO_VENUE_SLUG = {
   "castillo-mundo-king-facade.jpg": "castillo-mundo-king-facade",
   "037-bar-restaurant-entrance.jpg": "037-bar-restaurant",
   "goddess-la-diosa-cabarete-v2.jpg": "goddess-la-diosa-cabarete",
+  "goddess-la-diosa-cabarete-v3.jpg": "goddess-la-diosa-cabarete",
+  "goddess-la-diosa-cabarete-lounge.jpg": "goddess-la-diosa-cabarete",
   "sociedad-cultural-renovacion-library.jpg":
     "sociedad-cultural-renovacion-library",
   "sociedad-cultural-renovacion-reading-room.jpg":

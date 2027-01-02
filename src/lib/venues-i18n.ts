@@ -1253,8 +1253,8 @@ export const VENUE_I18N: Record<string, VenueCopy> = {
       fr: "Goddess La Diosa",
     },
     description: {
-      es: "Beach club frente al mar (Goddess Beach Club / La Diosa) en la arena de Cabarete — piscina, restaurante-bar y tardes/noches en vivo. Confirma horarios y cover vía Instagram @goddess.cabarete o +1 829-521-2365.",
-      fr: "Beach club face à l’océan (Goddess Beach Club / La Diosa) sur le sable de Cabarete — piscine, restaurant-bar et après-midis/soirées live. Confirmez horaires et cover via Instagram @goddess.cabarete ou +1 829-521-2365.",
+      es: "Beach club frente al mar (Goddess Beach Club / La Diosa) en Carretera Principal, Cabarete, frente al Dreem Hotel — pabellón de comedor abierto, piscina, restaurante-bar y tardes/noches en vivo. Confirma horarios y cover vía Instagram @goddess.cabarete o +1 829-521-2365.",
+      fr: "Beach club face à l’océan (Goddess Beach Club / La Diosa) sur Carretera Principal, Cabarete, en face du Dreem Hotel — pavillon de restaurant ouvert, piscine, restaurant-bar et après-midis/soirées live. Confirmez horaires et cover via Instagram @goddess.cabarete ou +1 829-521-2365.",
     },
   },
   "casa-de-arte-sosua": {

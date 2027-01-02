@@ -4,15 +4,16 @@ description: >-
   Restyles an uploaded POP Events flyer into the editorial poster look: giant
   condensed type over gel-lit figures on a saturated full-bleed field. Use
   when the user says one poster, uploads an event poster to convert/restyle,
-  or uploads a flyer that uses typical ugly AI brush / chrome / 3D party fonts
+  or uploads a flyer that uses typical ugly AI brush / paint-splash party fonts
   (see dont-want/) — auto-run this skill without waiting for the code word.
+  Chrome letters alone do not trigger a restyle.
 ---
 
 # Poster style
 
 Template: `template.jpg` in this folder (type across the figure, and type behind the figure). Logo for color intensity: `public/pop-home-logo.png`.
 
-Negative examples (what we **do not** ship): `dont-want/` — brush titles, chrome 3D type, paint-splash price bars, cluttered neon party-template layouts.
+Negative examples (what we **do not** ship): `dont-want/` — brush titles, paint-splash price bars, cluttered neon party-template layouts. Chrome, metal, and 3D extruded letters are fine.
 
 Brand exemption examples (keep house style): `exempt-cbc/` — Cabarete Boxing Club Kids Class + Wednesday schedule.
 
@@ -25,12 +26,13 @@ This skill only makes the comps. Do not seed, replace a hero, or commit until th
 **Also auto-run** (no need for the code word) when they upload a flyer that already looks like the `dont-want/` set or typical party-template AI soup:
 
 - Faux-hand **brush** / paint-stroke titles
-- Chrome, bevel, glossy plastic, or heavy 3D extruded letters
 - Neon glow / lens-flare club-template clutter
 - Jagged brush or paint-splash bars behind prices
 - Mixed script + block carnival font soup
 
 If the upload matches that look, run this skill immediately as **one poster**. Do not ask whether to restyle first.
+
+**Chrome is fine.** Chrome, metal, bevel, glossy, or 3D extruded letters do **not** trigger auto-restyle by themselves. A flyer whose only “party” cue is chrome type stays as uploaded unless they say **one poster**.
 
 **Exception:** Cabarete Boxing Club schedule / class flyers (parchment field, palm corners, glove+palm logo, brush day banners) — see Typography exemption. Do not treat that house style as `dont-want/` auto-restyle bait.
 
@@ -46,28 +48,33 @@ If the upload matches that look, run this skill immediately as **one poster**. D
 
 ## Typography (required)
 
-Giant event-name type must match the **geometric condensed look of the prototypes** in `template.jpg` — ultra-tight, blocky, industrial/display sans (left “IT GETS BET-TER”; right “TECHNO”). Straight axes, even stroke, hard corners — poster geometry, not lettering flourish.
+Giant event-name type must match the **geometric condensed look of the prototypes** in `template.jpg` — ultra-tight, blocky, industrial/display sans (left “IT GETS BET-TER”; right “TECHNO”). Straight axes, even stroke, hard corners — poster geometry, not lettering flourish. **Chrome letters are allowed** on that geometry, including when the source flyer already uses chrome.
 
-**Never ship AI-generated-looking typography.** Ban soft 3D bevels, glossy plastic letters, bubbly script, warped carnival type, uneven AI kerning, faux-hand brush titles for the event name, chrome/metal extruded letters, and anything that reads as “generated font soup.” If the title looks like a random image-model default or like `dont-want/`, regenerate.
+**Never ship AI-generated-looking typography.** Ban bubbly script, warped carnival type, uneven AI kerning, faux-hand brush titles for the event name, and anything that reads as “generated font soup.” Chrome, metal, bevel, and 3D extruded letters are fine. If the title looks like a random image-model default or like the brush / paint-splash problems in `dont-want/`, regenerate.
 
-**No cursive. No italic.** No script, calligraphy, handwriting, brush lettering, italic, oblique, or slanted letterforms anywhere in generated type — not the event name, not venue/date/lineup/meta, not captions. Geometric **upright** sans only. The only script or stylized lettering allowed is when it is part of a **logo** pasted unchanged from the flyer.
+**No cursive. No italic.** No script, calligraphy, handwriting, brush lettering, italic, oblique, or slanted letterforms anywhere in generated type — not the event title, not the DJ name, not captions. Geometric **upright** sans only. The only script or stylized lettering allowed is when it is part of a **logo** pasted unchanged from the flyer.
 
-**Exempt — Cabarete Boxing Club.** Their parchment / tropical schedule style (Kids Class brush banners, Wednesday/Miércoles class rows, glove+palm logo lockups, italic Spanish sublines) is **brand**, not AI party soup. Do **not** auto-run one-poster just because of those brush or italic lines. If they ask for a restyle of a CBC flyer anyway, cursive / italic / brush lettering matching that house style is allowed — keep the Cabarete Boxing Club logo exactly as on the source. Still strip prices and street address if present. This exemption is venue-specific (`cabarete-boxing-club-*`); it does not reopen cursive for nightlife party flyers.
+**Exempt — Cabarete Boxing Club.** Their parchment / tropical schedule style (Kids Class brush banners, Wednesday/Miércoles class rows, glove+palm logo lockups, italic Spanish sublines) is **brand**, not AI party soup. Do **not** auto-run one-poster just because of those brush or italic lines. If they ask for a restyle of a CBC flyer anyway, cursive / italic / brush lettering matching that house style is allowed — keep the Cabarete Boxing Club logo exactly as on the source. Class-row schedule text may stay. Still strip prices and street address if present. This exemption is venue-specific (`cabarete-boxing-club-*`); it does not reopen cursive for nightlife party flyers.
 
-**Straight date / meta boxes.** Date badges and similar info boxes must be **axis-aligned** — square or rectangular, level to the poster edges. No tilted stamps, skewed tickets, rotated calendar cards, or diamond-angled date blocks from the source flyer. Restyle that info as clean geometric upright type (and an optional flat rectangle) sitting straight on the field. (CBC exemption above still applies when keeping their schedule-row layout.)
+**Straight date / meta boxes.** Do not carry date badges, time boxes, or other info cards onto the restyle. Strip that text with the rest of the flyer copy. (CBC exemption above still applies when keeping their schedule-row layout.)
 
-Small meta type (venue, date, lineup) stays clean geometric upright sans too — tight tracking, high contrast.
+DJ / billed-act type, when kept, stays clean geometric upright sans — tight tracking, high contrast. Chrome is allowed on that type too.
 
 ## Strip from every poster (required)
 
+**Keep only the event title, the DJ / billed-act name, and the logos.** Strip every other line of text from the restyle. Logos stay.
+
 Remove from the restyle — do **not** carry over:
 
+- Venue name, city, and address / location directions
+- Date, day, time, and “doors” lines
 - **Prices** — cover $, bottle/hookah $, ticket tiers, “$100 p/p”, pequeña/mediana dollar amounts, etc.
-- **Address / location directions** — street, barrio pin lines, “Puente de…”, Villa Isabela-style address strips, map-pin footer rows
-- Phone numbers
+- Phone numbers, reservations, WhatsApp, and Instagram handles written as copy
+- Free-entry wording (NO COVER / ENTRADA GRATIS)
+- Promo lines such as “LIVE PERFORMANCE”, dress code, drink specials, and taglines
 - Calendar / clock / pin **icons** and other UI chrome
 
-Keep venue **name** and date as clean small type when useful. Free-entry wording (NO COVER / ENTRADA GRATIS) may stay if it is status, not a dollar price. Do not invent prices or addresses the flyer never had.
+Do not invent a venue, date, price, or address the restyle is not allowed to show. **Logos are kept** — they are artwork, not flyer copy. Paste them unchanged (see Logos). CBC schedule flyers keep their class-row layout under the exemption above.
 
 ## Logos (required)
 
@@ -117,11 +124,11 @@ Read the flyer.
 
 **Logos** — see **Logos (required)** above. Always unchanged.
 
-The giant type is the event name only — across the figures **or** behind them (both valid; see Typography). Small type is the venue, the date, and the lineup — **not** prices or street address.
+The giant type is the event title — across the figures **or** behind them (both valid; see Typography). If a DJ or billed act is named, that name may sit as smaller type under or beside the title. Keep the logos. No other text.
 
 Do not copy the faces in `template.jpg`. Portraits come from this flyer.
 
-The original flyer stays the source of truth. Generated small type is easy to get wrong. Read the comp before showing it. If a name, logo, or the date is wrong — or billed people, theme props, or logos from the flyer are missing — regenerate. If prices, address lines, cursive, or italic slipped in — regenerate.
+The original flyer stays the source of truth. Generated type is easy to get wrong. Read the comp before showing it. If the event title, DJ name, or a logo is wrong — or billed people, theme props, or logos from the flyer are missing — regenerate. If any other text slipped in — venue, date, price, address, phone, cover line, cursive, or italic — regenerate.
 
 ## Two comps
 

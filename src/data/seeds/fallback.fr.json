@@ -19680,7 +19680,7 @@
   {
     "id": "hard-rock-running-for-love-2027-03-06",
     "title": "Hard Rock Sosúa — Running For Love nocturne",
-    "description": "Deuxième édition nocturne de Running For Love au Hard Rock Cafe Puerto Plata, Calle Duarte #7, El Batey, Sosúa — samedi 6 mars 2027 dès 18 h. Inscription RD$2,000 sur Smart Ticket, avec t-shirt (XS–XXXL) et kit ; date limite 15 février. Distance et parcours non publiés. Course de nuit depuis le Hard Rock du centre de Sosúa — pas le 6K GYFITNESS au Colibrí en janvier, ni une soirée concert au Hard Rock.",
+    "description": "Deuxième édition nocturne de Running For Love au Hard Rock Cafe Puerto Plata, Calle Duarte #7, El Batey, Sosúa — samedi 6 mars 2027 dès 18 h. Inscription RD$2,000 sur Smart Ticket, SD Tickets ou au 849-505-7778, avec médaille, t-shirt, hydratation, snacks et remises de prix ; date limite 15 février. Distance et parcours non publiés. Course de nuit depuis le Hard Rock du centre de Sosúa — pas le 6K GYFITNESS au Colibrí en janvier, ni une soirée concert au Hard Rock.",
     "date": "2027-03-06",
     "time": "6:00 PM",
     "location": "Sosúa",
@@ -20172,8 +20172,9 @@
   {
     "id": "playa-cabarete-simpaticos-quimico-2027-01-04",
     "title": "Playa Cabarete — Los Simpáticos y Químico · 4 janv",
-    "description": "Fiesta en Playa Cabarete avec Los Simpáticos Típicos et Químico Ultra Mega sur Cabarete Beach — lundi 4 janvier 2027, jour férié observé de la Fête des Rois. Heure de début et cover non imprimés. L’annonce de cabarete.com.do parle d’une soirée en famille et indique que l’heure sera publiée dès qu’elle sera confirmée. Fête sur la baie — pas Kite Beach / Punta Goleta, ni les affiches du Nouvel An d’Ibiza Lounge sur la bande kite.",
+    "description": "Concert Fiestas Navideñas avec Los Simpáticos Típicos et Químico Ultra Mega sur Cabarete Beach — lundi 4 janvier 2027 à 21 h, jour férié observé de la Fête des Rois. Le cover n’est pas imprimé. Fête sur la baie — pas Kite Beach / Punta Goleta, ni les affiches du Nouvel An d’Ibiza Lounge sur la bande kite.",
     "date": "2027-01-04",
+    "time": "9:00 PM",
     "location": "Cabarete",
     "venue": "Playa Cabarete",
     "address": "Cabarete Beach, Cabarete",
@@ -20370,5 +20371,65 @@
       "djmarbelsolis_"
     ],
     "imageEmoji": "🎧"
+  },
+  {
+    "id": "twenty-disco-not-sleep-jhnx-parra-2027-01-02",
+    "title": "Twenty Disco — Not Sleep · Jhnx Parra · 2 janv",
+    "description": "Soirée Not Sleep au Twenty Disco & Lounge, Playa Dorada Mall, Puerto Plata — samedi 2 janvier 2027 avec Jhnx Parra en live et DJ Gaby Luna, présentée par Santana Events. Cover et heure de début non imprimés. Réservations 849-281-7727 · Instagram @twenty_disco_lounge. Disco du mall le samedi — pas la soirée Lil Nay de Twenty le 1er janv., ni The First d’Ambar Lounge avec Marbel Solis le même samedi sur Luis Ginebra.",
+    "date": "2027-01-02",
+    "location": "Playa Dorada",
+    "venue": "Twenty Disco Lounge",
+    "venueSlug": "twenty-disco-lounge",
+    "address": "Playa Dorada Mall, Puerto Plata",
+    "lat": 19.769476,
+    "lng": -70.643033,
+    "phone": "+18492817727",
+    "category": "parties",
+    "categories": [
+      "music",
+      "dance"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/twenty_disco_lounge/",
+    "instagram": "twenty_disco_lounge",
+    "lineup": [
+      "Jhnx Parra",
+      "Gaby Luna"
+    ],
+    "photoTags": [
+      "djgabyluna"
+    ],
+    "imageEmoji": "🪩"
+  },
+  {
+    "id": "rancho-catalina-emileni-francisco-2027-01-03",
+    "title": "Rancho La Catalina — Emileni Francisco · 3 janv",
+    "description": "Emileni Francisco en live au Rancho La Catalina, El Cupey, Puerto Plata — dimanche 3 janvier 2027 à 14 h 30. Pas de cover. Après-midi de musique live et cuisine de ranch pour commencer l’année. Appelez +1 809-781-3737 · Instagram @rancholacatalina. Pin Maps : La Catalina. Set du dimanche au ranch — pas l’après-midi Sarah Graciano au Rancho La Catalina le 27 déc., ni le típico Chiche Almonte de Lokura’s Pop le même dimanche soir à Puerto Plata.",
+    "date": "2027-01-03",
+    "time": "2:30 PM",
+    "location": "Puerto Plata",
+    "venue": "Rancho La Catalina",
+    "venueSlug": "rancho-catalina-puerto-plata",
+    "address": "El Cupey, Puerto Plata",
+    "lat": 19.7235751,
+    "lng": -70.7050601,
+    "phone": "+18097813737",
+    "category": "music",
+    "categories": [
+      "performances"
+    ],
+    "format": "physical",
+    "trending": true,
+    "isFree": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/rancholacatalina/",
+    "instagram": "rancholacatalina",
+    "lineup": [
+      "Emileni Francisco"
+    ],
+    "imageEmoji": "🎤"
   }
 ]

@@ -207,6 +207,8 @@ const EVENT_PHONE_BY_ID: Record<string, string> = {
   "trolley-pop-arranca-2027-sosua-2027-01-08": "+18097698732",
   "crew-heaven-ano-nuevo-junier-lockward-2027-01-01": "+18299295566",
   "ambar-lounge-the-first-marbel-solis-2027-01-02": "+18097818677",
+  "twenty-disco-not-sleep-jhnx-parra-2027-01-02": "+18492817727",
+  "rancho-catalina-emileni-francisco-2027-01-03": "+18097813737",
   "casa-tuva-playa-dorada-black-white-nye-2026-12-31": "+18093501409",
   "ocean-world-terrace-nye-2027-2026-12-31": "+18295219736",
   "rancho-catalina-sarah-graciano-2026-12-27": "+18097813737",

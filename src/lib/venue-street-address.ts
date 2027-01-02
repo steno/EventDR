@@ -183,6 +183,8 @@ export const VENUE_STREET_ADDRESS: Readonly<Record<string, string>> = {
     "Av. 27 de Febrero, frente al Parque de Luperón, Luperón, Puerto Plata",
   "crew-heaven-restaurant":
     "Calle Padre Castellanos #4, Centro Histórico, Puerto Plata",
+  "goddess-la-diosa-cabarete":
+    "Carretera Principal, Cabarete beachfront, opposite Dreem Hotel",
 };
 
 export function getVenueStreetAddress(slug?: string | null): string | undefined {

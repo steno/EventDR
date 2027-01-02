@@ -259,7 +259,8 @@ const VENUE_IMAGE_FILES: Record<string, string> = {
   "cabarete-boxing-club": "cabarete-boxing-club-ring.jpg",
   "chameleon-sport-bar": "chameleon-sport-bar-entrance.jpg",
   "toscana-nightclub": "toscana-nightclub-facade.jpg",
-  "goddess-la-diosa-cabarete": "goddess-la-diosa-cabarete-v2.jpg",
+  // Filename bump — POP dining pavilion looking at the Cabarete ocean.
+  "goddess-la-diosa-cabarete": "goddess-la-diosa-cabarete-v3.jpg",
   "la-quinta-rosa": "la-quinta-rosa-facade.jpg",
   "el-patio-de-frida": "el-patio-de-frida-mural.jpg",
   "the-last-drink": "the-last-drink-interior.jpg",
@@ -343,6 +344,23 @@ const VENUE_GALLERY_SLIDES: Record<
       label: "Inside",
     },
   ],
+  "goddess-la-diosa-cabarete": [
+    {
+      file: "goddess-la-diosa-cabarete-v3.jpg",
+      objectPosition: "object-[50%_38%]",
+      label: "Dining pavilion",
+    },
+    {
+      file: "goddess-la-diosa-cabarete-lounge.jpg",
+      objectPosition: "object-[50%_42%]",
+      label: "Lounge",
+    },
+    {
+      file: "goddess-la-diosa-cabarete-v2.jpg",
+      objectPosition: "object-center",
+      label: "Beach pavilion",
+    },
+  ],
 };
 
 export function getVenueGallerySlides(
@@ -408,6 +426,8 @@ const VENUE_HERO_OBJECT_POSITION: Record<string, string> = {
   "bomba-texaco-imbert": "object-[50%_38%]",
   // Portrait facade — keep the Crew Heaven roundel and porch columns in wide crops.
   "crew-heaven-restaurant": "object-[42%_48%]",
+  // Portrait dining pavilion — keep the ocean tables in wide card crops.
+  "goddess-la-diosa-cabarete": "object-[50%_38%]",
 };
 
 export function getVenueHeroObjectPosition(slug: string): string {

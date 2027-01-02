@@ -37,10 +37,12 @@ New events found while scanning still go through the catalog rules (`SEED_CREATE
 
 ## Poster uploads
 
-Ugly AI brush / chrome / 3D party-template flyers → Catalog skill
-`pop-poster-style` (auto **one poster**). Strip prices + address; logos
-exact; no cursive or italic; saturated non–earth-tone fields that complement
-the flyer. Negative examples live in that skill’s `dont-want/`.
+Ugly AI brush / paint-splash party-template flyers → Catalog skill
+`pop-poster-style` (auto **one poster**). Chrome letters alone do not trigger
+a restyle. Keep only the event title, DJ / billed-act name, and logos; strip
+every other line of text. Logos exact; no cursive or italic; saturated
+non–earth-tone fields that complement the flyer. Negative examples live in
+that skill’s `dont-want/`.
 
 ## Analytics lean-in (do not invent campaigns)
 

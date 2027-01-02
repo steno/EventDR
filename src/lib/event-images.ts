@@ -300,7 +300,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "d-monchi-sin-limites-dj-real-2027-01-03":
     "d-monchi-sin-limites-dj-real-2027-01-03.jpg",
   "playa-cabarete-simpaticos-quimico-2027-01-04":
-    "playa-cabarete-simpaticos-quimico-2027-01-04.jpg",
+    "playa-cabarete-simpaticos-quimico-2027-01-04-v2.jpg",
   "037-bar-pedrito-reynoso-banda-sin-limites-2027-01-02":
     "037-bar-pedrito-reynoso-banda-sin-limites-2027-01-02.jpg",
   "gypsy-bowls-allison-sade-2027-01-03":
@@ -313,6 +313,10 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "crew-heaven-ano-nuevo-junier-lockward-2027-01-01-v2.jpg",
   "ambar-lounge-the-first-marbel-solis-2027-01-02":
     "ambar-lounge-the-first-marbel-solis-2027-01-02.jpg",
+  "twenty-disco-not-sleep-jhnx-parra-2027-01-02":
+    "twenty-disco-not-sleep-jhnx-parra-2027-01-02.jpg",
+  "rancho-catalina-emileni-francisco-2027-01-03":
+    "rancho-catalina-emileni-francisco-2027-01-03.jpg",
   "disco-club-gogo-angel-carela-2026-12-30":
     "disco-club-gogo-angel-carela-2026-12-30.jpg",
   "voyvoy-dominican-party-folklore-2026-12-29":
@@ -1009,7 +1013,7 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
   "gyfitness-coffee-party-run-2027-01-24":
     "gyfitness-coffee-party-run-2027-01-24.jpg",
   "hard-rock-running-for-love-2027-03-06":
-    "hard-rock-running-for-love-2027-03-06.jpg",
+    "hard-rock-running-for-love-2027-03-06-v2.jpg",
   // Filename bump — Domingo de Desacato flyer (replaces Domingo de Calle art).
   "disco-club-domingo-de-calle": "disco-club-domingo-de-desacato.jpg",
   "licor-lab-car-show-2026-10-10": "licor-lab-car-show-2026-10-10.jpg",
@@ -1770,6 +1774,8 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "trolley-pop-arranca-2027-sosua-2027-01-08": "object-top",
   "crew-heaven-ano-nuevo-junier-lockward-2027-01-01": "object-top",
   "ambar-lounge-the-first-marbel-solis-2027-01-02": "object-center",
+  "twenty-disco-not-sleep-jhnx-parra-2027-01-02": "object-center",
+  "rancho-catalina-emileni-francisco-2027-01-03": "object-center",
   "toscana-welcome-2027-dj-choco-2027-01-01": "object-top",
   "ibiza-lounge-nye-gino-le-noir-2026-12-31": "object-top",
   "ibiza-lounge-golden-groove-2027-01-02": "object-top",
@@ -2863,6 +2869,10 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "trolley-pop-arranca-2027-sosua-2027-01-08.jpg",
   "crew-heaven-ano-nuevo-junier-lockward-2027-01-01-v2.jpg",
   "ambar-lounge-the-first-marbel-solis-2027-01-02.jpg",
+  "twenty-disco-not-sleep-jhnx-parra-2027-01-02.jpg",
+  "rancho-catalina-emileni-francisco-2027-01-03.jpg",
+  "playa-cabarete-simpaticos-quimico-2027-01-04-v2.jpg",
+  "hard-rock-running-for-love-2027-03-06-v2.jpg",
   "hard-rock-nick-ken-2026-12-26.jpg",
   "hard-rock-nick-ken-2026-12-26-v2.jpg",
   "d-monchi-noche-de-soltera-2026-12-28.jpg",
@@ -3500,6 +3510,10 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "trolley-pop-arranca-2027-sosua-2027-01-08.jpg",
   "crew-heaven-ano-nuevo-junier-lockward-2027-01-01-v2.jpg",
   "ambar-lounge-the-first-marbel-solis-2027-01-02.jpg",
+  "twenty-disco-not-sleep-jhnx-parra-2027-01-02.jpg",
+  "rancho-catalina-emileni-francisco-2027-01-03.jpg",
+  "playa-cabarete-simpaticos-quimico-2027-01-04-v2.jpg",
+  "hard-rock-running-for-love-2027-03-06-v2.jpg",
   "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg",
   "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg",
   "disco-club-domingo-de-calle.jpg",
