@@ -20339,5 +20339,36 @@
     "imageEmoji": "🥂",
     "title": "Crew Heaven — Año Nuevo · Junier Lockward · 1 janv",
     "description": "Año Nuevo avec Junier Lockward y Los Waristiky au Crew Heaven Restaurant, Calle Padre Castellanos #4, Centro Histórico, Puerto Plata — vendredi 1er janvier 2027, arrivée à 1 h. Le départ est libre (« Salida : dime tú »). La légende annonce une fête du Nouvel An avec repas, boissons et DJ. Le cover n’est pas imprimé. Réservations 829-929-5566. Fête du Nouvel An après minuit — pas le Welcome 2027 de Toscana avec DJ Choco plus tard ce vendredi à Puerto Plata, ni la soirée Lil Nay de Twenty Disco le même jour à Playa Dorada."
+  },
+  {
+    "id": "ambar-lounge-the-first-marbel-solis-2027-01-02",
+    "title": "Ambar Lounge — The First · Marbel Solis · 2 janv",
+    "description": "The First — la première soirée de 2027 à Ambar Lounge POP, Av. Luis Ginebra n° 45, 2e et 3e niveaux, Puerto Plata — samedi 2 janvier 2027 avec les beats de Marbel Solis venu du Canada. Shots gratuits toute la nuit. Cover et heure de début non imprimés. RSVP (809) 781-8677 · Instagram @ambarloungepop · @djmarbelsolis_. Samedi sur Luis Ginebra — pas Shiny Disco Balls de The Hideout avec Yona Ramz le même soir au n° 56, ni la soirée Marbel Solis du 30 déc. au Twenty Disco au Playa Dorada Mall.",
+    "date": "2027-01-02",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "phone": "+18097818677",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "lineup": [
+      "Marbel Solis"
+    ],
+    "photoTags": [
+      "djmarbelsolis_"
+    ],
+    "imageEmoji": "🎧"
   }
 ]

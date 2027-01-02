@@ -3001,6 +3001,12 @@ const CURATED_EVENT_BY_ID: Record<string, CuratedPatch> = {
     venueSlug: "crew-heaven-restaurant",
     sourceUrl: "https://www.instagram.com/crewheavenpop/",
   },
+  "ambar-lounge-the-first-marbel-solis-2027-01-02": {
+    callForPricing: true,
+    phone: "+18097818677",
+    venueSlug: "ambar-lounge-pop",
+    sourceUrl: "https://www.instagram.com/ambarloungepop/",
+  },
 };
 const CURATED_EVENT_PATCHES: Record<string, CuratedPatch> = {
   "18th-annual-cabarete-butterfly-effect": {

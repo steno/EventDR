@@ -219,11 +219,7 @@ export function HomeDiscoverBar({
   }
 
   return (
-    <div className="relative overflow-hidden rounded-[1.75rem] border border-orange-300/70 bg-gradient-to-br from-orange-50 via-[#fff7f0] to-rose-50/80 p-1.5 shadow-[0_16px_40px_-20px_rgba(244,63,94,0.28)] ring-1 ring-orange-200/40 dark:border-orange-500/35 dark:from-orange-950/55 dark:via-[#1c1410] dark:to-rose-950/40 dark:shadow-[0_20px_48px_-22px_rgba(0,0,0,0.75)] dark:ring-orange-400/15 sm:rounded-3xl">
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -right-8 -top-10 h-28 w-28 rounded-full bg-gradient-to-br from-orange-400/40 via-rose-300/25 to-transparent blur-3xl dark:from-orange-400/30 dark:via-rose-400/15"
-      />
+    <div className="relative p-1.5">
       <div className="relative flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-0">
         <div className="flex min-w-0 items-center gap-2 sm:flex-[1.6]">
           <div className="flex min-w-0 flex-1 items-center gap-1">

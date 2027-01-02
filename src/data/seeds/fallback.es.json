@@ -20342,5 +20342,36 @@
     "imageEmoji": "🥂",
     "title": "Crew Heaven — Año Nuevo · Junier Lockward · 1 ene",
     "description": "Año Nuevo con Junier Lockward y Los Waristiky en Crew Heaven Restaurant, Calle Padre Castellanos #4, Centro Histórico, Puerto Plata — viernes 1 de enero de 2027, llegada 1:00 AM. La salida es abierta (“Salida: dime tú”). El caption anuncia una fiesta de Año Nuevo con comida, bebida y DJs. El cover no está impreso. Reservas 829-929-5566. Fiesta de Año Nuevo después de medianoche — no es el Welcome 2027 de Toscana con DJ Choco más tarde ese viernes en Puerto Plata, ni la noche de Lil Nay en Twenty Disco la misma fecha en Playa Dorada."
+  },
+  {
+    "id": "ambar-lounge-the-first-marbel-solis-2027-01-02",
+    "title": "Ambar Lounge — The First · Marbel Solis · 2 ene",
+    "description": "The First — el primer encuentro del 2027 en Ambar Lounge POP, Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata — sábado 2 de enero de 2027 con beats de Marbel Solis desde Canadá. Shots gratis toda la noche. Cover y hora de inicio no están impresos. RSVP (809) 781-8677 · Instagram @ambarloungepop · @djmarbelsolis_. Sábado en Luis Ginebra — no es Shiny Disco Balls de The Hideout con Yona Ramz la misma noche en Luis Ginebra #56, ni la noche de Marbel Solis del 30 dic en Twenty Disco en Playa Dorada Mall.",
+    "date": "2027-01-02",
+    "location": "Puerto Plata",
+    "venue": "Ambar Lounge POP",
+    "venueSlug": "ambar-lounge-pop",
+    "address": "Av. Luis Ginebra No. 45, segundo y tercer nivel, Puerto Plata",
+    "lat": 19.7894021,
+    "lng": -70.678834,
+    "phone": "+18097818677",
+    "category": "christmas",
+    "categories": [
+      "parties",
+      "music"
+    ],
+    "format": "physical",
+    "trending": true,
+    "callForPricing": true,
+    "sourceType": "flyer",
+    "sourceUrl": "https://www.instagram.com/ambarloungepop/",
+    "instagram": "ambarloungepop",
+    "lineup": [
+      "Marbel Solis"
+    ],
+    "photoTags": [
+      "djmarbelsolis_"
+    ],
+    "imageEmoji": "🎧"
   }
 ]

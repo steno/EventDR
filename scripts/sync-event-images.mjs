@@ -708,6 +708,8 @@ const FILE_TO_EVENT_ID = {
     "trolley-pop-arranca-2027-sosua-2027-01-08",
   "crew-heaven-ano-nuevo-junier-lockward-2027-01-01-v2.jpg":
     "crew-heaven-ano-nuevo-junier-lockward-2027-01-01",
+  "ambar-lounge-the-first-marbel-solis-2027-01-02.jpg":
+    "ambar-lounge-the-first-marbel-solis-2027-01-02",
   "disco-club-gogo-angel-carela-2026-12-30.jpg":
     "disco-club-gogo-angel-carela-2026-12-30",
   "voyvoy-dominican-party-folklore-2026-12-29.jpg":

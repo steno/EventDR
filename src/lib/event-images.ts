@@ -311,6 +311,8 @@ const EVENT_IMAGE_FILES: Record<string, string> = {
     "trolley-pop-arranca-2027-sosua-2027-01-08.jpg",
   "crew-heaven-ano-nuevo-junier-lockward-2027-01-01":
     "crew-heaven-ano-nuevo-junier-lockward-2027-01-01-v2.jpg",
+  "ambar-lounge-the-first-marbel-solis-2027-01-02":
+    "ambar-lounge-the-first-marbel-solis-2027-01-02.jpg",
   "disco-club-gogo-angel-carela-2026-12-30":
     "disco-club-gogo-angel-carela-2026-12-30.jpg",
   "voyvoy-dominican-party-folklore-2026-12-29":
@@ -1767,6 +1769,7 @@ const EVENT_HERO_OBJECT_POSITION: Record<string, string> = {
   "ibiza-lounge-afro-house-aldenkings-taif-2027-01-08": "object-top",
   "trolley-pop-arranca-2027-sosua-2027-01-08": "object-top",
   "crew-heaven-ano-nuevo-junier-lockward-2027-01-01": "object-top",
+  "ambar-lounge-the-first-marbel-solis-2027-01-02": "object-center",
   "toscana-welcome-2027-dj-choco-2027-01-01": "object-top",
   "ibiza-lounge-nye-gino-le-noir-2026-12-31": "object-top",
   "ibiza-lounge-golden-groove-2027-01-02": "object-top",
@@ -2859,6 +2862,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "ibiza-lounge-afro-house-aldenkings-taif-2027-01-08.jpg",
   "trolley-pop-arranca-2027-sosua-2027-01-08.jpg",
   "crew-heaven-ano-nuevo-junier-lockward-2027-01-01-v2.jpg",
+  "ambar-lounge-the-first-marbel-solis-2027-01-02.jpg",
   "hard-rock-nick-ken-2026-12-26.jpg",
   "hard-rock-nick-ken-2026-12-26-v2.jpg",
   "d-monchi-noche-de-soltera-2026-12-28.jpg",
@@ -3495,6 +3499,7 @@ const HOME_HERO_TYPOGRAPHY_HEAVY_FILES = new Set([
   "ibiza-lounge-afro-house-aldenkings-taif-2027-01-08.jpg",
   "trolley-pop-arranca-2027-sosua-2027-01-08.jpg",
   "crew-heaven-ano-nuevo-junier-lockward-2027-01-01-v2.jpg",
+  "ambar-lounge-the-first-marbel-solis-2027-01-02.jpg",
   "natura-new-years-eve-dinner-menu-en-2026-12-31.jpg",
   "natura-new-years-eve-dinner-menu-es-2026-12-31.jpg",
   "disco-club-domingo-de-calle.jpg",

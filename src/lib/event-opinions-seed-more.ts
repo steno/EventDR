@@ -14970,4 +14970,22 @@ export const SEED_EVENT_OPINIONS_MORE: EventOpinion[] = [
       "Editor flyer — AÑO NUEVO; Recibelo con JUNIER LOCKWARD Y LOS WARISTIKY; VIERNES 01 DE ENERO; LUGAR: CREW HEAVEN; LLEGADA: 1:00AM; SALIDA: DIME TU; RESERVAS AL 829-929-5566. Caption: El Plan perfecto para recibir Este nuevo año está en Crew Heavens; fiesta, comida, bebida y los DJ del momento. Year read as 2027 (1 Jan 2027 is a Friday). Date stored 2027-01-01 because the flyer prints Friday 01 January and arrival 1:00 AM. Cover and age not printed — callForPricing true; ageHint omitted. No talent handles on the attached screens — photoTags omitted. New venue crew-heaven-restaurant. Pin from the Google listing named CREW HEAVEN RESTAURANT at 19.797849,-70.692042 (address text C. Beller 50); OSM reverse hits Calle Padre Castellanos, matching press address Calle Padre Castellanos #4. User Google card shows 4.7 (45). Press: @crewheavenpop and restaurant phone +1 809-561-3757; event reservations use the flyer number. Flyer left as editor crop; compressed only. Venue hero is the editor facade photo.",
     updatedAt: "2026-12-31T19:00:00.000Z",
   },
+  {
+    eventId: "ambar-lounge-the-first-marbel-solis-2027-01-02",
+    body: "Saturday 2 Jan at Ambar on Luis Ginebra #45: Marbel Solis in from Canada for The First, with free shots all night. Cover and start time aren’t printed — RSVP (809) 781-8677. Two-floor downtown room the same Saturday as The Hideout’s Shiny Disco Balls a few doors down at #56; this is not Twenty’s 30 Dec Marbel night at the mall.",
+    localized: {
+      es: "Sábado 2 ene en Ambar, Luis Ginebra #45: Marbel Solis llega desde Canadá para The First, con shots gratis toda la noche. Cover y hora de inicio no están impresos — RSVP (809) 781-8677. Sala de dos niveles en el centro, el mismo sábado que Shiny Disco Balls de The Hideout unas puertas más abajo en el #56; no es la noche de Marbel del 30 dic en Twenty, en el mall.",
+      fr: "Samedi 2 janv. à Ambar, 45 Luis Ginebra : Marbel Solis arrive du Canada pour The First, avec shots gratuits toute la nuit. Cover et heure de début non imprimés — RSVP (809) 781-8677. Salle downtown sur deux niveaux, le même samedi que Shiny Disco Balls de The Hideout quelques portes plus loin au n° 56 ; ce n’est pas la soirée Marbel du 30 déc. au Twenty, au mall.",
+    },
+    priceFeel: "varies",
+    priceNote: "Cover TBA · free shots all night — @ambarloungepop · (809) 781-8677",
+    priceNoteLocalized: {
+      es: "Cover por confirmar · shots gratis toda la noche — @ambarloungepop · (809) 781-8677",
+      fr: "Cover à confirmer · shots gratuits toute la nuit — @ambarloungepop · (809) 781-8677",
+    },
+    attribution: "POP research · @ambarloungepop The First Marbel Solis flyer + caption · Google Maps",
+    researchNotes:
+      "Editor flyer + IG caption @ambarloungepop — AMBAR Lounge; The First; SAB 02 ENE; BEATS BY MARBEL SOLIS. Caption: THE FIRST, nuestro primer encuentro en casita para empezar el 2027 como se debe; FREE SHOTS ALL NIGHT; BEATS BY @djmarbelsolis_ From Canadá; AVENIDA LUIS GINEBRA NO 45, SEGUNDO Y TERCER NIVEL; RSVP (809)-781-8677. Year read as 2027 (2 Jan 2027 is a Saturday). No start time or cover on art — callForPricing. Free shots are a drink special, not free entry. Age not printed — ageHint omitted. photoTags djmarbelsolis_. Primary christmas because the caption brands the first 2027 gathering. Saved venue pin 19.7894021,-70.678834 (Google Places Ámbar lounge, Av. Luis Ginebra 45-a); OSM reverse of that pin hits Av. Luis Ginebra, Ensanche Luperón. Distinct from twenty-disco-antes-que-se-acabe-marbel-solis-2026-12-30 and hideout-save-the-date-2027-01-02. Flyer left as editor crop; compressed only.",
+    updatedAt: "2027-01-02T12:00:00.000Z",
+  },
 ];
