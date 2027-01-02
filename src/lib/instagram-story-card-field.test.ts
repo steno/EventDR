@@ -239,4 +239,13 @@ describe("getStoryFieldOverride", () => {
     assert.equal(field.from, "#e01828");
     assert.equal(field.to, "#8a0a14");
   });
+
+  it("forces sunlit yellow share mat for D' Monchi Noche de Soltera", () => {
+    const field = getStoryFieldOverride(
+      "d-monchi-noche-de-soltera-2026-12-28",
+    );
+    assert.ok(field);
+    assert.equal(field.from, "#f7dc52");
+    assert.equal(field.to, "#d19d16");
+  });
 });
